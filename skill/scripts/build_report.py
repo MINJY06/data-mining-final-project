@@ -20,13 +20,22 @@ INLINE = re.compile(r"(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)")
 
 
 def add_runs(par, text: str) -> None:
+    # A reader opening the .docx saw literal ``` fences and ` marks around formulas and file
+    # names: INLINE only ever split on bold/italic, so every backtick went into the document
+    # as a character the reader has to ignore.
+    text = text.replace("```", " ").strip()
     for part in INLINE.split(text):
         if part.startswith("**") and part.endswith("**") and len(part) > 4:
-            par.add_run(part[2:-2]).bold = True
+            par.add_run(part[2:-2].replace("`", "")).bold = True
         elif part.startswith("*") and part.endswith("*") and len(part) > 2:
-            par.add_run(part[1:-1]).italic = True
+            par.add_run(part[1:-1].replace("`", "")).italic = True
         else:
-            par.add_run(part)
+            for k, seg in enumerate(part.split("`")):
+                if not seg:
+                    continue
+                run = par.add_run(seg)
+                if k % 2:
+                    run.font.name = "Consolas"
 
 
 def add_table(doc: Document, rows: list[list[str]]) -> None:
@@ -37,9 +46,15 @@ def add_table(doc: Document, rows: list[list[str]]) -> None:
         for j in range(ncol):
             cell = t.cell(i, j)
             cell.text = ""
-            run = cell.paragraphs[0].add_run(r[j] if j < len(r) else "")
+            # Table cells never went through add_runs, so a bolded cell such as **total**
+            # reached the document with its asterisks still attached.
+            _txt = (r[j] if j < len(r) else "").strip()
+            _strong = _txt.startswith("**") and _txt.endswith("**") and len(_txt) > 4
+            if _strong:
+                _txt = _txt[2:-2]
+            run = cell.paragraphs[0].add_run(_txt.replace("`", ""))
             run.font.size = Pt(8)
-            run.bold = i == 0
+            run.bold = i == 0 or _strong
 
 
 def main() -> None:
