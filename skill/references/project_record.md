@@ -58,11 +58,28 @@ ranked with and without hub genes and is the source of the final candidates.
 - "Genes confirmed by both ChEMBL and PubChem deserve a bonus" was retracted (not independent).
 - The first 18 narcotic/psychotropic compounds were picked from memory and then replaced by the rule above.
 
-## Literature available for citation (peer-reviewed; check exact bibliographic details before submission)
-- Rivals I, Personnaz L, Taing L, Potier MC. Enrichment or depletion of a GO category within a class of genes: which test? Bioinformatics 2007;23(4):401-407. (hypergeometric = Fisher's exact test)
-- Benjamini Y, Hochberg Y. Controlling the false discovery rate. J R Stat Soc B 1995;57(1):289-300. (not re-checked in this project)
-- Judson RS, et al. Analysis of the effects of cell stress and cytotoxicity on in vitro assay activity across a diverse chemical and assay space. Toxicol Sci 2016;152(2):323-339. (cytotoxic burst)
-- Cheng F, Kovacs IA, Barabasi AL. Network-based prediction of drug combinations. Nat Commun 2019;10:1197. (shared targets do not predict therapeutic combinations; use as the counter-evidence citation)
-- Sparck Jones K. A statistical interpretation of term specificity and its application in retrieval. J Documentation 1972;28(1):11-21. (IDF)
-Database citations (ChEMBL, PubChem, STRING, NCBI Gene, openFDA, INCB, WHO ATC) use the retrieval dates in the `retrieval_date` column of `data/profiles*.csv`.
+## Literature available for citation
+
+The list used to live here, with the warning 'check exact bibliographic details before submission'
+and a note that Benjamini & Hochberg 1995 was 'not re-checked'. Both are obsolete, and a reader
+holding this file and `reference_list.md` at the same time saw them contradict each other.
+
+**Every citation now lives in `skill/references/reference_list.md`, already checked** against the
+publisher's record (Crossref) or NCBI E-utilities on 2026-12-15, with DOIs. Copy that file into the
+References section. What was found while checking, for the record:
+
+- Benjamini & Hochberg 1995 HAS been re-checked. Its title was shortened here to 'Controlling the
+  false discovery rate'; the paper's title continues ': a practical and powerful approach to
+  multiple testing'. Fixed in `reference_list.md`.
+- Judson 2016 has an erratum at a different volume and page; the original is what we cite.
+- Spärck Jones 1972 was reprinted in 2004 at a different volume and page; the 1972 original is what
+  we cite.
+- The CTD database paper was added, because CTD's terms of use ask for it.
+
+Why each is cited: Rivals 2007 (hypergeometric = Fisher's exact test); Benjamini & Hochberg 1995
+(BH FDR); Judson 2016 (cytotoxic burst); Cheng, Kovács & Barabási 2019 (shared targets do NOT
+predict therapeutic combinations - this is the counter-evidence citation, not a supporting one);
+Spärck Jones 1972 (IDF).
+
+Database retrieval dates are in `reference_list.md`, taken from `provenance_log.csv`.
 Do not cite anything that is not in this list or in a provided file.

@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 4 OF 7
+# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 4 OF 8
 
-This is part 4 of 7. The instructions are incomplete until all 7 parts arrive.
+This is part 4 of 8. The instructions are incomplete until all 8 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 4 OF 7 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 4 OF 8 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 6 parts now and write only once you have all 7.
+other 7 parts now and write only once you have all 8.
 
 ---
 

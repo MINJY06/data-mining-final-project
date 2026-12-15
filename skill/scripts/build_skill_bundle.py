@@ -36,6 +36,7 @@ PARTS = [
     "sources/table2_final_pairs.md",
     "sources/table_pgx.md",
     "sources/pair_literature_notes.csv",
+    "sources/known_interactions.csv",
     "sources/provenance_log.csv",
 ]
 
@@ -123,7 +124,11 @@ def write_chunks(text, version, target_kb=20):
     for ln in lines:
         b = len(ln.encode("utf-8")) + 1
         # only break where a new section starts, and only once the piece is full
-        if cur and size + b > limit and (ln.startswith("## ") or ln.startswith("<!-- ===== BEGIN")):
+        at_boundary = ln.startswith("## ") or ln.startswith("<!-- ===== BEGIN")
+        # A long CSV has no "## " inside it, so boundary-only splitting produced a 47 KB part
+        # once known_interactions.csv went in - over the size a fetcher takes whole, which is
+        # the whole point of splitting. Past 1.4x the target, break at any line.
+        if cur and (size + b > limit and at_boundary or size + b > limit * 1.4):
             chunks.append(cur); cur, size = [], 0
         cur.append(ln); size += b
     if cur:

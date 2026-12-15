@@ -43,6 +43,11 @@ Notes from the check, which you may use but need not print:
 
 Dates come from `provenance_log.csv`; do not change them.
 
+The log is append-only, so a script that was run twice appears twice. Rows marked SUPERSEDED in
+their note column are earlier runs; the LAST row for a file is the one the results use. (The
+first `profiles.csv` run shows 2604 rows and the second 1950; 1950 is the figure in the fact
+sheet and in Table 1.)
+
 - PubChem (NIH/NLM), PUG REST and PUG-View, accessed 2026-12-13 and 2026-12-14.
 - ChEMBL (EMBL-EBI), accessed 2026-12-14.
 - STRING (EMBL-EBI), enrichment against KEGG, Reactome and WikiPathways, accessed 2026-12-14.
