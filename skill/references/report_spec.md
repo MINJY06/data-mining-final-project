@@ -20,11 +20,11 @@ Figures live in `report/figures/` (made by `skill/scripts/make_figures.py`); cap
 
 - Fig. 1  `fig1_selection_funnel.png`   flow chart: how 49 compounds were selected by rule (Data sources)
 - Fig. 2  `fig2_top_pairs.png`          strongest cross-class candidate pairs with their shared genes (Results 5.1)
-- Fig. S2 `figS2_pair_heatmap.png`      supplement: score of all pairs (same-class blocks are expected)
+- Fig. S2 `figS2_score_distribution.png`      supplement: score of all pairs (same-class blocks are expected)
 - Fig. 3  `fig3_evidence_breakdown.png` shared target genes per FINAL pair, split by direction of effect (Results 5.2; only after final pairs are frozen)
 - Fig. 4  `fig4_validation_ranks.png`   answer-key test: where documented pairs rank in our list (Results 5.4 and Limitations)
 - Fig. 5  `fig5_pgx_matrix.png`         individual differences: genes with PGx evidence per compound (Results 5.5, bonus item); full list in `report/tables/table_pgx.md`
-- Fig. 6  `fig6_pair_paths.png`       the web of links between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect (Results 5.3)
+- Fig. 6  `fig6_pair_paths.png`       every connection between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect (Results 5.3)
 - Fig. S1 `figS1_data_coverage.png`     records per database. It is generated on every run, so by hard rule 4 it must be inserted, in the Data sources section or an appendix. 'Optional' here means it may go in an appendix, NOT that it may be omitted.
 - Table 1 `table1_coverage.md`          database x entity-type counts and number of compounds covered
 - Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and literature notes (only after freezing). Copy the table AND the caveat / literature blocks printed under it; the caveat block is mandatory.

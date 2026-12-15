@@ -25,7 +25,7 @@ The figure files that must each appear once in the report, inserted AND cited in
   - figures/fig5_pgx_matrix.png
   - figures/fig6_pair_paths.png
   - figures/figS1_data_coverage.png
-  - figures/figS2_pair_heatmap.png
+  - figures/figS2_score_distribution.png
 
 You cannot open these image files, and you are not expected to. Insert each one as a markdown image
 line - `![Caption](figures/<name>.png)` - using the caption given for it in the figure-captions section
@@ -79,7 +79,7 @@ reproducibility from this skill, and brevity. Prefer figures and tables over pro
 1. **Do not choose or change the conclusions.** The final pairs are exactly the rows of `final_pairs.csv`, in that order. The overall conclusion (which layers work, which do not) is the one in `fact_sheet.md`; do not soften or reverse it.
 2. **Every number must come from a file** listed above, preferably `fact_sheet.md` (counts, scores, p-values, thresholds). Never estimate or invent numbers, genes, pathways, trials or citations.
 3. Describe as *used* only the databases listed as done in the layer-status table of `fact_sheet.md`. Layers whose status in that table contains NOT USED (for example FAERS, AOP-Wiki) go into Limitations or Negative results, never into Results. No layer is marked 'NOT collected'; resources that were never collected at all are listed at the end of `db_descriptions.md` and belong in Limitations as future work.
-4. Use the generated figures and tables unchanged (`report/figures/*.png`; the tables are copied into `skill/sources/`). THERE ARE EIGHT FIGURE FILES - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_validation_ranks, fig5_pgx_matrix, fig6_pair_paths, figS1_data_coverage, figS2_pair_heatmap - and a finished report contains all eight. Count them before you finish. Every figure that exists must be inserted with the caption from `figure_captions.md`, cited in the text, and followed by its take-away in your own words. Do not mention a figure whose file does not exist.
+4. Use the generated figures and tables unchanged (`report/figures/*.png`; the tables are copied into `skill/sources/`). THERE ARE EIGHT FIGURE FILES - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_validation_ranks, fig5_pgx_matrix, fig6_pair_paths, figS1_data_coverage, figS2_score_distribution - and a finished report contains all eight. Count them before you finish. Every figure that exists must be inserted with the caption from `figure_captions.md`, cited in the text, and followed by its take-away in your own words. Do not mention a figure whose file does not exist.
 5. Language: English only. Neutral, concise academic style. Call results *candidates* or *hypotheses*; never "proven", "dangerous combination" or "antidote".
 6. No dosage, synthesis, acquisition or use instructions. Include the mandatory disclaimer from `safety_and_sources.md`.
 7. Outside sources: only peer-reviewed papers or official institutions (e.g. FDA, OECD, NIH). No blogs or sources without provenance. If a claim has no source in the provided files, omit it.
@@ -154,11 +154,11 @@ Figures live in `report/figures/` (made by `skill/scripts/make_figures.py`); cap
 
 - Fig. 1  `fig1_selection_funnel.png`   flow chart: how 49 compounds were selected by rule (Data sources)
 - Fig. 2  `fig2_top_pairs.png`          strongest cross-class candidate pairs with their shared genes (Results 5.1)
-- Fig. S2 `figS2_pair_heatmap.png`      supplement: score of all pairs (same-class blocks are expected)
+- Fig. S2 `figS2_score_distribution.png`      supplement: score of all pairs (same-class blocks are expected)
 - Fig. 3  `fig3_evidence_breakdown.png` shared target genes per FINAL pair, split by direction of effect (Results 5.2; only after final pairs are frozen)
 - Fig. 4  `fig4_validation_ranks.png`   answer-key test: where documented pairs rank in our list (Results 5.4 and Limitations)
 - Fig. 5  `fig5_pgx_matrix.png`         individual differences: genes with PGx evidence per compound (Results 5.5, bonus item); full list in `report/tables/table_pgx.md`
-- Fig. 6  `fig6_pair_paths.png`       the web of links between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect (Results 5.3)
+- Fig. 6  `fig6_pair_paths.png`       every connection between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect (Results 5.3)
 - Fig. S1 `figS1_data_coverage.png`     records per database. It is generated on every run, so by hard rule 4 it must be inserted, in the Data sources section or an appendix. 'Optional' here means it may go in an appendix, NOT that it may be omitted.
 - Table 1 `table1_coverage.md`          database x entity-type counts and number of compounds covered
 - Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and literature notes (only after freezing). Copy the table AND the caveat / literature blocks printed under it; the caveat block is mandatory.

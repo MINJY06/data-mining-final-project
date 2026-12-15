@@ -4,7 +4,7 @@ Use the caption text unchanged under the figure. The report text should then add
 
 ## Fig. 1  `figures/fig1_selection_funnel.png`  (section: Data sources)
 
-**Caption:** Flow chart of the rule-based selection of 49 compounds from three pools (INCB controlled substances, WHO ATC N05A/N06A psychiatric drugs, a pesticide list). Each step is a data-availability or structure-diversity filter; no compound was picked by hand.
+**Caption:** Flow chart of the rule-based selection of 49 compounds from three pools (INCB controlled substances, WHO ATC N05A/N06A psychiatric drugs, a pesticide list). Each step is a data-availability or structure-diversity filter.
 
 **How to read:** One row per pool; each box is the number of compounds left after a step, left to right; the dark box on the right is the final list.
 **Take-away:** 320 INCB compounds shrink to 28 because most have too little bioactivity data; keeping at most two per structure family stops one chemical family from dominating.
@@ -14,7 +14,7 @@ Use the caption text unchanged under the figure. The report text should then add
 **Caption:** The 12 strongest candidate pairs between different compound classes (of 40 that stay in the top 100 with and without hub genes), with the number of shared genes and pathways and example shared genes. Candidates, not confirmed interactions.
 
 **How to read:** Longer bar = higher interaction-potential score. The right-hand column names some of the shared genes, so each bar can be traced to a biological reason.
-**Take-away:** The top pairs are explained by recognisable shared targets (e.g. NMDA-receptor genes GRIN* for levorphanol + phencyclidine; monoamine transporters SLC6A2/3/4 for cocaine + mazindol; serotonin, dopamine and adrenergic receptors for LSD or DMT + mianserin). Some pairs rest on a few unusual genes (e.g. carbonic anhydrases for amphetamine + sulpiride) and should be treated with more caution; each needs a literature check before being called a final pair. The full 46 x 46 overview is Fig. S2.
+**Take-away:** The top pairs are explained by recognisable shared targets (e.g. NMDA-receptor genes GRIN* for levorphanol + phencyclidine; monoamine transporters SLC6A2/3/4 for cocaine + mazindol; serotonin, dopamine and adrenergic receptors for LSD or DMT + mianserin). Some pairs rest on a few unusual genes (e.g. carbonic anhydrases for amphetamine + sulpiride) and should be treated with more caution; each needs a literature check before being called a final pair. Fig. S2 puts these scores in the context of all pairs.
 
 ## Fig. 5  `figures/fig5_pgx_matrix.png`  (section: Results 5.5 individual differences)
 
@@ -29,11 +29,13 @@ Use the caption text unchanged under the figure. The report text should then add
 
 **Take-away:** The web looks dense, but almost all of it is pale or grey: across the six pairs only 16 of 83 shared (pair, gene) links have a direction on both sides. The verdicts therefore rest on a handful of resolved links, not on the size of the web, and the per-panel footers give that count pair by pair. Say this when citing the figure; do not let it look like more evidence than it is.
 
-## Fig. S2  `figures/figS2_pair_heatmap.png`  (supplement)
+## Fig. S2  `figures/figS2_score_distribution.png`  (supplement)
 
-**Caption:** Interaction-potential score for all 1128 pairs of 48 compounds, grouped by class; red boxes mark the 8 strongest robust cross-class pairs.
+**Caption:** All 1128 compound pairs. Panel A is the distribution of the interaction-potential score, with the six final pairs marked in red. Panel B is the same score split by which two compound classes meet.
 
-**Take-away:** Bright blocks on the diagonal are same-class pairs and are expected (similar drugs hit similar targets).
+**How to read it:** In panel A the y-axis is a log scale, so the tall bars near zero hold hundreds of pairs and the short bars on the right hold one or two. The red stems are the final six. In panel B each row is a class combination, the box is the middle half of its pairs and the line in the box is the median.
+
+**Take-away:** The score is bimodal - most pairs sit near zero, but a few hundred form a second group above 0.30, so a high score is common enough that the freeze rules, not the score alone, pick the final pairs. Being in the SAME class does not by itself raise the score (same-class median 0.032 vs different-class 0.030, Mann-Whitney p = 0.52); what runs high is particular class COMBINATIONS. Do not write that same-class pairs score higher in general - that was the old heatmap caption and it is not what the numbers say.
 
 ## Fig. 3  `figures/fig3_evidence_breakdown.png`  (section: Results 5.2; exists only after the final pairs are frozen)
 

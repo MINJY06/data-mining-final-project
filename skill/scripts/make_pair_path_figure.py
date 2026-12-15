@@ -1,4 +1,4 @@
-"""Fig. 6 - the web of links that connects the two compounds of each final pair.
+"""Fig. 6 - every connection between the two compounds of each final pair.
 
 The other figures give each pair a NUMBER (a score, a rank, a count of shared
 genes). None of them shows the thing the number stands for: every route that
@@ -271,7 +271,7 @@ def main():
             ax.text(-1.40, -1.10, "caveats: " + "; ".join(notes) + " (see Table 2)",
                     ha="left", va="top", fontsize=7.4, color="#8a3d00")
 
-    fig.text(0.008, 1 - 0.22 / fig_h, "Fig. 6  The web of links between the two compounds of each final pair",
+    fig.text(0.008, 1 - 0.22 / fig_h, "Fig. 6  Every connection between the two compounds of each final pair",
              va="top", ha="left", fontsize=13.5, fontweight="bold")
     leg = ("Every node is something BOTH compounds reach: a shared target gene (box), a CYP enzyme (purple), "
            "or a shared pathway (small grey dot). Link shape = direction of effect on that gene:\n"

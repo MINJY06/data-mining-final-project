@@ -68,35 +68,67 @@ fig.text(0.01, 0.015, "Data = ChEMBL human targets and PubChem BioAssay genes (h
          "(pesticides: PubChem >= 10 only, because ChEMBL does not cover them). Structure family = Morgan-fingerprint similarity clusters; this keeps one chemical family (e.g. benzodiazepines) from filling the list.", fontsize=7.5, color="#444")
 fig.subplots_adjust(top=0.92, bottom=0.12, left=0.02, right=0.99); fig.savefig(OUT / "fig1_selection_funnel.png", dpi=300); plt.close(fig)
 
-# ---------------------------------------------------------------- Fig 2: pair heatmap
+# ---------------------------------------------------------------- Fig S2: where the final pairs sit among all pairs
+# This used to be a 48 x 48 heatmap with 7pt labels: the right information, unreadable. Redrawn.
+# A first redraw claimed "same-class pairs score higher as a matter of course" - that is FALSE here
+# (same 0.032 vs different 0.030, Mann-Whitney p = 0.52). Panel B now shows which class COMBINATIONS
+# run high, which is the real pattern, instead of a same/different split that does not exist.
 S = pd.read_csv(R / "pair_scores_human.csv")
 names = dict(zip(final.compound_id, final.name)); arm = dict(zip(final.compound_id, final.arm))
-ids = sorted(set(S.compound_a) | set(S.compound_b), key=lambda c: (["narcotic", "psychotropic", "psychiatric", "pesticide"].index(arm[c]), names[c].lower()))
-idx = {c: i for i, c in enumerate(ids)}; M = np.full((len(ids), len(ids)), np.nan)
-for r in S.itertuples():
-    M[idx[r.compound_a], idx[r.compound_b]] = M[idx[r.compound_b], idx[r.compound_a]] = r.score
-missing = [names[c] for c in final.compound_id if c not in idx]
-fig = plt.figure(figsize=(10.8, 11.2)); ax = fig.add_axes([0.17, 0.17, 0.71, 0.72])
-im = ax.imshow(M, cmap="viridis", vmin=0, vmax=np.nanpercentile(M, 99), interpolation="nearest")
-ax.set_xticks(range(len(ids))); ax.set_yticks(range(len(ids)))
-ax.set_xticklabels([names[c] for c in ids], rotation=90, fontsize=7); ax.set_yticklabels([names[c] for c in ids], fontsize=7)
-for lab, c in zip(ax.get_xticklabels(), ids): lab.set_color(ARM_COL[arm[c]])
-for lab, c in zip(ax.get_yticklabels(), ids): lab.set_color(ARM_COL[arm[c]])
-ax.spines[:].set_visible(False); ax.tick_params(length=0)
-cuts = np.cumsum([sum(arm[c] == a for c in ids) for a in ARM_COL])[:-1] - 0.5
-for k in cuts: ax.axhline(k, color="white", lw=1.6); ax.axvline(k, color="white", lw=1.6)
-cross = S[(S.robust) & S.apply(lambda r: arm[r.compound_a] != arm[r.compound_b], axis=1)].sort_values("score", ascending=False).head(8)
-for r in cross.itertuples():
-    for (i, j) in ((idx[r.compound_a], idx[r.compound_b]), (idx[r.compound_b], idx[r.compound_a])):
-        ax.add_patch(Rectangle((j - .5, i - .5), 1, 1, fill=False, ec="red", lw=1.4))
-cax = fig.add_axes([0.905, 0.17, 0.014, 0.72]); cb = fig.colorbar(im, cax=cax); cb.set_label("interaction-potential score", fontsize=9); cb.ax.tick_params(labelsize=8)
-fig.text(0.015, 0.965, "Fig. S2  Overview of all pair scores (same-class blocks are expected)", fontsize=12.5, fontweight="bold")
-for k, a in enumerate(ARM_COL): fig.text(0.015 + 0.245 * k, 0.935, "■ " + ARM_LAB[a].split(" (")[0], color=ARM_COL[a], fontsize=9.5, fontweight="bold")
-fig.text(0.015, 0.905, "Score = shared genes + shared pathways, down-weighted for genes/pathways common to many compounds (hubs).", fontsize=8.5, color="#333")
-fig.text(0.015, 0.052, "Red boxes: the 8 strongest cross-class pairs that stay in the top 100 both with and without hub genes.   "
-         "Bright blocks inside a class (e.g. DMT, psilocin, 2C-B, mescaline; the pyrethroids) are expected, not informative.", fontsize=8, color="#333", wrap=True)
-if missing: fig.text(0.015, 0.018, "Not shown (no human gene profile after the potency filter): " + ", ".join(missing), fontsize=8, color="#444")
-fig.savefig(OUT / "figS2_pair_heatmap.png", dpi=300); plt.close(fig)
+S = S[S.compound_a.isin(arm) & S.compound_b.isin(arm)].copy()
+FP = pd.read_csv(ROOT / "skill" / "findings" / "final_pairs.csv").sort_values("score", ascending=False)
+_lo = float(FP.score.min())
+_pct = (S.score < _lo).mean() * 100
+_n30 = int((S.score >= 0.30).sum()); _nlo = int((S.score >= _lo).sum())
+
+fig = plt.figure(figsize=(12.2, 5.2))
+axA = fig.add_axes([0.052, 0.19, 0.555, 0.58]); axB = fig.add_axes([0.715, 0.19, 0.265, 0.58])
+
+# --- A: distribution of all pair scores, with the six final pairs marked
+axA.hist(S.score, bins=46, color="#c9d3df", edgecolor="#9aa8b8", linewidth=0.4)
+axA.set_yscale("log")
+axA.set_xlabel("interaction-potential score", fontsize=9.5)
+axA.set_ylabel("number of pairs (log scale)", fontsize=9.5)
+axA.spines[["top", "right"]].set_visible(False); axA.tick_params(labelsize=8.5)
+med = float(S.score.median())
+axA.axvline(med, color="#888", ls=(0, (3, 3)), lw=1.1)
+axA.text(med + 0.008, axA.get_ylim()[1] * 0.5, f"median {med:.2f}", fontsize=8, color="#555", va="top")
+axA.axvspan(_lo, S.score.max() * 1.02, color="#b3202c", alpha=0.055, zorder=0)
+ytop = axA.get_ylim()[1]
+for k, r in enumerate(FP.itertuples()):
+    y = ytop ** (0.60 - 0.082 * k)
+    axA.plot([r.score, r.score], [0.8, y], color="#b3202c", lw=1.2, zorder=3)
+    axA.plot([r.score], [0.8], marker="o", ms=4.5, color="#b3202c", zorder=4)
+    axA.annotate(f"{r.pair_label}  ({r.score:.2f})", xy=(r.score, y), xytext=(-6, 0),
+                 textcoords="offset points", ha="right", va="center", fontsize=8, color="#b3202c")
+axA.set_title(f"A.  Two humps, not one: most pairs sit near zero, but {_n30} pairs score 0.30 or more.\n"
+              f"     The final six (red) are the top {100 - _pct:.0f}% - {_nlo} pairs reach {_lo:.2f}, and six were kept after the freeze rules.",
+              fontsize=10, fontweight="bold", loc="left", pad=8)
+
+# --- B: which class COMBINATIONS run high
+S["combo"] = [" + ".join(sorted((arm[a], arm[b]))) for a, b in zip(S.compound_a, S.compound_b)]
+order = S.groupby("combo").score.median().sort_values().index.tolist()
+data = [S.score[S.combo == c].values for c in order]
+bp = axB.boxplot(data, vert=False, widths=0.62, patch_artist=True, showfliers=False,
+                 medianprops=dict(color="#222", lw=1.5))
+for patch in bp["boxes"]:
+    patch.set_facecolor("#dfe6ee"); patch.set_edgecolor("#7a7a7a"); patch.set_linewidth(0.8)
+rng = np.random.default_rng(3)
+for i, g in enumerate(data, start=1):
+    axB.plot(g, rng.normal(i, 0.07, len(g)), ".", ms=2.0, color="#555", alpha=0.25, zorder=1)
+axB.set_yticks(range(1, len(order) + 1))
+axB.set_yticklabels([c.replace(" + ", " +\n") + f"  (n={len(S[S.combo == c])})" for c in order], fontsize=7.2)
+axB.set_xlabel("score", fontsize=9.5); axB.tick_params(labelsize=8.5)
+axB.spines[["top", "right"]].set_visible(False)
+axB.set_title("B.  Which class combinations\n     run high", fontsize=10, fontweight="bold", loc="left", pad=8)
+
+fig.text(0.015, 0.945, f"Fig. S2  All {len(S)} compound pairs: how the final six compare with the rest",
+         fontsize=12.5, fontweight="bold")
+fig.text(0.015, 0.042,
+         "Being inside one class does NOT by itself raise the score (same-class median 0.032, different-class 0.030, Mann-Whitney p = 0.52); what matters is WHICH classes meet, as panel B shows.\n"
+         "A high score is a candidate signal only - it says two compounds share targets and pathways, not that they interact in a person.",
+         fontsize=7.8, color="#333")
+fig.savefig(OUT / "figS2_score_distribution.png", dpi=300); plt.close(fig)
 
 # ---------------------------------------------------------------- Fig 2: top cross-class pairs, with the genes behind each
 SH = pd.read_csv(R / "shared_entities_human.csv"); hubs = set(open(R / "hubs_removed_human.txt", encoding="utf-8").read().split())

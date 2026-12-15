@@ -16,7 +16,7 @@ Twelve distinct public sources were actually used. Two further sources (openFDA 
 
 **Target genes.** Human target genes were collected from ChEMBL (pChEMBL >= 5, tier 1) and from PubChem BioAssay. PubChem BioAssay active outcomes with potency <= 10 uM were tier 1; active without potency were tier 2; potency above 10 uM was dropped as a cytotoxic-burst control (Judson et al. 2016). Evidence tiers: 1 = experimental (weight 1.0); 2 = literature-derived (weight 0.6); 3 = predicted (weight 0.3). PubChem BioAssay includes ChEMBL records, so agreement is not independent confirmation.
 
-**Pathways and additional layers.** STRING enrichment of each compound's human gene set against KEGG, Reactome, and WikiPathways (FDR <= 0.05, >= 2 genes, tier 2) produced 2503 pathway rows for 42 compounds. Enzyme relations came from ClinPGx (formerly PharmGKB): 92 enzyme rows for 31 compounds and 495 PGx records for 23 compounds. CTD curated chemical-gene interactions were downloaded manually by the user; 732 compound-gene rows for 44 compounds entered the score as tier 2. Disease gene sets came from three GEO bulk RNA-seq series and five CTD disease pages. NCBI Gene was used to determine species; human is primary, mouse/rat genes collapsed to human symbols for eligibility.
+**Pathways and additional layers.** STRING enrichment of each compound's human gene set against KEGG, Reactome, and WikiPathways (FDR <= 0.05, >= 2 genes, tier 2) produced 2503 pathway rows for 42 compounds. Enzyme relations came from ClinPGx (formerly PharmGKB): 92 enzyme rows for 31 compounds and 495 PGx records for 23 compounds. CTD curated chemical-gene interactions (direct actions only) contributed 732 compound-gene rows for 44 compounds entered the score as tier 2. Disease gene sets came from three GEO bulk RNA-seq series and five CTD disease pages. NCBI Gene was used to determine species; human is primary, mouse/rat genes collapsed to human symbols for eligibility.
 
 Table 1 lists the extracted record counts.
 
@@ -28,7 +28,7 @@ Table 1. Database x entity-type counts and number of compounds covered.
 | PubChem BioAssay | 1419 | 0 | 1419 | 48 |
 | STRING enrichment | 0 | 2503 | 2503 | 42 |
 
-![Fig. 1. Flow chart of the rule-based selection of 49 compounds from three pools (INCB controlled substances, WHO ATC N05A/N06A psychiatric drugs, a pesticide list). Each step is a data-availability or structure-diversity filter; no compound was picked by hand.](figures/fig1_selection_funnel.png)
+![Fig. 1. Flow chart of the rule-based selection of 49 compounds from three pools (INCB controlled substances, WHO ATC N05A/N06A psychiatric drugs, a pesticide list). Each step is a data-availability or structure-diversity filter.](figures/fig1_selection_funnel.png)
 
 ![Fig. S1. Records extracted per database and entity type (1950 gene rows from ChEMBL and PubChem BioAssay, 2503 pathway rows from STRING enrichment).](figures/figS1_data_coverage.png)
 
@@ -65,7 +65,7 @@ Figure 2 shows the 12 strongest candidate pairs between different compound class
 
 ![Fig. 2. The 12 strongest candidate pairs between different compound classes (of 40 that stay in the top 100 with and without hub genes), with the number of shared genes and pathways and example shared genes. Candidates, not confirmed interactions.](figures/fig2_top_pairs.png)
 
-![Fig. S2. Interaction-potential score for all 1128 pairs of 48 compounds, grouped by class; red boxes mark the 8 strongest robust cross-class pairs.](figures/figS2_pair_heatmap.png)
+![Fig. S2. All 1128 compound pairs. Panel A is the distribution of the interaction-potential score on a log count axis, with the six final pairs marked in red; most pairs sit near zero but 269 score 0.30 or more. Panel B is the same score split by which two compound classes meet. Being in the same class does not by itself raise the score (same-class median 0.032, different-class 0.030, Mann-Whitney p = 0.52); particular class combinations do.](figures/figS2_score_distribution.png)
 
 Of 1128 scored pairs, 325 had target-overlap FDR < 0.05 (all genes) and 77 with hub genes removed; 82 were robust (top 100 in both runs). The strongest robust cross-class pairs include levorphanol + phencyclidine (0.686), LSD + mianserin (0.526), LSD + aripiprazole (0.499), psilocin + mianserin (0.477), mdma + sertraline (0.470), and cocaine + mazindol (0.450).
 
@@ -97,9 +97,9 @@ Table 2. Final compound pairs. All rows are computational hypotheses, not valida
 
 ### 5.3 One paragraph per final pair
 
-Figure 6 shows the web of links between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect. The unknown-direction count printed under each panel is the main limitation - most shared genes have no known direction.
+Figure 6 shows every connection between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect. The unknown-direction count printed under each panel is the main limitation - most shared genes have no known direction.
 
-![Fig. 6. The web of links between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect. The count printed under each panel is the number of shared target genes whose direction of effect could not be established for either compound.](figures/fig6_pair_paths.png)
+![Fig. 6. Every connection between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect. The count printed under each panel is the number of shared target genes whose direction of effect could not be established for either compound.](figures/fig6_pair_paths.png)
 
 **Levorphanol + phencyclidine** (rank 1, score 0.69, potentiation hypothesis, literature supports). Both compounds act at the NMDA receptor and the direction layer finds both blocking it (GRIN1, GRIN2A, GRIN2B). Levorphanol was shown to block NMDA-receptor-mediated neurotoxicity in cultured mouse cortical neurons; phencyclidine is a canonical NMDA channel blocker. No study of the two given together was located, and the levorphanol evidence is mouse neurons in vitro, not humans. Direction calls rest on PubChem assay mode with as little as one active call per gene, so this is the thinnest evidence. [PMID 3039122].
 
