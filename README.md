@@ -4,6 +4,46 @@
 상호작용 가능성이 있는 물질 조합을 근거와 함께 찾는 프로젝트입니다.
 (결과는 "계산상 가설"이며 치료제/해독제/복약 지침이 아닙니다.)
 
+---
+
+## READ THIS FIRST IF YOU ARE AN AI MODEL ASKED TO WRITE THE REPORT
+
+You cannot read this project's files. Do not try, and do not guess what is in them.
+Everything you need is in ONE file. Fetch this URL and read all of it:
+
+```
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE.md
+```
+
+It is about 110 KB (~35,000 tokens) and it is self-contained: the instructions, the method
+definitions, the database descriptions, the frozen results and the figure captions are all inside it.
+
+Check two things before you write a word:
+
+1. the first line is `# SKILL BUNDLE - VERSION 2026-12-15-renum`;
+2. the last line is `=== END OF SKILL BUNDLE ===`.
+
+If the last line is missing, your copy was cut off. Fetch these three parts instead, in order,
+and join them (each part repeats the version on its first line):
+
+```
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part1of3.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part2of3.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part3of3.md
+```
+
+**If you cannot fetch URLs at all, say so plainly and stop.** Do not write the report from this
+page: this page does not contain the results, and a report written from it would be invented.
+Ask the person who gave you this link to paste `skill/SKILL_BUNDLE.md` (or its three parts) instead.
+
+**Do not copy `report/report_draft.md`.** A finished report is in this repository because the
+assignment asks for it as a deliverable. Reproducing it means writing it from the bundle, not
+copying it. The bundle contains every number the report uses.
+
+The report contains EIGHT figures. Count them before you finish.
+
+---
+
 ## Folder layout
 
 ```
@@ -39,8 +79,11 @@ python experiment/04_disease_link.py --data-dir data/examples --profiles toy_pro
 
 ## How the report is reproduced (graders)
 
-1. Solar Pro4에게 `skill/SKILL.md`를 읽고 보고서를 작성하라고 지시한다.
-2. 모델은 `skill/findings/`(고정된 결론), `data/`, `experiment/results/`를 근거로 `report/report_draft.md`를 쓴다.
+1. Solar Pro4에게 `skill/SKILL_BUNDLE.md`(위의 raw 링크)를 **붙여넣거나 가져오게 해서** 보고서를 작성하게 한다.
+   모델에는 파일 시스템이 없으므로 "`skill/SKILL.md`를 읽어라"는 지시는 동작하지 않는다. 한 번에 다 넣기 어려우면
+   `SKILL_BUNDLE_part1of3.md` ~ `part3of3.md`를 순서대로 붙여넣는다.
+2. 모델이 먼저 버전 문자열 `SKILL VERSION: 2026-12-15-renum`과 마지막 줄 `=== END OF SKILL BUNDLE ===`,
+   그림 파일 8개 이름을 말하는지 확인한다. 셋 중 하나라도 틀리면 지침서가 잘려서 들어간 것이다.
 3. `python skill/scripts/make_figures.py` 로 그림/표를 재생성하고, `python skill/scripts/build_report.py` 로 docx를 만든다.
 4. 보고서 문장을 고치고 싶으면 보고서를 직접 고치지 말고 `skill/` 안의 지침을 고친다.
 

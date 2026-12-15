@@ -43,6 +43,15 @@ description: Writes the English final report of the multi-database compound-inte
 <!-- 한국어 메모: 이 파일은 Solar Pro4가 읽는 지침서입니다. 영문 보고서 품질을 위해 본문은 영어로 둡니다.
      보고서 문장이 마음에 안 들면 report/ 파일을 고치지 말고 이 파일(또는 references/)의 지침을 고치세요. -->
 
+## IF YOU FETCHED THIS FILE FROM A URL, STOP
+
+This file alone is NOT enough. It points at other files (`references/`, `findings/`, `sources/`)
+that you cannot open. Fetch this instead, which contains this file and all of them:
+
+    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE.md
+
+(If you are already reading this inside SKILL_BUNDLE.md, ignore this section - you have everything.)
+
 ## SKILL VERSION: 2026-12-15-renum
 
 Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-15-renum`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
