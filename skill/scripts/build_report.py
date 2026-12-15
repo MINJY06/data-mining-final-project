@@ -85,7 +85,15 @@ def main() -> None:
                 print(f"[warn] missing image {img}")
                 doc.add_paragraph(f"[missing figure: {m.group(2)}]")
             cap = doc.add_paragraph()
-            r = cap.add_run(f"Figure {n_fig}. {m.group(1)}")
+            # The draft numbers its own figures, and that numbering is deliberate:
+            # it includes the supplements (S1, S2), which a running count cannot
+            # express, and the body cites those numbers. Prepending "Figure N."
+            # on top of it produced "Figure 3. Fig. 2. ..." and left every in-text
+            # reference pointing at the wrong picture. Keep the draft's label when
+            # it has one; number only captions that carry none.
+            _cap = m.group(1).strip()
+            _lab = re.match(r"^(?:Fig\.|Figure|Table)\s*S?\d+[.:]?\s*", _cap)
+            r = cap.add_run(_cap if _lab else f"Figure {n_fig}. {_cap}")
             r.italic = True
             r.font.size = Pt(9)
             cap.alignment = WD_ALIGN_PARAGRAPH.CENTER

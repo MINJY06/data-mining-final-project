@@ -90,7 +90,7 @@ Table 2. Final compound pairs. All rows are computational hypotheses, not valida
 
 ### 5.3 One paragraph per final pair
 
-Fig. 6 draws every route between the two compounds of each pair: shared target genes, the CYP enzymes, and the shared pathways. It makes the main weakness visible - most shared genes carry no direction, so the verdicts below rest on a few resolved links.
+Figure 6 draws every route between the two compounds of each pair: shared target genes, the CYP enzymes, and the shared pathways. It makes the main weakness visible - most shared genes carry no direction, so the verdicts below rest on a few resolved links.
 
 ![Fig. 6. Every route between the two compounds of each final pair. A node is something both compounds reach: a shared target gene (box), a CYP enzyme (purple), or a shared pathway (small grey dot). Link shape gives the direction of effect on that gene: arrowhead = activates, bar = blocks, dashed arrow = releases (substrate/releaser), dotted = unknown. A gene box outlined in green means both compounds push it the same way (effects may add), red means they push it opposite ways (effects may cancel), and a pale box means the direction is unknown on at least one side. Layout is a spring layout with the two compounds pinned left and right; positions carry no meaning beyond the links.](figures/fig6_pair_paths.png)
 
