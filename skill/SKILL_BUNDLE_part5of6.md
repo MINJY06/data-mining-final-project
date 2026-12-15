@@ -1,16 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 5 OF 5
+# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 5 OF 6
 
-This is the LAST part (5 of 5). You now have the complete instruction set.
+This is part 5 of 6. The instructions are incomplete until all 6 parts arrive.
 
-Do NOT write the report yet. First reply with ONLY these three lines, so the paste
-can be checked before you spend a long answer on a truncated instruction set:
-1. `SKILL VERSION: 2026-12-15-renum`
-2. the LAST line of THIS message, copied verbatim. (Do not answer from memory or from an
-   earlier part: part 1 quotes the end marker in its own instructions, so saying you can
-   'see' it proves nothing. Scroll to the bottom of this message and copy what is there.)
-3. the eight figure file names listed in part 1, in order
+If this text was PASTED to you: reply with exactly `PART 5 OF 6 RECEIVED` and nothing
+else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
-Then STOP and wait. Write the report only after the next message says `GO`.
+If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
+other 5 parts now and write only once you have all 6.
 
 ---
 
@@ -145,43 +141,10 @@ Use the caption text unchanged under the figure. The report text should then add
 
 **How to read:** Bar LENGTH is not the result. Only the colours say whether a pair is expected to get stronger or weaker; a long grey bar means many shared genes about which nothing directional is known. The word at the end of each bar is the verdict in `final_pairs.csv`.
 
-**Take-away:** Grey dominates every bar, so for most shared genes the direction of effect is unknown - this is the main limitation of the analysis and must be stated, not hidden. Where the colours are readable they split the final pairs into potentiation candidates (levorphanol + phencyclidine, cocaine + mazindol), attenuation candidates (LSD (lysergide) + mianserin, LSD (lysergide) + aripiprazole, mdma + sertraline) and mixed ones (psilocin + mianserin). Bars whose row carries a caveat are marked in orange: see the caveat block under Table 2 and fact sheet sections 14 to 16.
+**Take-away:** Grey dominates every bar, so for most shared genes the direction of effect is unknown - this is the main limitation of the analysis and must be stated, not hidden. Where the colours are readable they split the final pairs into potentiation candidates (levorphanol + phencyclidine, cocaine + mazindol), attenuation candidates (LSD (lysergide) + mianserin, LSD (lysergide) + aripiprazole, mdma + sertraline) and mixed ones (psilocin + mianserin). Orange means one thing only: one compound activates the gene product and the other blocks it. A pair that carries a caveat is marked instead on its VERDICT, the words at the end of its bar, which turn purple and name the caveat in brackets - see the caveat block under Table 2 and fact sheet sections 14 to 16.
 
 ## Fig. 4  `figures/fig4_pair_paths.png`  (section: Results 5.3, place it before the per-pair paragraphs)
 
 **How to read it:** one panel per final pair. Every node is something BOTH compounds reach - a shared target gene (box), a CYP enzyme (purple), or a shared pathway (small grey dot). Link shape gives the direction of effect: arrowhead activates, bar blocks, dashed arrow releases (substrate/releaser), dotted unknown. A green gene box means both compounds push it the same way (effects may ADD), red means opposite ways (effects may CANCEL), pale means unknown on at least one side. The layout is a spring layout with the compounds pinned left and right, so position itself carries no meaning.
 
 **Take-away:** The web looks dense, but almost all of it is pale or grey: across the six pairs only 16 of 83 shared (pair, gene) links have a direction on both sides. The verdicts therefore rest on a handful of resolved links, not on the size of the web, and the per-panel footers give that count pair by pair. Say this when citing the figure; do not let it look like more evidence than it is.
-
-## Fig. 5  `figures/fig5_validation_ranks.png`  (section: Results 5.4 / Limitations)
-
-**Caption:** Answer-key test. Each dot is a documented interacting pair (60 pairs; filled dot = official source found, hollow = weak or no source); its position is where our score ranks it among all 1128 pairs (100% = highest). Blue = metabolic, orange = pharmacodynamic.
-
-**How to read:** Dots to the right of the dashed line (50%) mean our score ranked the known pair higher than a random pair; dots stacked at about 10% are pairs that share no gene at all.
-**Take-away:** Using the score WITHOUT the enzyme layer (an independent test), pairs whose drugs share targets or enzymes rank high (serotonergic, MAOI and QT pairs: AUROC 0.76; metabolic pairs with official sources and no piperonyl butoxide: AUROC 0.80, n=7), while additive-sedation pairs (opioid or barbiturate + benzodiazepine) rank at or below chance (AUROC 0.41) because the two drugs act on different receptors. Adding the enzyme layer (drug-label-based, so partly circular with the answer key) raises these to 0.92 and 0.86. The score finds shared-target and metabolic overlap, not every interaction; the sedation result is a built-in blind spot, and the metabolic result rests on few pairs. That blind spot is repaired, outside the score, by the pharmacological class layer of section 16: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the same sedation pairs. State both numbers together, with the circularity caveat.
-
-## Fig. 6  `figures/fig6_pgx_matrix.png`  (section: Results 5.5 individual differences)
-
-**Caption:** Individual differences. Dark cells mark genes for which a CPIC/DPWG dosing guideline or a drug-label annotation exists; lighter cells are ClinPGx clinical annotations of high, moderate or low evidence. 23 compounds have ClinPGx evidence.
-
-**How to read:** One row per compound, one column per gene (rows sorted by strongest evidence). A coloured cell means variants of that gene are documented to change a person's exposure or response; an empty cell means no ClinPGx evidence, not 'no effect'.
-**Take-away:** CYP2D6 is the dominant gene (guidelines for most antipsychotics, SSRIs and codeine). Because many of our top enzyme-mechanism pairs involve a CYP2D6 inhibitor and a CYP2D6 substrate, a person's genotype (poor vs ultrarapid metaboliser) and phenoconversion by the inhibitor could make the same pair more or less hazardous. Illicit substances are mostly absent, which is a data gap, not evidence of no variation. This is a hypothesis, not clinical advice.
-
-## Fig. S1  `figures/figS1_data_coverage.png`  (section: Data sources, or an appendix - but it must be inserted)
-
-**Caption:** Records extracted per database and entity type (1950 gene rows from ChEMBL and PubChem BioAssay, 2503 pathway rows from STRING enrichment).
-## Fig. S2  `figures/figS2_score_distribution.png`  (supplement)
-
-**Caption:** All 1128 compound pairs. Panel A is the distribution of the interaction-potential score, with the six final pairs marked in red. Panel B is the same score split by which two compound classes meet.
-
-**How to read it:** In panel A the y-axis is a log scale, so the tall bars near zero hold hundreds of pairs and the short bars on the right hold one or two. The red stems are the final six. In panel B each row is a class combination, the box is the middle half of its pairs and the line in the box is the median.
-
-**Take-away:** The score is bimodal - most pairs sit near zero, but a few hundred form a second group above 0.30, so a high score is common enough that the freeze rules, not the score alone, pick the final pairs. Being in the SAME class does not by itself raise the score (same-class median 0.032 vs different-class 0.030, Mann-Whitney p = 0.52); what runs high is particular class COMBINATIONS. Do not write that same-class pairs score higher in general - that was the old heatmap caption and it is not what the numbers say.
-
-<!-- ===== END skill/findings/figure_captions.md ===== -->
-
----
-
-Bundle complete: 8 files, version 2026-12-15-renum.
-
-=== END OF SKILL BUNDLE ===

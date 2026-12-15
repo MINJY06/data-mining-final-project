@@ -236,7 +236,9 @@ if (FIND / "final_pairs.csv").exists() and (FIND / "evidence_table.csv").exists(
             if bad:
                 txt += "  [" + ", ".join(c.split(":")[0] for c in cavs) + "]"
             ax.text(left[i] + 0.4, i, txt, va="center", fontsize=8,
-                    color="#D55E00" if bad else "#333333", fontweight="bold" if bad else "normal")
+                    # purple, NOT the orange of the bars: orange already means "one activates, the
+                    # other blocks" in the left panel, and two readers reported the clash.
+                    color="#7E3F8F" if bad else "#333333", fontweight="bold" if bad else "normal")
         ax.set_xlim(0, max(left) * 1.75 if max(left) else 1)
         ax2 = axes[1]
         pw = ev[ev.level == "pathway"].groupby("rank").size().reindex(fp["rank"], fill_value=0).values

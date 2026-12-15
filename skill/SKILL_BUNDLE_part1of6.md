@@ -1,8 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 1 OF 5
+# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 1 OF 6
 
-STOP. This is part 1 of 5. The instructions are incomplete until all 5 parts arrive.
-Reply with exactly `PART 1 OF 5 RECEIVED` and nothing else. Do NOT write the report yet,
-do not summarise, do not comment on the content.
+This is part 1 of 6. The instructions are incomplete until all 6 parts arrive.
+
+If this text was PASTED to you: reply with exactly `PART 1 OF 6 RECEIVED` and nothing
+else, then wait for the next part. Do not write the report, do not summarise, do not comment.
+
+If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
+other 5 parts now and write only once you have all 6.
 
 ---
 
@@ -31,6 +35,11 @@ You cannot open these image files, and you are not expected to. Insert each one 
 line - `![Caption](figures/<name>.png)` - using the caption given for it in the figure-captions section
 at the end of this bundle. Writing the line IS inserting the figure; do not say a figure is unavailable.
 
+Every file in the list above EXISTS. You are not asked to verify it and you cannot, so inserting
+it is not a claim you have checked. The rule elsewhere in these instructions against mentioning a
+figure whose file does not exist means: never invent a NINTH figure, and never describe what an
+image looks like. It does not mean leave one of these eight out.
+
 ---
 
 <!-- ===== BEGIN skill/SKILL.md ===== -->
@@ -46,13 +55,13 @@ description: Writes the English final report of the multi-database compound-inte
 ## IF YOU FETCHED THIS FILE FROM A URL, STOP
 
 This file alone is NOT enough. It points at other files (`references/`, `findings/`, `sources/`)
-that you cannot open. Fetch these five instead; together they contain this file and all of them:
+that you cannot open. Fetch this instead:
 
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part1of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part2of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part3of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part4of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part5of5.md
+    https://github.com/MINJY06/data-mining-final-project
+
+and follow the `READ THIS FIRST` block at the top of that page. It lists the current part
+URLs. Do not guess them: they are regenerated whenever the bundle is re-split, and an old
+guess returns 404 with no fallback.
 
 (If you are already reading this inside the bundle, ignore this section - you have everything.)
 

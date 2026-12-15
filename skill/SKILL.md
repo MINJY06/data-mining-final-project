@@ -9,13 +9,13 @@ description: Writes the English final report of the multi-database compound-inte
 ## IF YOU FETCHED THIS FILE FROM A URL, STOP
 
 This file alone is NOT enough. It points at other files (`references/`, `findings/`, `sources/`)
-that you cannot open. Fetch these five instead; together they contain this file and all of them:
+that you cannot open. Fetch this instead:
 
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part1of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part2of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part3of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part4of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part5of5.md
+    https://github.com/MINJY06/data-mining-final-project
+
+and follow the `READ THIS FIRST` block at the top of that page. It lists the current part
+URLs. Do not guess them: they are regenerated whenever the bundle is re-split, and an old
+guess returns 404 with no fallback.
 
 (If you are already reading this inside the bundle, ignore this section - you have everything.)
 

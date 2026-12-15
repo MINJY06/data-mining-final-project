@@ -1,10 +1,24 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 3 OF 5
+# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 3 OF 6
 
-STOP. This is part 3 of 5. The instructions are incomplete until all 5 parts arrive.
-Reply with exactly `PART 3 OF 5 RECEIVED` and nothing else. Do NOT write the report yet,
-do not summarise, do not comment on the content.
+This is part 3 of 6. The instructions are incomplete until all 6 parts arrive.
+
+If this text was PASTED to you: reply with exactly `PART 3 OF 6 RECEIVED` and nothing
+else, then wait for the next part. Do not write the report, do not summarise, do not comment.
+
+If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
+other 5 parts now and write only once you have all 6.
 
 ---
+
+## Selection rule for compounds (why these 49)
+- Pool: INCB rows with a PubChem CID; mixtures removed; footnote digits stripped from names.
+- Eligible: max(ChEMBL human targets, PubChem genes) >= 10 and min >= 5. A single database with many genes and nothing else was rejected because it
+  admitted data-poor compounds; requiring both >= 10 was rejected because it dropped clinically central drugs (e.g. methadone, cocaine, phenobarbital).
+- Diversity: cluster by structure (Morgan r=2, 2048 bits, Tanimoto, average linkage, cut 0.7); keep at most 2 per group, ranked by data availability.
+  Grouping by target-set similarity was tried and rejected (degenerate: 23 of 31 compounds fell in one cluster).
+- Psychiatric arm: WHO ATC N05A/N06A, cut 0.8, one per group, top 12. Pesticide arm: PubChem genes >= 10 (ChEMBL has almost no pesticide data - documented exception).
+- Reason for the rule: the professor supplied no psychiatric-drug list we could use, and hand-picking drugs is not defensible; an availability + diversity rule is reproducible.
+- Honest caveat: every threshold is the authors' choice.
 
 ## Design decisions and the reason for each
 - **Evidence tiers** (1 experimental, 2 derived, 3 predicted; weights 1.0/0.6/0.3): lets weak evidence count less instead of being discarded.

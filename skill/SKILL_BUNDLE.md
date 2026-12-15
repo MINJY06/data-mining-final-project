@@ -23,6 +23,11 @@ You cannot open these image files, and you are not expected to. Insert each one 
 line - `![Caption](figures/<name>.png)` - using the caption given for it in the figure-captions section
 at the end of this bundle. Writing the line IS inserting the figure; do not say a figure is unavailable.
 
+Every file in the list above EXISTS. You are not asked to verify it and you cannot, so inserting
+it is not a claim you have checked. The rule elsewhere in these instructions against mentioning a
+figure whose file does not exist means: never invent a NINTH figure, and never describe what an
+image looks like. It does not mean leave one of these eight out.
+
 ---
 
 <!-- ===== BEGIN skill/SKILL.md ===== -->
@@ -38,13 +43,13 @@ description: Writes the English final report of the multi-database compound-inte
 ## IF YOU FETCHED THIS FILE FROM A URL, STOP
 
 This file alone is NOT enough. It points at other files (`references/`, `findings/`, `sources/`)
-that you cannot open. Fetch these five instead; together they contain this file and all of them:
+that you cannot open. Fetch this instead:
 
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part1of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part2of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part3of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part4of5.md
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part5of5.md
+    https://github.com/MINJY06/data-mining-final-project
+
+and follow the `READ THIS FIRST` block at the top of that page. It lists the current part
+URLs. Do not guess them: they are regenerated whenever the bundle is re-split, and an old
+guess returns 404 with no fallback.
 
 (If you are already reading this inside the bundle, ignore this section - you have everything.)
 
@@ -302,29 +307,44 @@ direction, which Fig. 3 stacks by colour.
 
 <!-- ===== BEGIN skill/references/db_descriptions.md ===== -->
 
-# Database descriptions (general; describe only the databases present in the data)
+# Database descriptions
 
-Adapt wording to what was actually extracted (see `data/provenance_log.csv`). One or two sentences each.
+Describe a database only if it appears below under USED. The count for the abstract is fixed in
+section 1 of `fact_sheet.md`; do not recount it yourself. One or two sentences each, adapted to what
+was actually extracted (retrieval dates in `provenance_log.csv`).
 
-- **PubChem (NIH/NLM)** - public chemical database; used for compound identifiers (CID) and structure identity checks via PUG REST.
+An earlier version of this file was one flat list in which CTD and AOP-Wiki each appeared twice, with a
+short generic line and a long specific one, and readers reported it as a contradiction. The three
+headings below exist so that each resource appears exactly once, under the status it actually has.
+
+## USED - these produced results in the report
+
+Fourteen bullets, twelve sources. STRING appears twice because the network and the enrichment
+endpoint are the same resource used two ways, and MeSH pharmacological classification is reached
+through PubChem. The abstract says TWELVE; do not recount from this list.
+
+- **PubChem (NIH/NLM)** - public chemical database; used for compound identifiers (CID) and structure identity checks via PUG REST; also PubChem BioAssay for active compound-gene calls, and MeSH pharmacological classification via PUG-View (see the MeSH entry below).
 - **INCB Yellow/Green Lists** - International Narcotics Control Board lists of internationally controlled narcotic drugs (1961 Convention) and psychotropic substances (1971 Convention); used as the starting compound list. Not identical to national legal lists or to all clinical psychiatric drugs.
-- **AOP-Wiki** - knowledge base of Adverse Outcome Pathways: a molecular initiating event (MIE) leads through key events (KE) to an adverse outcome (AO). Key events can be shared between AOPs.
-- **ChEMBL** - manually curated bioactivity data of small molecules against protein targets (EMBL-EBI).
-- **BindingDB** - measured binding affinities between proteins and small molecules.
-- **LINCS (L1000)** - gene-expression signatures: sets of genes whose expression changes after chemical treatment of cell lines.
-- **GEO (NCBI)** - public repository of expression datasets, used here to derive differentially expressed genes for neurotoxicity or psychiatric disease contexts.
-- **CTD (Comparative Toxicogenomics Database)** - literature-curated chemical-gene-disease relationships.
-- **STRING** - protein association network. Edges combine evidence channels (experiments, curated databases, text mining, co-expression, gene fusion, ...); a combined score is thresholded. Physical and functional networks are distinguished.
-- **ClinPGx (formerly PharmGKB)** - pharmacogenomics knowledge: drug-metabolising genes, star-allele variants, population frequencies, drug label annotations. Used for enzyme relations and inter-individual variability.
-- **ClinicalTrials.gov** - registry of clinical studies; used only to check whether a combination has been studied clinically.
 - **WHO ATC classification** - drug classification; groups N05A (antipsychotics) and N06A (antidepressants) were used to define the psychiatric-drug pool.
+- **ChEMBL** - manually curated bioactivity data of small molecules against protein targets (EMBL-EBI).
 - **NCBI Gene** - gene records; used to determine the species of each PubChem gene ID.
-- **openFDA FAERS** - spontaneous adverse-event reports for drugs (FDA). Tested as an extra layer; not used in the score (see `project_record.md`).
-- **STRING enrichment** - functional enrichment of a gene set against KEGG, Reactome and WikiPathways; used to turn each compound's gene list into pathways.
+- **STRING** - protein association network. Edges combine evidence channels (experiments, curated databases, text mining, co-expression, gene fusion, ...); a combined score is thresholded. Physical and functional networks are distinguished.
+- **STRING enrichment** (the same resource, a different endpoint) - functional enrichment of a gene set against KEGG, Reactome and WikiPathways; used to turn each compound's gene list into pathways.
 - **CTD (Comparative Toxicogenomics Database)** - literature-curated chemical-gene, chemical-disease and gene-disease relations (Davis et al., NAR; cite the current CTD paper and the download date). Used here: curated chemical-gene interactions from the Batch Query, human rows, direct actions only (binding, activity, reaction, response to substance, metabolism, transport), tier 2. Expression-only rows were set aside. The batch query is protected by a bot check; the user downloaded it manually under the non-commercial terms.
-- **AOP-Wiki** - Adverse Outcome Pathways: a molecular initiating event (MIE) leads through key events (KE) to an adverse outcome (AO), and two AOPs can share a key event. Queried through the public JSON API. Two routes were tried and BOTH must be described: (a) by stressor (`experiment/21_aop_wiki.py`) - only 11 of 49 compounds registered, no narcotic, rejected on coverage, fact sheet section 12; (b) by gene (`experiment/22_aop_mie_genes.py`, `23_aop_convergence.py`) - MIE proteins mapped to human genes through the Protein Ontology and UniProt, which lifts coverage to 41 of 49 compounds and produced 4 candidate pairs - ALL FOUR OF WHICH WERE THEN REJECTED on direction of effect, so the usable yield from AOP-Wiki is ZERO pairs (fact sheet section 13). Never list those four as findings. Neither route recovers the additive-sedation blind spot. Results are hypotheses; taxonomic applicability must be quoted for any AOP mentioned.
+- **ClinPGx (formerly PharmGKB)** - pharmacogenomics knowledge: drug-metabolising genes, star-allele variants, population frequencies, drug label annotations. Used for enzyme relations and inter-individual variability.
+- **GEO (NCBI)** - public repository of expression datasets, used here to derive differentially expressed genes for neurotoxicity or psychiatric disease contexts.
 - **MeSH Pharmacological Classification (NLM, via PubChem PUG-View)** - the pharmacological category a drug belongs to (for example Narcotics, Hypnotics and Sedatives, GABA Modulators, Hallucinogens). Used as a separate layer that links compounds which share no gene but belong to the same pharmacological category; this is the only layer that recovers the additive-sedation blind spot (fact sheet section 16). It is human-curated, partly circular with the answer key, and never merged into the pair score. The labels also contain errors: MDMA is classified there as an antidepressant and an SSRI, which it is not.
 - **PubMed / NCBI E-utilities** - bibliographic database of biomedical literature. Used to search for a primary source naming both drugs of each pair in the answer key, and to fetch the full bibliographic record (authors, journal, volume, pages) of every cited paper, so that no citation in this project is written from memory (`experiment/25_verify_known_sources.py`, `26_apply_verified_sources.py`, `data/pair_literature_notes.csv`).
+- **FDA drug labels (accessdata.fda.gov) and DailyMed (NLM)** - official prescribing information. Used as the official source behind the documented interactions in the answer key and behind enzyme (CYP) substrate and inhibitor statements, so that a claim rests on a label rather than on memory. Retrieval dates are in `provenance_log.csv`.
+- **WHO documents (extranet.who.int)** - World Health Organization technical documents, used here as the official source for one answer-key mechanism: the WHO Prequalification Vector Control Products assessment of piperonyl butoxide (8 June 2021), which states that it is a synergist that inhibits cytochrome P450 and so raises exposure to a co-applied pyrethroid. Downloaded with permission.
+
+## QUERIED AND REJECTED - report these as negative results, never as findings
+
+- **openFDA FAERS** - spontaneous adverse-event reports for drugs (FDA). Tested as an extra layer; not used in the score (see `project_record.md`).
+- **AOP-Wiki** - Adverse Outcome Pathways: a molecular initiating event (MIE) leads through key events (KE) to an adverse outcome (AO), and two AOPs can share a key event. Queried through the public JSON API. Two routes were tried and BOTH must be described: (a) by stressor (`experiment/21_aop_wiki.py`) - only 11 of 49 compounds registered, no narcotic, rejected on coverage, fact sheet section 12; (b) by gene (`experiment/22_aop_mie_genes.py`, `23_aop_convergence.py`) - MIE proteins mapped to human genes through the Protein Ontology and UniProt, which lifts coverage to 41 of 49 compounds and produced 4 candidate pairs - ALL FOUR OF WHICH WERE THEN REJECTED on direction of effect, so the usable yield from AOP-Wiki is ZERO pairs (fact sheet section 13). Never list those four as findings. Neither route recovers the additive-sedation blind spot. Results are hypotheses; taxonomic applicability must be quoted for any AOP mentioned.
+
+## NOT USED
+
 - **Not used:** BindingDB, LINCS, ClinicalTrials.gov - describe them only if the fact sheet's layer-status table says they were collected.
 
 <!-- ===== END skill/references/db_descriptions.md ===== -->
@@ -667,13 +687,13 @@ Top pairs with a documented enzyme mechanism (strongest first):
 | alprazolam + zolpidem | 0.564 | 0.377 | zolpidem inhibits CYP3A4, which metabolises alprazolam (hypothesis: higher exposure to alprazolam) |
 | LSD (lysergide) + mianserin | 0.526 | 0.323 | LSD (lysergide) inhibits CYP2D6, which metabolises mianserin (hypothesis: higher exposure to mianserin) |
 | LSD (lysergide) + aripiprazole | 0.499 | 0.284 | LSD (lysergide) inhibits CYP2D6, which metabolises aripiprazole (hypothesis: higher exposure to aripiprazole) |
-| clozapine + fluoxetine | 0.481 | 0.259 | fluoxetine inhibits CYP2D6, which metabolises clozapine (hypothesis: higher exposure to clozapine); clozapine inhibits CYP2D6, which metabolises fluox |
+| clozapine + fluoxetine | 0.481 | 0.259 | fluoxetine inhibits CYP2D6, which metabolises clozapine (hypothesis: higher exposure to clozapine) ... |
 | psilocin + mianserin | 0.477 | 0.253 | psilocin inhibits CYP2D6, which metabolises mianserin (hypothesis: higher exposure to mianserin) |
-| aripiprazole + mianserin | 0.477 | 0.252 | mianserin inhibits CYP2D6, which metabolises aripiprazole (hypothesis: higher exposure to aripiprazole); aripiprazole inhibits CYP2D6, which metabolis |
-| clozapine + haloperidol | 0.473 | 0.248 | haloperidol inhibits CYP2D6, which metabolises clozapine (hypothesis: higher exposure to clozapine); clozapine inhibits CYP2D6, which metabolises halo |
-| mdma + sertraline | 0.470 | 0.242 | mdma and sertraline are both substrates of CYP2B6 (possible competition); sertraline inhibits CYP2C19, which metabolises mdma (hypothesis: higher expo |
+| aripiprazole + mianserin | 0.477 | 0.252 | mianserin inhibits CYP2D6, which metabolises aripiprazole (hypothesis: higher exposure to aripiprazole) ... |
+| clozapine + haloperidol | 0.473 | 0.248 | haloperidol inhibits CYP2D6, which metabolises clozapine (hypothesis: higher exposure to clozapine) ... |
+| mdma + sertraline | 0.470 | 0.242 | mdma and sertraline are both substrates of CYP2B6 (possible competition); sertraline inhibits CYP2C19 ... |
 | mdma + mianserin | 0.462 | 0.231 | mdma inhibits CYP2D6, which metabolises mianserin (hypothesis: higher exposure to mianserin) |
-| fluvoxamine + phenelzine | 0.453 | 0.219 | phenelzine inhibits CYP2C19, which metabolises fluvoxamine (hypothesis: higher exposure to fluvoxamine); phenelzine inhibits CYP2D6, which metabolises |
+| fluvoxamine + phenelzine | 0.453 | 0.219 | phenelzine inhibits CYP2C19, which metabolises fluvoxamine (hypothesis: higher exposure to fluvoxamine) ... |
 
 Individual differences (pharmacogenomics): compounds with a CPIC/DPWG guideline and the genes involved:
 
@@ -756,10 +776,10 @@ Section 12 entered AOP-Wiki through its stressor lists and failed on coverage. T
 
 | pair | entry (compound -> MIE gene) | AOP | shared outcome | species |
 |---|---|---|---|---|
-| oxazepam + etofenprox | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1;  | human, mouse, rat; human, mouse, rat; Mo |
-| oxazepam + piperonyl butoxide | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1;  | human, mouse, rat; human, mouse, rat; Mo |
-| oxazepam + prallethrin | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1;  | human, mouse, rat; human, mouse, rat; Mo |
-| clozapine + etofenprox | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1;  | human, mouse, rat; human, mouse, rat; Mo |
+| oxazepam + etofenprox | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1 ... | human, mouse, rat; human, mouse, rat ... |
+| oxazepam + piperonyl butoxide | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1 ... | human, mouse, rat; human, mouse, rat ... |
+| oxazepam + prallethrin | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1 ... | human, mouse, rat; human, mouse, rat ... |
+| clozapine + etofenprox | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1 ... | human, mouse, rat; human, mouse, rat ... |
 
 **All four candidates were checked against the source assays and the literature on 2026-12-14 and all four FAILED on the direction of effect. Do not present them as findings.** AOP 58 is 'NR1I3 (CAR) SUPPRESSION leading to hepatic steatosis', so entry requires a compound that switches CAR off. In PubChem the three pesticides are the opposite: etofenprox, piperonyl butoxide and prallethrin are Active in CAR AGONIST assays (TOX21_CAR_LUC_Agonist; prallethrin's 4.27 uM value comes from ATG_PBREM_CIS, the phenobarbital-responsive-enhancer readout of CAR ACTIVATION) and Inactive or Inconclusive in every CAR antagonist assay. Published work agrees: piperonyl butoxide needs CAR to produce liver hypertrophy in mice and raises Cyp2b10, i.e. it activates CAR. Oxazepam likewise enters through the PPAR arm only as a PPARG ANTAGONIST (Active in AID 743191/743199, Inactive in every PPARG agonist assay), while the AOP's PPAR arm requires more PPAR signalling, not less; its ~5.6 uM antagonist-mode activity is also the classic cytotoxicity artefact (Judson 2016), the very thing the 10 uM filter was meant to catch.
 Why this happened, and why it belongs in the report: our profiles record only that a compound is 'active' at a gene, never whether it switches that gene's product ON or OFF, while an AOP's initiating event is defined by direction. This is the same agonist/antagonist problem already stated as a reason the effect layer is hard (morphine and naloxone both map to OPRM1). It is a limitation of the method, demonstrated here on a concrete case rather than asserted. Fixing it would need a direction-annotated activity source (e.g. ToxCast assay mode per call), which is future work.
@@ -898,7 +918,7 @@ Use the caption text unchanged under the figure. The report text should then add
 
 **How to read:** Bar LENGTH is not the result. Only the colours say whether a pair is expected to get stronger or weaker; a long grey bar means many shared genes about which nothing directional is known. The word at the end of each bar is the verdict in `final_pairs.csv`.
 
-**Take-away:** Grey dominates every bar, so for most shared genes the direction of effect is unknown - this is the main limitation of the analysis and must be stated, not hidden. Where the colours are readable they split the final pairs into potentiation candidates (levorphanol + phencyclidine, cocaine + mazindol), attenuation candidates (LSD (lysergide) + mianserin, LSD (lysergide) + aripiprazole, mdma + sertraline) and mixed ones (psilocin + mianserin). Bars whose row carries a caveat are marked in orange: see the caveat block under Table 2 and fact sheet sections 14 to 16.
+**Take-away:** Grey dominates every bar, so for most shared genes the direction of effect is unknown - this is the main limitation of the analysis and must be stated, not hidden. Where the colours are readable they split the final pairs into potentiation candidates (levorphanol + phencyclidine, cocaine + mazindol), attenuation candidates (LSD (lysergide) + mianserin, LSD (lysergide) + aripiprazole, mdma + sertraline) and mixed ones (psilocin + mianserin). Orange means one thing only: one compound activates the gene product and the other blocks it. A pair that carries a caveat is marked instead on its VERDICT, the words at the end of its bar, which turn purple and name the caveat in brackets - see the caveat block under Table 2 and fact sheet sections 14 to 16.
 
 ## Fig. 4  `figures/fig4_pair_paths.png`  (section: Results 5.3, place it before the per-pair paragraphs)
 
@@ -923,6 +943,10 @@ Use the caption text unchanged under the figure. The report text should then add
 ## Fig. S1  `figures/figS1_data_coverage.png`  (section: Data sources, or an appendix - but it must be inserted)
 
 **Caption:** Records extracted per database and entity type (1950 gene rows from ChEMBL and PubChem BioAssay, 2503 pathway rows from STRING enrichment).
+
+**How to read:** One bar per database and entity type; the length is the number of extracted rows, not a quality score. A short bar means that source contributed few rows here, not that it is a weak database.
+
+**Take-away:** The evidence is not spread evenly across the sources - gene rows from ChEMBL and PubChem BioAssay dominate the compound profiles, while the enzyme and pathway layers are much smaller. How much has been measured, not biology, is what makes some compounds easier to pair than others; say so when citing the figure. (This figure had no take-away line until 2026-12-15, while the rules require one for every figure.)
 ## Fig. S2  `figures/figS2_score_distribution.png`  (supplement)
 
 **Caption:** All 1128 compound pairs. Panel A is the distribution of the interaction-potential score, with the six final pairs marked in red. Panel B is the same score split by which two compound classes meet.
@@ -935,6 +959,222 @@ Use the caption text unchanged under the figure. The report text should then add
 
 ---
 
-Bundle complete: 8 files, version 2026-12-15-renum.
+<!-- ===== BEGIN skill/sources/table1_coverage.md ===== -->
+
+| Database | gene | pathway | total | compounds |
+|---|---|---|---|---|
+| ChEMBL | 531 | 0 | 531 | 39 |
+| PubChem BioAssay | 1419 | 0 | 1419 | 48 |
+| STRING enrichment | 0 | 2503 | 2503 | 42 |
+
+<!-- ===== END skill/sources/table1_coverage.md ===== -->
+
+---
+
+<!-- ===== BEGIN skill/sources/table2_final_pairs.md ===== -->
+
+
+Table 2. Final compound pairs. All rows are computational hypotheses, not validated
+interactions. 'same dir.' / 'opposite' / 'unknown' count the shared target genes whose direction
+of effect could be established for both compounds; 'unknown' is the dominant category and is the
+main limitation of this analysis. 'shared pharm. class' is a triviality check: the pairs were
+required to come from different source arms, but an arm is an administrative label, so a pair
+that also shares a MeSH pharmacological class is less cross-mechanism than its arms suggest.
+
+| rank | pair | classes | score | shared targets | shared pathways | DBs | same dir. | opposite | unknown | direction verdict | shared pharm. class | literature |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | levorphanol + phencyclidine | narcotic / psychotropic | 0.69 | 8 | 49 | 5 | 3 | 0 | 5 | potentiation (hypothesis) | - | supports |
+| 2 | LSD (lysergide) + mianserin | psychotropic / psychiatric | 0.53 | 16 | 36 | 7 | 0 | 1 | 15 | attenuation (hypothesis) | Serotonin Antagonists | supports |
+| 3 | LSD (lysergide) + aripiprazole | psychotropic / psychiatric | 0.50 | 23 | 39 | 7 | 0 | 1 | 22 | attenuation (hypothesis) | - | supports |
+| 4 | psilocin + mianserin | psychotropic / psychiatric | 0.48 | 14 | 34 | 7 | 1 | 4 | 9 | mixed (some targets add, some cancel) | - | supports |
+| 5 | mdma + sertraline | psychotropic / psychiatric | 0.47 | 18 | 35 | 7 | 0 | 3 | 15 | attenuation (hypothesis) | - | supports |
+| 6 | cocaine + mazindol | narcotic / psychotropic | 0.45 | 4 | 9 | 6 | 3 | 0 | 1 | potentiation (hypothesis) | Dopamine Uptake Inhibitors | none |
+
+
+**Caveats that must be repeated in the text:**
+
+- **LSD (lysergide) + mianserin** - SHARED CLASS LABEL: both compounds are classified as Serotonin Antagonists, but the direction layer finds 'attenuation (hypothesis)', so the shared label does not mean a shared mechanism here; MeSH class labels are coarse and a compound can carry both agonist and antagonist labels (fact sheet section 16)
+- **mdma + sertraline** - SUBSTRATE/RELEASER PAIR: mdma is carried by the transporter and reverses it rather than blocking it, so a blocker of that transporter STOPS it instead of adding to it. The direction layer now has a third category and gets this right; under the earlier binary activates/blocks label the verdict for this pair was the opposite of the human data. Where a gene here is resolved only by PubChem assay mode, the same mislabelling can still occur (fact sheet section 14)
+- **cocaine + mazindol** - SAME MECHANISM CLASS: both compounds are classified as Dopamine Uptake Inhibitors, and the direction layer agrees they act the same way, so this pair is far less cross-mechanism than the differing source arms suggest - treat it as near-trivial (fact sheet section 16)
+- **cocaine + mazindol** - ROBUSTNESS CAVEAT: every shared target gene is a hub gene: the no-hub run finds zero shared targets for this pair, so its place in the robust set rests on the pathway term alone; the pathway overlap is degenerate: the narrower compound has only 9 pathways and all of them are shared, so a Jaccard of 1.0 carries no information
+
+**Literature checked for these pairs:**
+
+- **levorphanol + phencyclidine** (supports, mechanism-level in animal tissue (not this pair in humans)): Both compounds act at the NMDA receptor and our direction layer finds both BLOCKING it (GRIN1, GRIN2A, GRIN2B). Levorphanol was shown to block NMDA-receptor-mediated neurotoxicity in cultured mouse cortical neurons; phencyclidine is a canonical NMDA channel blocker. No study of the two given together was located, and the levorphanol evidence is mouse neurons in vitro, not humans. The direction calls rest on PubChem assay mode with as little as one active call per gene, so this is the thinnest evidence of the six pairs. [PMID 3039122]
+- **LSD (lysergide) + mianserin** (supports, class-level (not these two drugs)): A 5-HT2A antagonist blunts LSD in humans: ketanserin 40 mg before 200 ug LSD prevented the acute response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested. [PMID 33059356; PMID 36342343]
+- **LSD (lysergide) + aripiprazole** (supports, class-level (not these two drugs)): Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested. [PMID 33059356; PMID 36342343]
+- **psilocin + mianserin** (supports, class-level (not these two drugs)): Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair. [PMID 33059356; PMID 36342343]
+- **mdma + sertraline** (supports, human studies of the same mechanism): SSRI pretreatment REDUCES MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological effects and all cardiovascular/vegetative effects except body temperature; paroxetine 20 mg/day for 3 days before 100 mg MDMA markedly decreased physiological and subjective effects despite ~30% higher MDMA plasma levels. MDMA is a transporter substrate/releaser, so blocking SLC6A4 blocks MDMA rather than adding to it. This row read 'contradicts' until the direction layer gained a third category (activates / blocks / releases); with the binary label our verdict was 'potentiation', the opposite of the human data. It now reads 'attenuation' and agrees with these studies, which is why the relation was changed. [PMID 10731626; PMID 11106307; PMID 17890444]
+- **cocaine + mazindol** (none, none found): No human interaction study was located for this pair; both are monoamine reuptake inhibitors (blockers), so addition is a mechanistic hypothesis only.
+
+<!-- ===== END skill/sources/table2_final_pairs.md ===== -->
+
+---
+
+<!-- ===== BEGIN skill/sources/table_pgx.md ===== -->
+
+| compound | gene | strongest ClinPGx evidence | type |
+|---|---|---|---|
+| GHB | ALDH5A1 | drug label | testing: ? |
+| alprazolam | CYP3A4 | clinical annotation, level 3 | Toxicity |
+| amphetamine | DRD2 | clinical annotation, level 3 | Other |
+| amphetamine | OPRM1 | clinical annotation, level 3 | Efficacy |
+| aripiprazole | CYP2D6 | guideline (DPWG) | DPWG |
+| aripiprazole | CYP3A4 | drug label | testing: ? |
+| aripiprazole | DRD2 | clinical annotation, level 3 | Efficacy |
+| aripiprazole | ABCB1 | clinical annotation, level 3 | Metabolism/PK |
+| carisoprodol | CYP2C19 | drug label | testing: ? |
+| citalopram | CYP2C19 | guideline (DPWG) | DPWG |
+| citalopram | CYP2D6 | guideline (DPWG) | DPWG |
+| citalopram | SLC6A4 | guideline (CPIC) | CPIC |
+| citalopram | HTR2A | guideline (CPIC) | CPIC |
+| citalopram | ABCB1 | clinical annotation, level 3 | Efficacy |
+| citalopram | HTR1B | clinical annotation, level 3 | Toxicity |
+| clozapine | ACKR1 | guideline (CERSI) | CERSI |
+| clozapine | CYP1A2 | guideline (DPWG) | DPWG |
+| clozapine | CYP2D6 | guideline (DPWG) | DPWG |
+| clozapine | HTR3A | clinical annotation, level 3 | Efficacy |
+| clozapine | DRD3 | clinical annotation, level 3 | Efficacy |
+| clozapine | ABCB1 | clinical annotation, level 3 | Efficacy |
+| clozapine | HTR2C | clinical annotation, level 3 | Toxicity |
+| clozapine | DRD2 | clinical annotation, level 3 | Toxicity |
+| clozapine | COMT | clinical annotation, level 3 | Efficacy |
+| clozapine | DRD1 | clinical annotation, level 3 | Efficacy |
+| clozapine | HLA-DRB3 | clinical annotation, level 3 | Toxicity |
+| clozapine | HTR1A | clinical annotation, level 3 | Efficacy |
+| clozapine | HLA-DRB1 | clinical annotation, level 3 | Toxicity |
+| clozapine | UGT1A1 | clinical annotation, level 3 | Metabolism/PK |
+| clozapine | SLC6A3 | clinical annotation, level 3 | Efficacy |
+| cocaine | OPRM1 | clinical annotation, level 3 | Toxicity |
+| cocaine | DRD2 | clinical annotation, level 3 | Other |
+| codeine | CYP2D6 | guideline (CPIC) | CPIC |
+| codeine | COMT | guideline (CPIC) | CPIC |
+| codeine | OPRM1 | guideline (CPIC) | CPIC |
+| codeine | ABCB1 | clinical annotation, level 3 | Toxicity |
+| codeine | UGT2B7 | clinical annotation, level 3 | Dosage |
+| diazepam | CYP2C19 | clinical annotation, level 3 | Metabolism/PK |
+| fentanyl | COMT | guideline (CPIC) | CPIC |
+| fentanyl | OPRM1 | guideline (CPIC) | CPIC |
+| fentanyl | CYP3A4 | clinical annotation, level 2A | Dosage |
+| fentanyl | CYP2D6 | clinical annotation, level 3 | Dosage |
+| fentanyl | ABCB1 | clinical annotation, level 3 | Dosage; Efficacy |
+| fentanyl | CYP3A5 | clinical annotation, level 3 | Toxicity |
+| fentanyl | UGT2B7 | clinical annotation, level 3 | Efficacy |
+| fluoxetine | HTR2A | guideline (CPIC) | CPIC |
+| fluoxetine | CYP2D6 | guideline (DPWG) | DPWG |
+| fluoxetine | SLC6A4 | guideline (CPIC) | CPIC |
+| fluoxetine | ABCB1 | clinical annotation, level 3 | Efficacy |
+| fluoxetine | HTR1A | clinical annotation, level 3 | Efficacy |
+| fluoxetine | HTR1B | clinical annotation, level 3 | Efficacy |
+| fluvoxamine | CYP2D6 | guideline (DPWG) | DPWG |
+| fluvoxamine | HTR2A | guideline (CPIC) | CPIC |
+| fluvoxamine | SLC6A4 | guideline (CPIC) | CPIC |
+| fluvoxamine | CYP2C19 | guideline (DPWG) | DPWG |
+| fluvoxamine | HTR1A | clinical annotation, level 3 | Efficacy |
+| fluvoxamine | ABCB1 | clinical annotation, level 3 | Efficacy |
+| fluvoxamine | COMT | clinical annotation, level 3 | Efficacy |
+| haloperidol | CYP2D6 | guideline (DPWG) | DPWG |
+| haloperidol | ABCB5 | clinical annotation, level 3 | Toxicity |
+| haloperidol | COMT | clinical annotation, level 3 | Toxicity |
+| haloperidol | SLC6A5 | clinical annotation, level 3 | Toxicity |
+| mdma | SLC6A2 | clinical annotation, level 3 | Other |
+| mdma | CYP2C19 | clinical annotation, level 3 | Toxicity |
+| mdma | CYP2B6 | clinical annotation, level 3 | Metabolism/PK |
+| methadone | OPRM1 | guideline (CPIC) | CPIC |
+| methadone | CYP2B6 | guideline (CPIC) | CPIC |
+| methadone | CYP2D6 | guideline (CPIC) | CPIC |
+| methadone | COMT | guideline (CPIC) | CPIC |
+| methadone | DRD2 | clinical annotation, level 3 | Dosage |
+| methadone | ABCB1 | clinical annotation, level 3 | Metabolism/PK |
+| methadone | UGT2B7 | clinical annotation, level 3 | Efficacy; Toxicity |
+| methadone | CYP3A4 | clinical annotation, level 3 | Toxicity |
+| methadone | SLC6A4 | clinical annotation, level 3 | Efficacy |
+| methadone | CYP2A7P1 | clinical annotation, level 3 | Toxicity |
+| methadone | DRD1 | clinical annotation, level 3 | Dosage |
+| mianserin | CYP2D6 | clinical annotation, level 3 | Metabolism/PK |
+| oxazepam | UGT2B15 | clinical annotation, level 3 | Metabolism/PK |
+| paroxetine | HTR2A | guideline (CPIC) | CPIC |
+| paroxetine | SLC6A4 | guideline (CPIC) | CPIC |
+| paroxetine | CYP2D6 | guideline (CPIC) | CPIC |
+| paroxetine | ABCB1 | clinical annotation, level 3 | Efficacy |
+| paroxetine | HTR1A | clinical annotation, level 3 | Efficacy |
+| paroxetine | CYP1A2 | clinical annotation, level 3 | Efficacy |
+| paroxetine | DRD3 | clinical annotation, level 3 | Efficacy |
+| paroxetine | HTR1B | clinical annotation, level 3 | Other |
+| paroxetine | HTR7 | clinical annotation, level 3 | Efficacy |
+| paroxetine | COMT | clinical annotation, level 3 | Efficacy |
+| phenobarbital | CYP1A1 | clinical annotation, level 3 | Efficacy |
+| phenobarbital | ABCB1 | clinical annotation, level 3 | Efficacy |
+| phenobarbital | HLA-B | clinical annotation, level 3 | Toxicity |
+| sertraline | HTR2A | guideline (CPIC) | CPIC |
+| sertraline | SLC6A4 | guideline (CPIC) | CPIC |
+| sertraline | CYP2C19 | guideline (CPIC) | CPIC |
+| sertraline | CYP2B6 | guideline (CPIC) | CPIC |
+| sertraline | CYP2D6 | guideline (DPWG) | DPWG |
+| sertraline | ABCB1 | clinical annotation, level 3 | Efficacy |
+| sertraline | HTR1A | clinical annotation, level 3 | Efficacy |
+
+<!-- ===== END skill/sources/table_pgx.md ===== -->
+
+---
+
+<!-- ===== BEGIN skill/sources/pair_literature_notes.csv ===== -->
+
+pair_label,relation,level_of_evidence,literature_note,literature_refs
+LSD (lysergide) + mianserin,supports,class-level (not these two drugs),A 5-HT2A antagonist blunts LSD in humans: ketanserin 40 mg before 200 ug LSD prevented the acute response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested.,PMID 33059356; PMID 36342343
+LSD (lysergide) + aripiprazole,supports,class-level (not these two drugs),Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested.,PMID 33059356; PMID 36342343
+psilocin + mianserin,supports,class-level (not these two drugs),Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair.,PMID 33059356; PMID 36342343
+psilocin + aripiprazole,supports,class-level (not these two drugs),Same as above.,PMID 33059356; PMID 36342343
+psilocin + sertraline,none,none found,No human interaction study was located for this pair.,
+mdma + sertraline,supports,human studies of the same mechanism,"SSRI pretreatment REDUCES MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological effects and all cardiovascular/vegetative effects except body temperature; paroxetine 20 mg/day for 3 days before 100 mg MDMA markedly decreased physiological and subjective effects despite ~30% higher MDMA plasma levels. MDMA is a transporter substrate/releaser, so blocking SLC6A4 blocks MDMA rather than adding to it. This row read 'contradicts' until the direction layer gained a third category (activates / blocks / releases); with the binary label our verdict was 'potentiation', the opposite of the human data. It now reads 'attenuation' and agrees with these studies, which is why the relation was changed.",PMID 10731626; PMID 11106307; PMID 17890444
+mdma + paroxetine,supports,human study of this exact pair,"Paroxetine 20 mg/day for 3 days before 100 mg oral MDMA markedly decreased both physiological and subjective MDMA effects, despite a ~30% increase in MDMA plasma concentrations. With the three-category direction layer our verdict for this pair is also attenuation, so the model and the human study now agree; under the earlier binary label they disagreed.",PMID 17890444
+levorphanol + phencyclidine,supports,mechanism-level in animal tissue (not this pair in humans),"Both compounds act at the NMDA receptor and our direction layer finds both BLOCKING it (GRIN1, GRIN2A, GRIN2B). Levorphanol was shown to block NMDA-receptor-mediated neurotoxicity in cultured mouse cortical neurons; phencyclidine is a canonical NMDA channel blocker. No study of the two given together was located, and the levorphanol evidence is mouse neurons in vitro, not humans. The direction calls rest on PubChem assay mode with as little as one active call per gene, so this is the thinnest evidence of the six pairs.",PMID 3039122
+cocaine + mazindol,none,none found,"No human interaction study was located for this pair; both are monoamine reuptake inhibitors (blockers), so addition is a mechanistic hypothesis only.",
+
+<!-- ===== END skill/sources/pair_literature_notes.csv ===== -->
+
+---
+
+<!-- ===== BEGIN skill/sources/provenance_log.csv ===== -->
+
+timestamp,script,source,query,n_rows,output_file,note
+2026-12-13T23:10:01,01_pubchem_lookup.py,PubChem PUG REST,40 names,40,data/compounds.csv,
+2026-12-14T02:19:04,10_collect_profiles.py,ChEMBL activity+target; PubChem assaysummary; NCBI Gene (species),pchembl>=5.0; species 9606/10090/10116,2604,data/profiles.csv,
+2026-12-14T02:38:43,10_collect_profiles.py,ChEMBL activity+target; PubChem assaysummary; NCBI Gene (species),pchembl>=5.0; species 9606/10090/10116,1950,data/profiles.csv,
+2026-12-14T02:46:09,11_collect_pathways.py,STRING enrichment API,KEGG/Reactome/WikiPathways FDR<=0.05,2503,data/profiles_pathways.csv,
+2026-12-14T02:55:08,12_collect_adverse_events.py,openFDA drug/event,"count>=30, ratio>=2.0, suspect_only=False",3829,data/profiles_adverse.csv,
+2026-12-14T03:57:12,15_geo_deg.py,"NCBI GEO (GSE174409, GSE87194, GSE101521); mygene.info (Ensembl->symbol)","PyDESeq2, |log2FC|>=1.0, FDR<=0.05",471,data/disease_genes.csv,
+2026-12-14T03:58:48,download (user-approved),NCBI GEO FTP (ftp.ncbi.nlm.nih.gov/geo/series),GSE174409_raw_counts_02102020.csv.gz 3.9MB; GSE87194_raw_counts.txt.gz 1.9MB; GSE101521_totalRNA_counts.csv.gz 12MB; 4 series_matrix files,7,cache/geo_files/,downloaded 2026-12-14 with explicit user permission
+2026-12-14T03:58:48,14_geo_search.py,NCBI E-utilities gds (read-only),4 saved queries,93,data/geo_candidates.csv,
+2026-12-14T16:15:56,17_collect_clinpgx.py,"ClinPGx API api.clinpgx.org/v1 (clinicalAnnotation, guidelineAnnotation, label)","read-only, 0.6 s between calls",495,data/pgx_annotations.csv,
+2026-12-14T16:16:42,18_build_enzyme_profiles.py,ClinPGx (data/pgx_annotations.csv) + CYP panel rows of data/profiles.csv,substrate_of: guideline/label/LOE<=2B or LOE3 PK/dosage; inhibits: tier-1 activity on 5 CYP panel isoforms,92,data/profiles_enzymes.csv,
+2026-12-14T16:42:09,19_ctd_profiles.py,"CTD Batch Query chemical-gene interactions (manual download, non-commercial terms)","curated, exact terms, human rows",122,data/profiles_ctd.csv,user downloaded CTD_chem_cgixns_1797233740112.csv
+2026-12-14T16:46:18,19_ctd_profiles.py,"CTD Batch Query chemical-gene interactions (manual download, non-commercial terms)","curated, exact terms, human rows",3835,data/profiles_ctd.csv,"user downloaded CTD_chem_cgixns_1797233740112.csv, CTD_chem_cgixns_1797234355165.csv"
+2026-12-14T16:46:41,19_ctd_profiles.py,"CTD Batch Query chemical-gene interactions (manual download, non-commercial terms)","curated, exact terms, human rows",732,data/profiles_ctd.csv,"user downloaded CTD_chem_cgixns_1797233740112.csv, CTD_chem_cgixns_1797234355165.csv"
+2026-12-14T21:38:56,25_verify_known_sources.py,PubMed E-utilities,esearch/esummary/efetch per known pair,12,D:\data_minning\final_project\data\known_interaction_source_candidates.csv,candidate primary sources; statuses are NOT set here
+2026-12-14T21:44:01,25_verify_known_sources.py,PubMed E-utilities,esearch/esummary/efetch per known pair,265,D:\data_minning\final_project\data\known_interaction_source_candidates.csv,candidate primary sources; statuses are NOT set here
+2026-12-14T21:47:26,26_apply_verified_sources.py,PubMed E-utilities + hand review,known_interaction_source_decisions.csv,11,D:\data_minning\final_project\data\known_interactions.csv,5 status changes; 11 pairs with a PMID
+2026-12-14T21:48:19,26_apply_verified_sources.py,PubMed E-utilities + hand review,known_interaction_source_decisions.csv,11,D:\data_minning\final_project\data\known_interactions.csv,0 status changes; 11 pairs with a PMID
+2026-12-14T21:56:52,26_apply_verified_sources.py,PubMed E-utilities + hand review,known_interaction_source_decisions.csv,12,D:\data_minning\final_project\data\known_interactions.csv,0 status changes; 12 pairs with a PMID
+2026-12-14T22:31:38,27_read_source_documents.py,source document,https://extranet.who.int/prequal/sites/default/files/document_files/WHO_VCP_GRA%20_ITN-PIPERONYL-BUTOXIDE.pdf,46071,D:\data_minning\final_project\data\source_documents\who_pbo_gra_itn.txt,downloaded with the user's permission on 2026-12-14
+2026-12-14T22:31:39,27_read_source_documents.py,source document,https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/011909s036lbl.pdf,39356,D:\data_minning\final_project\data\source_documents\fda_label_phenelzine_011909s036.txt,downloaded with the user's permission on 2026-12-14
+2026-12-14T22:31:41,27_read_source_documents.py,source document,https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/017058s028lbl.pdf,110405,D:\data_minning\final_project\data\source_documents\fda_label_017058s028.txt,downloaded with the user's permission on 2026-12-14
+2026-12-14T22:31:46,27_read_source_documents.py,source document,https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/005010s055lbl.pdf,95180,D:\data_minning\final_project\data\source_documents\fda_label_005010s055.txt,downloaded with the user's permission on 2026-12-14
+2026-12-14T22:31:52,27_read_source_documents.py,source document,https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/021303s032lbl.pdf,86768,D:\data_minning\final_project\data\source_documents\fda_label_021303s032.txt,downloaded with the user's permission on 2026-12-14
+2026-12-14T22:31:58,27_read_source_documents.py,source document,"https://www.accessdata.fda.gov/drugsatfda_docs/label/2010/021436s030,021866s017,021713s022,021729s015lbl.pdf",174080,D:\data_minning\final_project\data\source_documents\fda_label_021436s030_etc.txt,downloaded with the user's permission on 2026-12-14
+2026-12-14T22:32:03,27_read_source_documents.py,source document,https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/021436s048lbledit.pdf,195362,D:\data_minning\final_project\data\source_documents\fda_label_021436s048.txt,downloaded with the user's permission on 2026-12-14
+2026-12-14T22:32:05,27_read_source_documents.py,source document,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=069b92ce-0061-4724-8c25-08d8596770a2,48194,D:\data_minning\final_project\data\source_documents\dailymed_phenobarbital.txt,downloaded with the user's permission on 2026-12-14
+2026-12-14T22:32:09,27_read_source_documents.py,source document,https://link.springer.com/content/pdf/10.1007/s00213-006-0576-z.pdf,38912,D:\data_minning\final_project\data\source_documents\springer_s00213_006_0576_z.txt,downloaded with the user's permission on 2026-12-14
+2026-12-14T22:33:58,26_apply_verified_sources.py,PubMed E-utilities + hand review,known_interaction_source_decisions.csv,19,D:\data_minning\final_project\data\known_interactions.csv,2 status changes; 18 pairs with a PMID
+2026-12-14T22:34:11,26_apply_verified_sources.py,PubMed E-utilities + hand review,known_interaction_source_decisions.csv,19,D:\data_minning\final_project\data\known_interactions.csv,5 status changes; 12 pairs with a PMID
+2026-12-14T22:50:06,28_pharm_classes.py,PubChem PUG-View (MeSH Pharmacological Classification),one request per compound CID,123,D:\data_minning\final_project\data\compound_mesh_classes.csv,coverage 43/49 compounds
+2026-12-14T22:51:08,29_class_layer_eval.py,derived,MeSH class overlap + pre-specified CNS rule,1128,D:\data_minning\final_project\experiment\results\pair_class_layer.csv,evaluated separately; NOT added to the pair score
+2026-12-14T22:51:57,29_class_layer_eval.py,derived,MeSH class overlap + pre-specified CNS rule,1128,D:\data_minning\final_project\experiment\results\pair_class_layer.csv,evaluated separately; NOT added to the pair score
+
+<!-- ===== END skill/sources/provenance_log.csv ===== -->
+
+---
+
+Bundle complete: 13 files, version 2026-12-15-renum.
 
 === END OF SKILL BUNDLE ===
