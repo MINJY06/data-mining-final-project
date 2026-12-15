@@ -1,14 +1,74 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 4 OF 6
+# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 4 OF 7
 
-This is part 4 of 6. The instructions are incomplete until all 6 parts arrive.
+This is part 4 of 7. The instructions are incomplete until all 7 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 4 OF 6 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 4 OF 7 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 5 parts now and write only once you have all 6.
+other 6 parts now and write only once you have all 7.
 
 ---
+
+## 6. Validation against documented interactions (Fig. 5)
+
+- Reference list `data/known_interactions.csv`: 60 pairs (46 pharmacodynamic, 14 metabolic). Sources were searched but only partly verified (see status counts below); the report must cite the URLs in the CSV and say which pairs are class-level only.
+- Metric: AUROC of documented pairs vs all other pairs (other pairs include unknown interactions, so AUROC is conservative). 0.5 = chance.
+
+| score | PK AUROC (p) | PD AUROC (p) |
+|---|---|---|
+| target_wjaccard | 0.86 (1e-06) | 0.58 (0.038) |
+| pathway_wjaccard | 0.85 (2e-06) | 0.49 (0.55) |
+| score_noenzyme | 0.86 (1e-06) | 0.55 (0.15) |
+| mechanism_score | 0.64 (0.006) | 0.57 (0.012) |
+| score | 0.83 (1e-05) | 0.56 (0.086) |
+| score_nohub | 0.84 (4e-06) | 0.53 (0.28) |
+
+- n: PK 14, PD 46 (as scored pairs).
+
+Median percentile of the combined score per mechanism group (1.0 = best of all pairs):
+
+| mechanism | n | median percentile |
+|---|---|---|
+| CYP2D6 inhibition changes exposure to substrate | 6 | 0.96 |
+| serotonergic interaction (MDMA + SSRI) | 4 | 0.96 |
+| serotonin syndrome (SSRI + MAOI) | 5 | 0.91 |
+| CYP1A2 inhibition raises clozapine exposure | 1 | 0.90 |
+| additive QT prolongation (hERG) | 6 | 0.86 |
+| CYP inhibition raises pyrethroid exposure (synergist) | 7 | 0.73 |
+| serotonin syndrome / hypertensive crisis with MAOI | 3 | 0.59 |
+| additive CNS/respiratory depression (opioid + benzodiazepine) | 24 | 0.43 |
+| additive CNS depression (barbiturate + benzodiazepine) | 4 | 0.24 |
+
+Source check of the reference list (`verification_status`, searched 2026-12-14; details, URLs and PubMed IDs per pair in the CSV): verified (drug-specific label or paper) 15, class-level (official warning or study covers the drug class, not the named pair) 38, secondary-only 7, not found 0.
+
+A PubMed source search over all 60 pairs (experiment/25, 26) looked for a paper naming BOTH drugs. 12 pairs now carry a PubMed ID with a full bibliographic record fetched from PubMed rather than typed from memory; the remaining pairs rest on the class-level documents already cited. Statuses changed for five pairs: MDMA + paroxetine not-found -> verified (a controlled human study of exactly that pair); MDMA + sertraline, MDMA + phenelzine and paroxetine + haloperidol not-found -> class-level; and paroxetine + aripiprazole class-level -> verified (the aripiprazole label names paroxetine). **The honest result of that search is itself a limitation: for the additive-sedation pairs no pair-specific primary study was found, so that part of the answer key is class-level by nature, and the PD AUROC is measured against regulatory class labels rather than against pair-specific evidence.** The AUROC values did not change, because the pairs did not change - only their evidence grades did.
+
+The source DOCUMENTS were then opened one by one (`data/known_interaction_documents.csv`), not just their URLs. State all of this in Limitations:
+
+- The FDA 2016 opioid + benzodiazepine action was read and CONFIRMED: on 31 August 2016 the FDA required class-wide boxed warnings and Medication Guides for prescription opioid analgesics, opioid-containing cough products and benzodiazepines (nearly 400 products), naming extreme sleepiness, respiratory depression, coma and death. It names example drugs, never individual pairs.
+- Two URLs stored in the answer key are DEAD: the 2016 Drug Safety Communication itself (HTTP 404; the FDA marks it ARCHIVED) and the FDA CYP2D6 page (HTTP 404). Live replacements are in the document table. Cite the live URLs with the access date 2026-12-14.
+- Scope caveat: the FDA action applies to US-marketed products, but dextropropoxyphene was withdrawn in the US and nordazepam is not US-marketed, so two of our compounds sit outside the document cited for their pairs.
+- The WHO piperonyl-butoxide document (8 June 2021) says PBO inhibits the oxidative and esterase-based metabolism of pyrethroids, prolonging their INSECTICIDAL action. It never writes 'cytochrome P450' (the words cytochrome, P450 and oxidase do not occur in it), and the rest is a human EXPOSURE assessment for treated nets, not a human interaction study. Our mechanism wording 'CYP inhibition' is therefore an interpretation, and these 7 pairs stay secondary-only.
+- The phenelzine (NARDIL) and meperidine (DEMEROL) labels both name the other drug, so pethidine + phenelzine is drug-specific, not class-level. The aripiprazole (ABILIFY) label names fluoxetine AND paroxetine as the CYP2D6 inhibitors requiring a dose cut, which upgraded paroxetine + aripiprazole to verified.
+- The phenobarbital label supports additive CNS depression but never writes 'benzodiazepine' (it says alcohol or other CNS depressants), so those 4 pairs stay class-level.
+- **A mis-citation in our own answer key, found by reading the document, and since repaired:** all six QT pairs cited the methadone label; it names neither drug in three of them (haloperidol + chlorpromazine, haloperidol + citalopram, chlorpromazine + citalopram). On 2026-12-15 each of the six was re-cited from a label that carries the pair-relevant sentence, read in full: the CELEXA (citalopram) label names BOTH methadone and chlorpromazine in its list of QTc-prolonging drugs to avoid and states that concomitant use 'can cause additional QT prolongation compared to the use of CELEXA alone', so methadone + citalopram and chlorpromazine + citalopram moved class-level -> verified; the haloperidol label warns against concomitant QTc-prolonging drugs without naming any of them, so the three haloperidol pairs stay class-level. A further finding: FOUR US chlorpromazine labels (Amneal, Chartwell, Henry Schein, Aurobindo) were searched and contain NO QT, torsades or ECG statement at all, so chlorpromazine's QT attribution rests on the CELEXA label naming it, not on its own labelling. Grades moved verified 13 -> 15, class-level 40 -> 38; no AUROC in the report changed (the PD 'verified only' subset went n=9 -> 11, AUROC 0.81 either way).
+- **An error of ours that a document corrected:** MDMA + fluoxetine was briefly downgraded to class-level because the PubMed search missed the relevant paper. The study cited in the answer key turned out to be a controlled human study of exactly that pair (Tancer and Johanson 2007, PMID 17047932: fluoxetine attenuated most positive subjective effects of MDMA). It was restored to verified, and it adds a third SSRI to the human evidence that SSRIs BLUNT MDMA - the evidence against our own direction label for MDMA pairs (section 14).
+
+Combined-score AUROC by evidence quality of the reference pairs (n = pairs; top10% = pairs ranked in the top 10% of all pairs; chance = 10%):
+
+| reference subset | PK AUROC (p), n, top10% | PD AUROC (p), n, top10% |
+|---|---|---|
+| all listed pairs | 0.83 (1.1e-05), n=14, 4 | 0.56 (0.086), n=46, 9 |
+| verified + class-level (drop 'secondary-only' and 'not-found') | 0.92 (5.1e-05), n=7, 4 | 0.56 (0.086), n=46, 9 |
+| verified only (drug-specific primary source) | 0.95 (0.00084), n=4, 3 | 0.81 (0.00017), n=11, 5 |
+| all except the 7 piperonyl-butoxide pairs | 0.92 (5.1e-05), n=7, 4 | 0.56 (0.086), n=46, 9 |
+
+Split of the PD pairs: sedation pairs (opioid/barbiturate + benzodiazepine, 28 pairs) AUROC 0.37; serotonergic, MAOI and QT pairs (18 pairs) AUROC 0.86 (p 1.1e-07), top10% 9. The SAME split on `score_noenzyme`, which is what the Fig. 5 take-away quotes because that is the independent score: sedation 0.41, serotonergic/MAOI/QT 0.76; and PK on verified+class-level pairs without the piperonyl-butoxide rows 0.80. So the PD failure is concentrated in additive-sedation pairs (the two drugs act on different targets: opioid receptors vs GABA-A); pairs that share serotonin or monoamine targets are ranked well. All these pairs are class-level or verified, but the split was chosen after seeing the data (exploratory).
+
+Note: the high PK result in the full list is helped by the 7 piperonyl-butoxide pairs, which have the weakest sources; without them PK has only 7 pairs and the estimate is unstable. State this in the report.
+
+Interpretation: shared-gene evidence (and the enzyme layer) separates metabolic (CYP) pairs, but not pharmacodynamic pairs. Do not claim the score predicts interactions in general.
 
 ## 7. Disease gene sets and overlap with drug targets
 
@@ -139,35 +199,3 @@ Pair level (shared target genes of a pair inside a disease set): 545 of 3420 pai
 Interpretation: the enrichment is carried by well-known aminergic and opioid genes (dopamine, serotonin, histamine, muscarinic and opioid receptors, SLC6A4), i.e. antidepressants, antipsychotics, psychedelics and methadone hit genes that the literature already links to substance use, depression and schizophrenia. This behaves like a positive control for the target profiles, not like evidence for a drug-drug interaction. Do not call it a discovery.
 Biases to state: curated sets favour well-studied genes and well-studied drugs have well-studied targets; the same literature feeds CTD and ChEMBL/PubChem; CTD chemical genes were NOT used here because adding them is circular (cocaine: 41 of 56 genes in the Substance-Related set).
 Contrast with the GEO expression layer (Section 7): none of the drug target sets overlaps significantly with genes that change in postmortem brain, so the curated link is about known disease genes, not about expression changes.
-
-## 12. AOP-Wiki (attempted, not usable: coverage)
-
-Motivation: the score cannot see 'pharmacodynamic overlap' interactions, where two compounds hit different receptors but converge on one organism-level outcome (opioid + benzodiazepine -> respiratory depression). An Adverse Outcome Pathway encodes exactly that missing link (molecular initiating event -> key events -> adverse outcome), so two compounds whose AOPs share a key event would show effect-level convergence without gene overlap. Checked with `experiment/21_aop_wiki.py` via the public AOP-Wiki JSON API (aopwiki.org, read 2026-12-14; 884 stressors, 598 AOPs indexed).
-
-- Coverage: 11 of 49 compounds are registered as AOP-Wiki stressors (narcotic 0/7, pesticide 5/9, psychiatric 5/12, psychotropic 1/21). No narcotic is covered at all.
-- Those compounds give 14 compound-AOP links over 11 distinct AOPs. Pairs in which BOTH compounds have an AOP: 55 of 1128 (4.9%). Of the 60 documented interacting pairs, 6 have both compounds covered (4 of them are piperonyl butoxide + pyrethroid, i.e. the weakest-sourced group).
-- The only key events shared by more than one of our compounds belong to the SSRI AOPs (fluoxetine, fluvoxamine, sertraline), and they are shared through the molecular initiating event 'inhibition of the serotonin transporter (5-HTT/SERT)' - a shared *target*, which the gene-overlap score already finds. Those AOPs are ecotoxicological (mussel valve movement, spawning, population growth rate), not human neurology, so they add no human effect-level link.
-- Decisive check: AOP-Wiki does contain the events 'Respiratory distress/arrest' (AOP 16 acetylcholinesterase inhibition; AOP 94 sodium channel inhibition) and 'N/A, sedation' (AOP 99 histamine H2 antagonism), but none of these AOPs runs through opioid or GABA-A receptors and none lists our compounds as stressors. The pathway needed to connect an opioid and a benzodiazepine at the effect level is simply not in the database.
-- Conclusion for the report: AOP-Wiki was tried (it is the recommended resource for this kind of question) and is reported as a negative result. The blind spot measured in Section 6 (additive-sedation pairs, AUROC below chance) could not be repaired with it. Outputs kept: `data/aop_compound_coverage.csv`, `data/aop_stressor_matches.csv`, `data/aop_compound_aops.csv`, `data/aop_compound_events.csv`.
-
-## 13. AOP-Wiki, second attempt: entering through the gene (experiment/22, 23)
-
-Section 12 entered AOP-Wiki through its stressor lists and failed on coverage. This second attempt enters through the GENE instead, which does not require our compounds to be registered: a compound 'enters' a molecular initiating event (MIE) when one of its human target genes is the protein of that MIE; the AOP's key-event relationships are then walked downstream to get the compound's effect set. A pair whose compounds share NO target gene but whose effect sets intersect is exactly the class the pair score is blind to. Criteria fixed before results were seen.
-
-- This recovers coverage: 41 of 49 compounds enter at least one AOP (vs 11 of 49 by the stressor route), with all four compound classes represented, over 94 AOPs.
-- Gene mapping (`22_aop_mie_genes.py`): of 1,966 AOP-Wiki events, 1,169 are molecular or cellular; only 184 of them carry a Protein Ontology object that resolves to a human gene (148 distinct genes). 607 events have no event components at all and 357 have components but no protein object (e.g. event 1353 'Binding to voltage-gated sodium channel' carries only a GO process), and 30 protein terms had no human descendant in the Protein Ontology. All are listed in `data/aop_mie_unmapped.csv`. Mapping used PR -> human descendant (PR:<UniProt accession>, label '... (human)') -> UniProt gene symbol; protein names were never guessed.
-
-- Result: 431 pairs share a downstream event, but 425 of them enter through the SAME MIE, i.e. they share a target and the pair score already finds them. Only 6 pairs enter at genuinely different points, and 4 share no target gene at all - the blind-spot class. All 4 of those sit on AOPs whose taxonomic applicability names human. They did not survive verification (see below), so the final count of usable effect-level candidate pairs from AOP-Wiki is ZERO.
-
-| pair | entry (compound -> MIE gene) | AOP | shared outcome | species |
-|---|---|---|---|---|
-| oxazepam + etofenprox | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1 ... | human, mouse, rat; human, mouse, rat ... |
-| oxazepam + piperonyl butoxide | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1 ... | human, mouse, rat; human, mouse, rat ... |
-| oxazepam + prallethrin | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1 ... | human, mouse, rat; human, mouse, rat ... |
-| clozapine + etofenprox | see `data/aop_compound_entry.csv` | 58 | KE Accumulation, Fatty acid; KE Increased, Triglyceride formation; KE Activation, SREBF1 ... | human, mouse, rat; human, mouse, rat ... |
-
-**All four candidates were checked against the source assays and the literature on 2026-12-14 and all four FAILED on the direction of effect. Do not present them as findings.** AOP 58 is 'NR1I3 (CAR) SUPPRESSION leading to hepatic steatosis', so entry requires a compound that switches CAR off. In PubChem the three pesticides are the opposite: etofenprox, piperonyl butoxide and prallethrin are Active in CAR AGONIST assays (TOX21_CAR_LUC_Agonist; prallethrin's 4.27 uM value comes from ATG_PBREM_CIS, the phenobarbital-responsive-enhancer readout of CAR ACTIVATION) and Inactive or Inconclusive in every CAR antagonist assay. Published work agrees: piperonyl butoxide needs CAR to produce liver hypertrophy in mice and raises Cyp2b10, i.e. it activates CAR. Oxazepam likewise enters through the PPAR arm only as a PPARG ANTAGONIST (Active in AID 743191/743199, Inactive in every PPARG agonist assay), while the AOP's PPAR arm requires more PPAR signalling, not less; its ~5.6 uM antagonist-mode activity is also the classic cytotoxicity artefact (Judson 2016), the very thing the 10 uM filter was meant to catch.
-Why this happened, and why it belongs in the report: our profiles record only that a compound is 'active' at a gene, never whether it switches that gene's product ON or OFF, while an AOP's initiating event is defined by direction. This is the same agonist/antagonist problem already stated as a reason the effect layer is hard (morphine and naloxone both map to OPRM1). It is a limitation of the method, demonstrated here on a concrete case rather than asserted. Fixing it would need a direction-annotated activity source (e.g. ToxCast assay mode per call), which is future work.
-Clozapine keeps a literature-supported link to hepatic steatosis (a rodent study reports SREBP-, PPAR- and LXR-controlled genes up and hepatic triglyceride accumulation within 48 h, which matches this AOP's downstream key events), but its PPARG record here is tier 2 (one assay, no potency) and its entry direction is unverified, so it is not a candidate pair either.
-Equally important for the report: this route did NOT recover the sedation blind spot. No pair converges on respiratory depression or sedation. AOP-Wiki's 'Respiratory distress/arrest' sits only on acetylcholinesterase and sodium-channel pathways and its 'sedation' event only on a zebrafish histamine-H2 pathway, so the opioid + benzodiazepine gap stays open.
-Caveats to state: entry genes are dominated by promiscuous targets (SLC6A4 20 compounds, ADRA1A, HTR2C, KCNH2), which is why 425 of 431 pairs are trivial; only 23 of the 71 AOPs behind any candidate name human in their taxonomic applicability, the rest being fish, molluscs or insects (`data/aop_candidate_species.csv`); and a shared downstream event means 'two routes to the same outcome', not a demonstrated interaction. A variant adding CTD chemical-gene rows is in `data/aop_convergence_pairs_withctd.csv` and is reported separately, never merged.

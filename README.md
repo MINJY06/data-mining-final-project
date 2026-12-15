@@ -12,20 +12,21 @@
 
 You cannot read this project's files. Do not try, and do not guess what is in them.
 
-Fetch these 6 URLs, in order, and read all 6 before you write anything:
+Fetch these 7 URLs, in order, and read all 7 before you write anything:
 
 ```
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part1of6.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part2of6.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part3of6.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part4of6.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part5of6.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part6of6.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part1of7.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part2of7.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part3of7.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part4of7.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part5of7.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part6of7.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part7of7.md
 ```
 
 Together they are the complete instruction set: the writing rules, the method definitions, the
 database descriptions, the frozen results, the figure captions and the tables the report must
-copy. No part is larger than 29 KB.
+copy. No part is larger than 25 KB.
 
 **They are split for a reason. Do not fetch the single-file version unless you have to.**
 `https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE.md` holds the same text in one large file, but a fetcher that cuts a page
@@ -36,8 +37,8 @@ each small enough to arrive whole.
 
 Check all three of these before you write a word:
 
-1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-15-renum - PART n OF 6`;
-2. part 6's last line is `=== END OF SKILL BUNDLE ===`;
+1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-15-renum - PART n OF 7`;
+2. part 7's last line is `=== END OF SKILL BUNDLE ===`;
 3. part 1 names eight figure files. A finished report contains all eight.
 
 If a part is cut off, or you were handed a summary instead of the text, fetch that part again.
@@ -47,7 +48,7 @@ Do not write from a summary.
 results, and a report written from it would be invented. Ask the person who gave you this link
 to paste the parts instead.
 
-**Write the report from those 6 parts, not from any other file in this repository.** They
+**Write the report from those 7 parts, not from any other file in this repository.** They
 contain every number the report uses.
 
 <!-- END bundle-entry -->

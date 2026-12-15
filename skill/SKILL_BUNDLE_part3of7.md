@@ -1,14 +1,109 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 3 OF 6
+# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 3 OF 7
 
-This is part 3 of 6. The instructions are incomplete until all 6 parts arrive.
+This is part 3 of 7. The instructions are incomplete until all 7 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 3 OF 6 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 3 OF 7 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 5 parts now and write only once you have all 6.
+other 6 parts now and write only once you have all 7.
 
 ---
+
+## Database papers
+
+6. Davis AP, Wiegers TC, Sciaky D, et al. Comparative Toxicogenomics Database: update 2027. Nucleic
+   Acids Res. Published online 2026 Oct 23. doi:10.1093/nar/gkag1041. PMID 42922360.
+   (CTD's terms of use ask that the current database paper be cited. This is the version current at
+   the download date; it was still advance access, so it has no volume or page numbers yet.)
+
+## Database citations with retrieval dates
+
+Dates come from `provenance_log.csv`; do not change them.
+
+- PubChem (NIH/NLM), PUG REST and PUG-View, accessed 2026-12-13 and 2026-12-14.
+- ChEMBL (EMBL-EBI), accessed 2026-12-14.
+- STRING (EMBL-EBI), enrichment against KEGG, Reactome and WikiPathways, accessed 2026-12-14.
+- NCBI Gene, accessed 2026-12-14.
+- ClinPGx (formerly PharmGKB), API api.clinpgx.org/v1, accessed 2026-12-14.
+- CTD (Comparative Toxicogenomics Database), Batch Query, downloaded manually by the user under the
+  non-commercial terms, accessed 2026-12-14. Cite reference 6 with it.
+- GEO (NCBI), GSE174409, GSE87194, GSE101521, accessed 2026-12-14. All three accessions were
+  confirmed live in GEO on 2026-12-15 (human; 80, 38 and 86 samples).
+- PubMed / NCBI E-utilities, accessed 2026-12-14.
+- FDA drug labels and DailyMed (NLM), accessed 2026-12-14 and 2026-12-15.
+- INCB Yellow and Green Lists of internationally controlled substances.
+- WHO ATC classification, groups N05A and N06A.
+- WHO Prequalification, Vector Control Products assessment of piperonyl butoxide, 8 June 2021,
+  accessed 2026-12-14.
+- AOP-Wiki, public JSON API, queried 2026-12-14. Not used in any result; it appears only among the
+  negative results.
+
+## Labels read in full for the answer key (DailyMed SPL, accessed 2026-12-15)
+
+These four were read because all six QT pairs had previously cited the methadone label alone.
+
+- CELEXA (citalopram) tablet, Allergan.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177
+- HALOPERIDOL DECANOATE injection, Hikma Pharmaceuticals USA.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=914026da-103a-4466-abd5-3763e9d55b67
+- CHLORPROMAZINE HYDROCHLORIDE tablet, Amneal Pharmaceuticals NY.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa086a21-de85-4b03-af58-49b70acf8cf0
+- METHADONE HYDROCHLORIDE tablet, Camber Pharmaceuticals.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f4cf84e-165c-489d-a668-0f715053f196
+
+What they say, and the one claim they do NOT support, is recorded in
+`known_interaction_documents.csv`; the short version is in fact sheet section 7.
+
+## Literature cited in the pair notes
+
+Every PMID below was fetched from PubMed, not recalled. Keep them exactly as written.
+
+- PMID 3039122 - levorphanol NMDA antagonist activity, mouse cortical neurons.
+- PMID 33059356 - ketanserin before LSD, human study.
+- PMID 36342343 - ketanserin after LSD, human study.
+- PMID 10731626 - citalopram before MDMA, human study.
+- PMID 11106307 - paroxetine before MDMA, human study.
+- PMID 17890444 - SSRI + MDMA, human study.
+- PMID 17047932 - Tancer and Johanson 2007, fluoxetine + MDMA, human study.
+
+## What is still not verified
+
+Say this in Limitations rather than hiding it:
+
+- Full texts of the PubMed-only references were read at abstract level only.
+- The six QT pairs rest on drug labels, not on a study of the pair. Two are drug-specific
+  (the CELEXA label names methadone and chlorpromazine); four are class-level.
+- No US chlorpromazine label states a QT risk at all. Four labelers were searched on 2026-12-15.
+
+<!-- ===== END skill/references/reference_list.md ===== -->
+
+---
+
+<!-- ===== BEGIN skill/references/project_record.md ===== -->
+
+# Project record: what was done, why, and what did not work
+
+Use this file for the *reasoning* behind the pipeline (Linking method, Limitations, Conclusion). Numbers are NOT here:
+take them from `skill/findings/fact_sheet.md`. Dead ends are listed on purpose; the report states the important ones.
+
+## Question
+Which compounds (controlled narcotics, psychotropics, psychiatric drugs, pesticides) may interact - strengthening or weakening
+each other's effects - judged from public databases? "Interaction" is operationalised as **overlap of target genes and
+pathways**, plus metabolic (enzyme) evidence where available. The output is a ranked list of computational hypotheses.
+
+## Pipeline (script -> output)
+| step | script | what it does |
+|---|---|---|
+| 1 | `experiment/00*.py` | Build compound pools: INCB Yellow/Green lists matched to PubChem CIDs; WHO ATC N05A/N06A psychiatric drugs; course pesticide list. Count available data per compound. |
+| 2 | `00h_species_filter.py` | Look up the species of every PubChem gene ID in NCBI Gene (human / mouse / rat kept; rodent genes collapsed to the human symbol). |
+| 3 | `00f`, `00i` | Select the final 49 compounds with an explicit rule (see below). |
+| 4 | `10_collect_profiles.py` | Target genes per compound: ChEMBL human targets (pChEMBL >= 5, tier 1); PubChem BioAssay actives (potency <= 10 uM tier 1, active without potency tier 2, weaker dropped). |
+| 5 | `11_collect_pathways.py` | STRING enrichment of each compound's human gene set against KEGG, Reactome, WikiPathways (FDR <= 0.05, >= 2 genes). |
+| 6 | `03_score_pairs.py` | Weighted-Jaccard overlap per level, IDF down-weighting of common entities, hypergeometric p, Benjamini-Hochberg FDR, run with and without hub genes. |
+| 7 | `06_validate_known_pairs.py` | AUROC against `data/known_interactions.csv`. |
+| 8 | `12`, `13` | Adverse-event layer test (openFDA FAERS) - negative result. |
+| 9 | `05_freeze_findings.py` | freeze the final pairs into `skill/findings/` (done; see item 6 and fact sheet section 15). |
 
 ## Selection rule for compounds (why these 49)
 - Pool: INCB rows with a PubChem CID; mixtures removed; footnote digits stripped from names.
@@ -163,63 +258,3 @@ Robust pairs between different arms (red boxes in Fig. 2), 40 total, strongest f
 | psilocin + aripiprazole | 0.428 | 17 | 36 |
 | psilocin + sertraline | 0.423 | 11 | 35 |
 | LSD (lysergide) + citalopram | 0.413 | 7 | 24 |
-
-## 6. Validation against documented interactions (Fig. 5)
-
-- Reference list `data/known_interactions.csv`: 60 pairs (46 pharmacodynamic, 14 metabolic). Sources were searched but only partly verified (see status counts below); the report must cite the URLs in the CSV and say which pairs are class-level only.
-- Metric: AUROC of documented pairs vs all other pairs (other pairs include unknown interactions, so AUROC is conservative). 0.5 = chance.
-
-| score | PK AUROC (p) | PD AUROC (p) |
-|---|---|---|
-| target_wjaccard | 0.86 (1e-06) | 0.58 (0.038) |
-| pathway_wjaccard | 0.85 (2e-06) | 0.49 (0.55) |
-| score_noenzyme | 0.86 (1e-06) | 0.55 (0.15) |
-| mechanism_score | 0.64 (0.006) | 0.57 (0.012) |
-| score | 0.83 (1e-05) | 0.56 (0.086) |
-| score_nohub | 0.84 (4e-06) | 0.53 (0.28) |
-
-- n: PK 14, PD 46 (as scored pairs).
-
-Median percentile of the combined score per mechanism group (1.0 = best of all pairs):
-
-| mechanism | n | median percentile |
-|---|---|---|
-| CYP2D6 inhibition changes exposure to substrate | 6 | 0.96 |
-| serotonergic interaction (MDMA + SSRI) | 4 | 0.96 |
-| serotonin syndrome (SSRI + MAOI) | 5 | 0.91 |
-| CYP1A2 inhibition raises clozapine exposure | 1 | 0.90 |
-| additive QT prolongation (hERG) | 6 | 0.86 |
-| CYP inhibition raises pyrethroid exposure (synergist) | 7 | 0.73 |
-| serotonin syndrome / hypertensive crisis with MAOI | 3 | 0.59 |
-| additive CNS/respiratory depression (opioid + benzodiazepine) | 24 | 0.43 |
-| additive CNS depression (barbiturate + benzodiazepine) | 4 | 0.24 |
-
-Source check of the reference list (`verification_status`, searched 2026-12-14; details, URLs and PubMed IDs per pair in the CSV): verified (drug-specific label or paper) 13, class-level (official warning or study covers the drug class, not the named pair) 40, secondary-only 7, not found 0.
-
-A PubMed source search over all 60 pairs (experiment/25, 26) looked for a paper naming BOTH drugs. 12 pairs now carry a PubMed ID with a full bibliographic record fetched from PubMed rather than typed from memory; the remaining pairs rest on the class-level documents already cited. Statuses changed for five pairs: MDMA + paroxetine not-found -> verified (a controlled human study of exactly that pair); MDMA + sertraline, MDMA + phenelzine and paroxetine + haloperidol not-found -> class-level; and paroxetine + aripiprazole class-level -> verified (the aripiprazole label names paroxetine). **The honest result of that search is itself a limitation: for the additive-sedation pairs no pair-specific primary study was found, so that part of the answer key is class-level by nature, and the PD AUROC is measured against regulatory class labels rather than against pair-specific evidence.** The AUROC values did not change, because the pairs did not change - only their evidence grades did.
-
-The source DOCUMENTS were then opened one by one (`data/known_interaction_documents.csv`), not just their URLs. State all of this in Limitations:
-
-- The FDA 2016 opioid + benzodiazepine action was read and CONFIRMED: on 31 August 2016 the FDA required class-wide boxed warnings and Medication Guides for prescription opioid analgesics, opioid-containing cough products and benzodiazepines (nearly 400 products), naming extreme sleepiness, respiratory depression, coma and death. It names example drugs, never individual pairs.
-- Two URLs stored in the answer key are DEAD: the 2016 Drug Safety Communication itself (HTTP 404; the FDA marks it ARCHIVED) and the FDA CYP2D6 page (HTTP 404). Live replacements are in the document table. Cite the live URLs with the access date 2026-12-14.
-- Scope caveat: the FDA action applies to US-marketed products, but dextropropoxyphene was withdrawn in the US and nordazepam is not US-marketed, so two of our compounds sit outside the document cited for their pairs.
-- The WHO piperonyl-butoxide document (8 June 2021) says PBO inhibits the oxidative and esterase-based metabolism of pyrethroids, prolonging their INSECTICIDAL action. It never writes 'cytochrome P450' (the words cytochrome, P450 and oxidase do not occur in it), and the rest is a human EXPOSURE assessment for treated nets, not a human interaction study. Our mechanism wording 'CYP inhibition' is therefore an interpretation, and these 7 pairs stay secondary-only.
-- The phenelzine (NARDIL) and meperidine (DEMEROL) labels both name the other drug, so pethidine + phenelzine is drug-specific, not class-level. The aripiprazole (ABILIFY) label names fluoxetine AND paroxetine as the CYP2D6 inhibitors requiring a dose cut, which upgraded paroxetine + aripiprazole to verified.
-- The phenobarbital label supports additive CNS depression but never writes 'benzodiazepine' (it says alcohol or other CNS depressants), so those 4 pairs stay class-level.
-- **A mis-citation in our own answer key, found by reading the document:** three QT pairs (haloperidol + chlorpromazine, haloperidol + citalopram, chlorpromazine + citalopram) cite the methadone label, which names neither drug. Their claim rests on each drug's own labelling, which was NOT read. The methadone label also documents QT prolongation for methadone alone, never an additive effect, so all six QT pairs are class-level reasoning.
-- **An error of ours that a document corrected:** MDMA + fluoxetine was briefly downgraded to class-level because the PubMed search missed the relevant paper. The study cited in the answer key turned out to be a controlled human study of exactly that pair (Tancer and Johanson 2007, PMID 17047932: fluoxetine attenuated most positive subjective effects of MDMA). It was restored to verified, and it adds a third SSRI to the human evidence that SSRIs BLUNT MDMA - the evidence against our own direction label for MDMA pairs (section 14).
-
-Combined-score AUROC by evidence quality of the reference pairs (n = pairs; top10% = pairs ranked in the top 10% of all pairs; chance = 10%):
-
-| reference subset | PK AUROC (p), n, top10% | PD AUROC (p), n, top10% |
-|---|---|---|
-| all listed pairs | 0.83 (1.1e-05), n=14, 4 | 0.56 (0.086), n=46, 9 |
-| verified + class-level (drop 'secondary-only' and 'not-found') | 0.92 (5.1e-05), n=7, 4 | 0.56 (0.086), n=46, 9 |
-| verified only (drug-specific primary source) | 0.95 (0.00084), n=4, 3 | 0.81 (0.00061), n=9, 5 |
-| all except the 7 piperonyl-butoxide pairs | 0.92 (5.1e-05), n=7, 4 | 0.56 (0.086), n=46, 9 |
-
-Split of the PD pairs: sedation pairs (opioid/barbiturate + benzodiazepine, 28 pairs) AUROC 0.37; serotonergic, MAOI and QT pairs (18 pairs) AUROC 0.86 (p 1.1e-07), top10% 9. The SAME split on `score_noenzyme`, which is what the Fig. 5 take-away quotes because that is the independent score: sedation 0.41, serotonergic/MAOI/QT 0.76; and PK on verified+class-level pairs without the piperonyl-butoxide rows 0.80. So the PD failure is concentrated in additive-sedation pairs (the two drugs act on different targets: opioid receptors vs GABA-A); pairs that share serotonin or monoamine targets are ranked well. All these pairs are class-level or verified, but the split was chosen after seeing the data (exploratory).
-
-Note: the high PK result in the full list is helped by the 7 piperonyl-butoxide pairs, which have the weakest sources; without them PK has only 7 pairs and the estimate is unstable. State this in the report.
-
-Interpretation: shared-gene evidence (and the enzyme layer) separates metabolic (CYP) pairs, but not pharmacodynamic pairs. Do not claim the score predicts interactions in general.

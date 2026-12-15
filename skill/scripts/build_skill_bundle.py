@@ -25,6 +25,7 @@ PARTS = [
     "references/methods_definitions.md",
     "references/db_descriptions.md",
     "references/safety_and_sources.md",
+    "references/reference_list.md",
     "references/project_record.md",
     "findings/fact_sheet.md",
     "findings/figure_captions.md",

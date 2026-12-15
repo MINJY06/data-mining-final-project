@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 1 OF 6
+# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 1 OF 7
 
-This is part 1 of 6. The instructions are incomplete until all 6 parts arrive.
+This is part 1 of 7. The instructions are incomplete until all 7 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 1 OF 6 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 1 OF 7 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 5 parts now and write only once you have all 6.
+other 6 parts now and write only once you have all 7.
 
 ---
 
@@ -85,9 +85,10 @@ reproducibility from this skill, and brevity. Prefer figures and tables over pro
 5. `skill/references/methods_definitions.md` - exact wording of formulas, thresholds, evidence tiers
 6. `skill/references/db_descriptions.md` - one-paragraph description of each database
 7. `skill/references/safety_and_sources.md` - wording rules, allowed sources, mandatory disclaimer
-8. `skill/findings/final_pairs.csv` and `evidence_table.csv` - the FROZEN final pairs, with direction counts, verdict, caveats and literature notes (`evidence_table.csv` also carries the per-gene direction)
-9. `skill/sources/attempt_log.md`        - table of attempts, failures and decisions (use for Limitations and Methods)
-10. `skill/sources/` also holds everything else the report needs, copied in on every build so that this skill is self-contained:
+8. `skill/references/reference_list.md` - the VERIFIED reference list. The References section is a copy of it. Never write a citation from memory, and never add one that is not in that file.
+9. `skill/findings/final_pairs.csv` and `evidence_table.csv` - the FROZEN final pairs, with direction counts, verdict, caveats and literature notes (`evidence_table.csv` also carries the per-gene direction)
+10. `skill/sources/attempt_log.md`        - table of attempts, failures and decisions (use for Limitations and Methods)
+11. `skill/sources/` also holds everything else the report needs, copied in on every build so that this skill is self-contained:
     - `provenance_log.csv` - retrieval dates for the database citations in the References section
     - `pair_literature_notes.csv`, `direction_curated.csv` - the PubMed IDs and document quotes behind the pairs and the direction calls
     - `known_interactions.csv`, `known_interaction_documents.csv` - the reference pairs, their source URLs, verification grades and access dates
@@ -168,7 +169,7 @@ when quality is equal, so cut prose before cutting figures.
 | 5 | Results | <= 1,400 words | 5.1 overview heatmap (Fig. 2) and the robust cross-class pairs; 5.2 final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen; 5.3 Fig. 4 FIRST (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 120 words each): shared targets/pathways, mechanism, the direction verdict and whether literature supports or contradicts it, sources, caveat. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 4 prints it under each panel, and the body has no room for it; 5.4 validation against documented interactions (Fig. 5, with its caveats) AND the pharmacological class layer of fact-sheet section 16 - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 neuro/psychiatric link and individual variability (only if the data exist - see layer status) |
 | 6 | Limitations and counter-evidence | <= 300 words | species mixing, ID mapping, absence of experimental validation, DB coverage bias, author-chosen thresholds, unverified reference list, PD pairs not detected (Fig. 5) and the fact that only a human-curated class layer recovers them (section 16, with its circularity), every layer whose status in the fact-sheet layer table contains NOT USED, plus the never-collected resources listed at the end of db_descriptions.md, negative results (FAERS, pathways, CTD), counter-evidence (Cheng 2019), the mandatory disclaimer |
 | 7 | Conclusion | <= 120 words | which pairs, why they are worth follow-up, what would falsify them |
-| 8 | References | - | peer-reviewed or official sources only; database citations with retrieval dates from `provenance_log.csv` |
+| 8 | References | - | COPY `reference_list.md` AS IT STANDS. Every entry there was checked against the publisher's record; a reference written from memory is the one error this section cannot survive. Do not add an entry that is not in that file, and do not reword one. Retrieval dates are already in it, taken from `provenance_log.csv` |
 
 ## Figures and tables (generated, do not redraw)
 

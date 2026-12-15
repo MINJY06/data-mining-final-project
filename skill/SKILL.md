@@ -39,9 +39,10 @@ reproducibility from this skill, and brevity. Prefer figures and tables over pro
 5. `skill/references/methods_definitions.md` - exact wording of formulas, thresholds, evidence tiers
 6. `skill/references/db_descriptions.md` - one-paragraph description of each database
 7. `skill/references/safety_and_sources.md` - wording rules, allowed sources, mandatory disclaimer
-8. `skill/findings/final_pairs.csv` and `evidence_table.csv` - the FROZEN final pairs, with direction counts, verdict, caveats and literature notes (`evidence_table.csv` also carries the per-gene direction)
-9. `skill/sources/attempt_log.md`        - table of attempts, failures and decisions (use for Limitations and Methods)
-10. `skill/sources/` also holds everything else the report needs, copied in on every build so that this skill is self-contained:
+8. `skill/references/reference_list.md` - the VERIFIED reference list. The References section is a copy of it. Never write a citation from memory, and never add one that is not in that file.
+9. `skill/findings/final_pairs.csv` and `evidence_table.csv` - the FROZEN final pairs, with direction counts, verdict, caveats and literature notes (`evidence_table.csv` also carries the per-gene direction)
+10. `skill/sources/attempt_log.md`        - table of attempts, failures and decisions (use for Limitations and Methods)
+11. `skill/sources/` also holds everything else the report needs, copied in on every build so that this skill is self-contained:
     - `provenance_log.csv` - retrieval dates for the database citations in the References section
     - `pair_literature_notes.csv`, `direction_curated.csv` - the PubMed IDs and document quotes behind the pairs and the direction calls
     - `known_interactions.csv`, `known_interaction_documents.csv` - the reference pairs, their source URLs, verification grades and access dates

@@ -120,7 +120,7 @@ Figure 4 shows every connection between the two compounds of each final pair: sh
 
 ### 5.4 Validation against documented interactions
 
-The reference list contains 60 pairs (46 pharmacodynamic, 14 metabolic). Sources were searched and graded in three steps: a PubMed search for a paper naming both drugs, a hand review, and reading the cited documents. Final grades (2026-12-14): verified 13, class-level 40, secondary-only 7, not-found 0. For the additive-sedation pairs no pair-specific primary study was found, so that part of the answer key is class-level by nature.
+The reference list contains 60 pairs (46 pharmacodynamic, 14 metabolic). Sources were searched and graded in three steps: a PubMed search for a paper naming both drugs, a hand review, and reading the cited documents. Final grades (2026-12-15): verified 15, class-level 38, secondary-only 7, not-found 0. For the additive-sedation pairs no pair-specific primary study was found, so that part of the answer key is class-level by nature.
 
 Figure 5 shows the answer-key test. Using the score without the enzyme layer (an independent test), pairs whose drugs share targets or enzymes rank high (serotonergic, MAOI and QT pairs: AUROC 0.76; metabolic pairs with official sources and no piperonyl butoxide: AUROC 0.80, n=7), while additive-sedation pairs rank at or below chance (AUROC 0.41). Adding the enzyme layer (drug-label-based, so partly circular) raises these to 0.92 and 0.86. The metabolic result is helped by the 7 piperonyl-butoxide pairs, which have the weakest sources; without them PK has only 7 pairs.
 
@@ -188,7 +188,7 @@ Table PGx. Compounds with a CPIC/DPWG guideline or drug-label annotation.
 
 **Author-chosen thresholds.** Every threshold (gene count 10/5, structure-cut 0.7/0.8, potency 10 uM, FDR 0.05, evidence weights 1.0/0.6/0.3, score weights 0.4/0.3/0.3) is our choice.
 
-**Unverified reference list.** Sources for the 60-pair answer key were searched and graded, but full texts of PubMed-only references were not read (abstract level). Two stored URLs were dead (the 2016 FDA Drug Safety Communication, HTTP 404, marked ARCHIVED; the FDA CYP2D6 page, HTTP 404); live replacements are cited with access date 2026-12-14. Three QT pairs cite the methadone label, which names neither drug; their claim rests on each drug's own labelling, not read. The methadone label documents QT prolongation for methadone alone, never an additive effect. The FDA 2016 action covers US-marketed products, but dextropropoxyphene was withdrawn in the US and nordazepam is not US-marketed, so two compounds fall outside the cited document. The WHO piperonyl-butoxide document (8 June 2021) never writes 'cytochrome P450'; it says 'oxidative and esterase-based metabolism' and is about insecticidal action plus human exposure to treated nets, so the 'CYP inhibition' wording is an interpretation, and these 7 pairs stay secondary-only.
+**Unverified reference list.** Sources for the 60-pair answer key were searched and graded, but full texts of PubMed-only references were not read (abstract level). Two stored URLs were dead (the 2016 FDA Drug Safety Communication, HTTP 404, marked ARCHIVED; the FDA CYP2D6 page, HTTP 404); live replacements are cited with access date 2026-12-14. All six QT pairs had cited the methadone label, which names neither drug in three of them; each was re-cited (2026-12-15) from a label carrying the pair-relevant sentence. No US chlorpromazine label states a QT risk. The FDA 2016 action covers US-marketed products, but dextropropoxyphene was withdrawn in the US and nordazepam is not US-marketed, so two compounds fall outside the cited document. The WHO piperonyl-butoxide document (8 June 2021) never writes 'cytochrome P450'; it says 'oxidative and esterase-based metabolism' and is about insecticidal action plus human exposure to treated nets, so the 'CYP inhibition' wording is an interpretation, and these 7 pairs stay secondary-only.
 
 **Pharmacodynamic pairs not detected.** The score asks only 'do these two compounds act on the same gene?'. An opioid and a benzodiazepine share no gene, so additive respiratory depression is invisible (sedation pairs AUROC 0.37 with the main score, 0.41 with the independent score). Only a human-curated pharmacological class layer reaches AUROC 0.98 on those same pairs, and that layer is partly circular and specific to one blind spot. It is reported separately and never merged into the pair score.
 
@@ -204,26 +204,32 @@ Six computational hypotheses were frozen by four stated rules from twelve public
 
 ## References
 
-1. Rivals I, Personnaz L, Taing L, Potier MC. Enrichment or depletion of a GO category within a class of genes: which test? Bioinformatics 2007;23(4):401-407.
-2. Benjamini Y, Hochberg Y. Controlling the false discovery rate. J R Stat Soc B 1995;57(1):289-300.
-3. Judson RS, et al. Analysis of the effects of cell stress and cytotoxicity on in vitro assay activity across a diverse chemical and assay space. Toxicol Sci 2016;152(2):323-339.
-4. Cheng F, Kovacs IA, Barabasi AL. Network-based prediction of drug combinations. Nat Commun 2019;10:1197.
-5. Sparck Jones K. A statistical interpretation of term specificity and its application in retrieval. J Documentation 1972;28(1):11-21.
+1. Rivals I, Personnaz L, Taing L, Potier MC. Enrichment or depletion of a GO category within a class of genes: which test? Bioinformatics. 2007;23(4):401-407. doi:10.1093/bioinformatics/btl633
+2. Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. J R Stat Soc Series B Stat Methodol. 1995;57(1):289-300. doi:10.1111/j.2517-6161.1995.tb02031.x
+3. Judson RS, Houck KA, Martin MT, Richard AM, Knudsen TB, et al. Editor's Highlight: Analysis of the effects of cell stress and cytotoxicity on in vitro assay activity across a diverse chemical and assay space. Toxicol Sci. 2016;152(2):323-339. doi:10.1093/toxsci/kfw092
+4. Cheng F, Kovacs IA, Barabasi AL. Network-based prediction of drug combinations. Nat Commun. 2019;10:1197. doi:10.1038/s41467-019-09186-x
+5. Sparck Jones K. A statistical interpretation of term specificity and its application in retrieval. J Doc. 1972;28(1):11-21. doi:10.1108/eb026526
+6. Davis AP, Wiegers TC, Sciaky D, et al. Comparative Toxicogenomics Database: update 2027. Nucleic Acids Res. Published online 2026 Oct 23. doi:10.1093/nar/gkag1041. PMID 42922360.
+
+Every entry above was checked against the publisher's record (Crossref DOI lookup) or NCBI E-utilities on 2026-12-15; none was written from memory.
 
 Database citations (retrieval dates from `data/provenance_log.csv`):
 
-- PubChem (NIH/NLM), PUG REST and PUG-View, accessed 2026-12-14.
+- PubChem (NIH/NLM), PUG REST and PUG-View, accessed 2026-12-13 and 2026-12-14.
 - ChEMBL (EMBL-EBI), accessed 2026-12-14.
 - STRING (EMBL-EBI), enrichment against KEGG, Reactome, WikiPathways, accessed 2026-12-14.
 - NCBI Gene, accessed 2026-12-14.
-- ClinPGx (formerly PharmGKB), accessed 2026-12-14.
-- CTD (Comparative Toxicogenomics Database), Batch Query downloaded manually under non-commercial terms, accessed 2026-12-14.
-- GEO (NCBI), GSE174409, GSE87194, GSE101521, accessed with the user's permission.
+- ClinPGx (formerly PharmGKB), API api.clinpgx.org/v1, accessed 2026-12-14.
+- CTD (Comparative Toxicogenomics Database), Batch Query downloaded manually under non-commercial terms, accessed 2026-12-14; cite reference 6.
+- GEO (NCBI), GSE174409, GSE87194, GSE101521, accessed 2026-12-14; all three confirmed live 2026-12-15.
 - PubMed / NCBI E-utilities, accessed 2026-12-14.
+- FDA drug labels and DailyMed (NLM), accessed 2026-12-14 and 2026-12-15.
 - INCB Yellow and Green Lists of internationally controlled substances.
 - WHO ATC classification, N05A and N06A.
-- FDA/DailyMed labels, accessed 2026-12-14.
-- WHO documents (piperonyl butoxide, 8 June 2021; accessed 2026-12-14).
+- WHO Prequalification, Vector Control Products assessment of piperonyl butoxide, 8 June 2021, accessed 2026-12-14.
+- AOP-Wiki, public JSON API, queried 2026-12-14; not used in any result.
+
+Drug labels read in full for the answer key (DailyMed SPL, accessed 2026-12-15): CELEXA (citalopram, Allergan); HALOPERIDOL DECANOATE (Hikma); CHLORPROMAZINE HYDROCHLORIDE (Amneal); METHADONE HYDROCHLORIDE (Camber). URLs in `data/known_interaction_documents.csv`.
 
 Literature cited in the pair notes:
 

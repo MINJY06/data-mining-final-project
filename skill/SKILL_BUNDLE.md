@@ -73,9 +73,10 @@ reproducibility from this skill, and brevity. Prefer figures and tables over pro
 5. `skill/references/methods_definitions.md` - exact wording of formulas, thresholds, evidence tiers
 6. `skill/references/db_descriptions.md` - one-paragraph description of each database
 7. `skill/references/safety_and_sources.md` - wording rules, allowed sources, mandatory disclaimer
-8. `skill/findings/final_pairs.csv` and `evidence_table.csv` - the FROZEN final pairs, with direction counts, verdict, caveats and literature notes (`evidence_table.csv` also carries the per-gene direction)
-9. `skill/sources/attempt_log.md`        - table of attempts, failures and decisions (use for Limitations and Methods)
-10. `skill/sources/` also holds everything else the report needs, copied in on every build so that this skill is self-contained:
+8. `skill/references/reference_list.md` - the VERIFIED reference list. The References section is a copy of it. Never write a citation from memory, and never add one that is not in that file.
+9. `skill/findings/final_pairs.csv` and `evidence_table.csv` - the FROZEN final pairs, with direction counts, verdict, caveats and literature notes (`evidence_table.csv` also carries the per-gene direction)
+10. `skill/sources/attempt_log.md`        - table of attempts, failures and decisions (use for Limitations and Methods)
+11. `skill/sources/` also holds everything else the report needs, copied in on every build so that this skill is self-contained:
     - `provenance_log.csv` - retrieval dates for the database citations in the References section
     - `pair_literature_notes.csv`, `direction_curated.csv` - the PubMed IDs and document quotes behind the pairs and the direction calls
     - `known_interactions.csv`, `known_interaction_documents.csv` - the reference pairs, their source URLs, verification grades and access dates
@@ -156,7 +157,7 @@ when quality is equal, so cut prose before cutting figures.
 | 5 | Results | <= 1,400 words | 5.1 overview heatmap (Fig. 2) and the robust cross-class pairs; 5.2 final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen; 5.3 Fig. 4 FIRST (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 120 words each): shared targets/pathways, mechanism, the direction verdict and whether literature supports or contradicts it, sources, caveat. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 4 prints it under each panel, and the body has no room for it; 5.4 validation against documented interactions (Fig. 5, with its caveats) AND the pharmacological class layer of fact-sheet section 16 - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 neuro/psychiatric link and individual variability (only if the data exist - see layer status) |
 | 6 | Limitations and counter-evidence | <= 300 words | species mixing, ID mapping, absence of experimental validation, DB coverage bias, author-chosen thresholds, unverified reference list, PD pairs not detected (Fig. 5) and the fact that only a human-curated class layer recovers them (section 16, with its circularity), every layer whose status in the fact-sheet layer table contains NOT USED, plus the never-collected resources listed at the end of db_descriptions.md, negative results (FAERS, pathways, CTD), counter-evidence (Cheng 2019), the mandatory disclaimer |
 | 7 | Conclusion | <= 120 words | which pairs, why they are worth follow-up, what would falsify them |
-| 8 | References | - | peer-reviewed or official sources only; database citations with retrieval dates from `provenance_log.csv` |
+| 8 | References | - | COPY `reference_list.md` AS IT STANDS. Every entry there was checked against the publisher's record; a reference written from memory is the one error this section cannot survive. Do not add an entry that is not in that file, and do not reword one. Retrieval dates are already in it, taken from `provenance_log.csv` |
 
 ## Figures and tables (generated, do not redraw)
 
@@ -386,6 +387,112 @@ psychiatric drugs; unmatched or ambiguous PubChem links were excluded rather tha
 
 ---
 
+<!-- ===== BEGIN skill/references/reference_list.md ===== -->
+
+# Reference list (verified; COPY IT, do not write references from memory)
+
+Every entry below was checked against the publisher's own record (Crossref DOI lookup) or against
+NCBI E-utilities on 2026-12-15. Copy this list into the References section as it stands. Do not add
+a reference that is not here, and do not reword an entry: a citation written from memory is exactly
+the error this file exists to prevent.
+
+If you need a source that is not in this list, say in the text that it was not verified rather than
+inventing a volume or a year.
+
+## Methods and statistics
+
+1. Rivals I, Personnaz L, Taing L, Potier MC. Enrichment or depletion of a GO category within a
+   class of genes: which test? Bioinformatics. 2007;23(4):401-407. doi:10.1093/bioinformatics/btl633
+2. Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach
+   to multiple testing. J R Stat Soc Series B Stat Methodol. 1995;57(1):289-300.
+   doi:10.1111/j.2517-6161.1995.tb02031.x
+3. Judson RS, Houck KA, Martin MT, Richard AM, Knudsen TB, et al. Editor's Highlight: Analysis of
+   the effects of cell stress and cytotoxicity on in vitro assay activity across a diverse chemical
+   and assay space. Toxicol Sci. 2016;152(2):323-339. doi:10.1093/toxsci/kfw092
+4. Cheng F, Kovacs IA, Barabasi AL. Network-based prediction of drug combinations. Nat Commun.
+   2019;10:1197. doi:10.1038/s41467-019-09186-x
+5. Sparck Jones K. A statistical interpretation of term specificity and its application in
+   retrieval. J Doc. 1972;28(1):11-21. doi:10.1108/eb026526
+
+Notes from the check, which you may use but need not print:
+
+- Entry 2's title was shortened to "Controlling the false discovery rate" in an earlier draft. That
+  is not the paper's title; the full title is above.
+- Entry 3 has an erratum (Toxicol Sci. 2016;153(2):409, doi:10.1093/toxsci/kfw148). The article
+  cited above is the original; the erratum changes nothing we rely on.
+- Entry 5 was reprinted in J Doc. 2004;60(5):493-502 (doi:10.1108/00220410410560573). Cite the 1972
+  original, as above.
+
+## Database papers
+
+6. Davis AP, Wiegers TC, Sciaky D, et al. Comparative Toxicogenomics Database: update 2027. Nucleic
+   Acids Res. Published online 2026 Oct 23. doi:10.1093/nar/gkag1041. PMID 42922360.
+   (CTD's terms of use ask that the current database paper be cited. This is the version current at
+   the download date; it was still advance access, so it has no volume or page numbers yet.)
+
+## Database citations with retrieval dates
+
+Dates come from `provenance_log.csv`; do not change them.
+
+- PubChem (NIH/NLM), PUG REST and PUG-View, accessed 2026-12-13 and 2026-12-14.
+- ChEMBL (EMBL-EBI), accessed 2026-12-14.
+- STRING (EMBL-EBI), enrichment against KEGG, Reactome and WikiPathways, accessed 2026-12-14.
+- NCBI Gene, accessed 2026-12-14.
+- ClinPGx (formerly PharmGKB), API api.clinpgx.org/v1, accessed 2026-12-14.
+- CTD (Comparative Toxicogenomics Database), Batch Query, downloaded manually by the user under the
+  non-commercial terms, accessed 2026-12-14. Cite reference 6 with it.
+- GEO (NCBI), GSE174409, GSE87194, GSE101521, accessed 2026-12-14. All three accessions were
+  confirmed live in GEO on 2026-12-15 (human; 80, 38 and 86 samples).
+- PubMed / NCBI E-utilities, accessed 2026-12-14.
+- FDA drug labels and DailyMed (NLM), accessed 2026-12-14 and 2026-12-15.
+- INCB Yellow and Green Lists of internationally controlled substances.
+- WHO ATC classification, groups N05A and N06A.
+- WHO Prequalification, Vector Control Products assessment of piperonyl butoxide, 8 June 2021,
+  accessed 2026-12-14.
+- AOP-Wiki, public JSON API, queried 2026-12-14. Not used in any result; it appears only among the
+  negative results.
+
+## Labels read in full for the answer key (DailyMed SPL, accessed 2026-12-15)
+
+These four were read because all six QT pairs had previously cited the methadone label alone.
+
+- CELEXA (citalopram) tablet, Allergan.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177
+- HALOPERIDOL DECANOATE injection, Hikma Pharmaceuticals USA.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=914026da-103a-4466-abd5-3763e9d55b67
+- CHLORPROMAZINE HYDROCHLORIDE tablet, Amneal Pharmaceuticals NY.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa086a21-de85-4b03-af58-49b70acf8cf0
+- METHADONE HYDROCHLORIDE tablet, Camber Pharmaceuticals.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f4cf84e-165c-489d-a668-0f715053f196
+
+What they say, and the one claim they do NOT support, is recorded in
+`known_interaction_documents.csv`; the short version is in fact sheet section 7.
+
+## Literature cited in the pair notes
+
+Every PMID below was fetched from PubMed, not recalled. Keep them exactly as written.
+
+- PMID 3039122 - levorphanol NMDA antagonist activity, mouse cortical neurons.
+- PMID 33059356 - ketanserin before LSD, human study.
+- PMID 36342343 - ketanserin after LSD, human study.
+- PMID 10731626 - citalopram before MDMA, human study.
+- PMID 11106307 - paroxetine before MDMA, human study.
+- PMID 17890444 - SSRI + MDMA, human study.
+- PMID 17047932 - Tancer and Johanson 2007, fluoxetine + MDMA, human study.
+
+## What is still not verified
+
+Say this in Limitations rather than hiding it:
+
+- Full texts of the PubMed-only references were read at abstract level only.
+- The six QT pairs rest on drug labels, not on a study of the pair. Two are drug-specific
+  (the CELEXA label names methadone and chlorpromazine); four are class-level.
+- No US chlorpromazine label states a QT risk at all. Four labelers were searched on 2026-12-15.
+
+<!-- ===== END skill/references/reference_list.md ===== -->
+
+---
+
 <!-- ===== BEGIN skill/references/project_record.md ===== -->
 
 # Project record: what was done, why, and what did not work
@@ -595,7 +702,7 @@ Median percentile of the combined score per mechanism group (1.0 = best of all p
 | additive CNS/respiratory depression (opioid + benzodiazepine) | 24 | 0.43 |
 | additive CNS depression (barbiturate + benzodiazepine) | 4 | 0.24 |
 
-Source check of the reference list (`verification_status`, searched 2026-12-14; details, URLs and PubMed IDs per pair in the CSV): verified (drug-specific label or paper) 13, class-level (official warning or study covers the drug class, not the named pair) 40, secondary-only 7, not found 0.
+Source check of the reference list (`verification_status`, searched 2026-12-14; details, URLs and PubMed IDs per pair in the CSV): verified (drug-specific label or paper) 15, class-level (official warning or study covers the drug class, not the named pair) 38, secondary-only 7, not found 0.
 
 A PubMed source search over all 60 pairs (experiment/25, 26) looked for a paper naming BOTH drugs. 12 pairs now carry a PubMed ID with a full bibliographic record fetched from PubMed rather than typed from memory; the remaining pairs rest on the class-level documents already cited. Statuses changed for five pairs: MDMA + paroxetine not-found -> verified (a controlled human study of exactly that pair); MDMA + sertraline, MDMA + phenelzine and paroxetine + haloperidol not-found -> class-level; and paroxetine + aripiprazole class-level -> verified (the aripiprazole label names paroxetine). **The honest result of that search is itself a limitation: for the additive-sedation pairs no pair-specific primary study was found, so that part of the answer key is class-level by nature, and the PD AUROC is measured against regulatory class labels rather than against pair-specific evidence.** The AUROC values did not change, because the pairs did not change - only their evidence grades did.
 
@@ -607,7 +714,7 @@ The source DOCUMENTS were then opened one by one (`data/known_interaction_docume
 - The WHO piperonyl-butoxide document (8 June 2021) says PBO inhibits the oxidative and esterase-based metabolism of pyrethroids, prolonging their INSECTICIDAL action. It never writes 'cytochrome P450' (the words cytochrome, P450 and oxidase do not occur in it), and the rest is a human EXPOSURE assessment for treated nets, not a human interaction study. Our mechanism wording 'CYP inhibition' is therefore an interpretation, and these 7 pairs stay secondary-only.
 - The phenelzine (NARDIL) and meperidine (DEMEROL) labels both name the other drug, so pethidine + phenelzine is drug-specific, not class-level. The aripiprazole (ABILIFY) label names fluoxetine AND paroxetine as the CYP2D6 inhibitors requiring a dose cut, which upgraded paroxetine + aripiprazole to verified.
 - The phenobarbital label supports additive CNS depression but never writes 'benzodiazepine' (it says alcohol or other CNS depressants), so those 4 pairs stay class-level.
-- **A mis-citation in our own answer key, found by reading the document:** three QT pairs (haloperidol + chlorpromazine, haloperidol + citalopram, chlorpromazine + citalopram) cite the methadone label, which names neither drug. Their claim rests on each drug's own labelling, which was NOT read. The methadone label also documents QT prolongation for methadone alone, never an additive effect, so all six QT pairs are class-level reasoning.
+- **A mis-citation in our own answer key, found by reading the document, and since repaired:** all six QT pairs cited the methadone label; it names neither drug in three of them (haloperidol + chlorpromazine, haloperidol + citalopram, chlorpromazine + citalopram). On 2026-12-15 each of the six was re-cited from a label that carries the pair-relevant sentence, read in full: the CELEXA (citalopram) label names BOTH methadone and chlorpromazine in its list of QTc-prolonging drugs to avoid and states that concomitant use 'can cause additional QT prolongation compared to the use of CELEXA alone', so methadone + citalopram and chlorpromazine + citalopram moved class-level -> verified; the haloperidol label warns against concomitant QTc-prolonging drugs without naming any of them, so the three haloperidol pairs stay class-level. A further finding: FOUR US chlorpromazine labels (Amneal, Chartwell, Henry Schein, Aurobindo) were searched and contain NO QT, torsades or ECG statement at all, so chlorpromazine's QT attribution rests on the CELEXA label naming it, not on its own labelling. Grades moved verified 13 -> 15, class-level 40 -> 38; no AUROC in the report changed (the PD 'verified only' subset went n=9 -> 11, AUROC 0.81 either way).
 - **An error of ours that a document corrected:** MDMA + fluoxetine was briefly downgraded to class-level because the PubMed search missed the relevant paper. The study cited in the answer key turned out to be a controlled human study of exactly that pair (Tancer and Johanson 2007, PMID 17047932: fluoxetine attenuated most positive subjective effects of MDMA). It was restored to verified, and it adds a third SSRI to the human evidence that SSRIs BLUNT MDMA - the evidence against our own direction label for MDMA pairs (section 14).
 
 Combined-score AUROC by evidence quality of the reference pairs (n = pairs; top10% = pairs ranked in the top 10% of all pairs; chance = 10%):
@@ -616,7 +723,7 @@ Combined-score AUROC by evidence quality of the reference pairs (n = pairs; top1
 |---|---|---|
 | all listed pairs | 0.83 (1.1e-05), n=14, 4 | 0.56 (0.086), n=46, 9 |
 | verified + class-level (drop 'secondary-only' and 'not-found') | 0.92 (5.1e-05), n=7, 4 | 0.56 (0.086), n=46, 9 |
-| verified only (drug-specific primary source) | 0.95 (0.00084), n=4, 3 | 0.81 (0.00061), n=9, 5 |
+| verified only (drug-specific primary source) | 0.95 (0.00084), n=4, 3 | 0.81 (0.00017), n=11, 5 |
 | all except the 7 piperonyl-butoxide pairs | 0.92 (5.1e-05), n=7, 4 | 0.56 (0.086), n=46, 9 |
 
 Split of the PD pairs: sedation pairs (opioid/barbiturate + benzodiazepine, 28 pairs) AUROC 0.37; serotonergic, MAOI and QT pairs (18 pairs) AUROC 0.86 (p 1.1e-07), top10% 9. The SAME split on `score_noenzyme`, which is what the Fig. 5 take-away quotes because that is the independent score: sedation 0.41, serotonergic/MAOI/QT 0.76; and PK on verified+class-level pairs without the piperonyl-butoxide rows 0.80. So the PD failure is concentrated in additive-sedation pairs (the two drugs act on different targets: opioid receptors vs GABA-A); pairs that share serotonin or monoamine targets are ranked well. All these pairs are class-level or verified, but the split was chosen after seeing the data (exploratory).
@@ -1180,6 +1287,6 @@ timestamp,script,source,query,n_rows,output_file,note
 
 ---
 
-Bundle complete: 13 files, version 2026-12-15-renum.
+Bundle complete: 14 files, version 2026-12-15-renum.
 
 === END OF SKILL BUNDLE ===

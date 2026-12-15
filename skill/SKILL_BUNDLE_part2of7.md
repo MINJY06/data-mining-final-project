@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 2 OF 6
+# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 2 OF 7
 
-This is part 2 of 6. The instructions are incomplete until all 6 parts arrive.
+This is part 2 of 7. The instructions are incomplete until all 7 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 2 OF 6 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 2 OF 7 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 5 parts now and write only once you have all 6.
+other 6 parts now and write only once you have all 7.
 
 ---
 
@@ -218,27 +218,38 @@ psychiatric drugs; unmatched or ambiguous PubChem links were excluded rather tha
 
 ---
 
-<!-- ===== BEGIN skill/references/project_record.md ===== -->
+<!-- ===== BEGIN skill/references/reference_list.md ===== -->
 
-# Project record: what was done, why, and what did not work
+# Reference list (verified; COPY IT, do not write references from memory)
 
-Use this file for the *reasoning* behind the pipeline (Linking method, Limitations, Conclusion). Numbers are NOT here:
-take them from `skill/findings/fact_sheet.md`. Dead ends are listed on purpose; the report states the important ones.
+Every entry below was checked against the publisher's own record (Crossref DOI lookup) or against
+NCBI E-utilities on 2026-12-15. Copy this list into the References section as it stands. Do not add
+a reference that is not here, and do not reword an entry: a citation written from memory is exactly
+the error this file exists to prevent.
 
-## Question
-Which compounds (controlled narcotics, psychotropics, psychiatric drugs, pesticides) may interact - strengthening or weakening
-each other's effects - judged from public databases? "Interaction" is operationalised as **overlap of target genes and
-pathways**, plus metabolic (enzyme) evidence where available. The output is a ranked list of computational hypotheses.
+If you need a source that is not in this list, say in the text that it was not verified rather than
+inventing a volume or a year.
 
-## Pipeline (script -> output)
-| step | script | what it does |
-|---|---|---|
-| 1 | `experiment/00*.py` | Build compound pools: INCB Yellow/Green lists matched to PubChem CIDs; WHO ATC N05A/N06A psychiatric drugs; course pesticide list. Count available data per compound. |
-| 2 | `00h_species_filter.py` | Look up the species of every PubChem gene ID in NCBI Gene (human / mouse / rat kept; rodent genes collapsed to the human symbol). |
-| 3 | `00f`, `00i` | Select the final 49 compounds with an explicit rule (see below). |
-| 4 | `10_collect_profiles.py` | Target genes per compound: ChEMBL human targets (pChEMBL >= 5, tier 1); PubChem BioAssay actives (potency <= 10 uM tier 1, active without potency tier 2, weaker dropped). |
-| 5 | `11_collect_pathways.py` | STRING enrichment of each compound's human gene set against KEGG, Reactome, WikiPathways (FDR <= 0.05, >= 2 genes). |
-| 6 | `03_score_pairs.py` | Weighted-Jaccard overlap per level, IDF down-weighting of common entities, hypergeometric p, Benjamini-Hochberg FDR, run with and without hub genes. |
-| 7 | `06_validate_known_pairs.py` | AUROC against `data/known_interactions.csv`. |
-| 8 | `12`, `13` | Adverse-event layer test (openFDA FAERS) - negative result. |
-| 9 | `05_freeze_findings.py` | freeze the final pairs into `skill/findings/` (done; see item 6 and fact sheet section 15). |
+## Methods and statistics
+
+1. Rivals I, Personnaz L, Taing L, Potier MC. Enrichment or depletion of a GO category within a
+   class of genes: which test? Bioinformatics. 2007;23(4):401-407. doi:10.1093/bioinformatics/btl633
+2. Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach
+   to multiple testing. J R Stat Soc Series B Stat Methodol. 1995;57(1):289-300.
+   doi:10.1111/j.2517-6161.1995.tb02031.x
+3. Judson RS, Houck KA, Martin MT, Richard AM, Knudsen TB, et al. Editor's Highlight: Analysis of
+   the effects of cell stress and cytotoxicity on in vitro assay activity across a diverse chemical
+   and assay space. Toxicol Sci. 2016;152(2):323-339. doi:10.1093/toxsci/kfw092
+4. Cheng F, Kovacs IA, Barabasi AL. Network-based prediction of drug combinations. Nat Commun.
+   2019;10:1197. doi:10.1038/s41467-019-09186-x
+5. Sparck Jones K. A statistical interpretation of term specificity and its application in
+   retrieval. J Doc. 1972;28(1):11-21. doi:10.1108/eb026526
+
+Notes from the check, which you may use but need not print:
+
+- Entry 2's title was shortened to "Controlling the false discovery rate" in an earlier draft. That
+  is not the paper's title; the full title is above.
+- Entry 3 has an erratum (Toxicol Sci. 2016;153(2):409, doi:10.1093/toxsci/kfw148). The article
+  cited above is the original; the erratum changes nothing we rely on.
+- Entry 5 was reprinted in J Doc. 2004;60(5):493-502 (doi:10.1108/00220410410560573). Cite the 1972
+  original, as above.
