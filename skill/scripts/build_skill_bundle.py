@@ -132,8 +132,14 @@ def write_chunks(text, version, target_kb=34):
                      "do not summarise, do not comment on the content.", ""]
         else:
             head += [f"This is the LAST part ({i} of {total}). You now have the complete instruction set.",
-                     f"Before writing, state `SKILL VERSION: {version}`, confirm you can see",
-                     "`=== END OF SKILL BUNDLE ===` below, and list the eight figure files from part 1.", ""]
+                     "",
+                     "Do NOT write the report yet. First reply with ONLY these three lines, so the paste",
+                     "can be checked before you spend a long answer on a truncated instruction set:",
+                     f"1. `SKILL VERSION: {version}`",
+                     "2. whether you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom of this part",
+                     "3. the eight figure file names listed in part 1, in order",
+                     "",
+                     "Then STOP and wait. Write the report only after the next message says `GO`.", ""]
         head += ["---", ""]
         dst = SKILL / f"SKILL_BUNDLE_part{i}of{total}.md"
         dst.write_text("\n".join(head + body), encoding="utf-8")
