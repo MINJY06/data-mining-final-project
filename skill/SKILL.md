@@ -48,6 +48,7 @@ reproducibility from this skill, and brevity. Prefer figures and tables over pro
 
 ```powershell
 python skill/scripts/make_figures.py        # writes report/figures/*.png and report/tables/*.md  (Fig. 1, 2, 4, S1, Table 1; Fig. 3 and Table 2 after freezing)
+python skill/scripts/make_pair_path_figure.py   # writes report/figures/fig6_pair_paths.png (needs networkx; run after freezing)
 python skill/scripts/build_fact_sheet.py    # writes skill/findings/fact_sheet.md and figure_captions.md
 # write report/report_draft.md following report_spec.md
 python skill/scripts/build_report.py --max-words 3500   # writes report/final_report.docx and warns on length
