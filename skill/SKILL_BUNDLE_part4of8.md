@@ -10,6 +10,66 @@ other 7 parts now and write only once you have all 8.
 
 ---
 
+## 4. Extracted records (Table 1, Fig. S1)
+
+COPY THE TABLE BELOW INTO THE REPORT AS Table 1, EVERY ROW. It must name every database whose
+rows enter the pair score, not only the target-gene ones: a Table 1 with three rows understates
+the database diversity. Counts come straight from the profile files.
+
+| Database | entity type | rows | compounds |
+|---|---|---|---|
+| STRING enrichment (KEGG, Reactome, WikiPathways) | pathway | 2503 | 42 |
+| PubChem BioAssay | gene | 1419 | 48 |
+| CTD | gene | 732 | 44 |
+| ChEMBL | gene | 531 | 39 |
+| PubChem BioAssay | enzyme | 38 | 18 |
+| ClinPGx | enzyme | 31 | 17 |
+| ChEMBL | enzyme | 23 | 9 |
+| **total** | | **5277** | |
+
+- Target-gene rows: 1950 (ChEMBL 531; PubChem BioAssay 1419). Pathway rows: 2503.
+- Median distinct genes per compound by arm: narcotic 7, pesticide 20, psychiatric 44, psychotropic 18.
+- Evidence tiers (rows): ChEMBL: tier 1=531; PubChem BioAssay: tier 1=1326, tier 2=93.
+- PubChem rule: active with potency <= 10 uM = tier 1; active without potency = tier 2; potency > 10 uM dropped.
+- Hub genes removed in the 'no-hub' run (present in >= 25% of compounds): 25 (ABCB1, ADRA1A, ADRA2A, ADRA2B, ADRA2C, AR, CYP2B6, CYP2C19, CYP2C9, CYP2D6, CYP3A4, DRD1, DRD3, HTR1A, HTR2A ...).
+- PubChem BioAssay contains ChEMBL records, so agreement of the two sources is NOT independent confirmation.
+
+## 5. Pair scores (Fig. 2)
+
+- score = 0.4 x target weighted-Jaccard + 0.3 x pathway weighted-Jaccard + 0.3 x mechanism; weights renormalised over layers that have data (target 0.571, pathway 0.429, mechanism 0) for the MAJORITY of pairs, which have no documented enzyme relation. Where one exists the score becomes 0.7 x score_base + 0.3 x mechanism - see section 9 and its CIRCULARITY WARNING; `score_noenzyme` is the enzyme-free, independent score. Entity weights = evidence weight x IDF.
+- Pairs with target-overlap FDR < 0.05: 325 (all genes), 77 (hub genes removed). Robust (top 100 in both runs): 82.
+- The hypergeometric background is the union of observed genes (~400, pharmacologically biased), so p-values are optimistic; rely on ranks and the no-hub run.
+
+Top 10 pairs by score:
+
+| pair | score | shared targets | shared pathways | robust |
+|---|---|---|---|---|
+| levorphanol + phencyclidine | 0.686 | 8 | 49 | True |
+| 2c-b + dmt | 0.577 | 12 | 30 | True |
+| alprazolam + zolpidem | 0.564 | 9 | 14 | True |
+| 2c-b + mescaline | 0.539 | 8 | 27 | False |
+| LSD (lysergide) + mianserin | 0.526 | 16 | 36 | True |
+| dmt + mescaline | 0.516 | 8 | 25 | False |
+| LSD (lysergide) + aripiprazole | 0.499 | 23 | 39 | True |
+| 2c-b + psilocin | 0.486 | 14 | 33 | True |
+| clozapine + fluoxetine | 0.481 | 45 | 87 | True |
+| psilocin + mianserin | 0.477 | 14 | 34 | True |
+
+Robust pairs between different arms (red boxes in Fig. 2), 40 total, strongest first:
+
+| pair | score | shared targets | shared pathways |
+|---|---|---|---|
+| levorphanol + phencyclidine | 0.686 | 8 | 49 |
+| LSD (lysergide) + mianserin | 0.526 | 16 | 36 |
+| LSD (lysergide) + aripiprazole | 0.499 | 23 | 39 |
+| psilocin + mianserin | 0.477 | 14 | 34 |
+| mdma + sertraline | 0.470 | 18 | 35 |
+| mdma + mianserin | 0.462 | 14 | 29 |
+| cocaine + mazindol | 0.450 | 4 | 9 |
+| psilocin + aripiprazole | 0.428 | 17 | 36 |
+| psilocin + sertraline | 0.423 | 11 | 35 |
+| LSD (lysergide) + citalopram | 0.413 | 7 | 24 |
+
 ## 6. Validation against documented interactions (Fig. 5)
 
 - Reference list `data/known_interactions.csv`: 60 pairs (46 pharmacodynamic, 14 metabolic). Sources were searched but only partly verified (see status counts below); the report must cite the URLs in the CSV and say which pairs are class-level only.
@@ -157,45 +217,11 @@ Individual differences (pharmacogenomics): compounds with a CPIC/DPWG guideline 
 | sertraline | CYP2B6, CYP2C19, CYP2D6, HTR2A, SLC6A4 |
 
 Full table with the strongest evidence per compound-gene pair: `report/tables/table_pgx.md` (98 rows).
+The table lists 21 compounds, not 23: a row is kept only if its strongest evidence is a guideline or a drug label, or the gene is in a pharmacogene family (CYP, UGT, ABC, SLC, HLA, DPYD, COMT, HTR, DRD, OPRM). chlorpromazine and pethidine have ClinPGx records but nothing that passes that filter, so the two counts are both right - say which one you mean.
 Interpretation for the report: a CYP2D6 or CYP2C19 inhibitor can make a normal metaboliser behave like a poor metaboliser (phenoconversion), so the same pair can be more or less hazardous depending on the person's genotype and co-medication. This is a hypothesis about individual differences; no doses or clinical advice.
 
-## 10. CTD layer (Comparative Toxicogenomics Database)
 
-- Source: CTD Batch Query 'chemical-gene interactions, curated', exact terms, downloaded by the user from ctdbase.org (non-commercial terms; cite CTD). Human rows only; 732 compound-gene rows for 44 compounds went into the score (tier 2).
-- Only direct interactions (binding, activity, reaction, response to substance, metabolic processing, transport/uptake, synthesis, hydrolysis...) are scored. 3545 human rows that only describe changes in expression, secretion, phosphorylation, methylation or co-treatment were set aside (`data/ctd_expression_only.csv`), to keep the CTD genes closer to 'direct chemical-gene relations' and stop a few large transcriptome studies from supplying most genes of some compounds (e.g. phenobarbital 1,225 human genes before filtering, 29 after). No paper was found that tests this exact filter; CTD itself separates expression from binding/activity actions, but this is the authors' choice. Sensitivity (run 2026-12-14, data/ctd_filter_sensitivity.csv): adding the expression-only rows back as tier 3 changes the ranking very little (Spearman 0.988, top-50 overlap 45/50) and does not change validation (PK AUROC 0.86 vs 0.85), but it raises the number of pairs with target FDR < 0.05 from 325 to 580. So the filter is a precaution, not a decisive step; do not claim it was needed to avoid hub artefacts. CTD genes are 'chemical-related genes', not necessarily binding targets.
-- CTD genes per compound after filtering: median 9, max 68. Not in CTD or no human interaction: 2C-B, amineptine, cyphenothrin (not found), levorphanol and mescaline (no human gene).
-- Sensitivity (with vs without CTD genes): Spearman rank correlation of the pair score 0.969; top-50 pairs shared 45/50; robust pairs kept 76, new 6, lost 4. The ranking is stable, so CTD adds coverage and evidence for existing pairs more than it creates new ones.
-- Limitation: CTD curation depends on how much each chemical has been studied, so well-studied compounds (cocaine, clozapine, deltamethrin) get more genes than rarely studied ones.
+---
 
-## 11. Overlap with curated disease gene sets (CTD gene-disease)
-
-Five CTD disease pages (direct evidence only): Opioid-Related Disorders, Substance-Related Disorders, Major Depressive Disorder, Schizophrenia, Neurotoxicity Syndromes. Disease gene = direct evidence (marker/mechanism or therapeutic) only; inferred rows ignored. Analysis fixed BEFORE looking at results (`experiment/20_ctd_disease_overlap.py`): compound target genes from ChEMBL+PubChem (independent of CTD), universe = all human target genes of the 49 compounds, hypergeometric test, BH over compounds x diseases. The `nonpesticide_universe` variant was added AFTER seeing the main result (exploratory) to test the confound that psychoactive drugs target brain genes and pesticides do not.
-
-| disease | direct disease genes | of which in the universe |
-|---|---|---|
-| Opioid-Related Disorders | 21 | 4 of 299 |
-| Substance-Related Disorders | 413 | 55 of 299 |
-| Major Depressive Disorder | 25 | 4 of 299 |
-| Schizophrenia | 174 | 26 of 299 |
-| Neurotoxicity Syndromes | 134 | 17 of 299 |
-
-Main result: 11 of 230 compound-disease tests have BH q < 0.05 (about 12 p < 0.05 would be expected by chance; 54 observed). None of the pesticides is significant. With the non-pesticide universe: 14 significant.
-
-| disease | compound | target genes | in disease set (expected) | q | disease genes among its targets |
-|---|---|---|---|---|---|
-| Substance-Related Disorders | fluoxetine | 44 | 19 (8.1) | 0.005 | ACHE, CCKBR, CHRM5, CNR1, CYP2D6, DRD1, DRD2, FOS, HRH1, HRH2, HTR1A, HTR2A, HTR2C, HTR6, OPRK1, SIGMAR1, SLC6A3, SLC6A4, SMAD3 |
-| Substance-Related Disorders | mianserin | 38 | 17 (7.0) | 0.005 | CHRM2, CHRM5, CNR1, CYP2D6, DRD1, DRD2, DRD3, DRD4, HRH1, HRH2, HTR1A, HTR2A, HTR2C, HTR3A, HTR6, OPRK1, SLC6A4 |
-| Substance-Related Disorders | methadone | 7 | 6 (1.3) | 0.014 | ABCB1, CYP2B6, DRD3, OPRD1, OPRK1, OPRM1 |
-| Major Depressive Disorder | paroxetine | 40 | 4 (0.5) | 0.016 | CACNA1C, HTR2A, MPO, SLC6A4 |
-| Schizophrenia | mianserin | 38 | 10 (3.3) | 0.019 | CNR1, DRD1, DRD2, DRD3, DRD4, HRH1, HTR2A, HTR6, HTR7, SLC6A4 |
-| Schizophrenia | LSD (lysergide) | 28 | 8 (2.4) | 0.041 | DRD1, DRD2, DRD3, DRD4, HRH1, HTR2A, HTR6, HTR7 |
-| Substance-Related Disorders | LSD (lysergide) | 28 | 12 (5.2) | 0.046 | CYP2D6, DRD1, DRD2, DRD3, DRD4, ESR1, HRH1, HTR1A, HTR1B, HTR2A, HTR2C, HTR6 |
-| Substance-Related Disorders | paroxetine | 40 | 15 (7.4) | 0.048 | CHRM2, CHRM5, CNR1, CYP2D6, HRH2, HTR2A, HTR6, MPO, OPRD1, OPRK1, OPRM1, SIGMAR1, SLC6A3, SLC6A4, TACR1 |
-| Substance-Related Disorders | clozapine | 66 | 21 (12.1) | 0.049 | CHRM2, CHRM5, CYP2D6, DRD1, DRD2, DRD3, DRD4, HRH1, HRH2, HTR1A, HTR1B, HTR2A, HTR2C, HTR3A, HTR6, NR3C1, OPRD1, OPRK1, SIGMAR1, SLC6A4, SMAD3 |
-| Substance-Related Disorders | citalopram | 22 | 10 (4.0) | 0.049 | CHRM2, COMT, DRD1, DRD3, HRH1, HRH2, HTR2A, HTR2C, SIGMAR1, SLC6A4 |
-| Substance-Related Disorders | haloperidol | 76 | 23 (14.0) | 0.049 | ABCB1, BCHE, CHRM2, CHRM5, CXCL8, CYP2D6, DRD1, DRD2, DRD3, DRD4, ESR1, HRH1, HRH2, HTR1A, HTR2A, HTR2C, HTR6, NR3C1, OPRM1, SIGMAR1, SLC6A3, SLC6A4, TACR1 |
-
-Pair level (shared target genes of a pair inside a disease set): 545 of 3420 pair-disease tests have p < 0.05 (about 171 expected), 77 have q < 0.05. Use it only to annotate final pairs with disease context.
-Interpretation: the enrichment is carried by well-known aminergic and opioid genes (dopamine, serotonin, histamine, muscarinic and opioid receptors, SLC6A4), i.e. antidepressants, antipsychotics, psychedelics and methadone hit genes that the literature already links to substance use, depression and schizophrenia. This behaves like a positive control for the target profiles, not like evidence for a drug-drug interaction. Do not call it a discovery.
-Biases to state: curated sets favour well-studied genes and well-studied drugs have well-studied targets; the same literature feeds CTD and ChEMBL/PubChem; CTD chemical genes were NOT used here because adding them is circular (cocaine: 41 of 56 genes in the Substance-Related set).
-Contrast with the GEO expression layer (Section 7): none of the drug target sets overlaps significantly with genes that change in postmortem brain, so the curated link is about known disease genes, not about expression changes.
+END OF PART 4 OF 8. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 5 of 8.

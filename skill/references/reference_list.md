@@ -55,8 +55,9 @@ sheet and in Table 1.)
 - ClinPGx (formerly PharmGKB), API api.clinpgx.org/v1, accessed 2026-12-14.
 - CTD (Comparative Toxicogenomics Database), Batch Query, downloaded manually by the user under the
   non-commercial terms, accessed 2026-12-14. Cite reference 6 with it.
-- GEO (NCBI), GSE174409, GSE87194, GSE101521, accessed 2026-12-14. All three accessions were
-  confirmed live in GEO on 2026-12-15 (human; 80, 38 and 86 samples).
+- GEO (NCBI), GSE174409, GSE87194, GSE101521, accessed 2026-12-14. All three accessions were confirmed live in GEO on
+  2026-12-15. The SERIES hold 80, 38 and 86 samples; the case/control numbers ANALYSED here are 40,
+  38 and 59 (fact sheet section 7). Those are different counts of different things - do not mix them.
 - PubMed / NCBI E-utilities, accessed 2026-12-14.
 - FDA drug labels and DailyMed (NLM), accessed 2026-12-14 and 2026-12-15.
 - INCB Yellow and Green Lists of internationally controlled substances.
@@ -84,16 +85,43 @@ What they say, and the one claim they do NOT support, is recorded in
 
 ## Literature cited in the pair notes
 
-Every PMID below was fetched from PubMed, not recalled. Keep them exactly as written.
+Every record below was fetched from PubMed on 2026-12-15 (esummary + abstract), not recalled.
+Copy the citation, not just the PMID.
 
-- PMID 3039122 - levorphanol NMDA antagonist activity, mouse cortical neurons.
-- PMID 33059356 - ketanserin before LSD, human study.
-- PMID 36342343 - ketanserin after LSD, human study.
-- PMID 10731626 - citalopram before MDMA, human study.
-- PMID 11106307 - paroxetine before MDMA, human study.
-- PMID 17890444 - SSRI + MDMA, human study.
-- PMID 17047932 - Tancer and Johanson 2007, fluoxetine + MDMA, human study.
+7.  Choi DW, Peters S, Viseskul V. Dextrorphan and levorphanol selectively block N-methyl-D-aspartate
+    receptor-mediated neurotoxicity on cortical neurons. J Pharmacol Exp Ther. 1987;242(2):713-720.
+    PMID 3039122. (levorphanol blocks NMDA-mediated neurotoxicity; mouse cortical neurons, in vitro)
+8.  Preller KH, Burt JB, Ji JL, et al. Changes in global and thalamic brain connectivity in LSD-induced
+    altered states of consciousness are attributable to the 5-HT2A receptor. eLife. 2018;7:e35082.
+    doi:10.7554/eLife.35082. PMID 30355445. (ketanserin given BEFORE 100 ug LSD fully blocked the
+    subjective and neural effects)
+9.  Becker AM, Klaiber A, Holze F, et al. Ketanserin reverses the acute response to LSD in a randomized,
+    double-blind, placebo-controlled, crossover study in healthy participants. Int J Neuropsychopharmacol.
+    2023;26(2):97-106. doi:10.1093/ijnp/pyac075. PMID 36342343. (ketanserin 40 mg 1 h AFTER 100 ug LSD cut
+    the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics)
+10. Holze F, Vizeli P, Ley L, et al. Acute dose-dependent effects of lysergic acid diethylamide in a
+    double-blind placebo-controlled study in healthy subjects. Neuropsychopharmacology. 2021;46(3):537-544.
+    doi:10.1038/s41386-020-00883-6. PMID 33059356. (LSD dose-response; cited ONLY for 'LSD activates
+    HTR2A' in direction_curated.csv - it is NOT a ketanserin study)
+11. Liechti ME, Baumann C, Gamma A, Vollenweider FX. Acute psychological effects of MDMA are attenuated by
+    the serotonin uptake inhibitor citalopram. Neuropsychopharmacology. 2000;22(5):513-521. PMID 10731626.
+12. Liechti ME, Vollenweider FX. The serotonin uptake inhibitor citalopram reduces acute cardiovascular and
+    vegetative effects of MDMA in healthy volunteers. J Psychopharmacol. 2000;14(3):269-274. PMID 11106307.
+    (CITALOPRAM, not paroxetine - an earlier draft of this list mislabelled it)
+13. Farre M, Abanades S, Roset PN, et al. Pharmacological interaction between MDMA (ecstasy) and paroxetine:
+    pharmacological effects and pharmacokinetics. J Pharmacol Exp Ther. 2007;323(3):954-962.
+    doi:10.1124/jpet.107.129056. PMID 17890444. (this is the paroxetine study)
+14. Tancer M, Johanson CE. The effects of fluoxetine on the subjective and physiological effects of MDMA in
+    humans. Psychopharmacology (Berl). 2007;189(4):565-573. doi:10.1007/s00213-006-0576-z. PMID 17047932.
+    (print the year as 2007, the issue year; the epub was 2006 Oct 18)
 
+Two errors were found and fixed on 2026-12-15, both of them descriptions rather than numbers:
+
+- PMID 33059356 was described as 'ketanserin before LSD'. It is Holze 2021, an LSD dose-response study
+  with no ketanserin arm. The ketanserin-pretreatment evidence is reference 8 (PMID 30355445), and the
+  doses previously printed for it (40 mg ketanserin, 200 ug LSD) were in neither paper.
+- PMID 11106307 was described as 'paroxetine before MDMA'. It is a CITALOPRAM study. The answer-key CSV
+  had it right all along; only the reference list was wrong.
 ## What is still not verified
 
 Say this in Limitations rather than hiding it:

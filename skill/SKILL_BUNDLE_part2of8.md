@@ -253,3 +253,9 @@ Notes from the check, which you may use but need not print:
   cited above is the original; the erratum changes nothing we rely on.
 - Entry 5 was reprinted in J Doc. 2004;60(5):493-502 (doi:10.1108/00220410410560573). Cite the 1972
   original, as above.
+
+
+---
+
+END OF PART 2 OF 8. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 3 of 8.

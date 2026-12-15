@@ -174,8 +174,14 @@ def write_chunks(text, version, target_kb=20):
                      "If you FETCHED the parts from URLs rather than being given them, there is nobody to say `GO`.",
                      "Check those three things yourself, say in one line that they check out, and write the report.", ""]
         head += ["---", ""]
+        # A part may now end mid-file (a 34 KB CSV cannot be split at a "## " boundary), so say so:
+        # a reader who sees a CSV start in the middle should not think the paste was damaged.
+        foot = ([] if i == total else
+                ["", "---", "",
+                 f"END OF PART {i} OF {total}. This part may stop in the middle of a file or a table; that is how it",
+                 f"was split, not damage. Continue with part {i + 1} of {total}."])
         dst = SKILL / f"SKILL_BUNDLE_part{i}of{total}.md"
-        dst.write_text("\n".join(head + body), encoding="utf-8")
+        dst.write_text("\n".join(head + body + foot), encoding="utf-8")
         print(f"  part {i}/{total}: {dst.name}  {len('\n'.join(body).encode('utf-8')) / 1024:.1f} KB")
         _kb = len('\n'.join(head + body).encode('utf-8')) / 1024
         if _kb > 30:

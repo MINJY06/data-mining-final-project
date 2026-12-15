@@ -108,10 +108,13 @@ python experiment/check_report.py            # checks the draft: all eight figur
                                              # every frozen pair and caveat present, word count. Run it before calling the report done.
 ```
 
-# Pending parts (state of the project when this skill was written)
+# State of the project (everything named here is FINISHED - nothing is pending)
+
+The old heading said 'Pending parts' while the text said everything was done; two readers reported
+it as a contradiction. Nothing in this section is waiting on anything.
 
 The compound list, target/pathway profiles, pair scores, validation and figures 1, 2, 5, 6, S1, S2 are finished. Figures 3 and 4 exist as well (both need the frozen pairs, which are frozen): Fig. 3 goes in Results 5.2 and Fig. 4 in Results 5.3. There are EIGHT figures in total (1, 2, 3, 4, 5, 6, S1, S2) and every one of them must appear in the report. The enzyme + pharmacogenomics layer (ClinPGx) is finished (fact sheet section 9, Fig. 6, Table PGx); mind its CIRCULARITY WARNING.
-The CTD chemical-gene layer (section 10), the CTD disease-gene analysis (section 11) and the GEO disease layer (section 7). Frame section 7 exactly as the fact sheet does: the pair-level overlap test is a NULL result (no compound reaches significance) and must be reported as such, while the individual genes it names may still be listed descriptively, together with the explicit statement that no pair-level association was found and that the pair-level p-values are not evidence are finished. AOP-Wiki was tried twice: the stressor route failed on coverage (section 12) and the gene route (section 13) gave 41/49 coverage and 4 effect-level candidates, all of which were then REJECTED because the direction of effect was opposite to what the AOP requires. Describe both routes and the rejection; AOP-Wiki contributes no pair, and neither route fixes the additive-sedation blind spot. Never list the four AOP-58 pairs as findings.
+The CTD chemical-gene layer (section 10), the CTD disease-gene analysis (section 11) and the GEO disease layer (section 7) are finished too. Frame section 7 exactly as the fact sheet does: the pair-level overlap test is a NULL result (no compound reaches significance) and must be reported as such, while the individual genes it names may still be listed descriptively, together with the explicit statement that no pair-level association was found and that the pair-level p-values are not evidence. AOP-Wiki was tried twice: the stressor route failed on coverage (section 12) and the gene route (section 13) gave 41/49 coverage and 4 effect-level candidates, all of which were then REJECTED because the direction of effect was opposite to what the AOP requires. Describe both routes and the rejection; AOP-Wiki contributes no pair, and neither route fixes the additive-sedation blind spot. Never list the four AOP-58 pairs as findings.
 The pharmacological class layer (fact sheet section 16) is the one repair of the blind spot that worked: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the sedation pairs the score misses (0.37). Whenever the blind spot or Fig. 5 is discussed, give BOTH numbers and the three caveats in section 16 - it is partly circular, it fixes only that one case, and our own pre-specified class list has a flaw we left visible. Never merge it into the pair score and never call it a discovery. The pairs the rule flags beyond the answer key are split into three groups in section 16 and must be written up that way: list ONLY the 6 opioid + phenobarbital pairs of group B, as the concrete face of the blind spot (three of them share no gene at all and score 0.00); give group A one sentence as trivial; present group C as our own false positives, not as candidates. Never print all 38 as one table and never add any of them to the frozen final pairs. The same class data is also attached to the final pairs as a triviality check (`shared_pharm_classes`, `class_caveat`): every non-empty `class_caveat` must appear in the text of 5.3, and cocaine + mazindol must be written up as near-trivial in mechanism (both dopamine uptake inhibitors, direction layer agreeing) as well as the only final pair with no literature.
 Direction of effect (fact sheet section 14) annotates the top 12 cross-class pairs only: use it whenever those pairs are discussed, and ALWAYS repeat the MDMA + SSRI correction stated there (high score does not mean potentiation).
 The final pairs are now FROZEN (fact sheet section 15, `skill/findings/final_pairs.csv`, Fig. 3, Fig. 4, Table 2). Write Results 5.2 and 5.3 from them, and:
@@ -446,8 +449,9 @@ sheet and in Table 1.)
 - ClinPGx (formerly PharmGKB), API api.clinpgx.org/v1, accessed 2026-12-14.
 - CTD (Comparative Toxicogenomics Database), Batch Query, downloaded manually by the user under the
   non-commercial terms, accessed 2026-12-14. Cite reference 6 with it.
-- GEO (NCBI), GSE174409, GSE87194, GSE101521, accessed 2026-12-14. All three accessions were
-  confirmed live in GEO on 2026-12-15 (human; 80, 38 and 86 samples).
+- GEO (NCBI), GSE174409, GSE87194, GSE101521, accessed 2026-12-14. All three accessions were confirmed live in GEO on
+  2026-12-15. The SERIES hold 80, 38 and 86 samples; the case/control numbers ANALYSED here are 40,
+  38 and 59 (fact sheet section 7). Those are different counts of different things - do not mix them.
 - PubMed / NCBI E-utilities, accessed 2026-12-14.
 - FDA drug labels and DailyMed (NLM), accessed 2026-12-14 and 2026-12-15.
 - INCB Yellow and Green Lists of internationally controlled substances.
@@ -475,16 +479,43 @@ What they say, and the one claim they do NOT support, is recorded in
 
 ## Literature cited in the pair notes
 
-Every PMID below was fetched from PubMed, not recalled. Keep them exactly as written.
+Every record below was fetched from PubMed on 2026-12-15 (esummary + abstract), not recalled.
+Copy the citation, not just the PMID.
 
-- PMID 3039122 - levorphanol NMDA antagonist activity, mouse cortical neurons.
-- PMID 33059356 - ketanserin before LSD, human study.
-- PMID 36342343 - ketanserin after LSD, human study.
-- PMID 10731626 - citalopram before MDMA, human study.
-- PMID 11106307 - paroxetine before MDMA, human study.
-- PMID 17890444 - SSRI + MDMA, human study.
-- PMID 17047932 - Tancer and Johanson 2007, fluoxetine + MDMA, human study.
+7.  Choi DW, Peters S, Viseskul V. Dextrorphan and levorphanol selectively block N-methyl-D-aspartate
+    receptor-mediated neurotoxicity on cortical neurons. J Pharmacol Exp Ther. 1987;242(2):713-720.
+    PMID 3039122. (levorphanol blocks NMDA-mediated neurotoxicity; mouse cortical neurons, in vitro)
+8.  Preller KH, Burt JB, Ji JL, et al. Changes in global and thalamic brain connectivity in LSD-induced
+    altered states of consciousness are attributable to the 5-HT2A receptor. eLife. 2018;7:e35082.
+    doi:10.7554/eLife.35082. PMID 30355445. (ketanserin given BEFORE 100 ug LSD fully blocked the
+    subjective and neural effects)
+9.  Becker AM, Klaiber A, Holze F, et al. Ketanserin reverses the acute response to LSD in a randomized,
+    double-blind, placebo-controlled, crossover study in healthy participants. Int J Neuropsychopharmacol.
+    2023;26(2):97-106. doi:10.1093/ijnp/pyac075. PMID 36342343. (ketanserin 40 mg 1 h AFTER 100 ug LSD cut
+    the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics)
+10. Holze F, Vizeli P, Ley L, et al. Acute dose-dependent effects of lysergic acid diethylamide in a
+    double-blind placebo-controlled study in healthy subjects. Neuropsychopharmacology. 2021;46(3):537-544.
+    doi:10.1038/s41386-020-00883-6. PMID 33059356. (LSD dose-response; cited ONLY for 'LSD activates
+    HTR2A' in direction_curated.csv - it is NOT a ketanserin study)
+11. Liechti ME, Baumann C, Gamma A, Vollenweider FX. Acute psychological effects of MDMA are attenuated by
+    the serotonin uptake inhibitor citalopram. Neuropsychopharmacology. 2000;22(5):513-521. PMID 10731626.
+12. Liechti ME, Vollenweider FX. The serotonin uptake inhibitor citalopram reduces acute cardiovascular and
+    vegetative effects of MDMA in healthy volunteers. J Psychopharmacol. 2000;14(3):269-274. PMID 11106307.
+    (CITALOPRAM, not paroxetine - an earlier draft of this list mislabelled it)
+13. Farre M, Abanades S, Roset PN, et al. Pharmacological interaction between MDMA (ecstasy) and paroxetine:
+    pharmacological effects and pharmacokinetics. J Pharmacol Exp Ther. 2007;323(3):954-962.
+    doi:10.1124/jpet.107.129056. PMID 17890444. (this is the paroxetine study)
+14. Tancer M, Johanson CE. The effects of fluoxetine on the subjective and physiological effects of MDMA in
+    humans. Psychopharmacology (Berl). 2007;189(4):565-573. doi:10.1007/s00213-006-0576-z. PMID 17047932.
+    (print the year as 2007, the issue year; the epub was 2006 Oct 18)
 
+Two errors were found and fixed on 2026-12-15, both of them descriptions rather than numbers:
+
+- PMID 33059356 was described as 'ketanserin before LSD'. It is Holze 2021, an LSD dose-response study
+  with no ketanserin arm. The ketanserin-pretreatment evidence is reference 8 (PMID 30355445), and the
+  doses previously printed for it (40 mg ketanserin, 200 ug LSD) were in neither paper.
+- PMID 11106307 was described as 'paroxetine before MDMA'. It is a CITALOPRAM study. The answer-key CSV
+  had it right all along; only the reference list was wrong.
 ## What is still not verified
 
 Say this in Limitations rather than hiding it:
@@ -841,6 +872,7 @@ Individual differences (pharmacogenomics): compounds with a CPIC/DPWG guideline 
 | sertraline | CYP2B6, CYP2C19, CYP2D6, HTR2A, SLC6A4 |
 
 Full table with the strongest evidence per compound-gene pair: `report/tables/table_pgx.md` (98 rows).
+The table lists 21 compounds, not 23: a row is kept only if its strongest evidence is a guideline or a drug label, or the gene is in a pharmacogene family (CYP, UGT, ABC, SLC, HLA, DPYD, COMT, HTR, DRD, OPRM). chlorpromazine and pethidine have ClinPGx records but nothing that passes that filter, so the two counts are both right - say which one you mean.
 Interpretation for the report: a CYP2D6 or CYP2C19 inhibitor can make a normal metaboliser behave like a poor metaboliser (phenoconversion), so the same pair can be more or less hazardous depending on the person's genotype and co-medication. This is a hypothesis about individual differences; no doses or clinical advice.
 
 ## 10. CTD layer (Comparative Toxicogenomics Database)
@@ -977,9 +1009,9 @@ Every row is a computational hypothesis. Three things must travel with this tabl
 Literature checked for these pairs (hand-checked PubMed records, `data/pair_literature_notes.csv`):
 
 - **levorphanol + phencyclidine** (supports; mechanism-level in animal tissue (not this pair in humans)): Both compounds act at the NMDA receptor and our direction layer finds both BLOCKING it (GRIN1, GRIN2A, GRIN2B). Levorphanol was shown to block NMDA-receptor-mediated neurotoxicity in cultured mouse cortical neurons; phencyclidine is a canonical NMDA channel blocker. No study of the two given together was located, and the levorphanol evidence is mouse neurons in vitro, not humans. The direction calls rest on PubChem assay mode with as little as one active call per gene, so this is the thinnest evidence of the six pairs. [PMID 3039122]
-- **LSD (lysergide) + mianserin** (supports; class-level (not these two drugs)): A 5-HT2A antagonist blunts LSD in humans: ketanserin 40 mg before 200 ug LSD prevented the acute response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested. [PMID 33059356; PMID 36342343]
-- **LSD (lysergide) + aripiprazole** (supports; class-level (not these two drugs)): Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested. [PMID 33059356; PMID 36342343]
-- **psilocin + mianserin** (supports; class-level (not these two drugs)): Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair. [PMID 33059356; PMID 36342343]
+- **LSD (lysergide) + mianserin** (supports; class-level (not these two drugs)): A 5-HT2A antagonist blunts LSD in humans: ketanserin given before 100 ug LSD almost fully blocked the acute subjective response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested. [PMID 30355445; PMID 36342343]
+- **LSD (lysergide) + aripiprazole** (supports; class-level (not these two drugs)): Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested. [PMID 30355445; PMID 36342343]
+- **psilocin + mianserin** (supports; class-level (not these two drugs)): Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair. [PMID 30355445; PMID 36342343]
 - **mdma + sertraline** (supports; human studies of the same mechanism): SSRI pretreatment REDUCES MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological effects and all cardiovascular/vegetative effects except body temperature; paroxetine 20 mg/day for 3 days before 100 mg MDMA markedly decreased physiological and subjective effects despite ~30% higher MDMA plasma levels. MDMA is a transporter substrate/releaser, so blocking SLC6A4 blocks MDMA rather than adding to it. This row read 'contradicts' until the direction layer gained a third category (activates / blocks / releases); with the binary label our verdict was 'potentiation', the opposite of the human data. It now reads 'attenuation' and agrees with these studies, which is why the relation was changed. [PMID 10731626; PMID 11106307; PMID 17890444]
 - **cocaine + mazindol** (none; none found): No human interaction study was located for this pair; both are monoamine reuptake inhibitors (blockers), so addition is a mechanistic hypothesis only.
 
@@ -1135,9 +1167,9 @@ that also shares a MeSH pharmacological class is less cross-mechanism than its a
 **Literature checked for these pairs:**
 
 - **levorphanol + phencyclidine** (supports, mechanism-level in animal tissue (not this pair in humans)): Both compounds act at the NMDA receptor and our direction layer finds both BLOCKING it (GRIN1, GRIN2A, GRIN2B). Levorphanol was shown to block NMDA-receptor-mediated neurotoxicity in cultured mouse cortical neurons; phencyclidine is a canonical NMDA channel blocker. No study of the two given together was located, and the levorphanol evidence is mouse neurons in vitro, not humans. The direction calls rest on PubChem assay mode with as little as one active call per gene, so this is the thinnest evidence of the six pairs. [PMID 3039122]
-- **LSD (lysergide) + mianserin** (supports, class-level (not these two drugs)): A 5-HT2A antagonist blunts LSD in humans: ketanserin 40 mg before 200 ug LSD prevented the acute response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested. [PMID 33059356; PMID 36342343]
-- **LSD (lysergide) + aripiprazole** (supports, class-level (not these two drugs)): Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested. [PMID 33059356; PMID 36342343]
-- **psilocin + mianserin** (supports, class-level (not these two drugs)): Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair. [PMID 33059356; PMID 36342343]
+- **LSD (lysergide) + mianserin** (supports, class-level (not these two drugs)): A 5-HT2A antagonist blunts LSD in humans: ketanserin given before 100 ug LSD almost fully blocked the acute subjective response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested. [PMID 30355445; PMID 36342343]
+- **LSD (lysergide) + aripiprazole** (supports, class-level (not these two drugs)): Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested. [PMID 30355445; PMID 36342343]
+- **psilocin + mianserin** (supports, class-level (not these two drugs)): Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair. [PMID 30355445; PMID 36342343]
 - **mdma + sertraline** (supports, human studies of the same mechanism): SSRI pretreatment REDUCES MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological effects and all cardiovascular/vegetative effects except body temperature; paroxetine 20 mg/day for 3 days before 100 mg MDMA markedly decreased physiological and subjective effects despite ~30% higher MDMA plasma levels. MDMA is a transporter substrate/releaser, so blocking SLC6A4 blocks MDMA rather than adding to it. This row read 'contradicts' until the direction layer gained a third category (activates / blocks / releases); with the binary label our verdict was 'potentiation', the opposite of the human data. It now reads 'attenuation' and agrees with these studies, which is why the relation was changed. [PMID 10731626; PMID 11106307; PMID 17890444]
 - **cocaine + mazindol** (none, none found): No human interaction study was located for this pair; both are monoamine reuptake inhibitors (blockers), so addition is a mechanistic hypothesis only.
 
@@ -1149,15 +1181,15 @@ that also shares a MeSH pharmacological class is less cross-mechanism than its a
 
 | compound | gene | strongest ClinPGx evidence | type |
 |---|---|---|---|
-| GHB | ALDH5A1 | drug label | testing: ? |
+| GHB | ALDH5A1 | drug label | PGx testing not specified in the label |
 | alprazolam | CYP3A4 | clinical annotation, level 3 | Toxicity |
 | amphetamine | DRD2 | clinical annotation, level 3 | Other |
 | amphetamine | OPRM1 | clinical annotation, level 3 | Efficacy |
 | aripiprazole | CYP2D6 | guideline (DPWG) | DPWG |
-| aripiprazole | CYP3A4 | drug label | testing: ? |
+| aripiprazole | CYP3A4 | drug label | PGx testing not specified in the label |
 | aripiprazole | DRD2 | clinical annotation, level 3 | Efficacy |
 | aripiprazole | ABCB1 | clinical annotation, level 3 | Metabolism/PK |
-| carisoprodol | CYP2C19 | drug label | testing: ? |
+| carisoprodol | CYP2C19 | drug label | PGx testing not specified in the label |
 | citalopram | CYP2C19 | guideline (DPWG) | DPWG |
 | citalopram | CYP2D6 | guideline (DPWG) | DPWG |
 | citalopram | SLC6A4 | guideline (CPIC) | CPIC |
@@ -1254,11 +1286,11 @@ that also shares a MeSH pharmacological class is less cross-mechanism than its a
 
 <!-- ===== BEGIN skill/sources/pair_literature_notes.csv ===== -->
 
-pair_label,relation,level_of_evidence,literature_note,literature_refs
-LSD (lysergide) + mianserin,supports,class-level (not these two drugs),A 5-HT2A antagonist blunts LSD in humans: ketanserin 40 mg before 200 ug LSD prevented the acute response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested.,PMID 33059356; PMID 36342343
-LSD (lysergide) + aripiprazole,supports,class-level (not these two drugs),Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested.,PMID 33059356; PMID 36342343
-psilocin + mianserin,supports,class-level (not these two drugs),Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair.,PMID 33059356; PMID 36342343
-psilocin + aripiprazole,supports,class-level (not these two drugs),Same as above.,PMID 33059356; PMID 36342343
+﻿pair_label,relation,level_of_evidence,literature_note,literature_refs
+LSD (lysergide) + mianserin,supports,class-level (not these two drugs),A 5-HT2A antagonist blunts LSD in humans: ketanserin given before 100 ug LSD almost fully blocked the acute subjective response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested.,PMID 30355445; PMID 36342343
+LSD (lysergide) + aripiprazole,supports,class-level (not these two drugs),Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested.,PMID 30355445; PMID 36342343
+psilocin + mianserin,supports,class-level (not these two drugs),Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair.,PMID 30355445; PMID 36342343
+psilocin + aripiprazole,supports,class-level (not these two drugs),Same as above.,PMID 30355445; PMID 36342343
 psilocin + sertraline,none,none found,No human interaction study was located for this pair.,
 mdma + sertraline,supports,human studies of the same mechanism,"SSRI pretreatment REDUCES MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological effects and all cardiovascular/vegetative effects except body temperature; paroxetine 20 mg/day for 3 days before 100 mg MDMA markedly decreased physiological and subjective effects despite ~30% higher MDMA plasma levels. MDMA is a transporter substrate/releaser, so blocking SLC6A4 blocks MDMA rather than adding to it. This row read 'contradicts' until the direction layer gained a third category (activates / blocks / releases); with the binary label our verdict was 'potentiation', the opposite of the human data. It now reads 'attenuation' and agrees with these studies, which is why the relation was changed.",PMID 10731626; PMID 11106307; PMID 17890444
 mdma + paroxetine,supports,human study of this exact pair,"Paroxetine 20 mg/day for 3 days before 100 mg oral MDMA markedly decreased both physiological and subjective MDMA effects, despite a ~30% increase in MDMA plasma concentrations. With the three-category direction layer our verdict for this pair is also attenuation, so the model and the human study now agree; under the earlier binary label they disagreed.",PMID 17890444
@@ -1372,6 +1404,8 @@ fluvoxamine,clozapine,PK,CYP1A2 inhibition raises clozapine exposure,drug label,
 2026-12-14T22:50:06,28_pharm_classes.py,PubChem PUG-View (MeSH Pharmacological Classification),one request per compound CID,123,data/compound_mesh_classes.csv,coverage 43/49 compounds
 2026-12-14T22:51:08,29_class_layer_eval.py,derived,MeSH class overlap + pre-specified CNS rule,1128,experiment/results/pair_class_layer.csv,evaluated separately; NOT added to the pair score SUPERSEDED by a later run of the same script on the same file; the last row for a file is the one the results use.
 2026-12-14T22:51:57,29_class_layer_eval.py,derived,MeSH class overlap + pre-specified CNS rule,1128,experiment/results/pair_class_layer.csv,evaluated separately; NOT added to the pair score
+2026-12-15T22:05:00,"(manual, DailyMed API)",DailyMed SPL full text (NLM),CELEXA citalopram; HALOPERIDOL DECANOATE; CHLORPROMAZINE HCl x4 labelers; METHADONE HCl,7,data/known_interaction_documents.csv,Re-citation of the six QT pairs. Each label read in full; four chlorpromazine labels searched for QT and none has it.
+2026-12-15T22:40:00,"(manual, Crossref + NCBI E-utilities)",Crossref API; PubMed esummary/efetch; GEO esummary,5 method references + CTD paper + 8 PMIDs + GSE174409/GSE87194/GSE101521,16,skill/references/reference_list.md,"Every citation checked against the publisher record. Two description errors found: PMID 33059356 is not a ketanserin study, PMID 11106307 is citalopram not paroxetine."
 
 <!-- ===== END skill/sources/provenance_log.csv ===== -->
 

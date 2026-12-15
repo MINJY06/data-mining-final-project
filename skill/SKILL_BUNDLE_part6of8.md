@@ -10,6 +10,44 @@ other 7 parts now and write only once you have all 8.
 
 ---
 
+## 16. Pharmacological class layer: the one repair that worked (experiment/28, 29)
+
+The blind spot of this project is that the score asks only 'do these two compounds act on the same gene?'. An opioid and a benzodiazepine share no gene, so additive respiratory depression is invisible to it. AOP-Wiki failed twice as a repair (sections 12, 13). This layer asks a different question: **are the two compounds in the same pharmacological CATEGORY?** MeSH pharmacological classes were pulled from PubChem for every compound.
+
+- Coverage: 43/49 compounds carry at least one MeSH class (123 class rows). narcotic 7/7, pesticide 5/9, psychiatric 12/12, psychotropic 19/21. Far better than AOP-Wiki's 11/49, and the narcotics are complete, which is what the blind spot needs.
+
+Two variants were computed, and only the second one works:
+
+- `class_overlap` (IDF-weighted Jaccard of the two class sets, the same shape as the target and pathway levels): sedation pairs AUROC 0.55. It FAILS, and the reason is instructive: opioids are classed as Narcotics / Analgesics, Opioid and benzodiazepines as GABA Modulators / Hypnotics and Sedatives, so the two groups share no class either. Sharing a label is just as blind as sharing a gene.
+- `cns_depressant` (a PRE-SPECIFIED rule: both compounds carry a class from a fixed list of CNS-depressant classes): sedation pairs AUROC **0.98** (p 9.9e-100, n=28), against **0.37** for the main score on the same pairs. All 28 sedation pairs are flagged.
+
+Three things must be said with this result, in the report:
+
+1. **It is partly circular, by construction.** The sedation pairs are in the answer key because a regulator issued a warning about an opioid CLASS combined with a benzodiazepine CLASS, and the rule asks whether both drugs belong to depressant classes. The right reading is not 'we discovered these interactions' but 'this interaction type is reachable only through human-curated pharmacological knowledge, not through molecular data'. Report it as a separate layer, never merged into the pair score (it is not).
+2. **It is specific, not a blanket.** The rule flags 66 of 1128 pairs (5.9%), and it does nothing outside its target: PD pairs other than sedation AUROC 0.48, PK pairs 0.48 - both chance. It repairs exactly one blind spot and claims nothing else.
+3. **The pre-specified list has a flaw we did not foresee, and it is kept visible.** 'Anti-Anxiety Agents' is an INDICATION class, not a depressant mechanism, and it pulls SSRIs (fluvoxamine) into the flagged set. A post-hoc variant without that class flags 55 pairs instead of 66 and still catches all 28 sedation pairs. The pre-specified rule stays the primary result; the variant is labelled post-hoc wherever it appears.
+
+Output: `experiment/results/pair_class_layer.csv`. Beyond the answer key the rule flags 38 further pairs. They are NOT of equal quality and must NOT be printed as one table - inspection splits them into three groups, and only the middle one is reportable as a candidate:
+
+- **A. Trivial, 21 pairs.** Both compounds are in the same arm (opioid + opioid, benzodiazepine + benzodiazepine). Two opioids together being more sedating is not a finding. Summarise in one sentence; do not list them.
+- **B. Reportable, 6 pairs** - the examples to use in the report. Cross-class, and they survive the post-hoc variant, so they do not depend on the flawed class discussed above. All 6 are an opioid plus phenobarbital (a barbiturate):
+
+| pair | classes | shared target genes | main score |
+|---|---|---|---|
+| methadone + phenobarbital | narcotic + psychotropic | 6 | 0.04 |
+| fentanyl + phenobarbital | narcotic + psychotropic | 3 | 0.01 |
+| codeine + phenobarbital | narcotic + psychotropic | 2 | 0.01 |
+| dextropropoxyphene + phenobarbital | narcotic + psychotropic | 0 | 0.00 |
+| levorphanol + phenobarbital | narcotic + psychotropic | 0 | 0.00 |
+| pethidine + phenobarbital | narcotic + psychotropic | 0 | 0.00 |
+
+  3 of these 6 pairs share ZERO target genes and score 0.00, tied at the bottom of the main score with the 163 other zero-scoring pairs of 1128, while both compounds are classified as CNS depressants. Use them as the concrete face of the blind spot: until now it was reported only as a number (AUROC 0.37); these pairs let the report name it. They are hypotheses of the 'may become stronger' type, they are NOT part of the frozen final pairs, and they were never selected by the rules in section 15.
+- **C. Our own false positives, 11 pairs.** Every one contains fluvoxamine, and every one is flagged only because of the 'Anti-Anxiety Agents' class. Report them as evidence that the pre-specified list has a flaw, not as candidates. One caveat for honesty: fluvoxamine + methadone IS a documented interaction, but through CYP inhibition raising methadone levels, not through additive CNS depression - the rule reaches a right answer for the wrong reason.
+
+<!-- ===== END skill/findings/fact_sheet.md ===== -->
+
+---
+
 <!-- ===== BEGIN skill/findings/figure_captions.md ===== -->
 
 # Figure captions and reading guides (GENERATED by skill/scripts/build_fact_sheet.py - do not edit)
@@ -124,9 +162,9 @@ that also shares a MeSH pharmacological class is less cross-mechanism than its a
 **Literature checked for these pairs:**
 
 - **levorphanol + phencyclidine** (supports, mechanism-level in animal tissue (not this pair in humans)): Both compounds act at the NMDA receptor and our direction layer finds both BLOCKING it (GRIN1, GRIN2A, GRIN2B). Levorphanol was shown to block NMDA-receptor-mediated neurotoxicity in cultured mouse cortical neurons; phencyclidine is a canonical NMDA channel blocker. No study of the two given together was located, and the levorphanol evidence is mouse neurons in vitro, not humans. The direction calls rest on PubChem assay mode with as little as one active call per gene, so this is the thinnest evidence of the six pairs. [PMID 3039122]
-- **LSD (lysergide) + mianserin** (supports, class-level (not these two drugs)): A 5-HT2A antagonist blunts LSD in humans: ketanserin 40 mg before 200 ug LSD prevented the acute response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested. [PMID 33059356; PMID 36342343]
-- **LSD (lysergide) + aripiprazole** (supports, class-level (not these two drugs)): Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested. [PMID 33059356; PMID 36342343]
-- **psilocin + mianserin** (supports, class-level (not these two drugs)): Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair. [PMID 33059356; PMID 36342343]
+- **LSD (lysergide) + mianserin** (supports, class-level (not these two drugs)): A 5-HT2A antagonist blunts LSD in humans: ketanserin given before 100 ug LSD almost fully blocked the acute subjective response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested. [PMID 30355445; PMID 36342343]
+- **LSD (lysergide) + aripiprazole** (supports, class-level (not these two drugs)): Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested. [PMID 30355445; PMID 36342343]
+- **psilocin + mianserin** (supports, class-level (not these two drugs)): Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair. [PMID 30355445; PMID 36342343]
 - **mdma + sertraline** (supports, human studies of the same mechanism): SSRI pretreatment REDUCES MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological effects and all cardiovascular/vegetative effects except body temperature; paroxetine 20 mg/day for 3 days before 100 mg MDMA markedly decreased physiological and subjective effects despite ~30% higher MDMA plasma levels. MDMA is a transporter substrate/releaser, so blocking SLC6A4 blocks MDMA rather than adding to it. This row read 'contradicts' until the direction layer gained a third category (activates / blocks / releases); with the binary label our verdict was 'potentiation', the opposite of the human data. It now reads 'attenuation' and agrees with these studies, which is why the relation was changed. [PMID 10731626; PMID 11106307; PMID 17890444]
 - **cocaine + mazindol** (none, none found): No human interaction study was located for this pair; both are monoamine reuptake inhibitors (blockers), so addition is a mechanistic hypothesis only.
 
@@ -134,109 +172,8 @@ that also shares a MeSH pharmacological class is less cross-mechanism than its a
 
 ---
 
-<!-- ===== BEGIN skill/sources/table_pgx.md ===== -->
-
-| compound | gene | strongest ClinPGx evidence | type |
-|---|---|---|---|
-| GHB | ALDH5A1 | drug label | testing: ? |
-| alprazolam | CYP3A4 | clinical annotation, level 3 | Toxicity |
-| amphetamine | DRD2 | clinical annotation, level 3 | Other |
-| amphetamine | OPRM1 | clinical annotation, level 3 | Efficacy |
-| aripiprazole | CYP2D6 | guideline (DPWG) | DPWG |
-| aripiprazole | CYP3A4 | drug label | testing: ? |
-| aripiprazole | DRD2 | clinical annotation, level 3 | Efficacy |
-| aripiprazole | ABCB1 | clinical annotation, level 3 | Metabolism/PK |
-| carisoprodol | CYP2C19 | drug label | testing: ? |
-| citalopram | CYP2C19 | guideline (DPWG) | DPWG |
-| citalopram | CYP2D6 | guideline (DPWG) | DPWG |
-| citalopram | SLC6A4 | guideline (CPIC) | CPIC |
-| citalopram | HTR2A | guideline (CPIC) | CPIC |
-| citalopram | ABCB1 | clinical annotation, level 3 | Efficacy |
-| citalopram | HTR1B | clinical annotation, level 3 | Toxicity |
-| clozapine | ACKR1 | guideline (CERSI) | CERSI |
-| clozapine | CYP1A2 | guideline (DPWG) | DPWG |
-| clozapine | CYP2D6 | guideline (DPWG) | DPWG |
-| clozapine | HTR3A | clinical annotation, level 3 | Efficacy |
-| clozapine | DRD3 | clinical annotation, level 3 | Efficacy |
-| clozapine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| clozapine | HTR2C | clinical annotation, level 3 | Toxicity |
-| clozapine | DRD2 | clinical annotation, level 3 | Toxicity |
-| clozapine | COMT | clinical annotation, level 3 | Efficacy |
-| clozapine | DRD1 | clinical annotation, level 3 | Efficacy |
-| clozapine | HLA-DRB3 | clinical annotation, level 3 | Toxicity |
-| clozapine | HTR1A | clinical annotation, level 3 | Efficacy |
-| clozapine | HLA-DRB1 | clinical annotation, level 3 | Toxicity |
-| clozapine | UGT1A1 | clinical annotation, level 3 | Metabolism/PK |
-| clozapine | SLC6A3 | clinical annotation, level 3 | Efficacy |
-| cocaine | OPRM1 | clinical annotation, level 3 | Toxicity |
-| cocaine | DRD2 | clinical annotation, level 3 | Other |
-| codeine | CYP2D6 | guideline (CPIC) | CPIC |
-| codeine | COMT | guideline (CPIC) | CPIC |
-| codeine | OPRM1 | guideline (CPIC) | CPIC |
-| codeine | ABCB1 | clinical annotation, level 3 | Toxicity |
-| codeine | UGT2B7 | clinical annotation, level 3 | Dosage |
-| diazepam | CYP2C19 | clinical annotation, level 3 | Metabolism/PK |
-| fentanyl | COMT | guideline (CPIC) | CPIC |
-| fentanyl | OPRM1 | guideline (CPIC) | CPIC |
-| fentanyl | CYP3A4 | clinical annotation, level 2A | Dosage |
-| fentanyl | CYP2D6 | clinical annotation, level 3 | Dosage |
-| fentanyl | ABCB1 | clinical annotation, level 3 | Dosage; Efficacy |
-| fentanyl | CYP3A5 | clinical annotation, level 3 | Toxicity |
-| fentanyl | UGT2B7 | clinical annotation, level 3 | Efficacy |
-| fluoxetine | HTR2A | guideline (CPIC) | CPIC |
-| fluoxetine | CYP2D6 | guideline (DPWG) | DPWG |
-| fluoxetine | SLC6A4 | guideline (CPIC) | CPIC |
-| fluoxetine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| fluoxetine | HTR1A | clinical annotation, level 3 | Efficacy |
-| fluoxetine | HTR1B | clinical annotation, level 3 | Efficacy |
-| fluvoxamine | CYP2D6 | guideline (DPWG) | DPWG |
-| fluvoxamine | HTR2A | guideline (CPIC) | CPIC |
-| fluvoxamine | SLC6A4 | guideline (CPIC) | CPIC |
-| fluvoxamine | CYP2C19 | guideline (DPWG) | DPWG |
-| fluvoxamine | HTR1A | clinical annotation, level 3 | Efficacy |
-| fluvoxamine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| fluvoxamine | COMT | clinical annotation, level 3 | Efficacy |
-| haloperidol | CYP2D6 | guideline (DPWG) | DPWG |
-| haloperidol | ABCB5 | clinical annotation, level 3 | Toxicity |
-| haloperidol | COMT | clinical annotation, level 3 | Toxicity |
-| haloperidol | SLC6A5 | clinical annotation, level 3 | Toxicity |
-| mdma | SLC6A2 | clinical annotation, level 3 | Other |
-| mdma | CYP2C19 | clinical annotation, level 3 | Toxicity |
-| mdma | CYP2B6 | clinical annotation, level 3 | Metabolism/PK |
-| methadone | OPRM1 | guideline (CPIC) | CPIC |
-| methadone | CYP2B6 | guideline (CPIC) | CPIC |
-| methadone | CYP2D6 | guideline (CPIC) | CPIC |
-| methadone | COMT | guideline (CPIC) | CPIC |
-| methadone | DRD2 | clinical annotation, level 3 | Dosage |
-| methadone | ABCB1 | clinical annotation, level 3 | Metabolism/PK |
-| methadone | UGT2B7 | clinical annotation, level 3 | Efficacy; Toxicity |
-| methadone | CYP3A4 | clinical annotation, level 3 | Toxicity |
-| methadone | SLC6A4 | clinical annotation, level 3 | Efficacy |
-| methadone | CYP2A7P1 | clinical annotation, level 3 | Toxicity |
-| methadone | DRD1 | clinical annotation, level 3 | Dosage |
-| mianserin | CYP2D6 | clinical annotation, level 3 | Metabolism/PK |
-| oxazepam | UGT2B15 | clinical annotation, level 3 | Metabolism/PK |
-| paroxetine | HTR2A | guideline (CPIC) | CPIC |
-| paroxetine | SLC6A4 | guideline (CPIC) | CPIC |
-| paroxetine | CYP2D6 | guideline (CPIC) | CPIC |
-| paroxetine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| paroxetine | HTR1A | clinical annotation, level 3 | Efficacy |
-| paroxetine | CYP1A2 | clinical annotation, level 3 | Efficacy |
-| paroxetine | DRD3 | clinical annotation, level 3 | Efficacy |
-| paroxetine | HTR1B | clinical annotation, level 3 | Other |
-| paroxetine | HTR7 | clinical annotation, level 3 | Efficacy |
-| paroxetine | COMT | clinical annotation, level 3 | Efficacy |
-| phenobarbital | CYP1A1 | clinical annotation, level 3 | Efficacy |
-| phenobarbital | ABCB1 | clinical annotation, level 3 | Efficacy |
-| phenobarbital | HLA-B | clinical annotation, level 3 | Toxicity |
-| sertraline | HTR2A | guideline (CPIC) | CPIC |
-| sertraline | SLC6A4 | guideline (CPIC) | CPIC |
-| sertraline | CYP2C19 | guideline (CPIC) | CPIC |
-| sertraline | CYP2B6 | guideline (CPIC) | CPIC |
-| sertraline | CYP2D6 | guideline (DPWG) | DPWG |
-| sertraline | ABCB1 | clinical annotation, level 3 | Efficacy |
-| sertraline | HTR1A | clinical annotation, level 3 | Efficacy |
-
-<!-- ===== END skill/sources/table_pgx.md ===== -->
 
 ---
+
+END OF PART 6 OF 8. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 7 of 8.

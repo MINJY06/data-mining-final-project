@@ -1,13 +1,13 @@
 name,gene,evidence,type
-GHB,ALDH5A1,drug label,testing: ?
+GHB,ALDH5A1,drug label,PGx testing not specified in the label
 alprazolam,CYP3A4,"clinical annotation, level 3",Toxicity
 amphetamine,DRD2,"clinical annotation, level 3",Other
 amphetamine,OPRM1,"clinical annotation, level 3",Efficacy
 aripiprazole,CYP2D6,guideline (DPWG),DPWG
-aripiprazole,CYP3A4,drug label,testing: ?
+aripiprazole,CYP3A4,drug label,PGx testing not specified in the label
 aripiprazole,DRD2,"clinical annotation, level 3",Efficacy
 aripiprazole,ABCB1,"clinical annotation, level 3",Metabolism/PK
-carisoprodol,CYP2C19,drug label,testing: ?
+carisoprodol,CYP2C19,drug label,PGx testing not specified in the label
 citalopram,CYP2C19,guideline (DPWG),DPWG
 citalopram,CYP2D6,guideline (DPWG),DPWG
 citalopram,SLC6A4,guideline (CPIC),CPIC

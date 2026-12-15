@@ -10,13 +10,120 @@ other 7 parts now and write only once you have all 8.
 
 ---
 
+<!-- ===== BEGIN skill/sources/table_pgx.md ===== -->
+
+| compound | gene | strongest ClinPGx evidence | type |
+|---|---|---|---|
+| GHB | ALDH5A1 | drug label | PGx testing not specified in the label |
+| alprazolam | CYP3A4 | clinical annotation, level 3 | Toxicity |
+| amphetamine | DRD2 | clinical annotation, level 3 | Other |
+| amphetamine | OPRM1 | clinical annotation, level 3 | Efficacy |
+| aripiprazole | CYP2D6 | guideline (DPWG) | DPWG |
+| aripiprazole | CYP3A4 | drug label | PGx testing not specified in the label |
+| aripiprazole | DRD2 | clinical annotation, level 3 | Efficacy |
+| aripiprazole | ABCB1 | clinical annotation, level 3 | Metabolism/PK |
+| carisoprodol | CYP2C19 | drug label | PGx testing not specified in the label |
+| citalopram | CYP2C19 | guideline (DPWG) | DPWG |
+| citalopram | CYP2D6 | guideline (DPWG) | DPWG |
+| citalopram | SLC6A4 | guideline (CPIC) | CPIC |
+| citalopram | HTR2A | guideline (CPIC) | CPIC |
+| citalopram | ABCB1 | clinical annotation, level 3 | Efficacy |
+| citalopram | HTR1B | clinical annotation, level 3 | Toxicity |
+| clozapine | ACKR1 | guideline (CERSI) | CERSI |
+| clozapine | CYP1A2 | guideline (DPWG) | DPWG |
+| clozapine | CYP2D6 | guideline (DPWG) | DPWG |
+| clozapine | HTR3A | clinical annotation, level 3 | Efficacy |
+| clozapine | DRD3 | clinical annotation, level 3 | Efficacy |
+| clozapine | ABCB1 | clinical annotation, level 3 | Efficacy |
+| clozapine | HTR2C | clinical annotation, level 3 | Toxicity |
+| clozapine | DRD2 | clinical annotation, level 3 | Toxicity |
+| clozapine | COMT | clinical annotation, level 3 | Efficacy |
+| clozapine | DRD1 | clinical annotation, level 3 | Efficacy |
+| clozapine | HLA-DRB3 | clinical annotation, level 3 | Toxicity |
+| clozapine | HTR1A | clinical annotation, level 3 | Efficacy |
+| clozapine | HLA-DRB1 | clinical annotation, level 3 | Toxicity |
+| clozapine | UGT1A1 | clinical annotation, level 3 | Metabolism/PK |
+| clozapine | SLC6A3 | clinical annotation, level 3 | Efficacy |
+| cocaine | OPRM1 | clinical annotation, level 3 | Toxicity |
+| cocaine | DRD2 | clinical annotation, level 3 | Other |
+| codeine | CYP2D6 | guideline (CPIC) | CPIC |
+| codeine | COMT | guideline (CPIC) | CPIC |
+| codeine | OPRM1 | guideline (CPIC) | CPIC |
+| codeine | ABCB1 | clinical annotation, level 3 | Toxicity |
+| codeine | UGT2B7 | clinical annotation, level 3 | Dosage |
+| diazepam | CYP2C19 | clinical annotation, level 3 | Metabolism/PK |
+| fentanyl | COMT | guideline (CPIC) | CPIC |
+| fentanyl | OPRM1 | guideline (CPIC) | CPIC |
+| fentanyl | CYP3A4 | clinical annotation, level 2A | Dosage |
+| fentanyl | CYP2D6 | clinical annotation, level 3 | Dosage |
+| fentanyl | ABCB1 | clinical annotation, level 3 | Dosage; Efficacy |
+| fentanyl | CYP3A5 | clinical annotation, level 3 | Toxicity |
+| fentanyl | UGT2B7 | clinical annotation, level 3 | Efficacy |
+| fluoxetine | HTR2A | guideline (CPIC) | CPIC |
+| fluoxetine | CYP2D6 | guideline (DPWG) | DPWG |
+| fluoxetine | SLC6A4 | guideline (CPIC) | CPIC |
+| fluoxetine | ABCB1 | clinical annotation, level 3 | Efficacy |
+| fluoxetine | HTR1A | clinical annotation, level 3 | Efficacy |
+| fluoxetine | HTR1B | clinical annotation, level 3 | Efficacy |
+| fluvoxamine | CYP2D6 | guideline (DPWG) | DPWG |
+| fluvoxamine | HTR2A | guideline (CPIC) | CPIC |
+| fluvoxamine | SLC6A4 | guideline (CPIC) | CPIC |
+| fluvoxamine | CYP2C19 | guideline (DPWG) | DPWG |
+| fluvoxamine | HTR1A | clinical annotation, level 3 | Efficacy |
+| fluvoxamine | ABCB1 | clinical annotation, level 3 | Efficacy |
+| fluvoxamine | COMT | clinical annotation, level 3 | Efficacy |
+| haloperidol | CYP2D6 | guideline (DPWG) | DPWG |
+| haloperidol | ABCB5 | clinical annotation, level 3 | Toxicity |
+| haloperidol | COMT | clinical annotation, level 3 | Toxicity |
+| haloperidol | SLC6A5 | clinical annotation, level 3 | Toxicity |
+| mdma | SLC6A2 | clinical annotation, level 3 | Other |
+| mdma | CYP2C19 | clinical annotation, level 3 | Toxicity |
+| mdma | CYP2B6 | clinical annotation, level 3 | Metabolism/PK |
+| methadone | OPRM1 | guideline (CPIC) | CPIC |
+| methadone | CYP2B6 | guideline (CPIC) | CPIC |
+| methadone | CYP2D6 | guideline (CPIC) | CPIC |
+| methadone | COMT | guideline (CPIC) | CPIC |
+| methadone | DRD2 | clinical annotation, level 3 | Dosage |
+| methadone | ABCB1 | clinical annotation, level 3 | Metabolism/PK |
+| methadone | UGT2B7 | clinical annotation, level 3 | Efficacy; Toxicity |
+| methadone | CYP3A4 | clinical annotation, level 3 | Toxicity |
+| methadone | SLC6A4 | clinical annotation, level 3 | Efficacy |
+| methadone | CYP2A7P1 | clinical annotation, level 3 | Toxicity |
+| methadone | DRD1 | clinical annotation, level 3 | Dosage |
+| mianserin | CYP2D6 | clinical annotation, level 3 | Metabolism/PK |
+| oxazepam | UGT2B15 | clinical annotation, level 3 | Metabolism/PK |
+| paroxetine | HTR2A | guideline (CPIC) | CPIC |
+| paroxetine | SLC6A4 | guideline (CPIC) | CPIC |
+| paroxetine | CYP2D6 | guideline (CPIC) | CPIC |
+| paroxetine | ABCB1 | clinical annotation, level 3 | Efficacy |
+| paroxetine | HTR1A | clinical annotation, level 3 | Efficacy |
+| paroxetine | CYP1A2 | clinical annotation, level 3 | Efficacy |
+| paroxetine | DRD3 | clinical annotation, level 3 | Efficacy |
+| paroxetine | HTR1B | clinical annotation, level 3 | Other |
+| paroxetine | HTR7 | clinical annotation, level 3 | Efficacy |
+| paroxetine | COMT | clinical annotation, level 3 | Efficacy |
+| phenobarbital | CYP1A1 | clinical annotation, level 3 | Efficacy |
+| phenobarbital | ABCB1 | clinical annotation, level 3 | Efficacy |
+| phenobarbital | HLA-B | clinical annotation, level 3 | Toxicity |
+| sertraline | HTR2A | guideline (CPIC) | CPIC |
+| sertraline | SLC6A4 | guideline (CPIC) | CPIC |
+| sertraline | CYP2C19 | guideline (CPIC) | CPIC |
+| sertraline | CYP2B6 | guideline (CPIC) | CPIC |
+| sertraline | CYP2D6 | guideline (DPWG) | DPWG |
+| sertraline | ABCB1 | clinical annotation, level 3 | Efficacy |
+| sertraline | HTR1A | clinical annotation, level 3 | Efficacy |
+
+<!-- ===== END skill/sources/table_pgx.md ===== -->
+
+---
+
 <!-- ===== BEGIN skill/sources/pair_literature_notes.csv ===== -->
 
-pair_label,relation,level_of_evidence,literature_note,literature_refs
-LSD (lysergide) + mianserin,supports,class-level (not these two drugs),A 5-HT2A antagonist blunts LSD in humans: ketanserin 40 mg before 200 ug LSD prevented the acute response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested.,PMID 33059356; PMID 36342343
-LSD (lysergide) + aripiprazole,supports,class-level (not these two drugs),Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested.,PMID 33059356; PMID 36342343
-psilocin + mianserin,supports,class-level (not these two drugs),Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair.,PMID 33059356; PMID 36342343
-psilocin + aripiprazole,supports,class-level (not these two drugs),Same as above.,PMID 33059356; PMID 36342343
+﻿pair_label,relation,level_of_evidence,literature_note,literature_refs
+LSD (lysergide) + mianserin,supports,class-level (not these two drugs),A 5-HT2A antagonist blunts LSD in humans: ketanserin given before 100 ug LSD almost fully blocked the acute subjective response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics (pharmacodynamic antagonism). Mianserin is a 5-HT2A antagonist but was not the drug tested.,PMID 30355445; PMID 36342343
+LSD (lysergide) + aripiprazole,supports,class-level (not these two drugs),Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested.,PMID 30355445; PMID 36342343
+psilocin + mianserin,supports,class-level (not these two drugs),Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair.,PMID 30355445; PMID 36342343
+psilocin + aripiprazole,supports,class-level (not these two drugs),Same as above.,PMID 30355445; PMID 36342343
 psilocin + sertraline,none,none found,No human interaction study was located for this pair.,
 mdma + sertraline,supports,human studies of the same mechanism,"SSRI pretreatment REDUCES MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological effects and all cardiovascular/vegetative effects except body temperature; paroxetine 20 mg/day for 3 days before 100 mg MDMA markedly decreased physiological and subjective effects despite ~30% higher MDMA plasma levels. MDMA is a transporter substrate/releaser, so blocking SLC6A4 blocks MDMA rather than adding to it. This row read 'contradicts' until the direction layer gained a third category (activates / blocks / releases); with the binary label our verdict was 'potentiation', the opposite of the human data. It now reads 'attenuation' and agrees with these studies, which is why the relation was changed.",PMID 10731626; PMID 11106307; PMID 17890444
 mdma + paroxetine,supports,human study of this exact pair,"Paroxetine 20 mg/day for 3 days before 100 mg oral MDMA markedly decreased both physiological and subjective MDMA effects, despite a ~30% increase in MDMA plasma concentrations. With the three-category direction layer our verdict for this pair is also attenuation, so the model and the human study now agree; under the earlier binary label they disagreed.",PMID 17890444
@@ -64,10 +171,8 @@ mdma,phenelzine,PD,serotonin syndrome / hypertensive crisis with MAOI,drug label
 amphetamine,phenelzine,PD,serotonin syndrome / hypertensive crisis with MAOI,drug labels,verified,https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/021303s032lbl.pdf,"Adderall XR (mixed amphetamine salts) label: contraindicated with MAOIs, hypertensive crisis; single-ingredient amphetamine label not checked",2026-12-14,primary pair-specific,human,14304064,"Lloyd JT, Walker DR. Death after combined dexamphetamine and phenelzine. Br Med J. 1965;2(5454):168-9.",Fatal case report naming both drugs.,2026-12-14
 mdma,fluoxetine,PD,serotonergic interaction (MDMA + SSRI),literature,verified,https://link.springer.com/content/pdf/10.1007/s00213-006-0576-z.pdf,Tancer & Johanson 2006 Psychopharmacology: fluoxetine attenuated most positive MDMA effects (n=8),2026-12-14,primary pair-specific,human,17047932,"Tancer M, Johanson CE. The effects of fluoxetine on the subjective and physiological effects of 3,4-methylenedioxymethamphetamine (MDMA) in humans. Psychopharmacology (Berl). 2007;189(4):565-73.","CORRECTION of an earlier decision in this file. The PubMed relevance search did not surface this paper, so the pair was briefly downgraded to class-level. Reading the document stored in the answer key showed it IS a controlled human study of exactly this pair: fluoxetine 20 mg daily attenuated most positive subjective effects of 1.5 mg/kg MDMA and reduced the heart-rate increase, in 8 recreational MDMA users. Restored to verified.",2026-12-14
 mdma,sertraline,PD,serotonergic interaction (MDMA + SSRI),literature,class-level,,no sertraline/paroxetine-MDMA study found in this search,2026-12-14,class document or class-level study,human,10731626;17890444,"Liechti ME, Baumann C, Gamma A, Vollenweider FX. Acute psychological effects of MDMA are attenuated by the serotonin uptake inhibitor citalopram. Neuropsychopharmacology. 2000;22(5):513-21. / Farre M et al. J Pharmacol Exp Ther. 2007;323(3):954-62.","No human study of MDMA with sertraline specifically was found. Human evidence exists for two other SSRIs (citalopram, paroxetine), so the pair is supported at the SSRI class level only. Was 'not-found'.",2026-12-14
-mdma,paroxetine,PD,serotonergic interaction (MDMA + SSRI),literature,verified,,no sertraline/paroxetine-MDMA study found in this search,2026-12-14,primary pair-specific,human,17890444,"Farre M, Abanades S, Roset PN, Peiro AM, Torrens M, O'Mathuna B, Segura M, de la Torre R. Pharmacological interaction between 3,4-methylenedioxymethamphetamine (ecstasy) and paroxetine: pharmacological effects and pharmacokinetics. J Pharmacol Exp Ther. 2007;323(3):954-62.",Controlled human study of exactly this pair: paroxetine 20 mg/day x 3 d before 100 mg MDMA decreased physiological and subjective MDMA effects despite ~30% higher MDMA plasma levels. Was 'not-found'.,2026-12-14
-mdma,citalopram,PD,serotonergic interaction (MDMA + SSRI),literature,verified,https://pubmed.ncbi.nlm.nih.gov/11106307/,"Liechti et al. 2000, double-blind crossover n=16: citalopram pretreatment markedly reduced MDMA effects (link/journal to confirm)",2026-12-14,primary pair-specific,human,10731626;11106307,"Liechti ME, Baumann C, Gamma A, Vollenweider FX. Neuropsychopharmacology. 2000;22(5):513-21. / Liechti ME, Vollenweider FX. The serotonin uptake inhibitor citalopram reduces acute cardiovascular and vegetative effects of MDMA in healthy volunteers. J Psychopharmacol. 2000;14(3):269-74.",Two controlled human studies of exactly this pair.,2026-12-14
-methadone,haloperidol,PD,additive QT prolongation (hERG),"HALOPERIDOL DECANOATE label (Hikma), DailyMed SPL",class-level,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=914026da-103a-4466-abd5-3763e9d55b67,"The haloperidol label, section 5.2, warns of sudden death, torsades de pointes and QTc prolongation and says to AVOID concomitant use with drugs that may increase the risk of QTc prolongation. It does not name methadone. The methadone label documents methadone's own QT risk and does not name haloperidol. Class-level on both sides.",2026-12-15,drug label (class-level warning),human,,"US prescribing information for DISKETS (methadone hydrochloride), FDA label 017058s028: QT interval prolongation and torsades de pointes have occurred during treatment with methadone.","Re-cited on 2026-12-15: the row previously pointed at the methadone label for every QT pair, which names neither drug for three of them. Each row now cites a label that carries the pair-relevant sentence, read in full.",2026-12-15
-methadone,chlorpromazine,PD,additive QT prolongation (hERG),"METHADONE HYDROCHLORIDE label (Camber), DailyMed SPL",class-level,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f4cf84e-165c-489d-a668-0f715053f196,"The methadone label documents methadone's own QT prolongation and torsades. It mentions chlorpromazine ONLY as a cause of false-positive methadone urine screens, not as a QT co-risk. Four US chlorpromazine labels (Amneal, Chartwell, Henry Schein, Aurobindo) were searched on 2026-12-15 and contain NO QT, torsades or ECG statement at all; chlorpromazine's QT attribution comes from the CELEXA label's list of QTc-prolonging antipsychotics, not from its own label. Weakest of the six QT pairs.",2026-12-15,drug label (single-drug risk only),,,,"Re-cited on 2026-12-15: the row previously pointed at the methadone label for every QT pair, which names neither drug for three of them. Each row now cites a label that carries the pair-relevant sentence, read in full.",2026-12-15
-methadone,citalopram,PD,additive QT prolongation (hERG),"CELEXA (citalopram) label, Allergan, DailyMed SPL",verified,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177,"The CELEXA label names methadone in its list of QTc-prolonging drugs to avoid ('any other class of medications known to prolong the QTc interval (e.g., pentamidine, levomethadyl acetate, methadone)') and states under Drug Interactions that concomitant use of CELEXA with drugs that prolong QT 'can cause additional QT prolongation compared to the use of CELEXA alone'. Both drugs named, additive effect stated.",2026-12-15,drug label (names both drugs),,,,"Re-cited on 2026-12-15: the row previously pointed at the methadone label for every QT pair, which names neither drug for three of them. Each row now cites a label that carries the pair-relevant sentence, read in full.",2026-12-15
-haloperidol,chlorpromazine,PD,additive QT prolongation (hERG),"HALOPERIDOL DECANOATE label (Hikma), DailyMed SPL",class-level,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=914026da-103a-4466-abd5-3763e9d55b67,"The haloperidol label says to avoid concomitant use with drugs that may increase the risk of QTc prolongation, without naming chlorpromazine. Chlorpromazine's own US labels carry no QT statement (checked 2026-12-15); the CELEXA label is what attests that chlorpromazine prolongs QTc. Class-level.",2026-12-15,drug label (class-level warning),human,,"US prescribing information for DISKETS (methadone hydrochloride), FDA label 017058s028 - does NOT mention either of these two drugs.","Re-cited on 2026-12-15: the row previously pointed at the methadone label for every QT pair, which names neither drug for three of them. Each row now cites a label that carries the pair-relevant sentence, read in full.",2026-12-15
-haloperidol,citalopram,PD,additive QT prolongation (hERG),"CELEXA (citalopram) label, Allergan, DailyMed SPL",class-level,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177,"The CELEXA label says to avoid CELEXA in patients taking other QTc-prolonging drugs and gives antipsychotics as a class ('e.g., chlorpromazine, thioridazine'); haloperidol is NOT named anywhere in the label. The haloperidol label warns against concomitant QTc-prolonging drugs without naming citalopram. Class-level on both sides.",2026-12-15,drug label (class-level warning),human,,"US prescribing information for DISKETS (methadone hydrochloride), FDA label 017058s028 - does NOT mention either of these two drugs.","Re-cited on 2026-12-15: the row previously pointed at the methadone label for every QT pair, which names neither drug for three of them. Each row now cites a label that carries the pair-relevant sentence, read in full.",2026-12-15
+
+---
+
+END OF PART 7 OF 8. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 8 of 8.

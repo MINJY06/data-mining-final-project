@@ -108,11 +108,11 @@ Figure 4 shows every connection between the two compounds of each final pair: sh
 
 **Levorphanol + phencyclidine** (rank 1, score 0.69, potentiation hypothesis, literature supports). Both compounds act at the NMDA receptor and the direction layer finds both blocking it (GRIN1, GRIN2A, GRIN2B). Levorphanol was shown to block NMDA-receptor-mediated neurotoxicity in cultured mouse cortical neurons; phencyclidine is a canonical NMDA channel blocker. No study of the two given together was located, and the levorphanol evidence is mouse neurons in vitro, not humans. Direction calls rest on PubChem assay mode with as little as one active call per gene, so this is the thinnest evidence. [PMID 3039122].
 
-**LSD + mianserin** (rank 2, score 0.53, attenuation hypothesis, literature supports). A 5-HT2A antagonist blunts LSD in humans: ketanserin 40 mg before 200 ug LSD prevented the acute response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics. Mianserin is a 5-HT2A antagonist but was not the drug tested. [PMID 33059356; PMID 36342343].
+**LSD + mianserin** (rank 2, score 0.53, attenuation hypothesis, literature supports). A 5-HT2A antagonist blunts LSD in humans: ketanserin given before 100 ug LSD almost fully blocked the acute subjective response; ketanserin 40 mg given 1 h after 100 ug LSD cut the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics. Mianserin is a 5-HT2A antagonist but was not the drug tested. [PMID 30355445; PMID 36342343].
 
-**LSD + aripiprazole** (rank 3, score 0.50, attenuation hypothesis, literature supports). Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested. [PMID 33059356; PMID 36342343].
+**LSD + aripiprazole** (rank 3, score 0.50, attenuation hypothesis, literature supports). Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested. [PMID 30355445; PMID 36342343].
 
-**Psilocin + mianserin** (rank 4, score 0.48, mixed verdict, literature supports). Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair. [PMID 33059356; PMID 36342343].
+**Psilocin + mianserin** (rank 4, score 0.48, mixed verdict, literature supports). Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair. [PMID 30355445; PMID 36342343].
 
 **Mdma + sertraline** (rank 5, score 0.47, attenuation hypothesis, literature supports). SSRI pretreatment reduces MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological and cardiovascular/vegetative effects except body temperature; paroxetine 20 mg/day for 3 days before 100 mg MDMA markedly decreased physiological and subjective effects despite ~30% higher MDMA plasma levels. MDMA is a transporter substrate/releaser, so blocking SLC6A4 blocks MDMA rather than adding to it. This row read 'contradicts' until the direction layer gained a third category (activates / blocks / releases); with the binary label the verdict was 'potentiation', the opposite of the human data. It now reads 'attenuation' and agrees with these studies. [PMID 10731626; PMID 11106307; PMID 17890444].
 
@@ -233,10 +233,11 @@ Drug labels read in full for the answer key (DailyMed SPL, accessed 2026-12-15):
 
 Literature cited in the pair notes:
 
-- PMID 3039122 (levorphanol NMDA antagonist activity, mouse cortical neurons).
-- PMID 33059356 (ketanserin before LSD, human study).
-- PMID 36342343 (ketanserin after LSD, human study).
-- PMID 10731626 (citalopram before MDMA, human study).
-- PMID 11106307 (paroxetine before MDMA, human study).
-- PMID 17890444 (SSRI + MDMA, human study).
+- PMID 3039122 (Choi 1987, levorphanol NMDA antagonist activity, mouse cortical neurons).
+- PMID 30355445 (Preller 2018, ketanserin before LSD, human study).
+- PMID 33059356 (Holze 2021, LSD dose-response; cited for 'LSD activates HTR2A', not for ketanserin).
+- PMID 36342343 (Becker 2023, ketanserin after LSD, human study).
+- PMID 10731626 (Liechti 2000, citalopram before MDMA, human study).
+- PMID 11106307 (Liechti and Vollenweider 2000, citalopram before MDMA, human study).
+- PMID 17890444 (Farre 2007, paroxetine + MDMA, human study).
 - PMID 17047932 (Tancer and Johanson 2007, fluoxetine + MDMA, human study).

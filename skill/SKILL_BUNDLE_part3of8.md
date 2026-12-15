@@ -33,8 +33,9 @@ sheet and in Table 1.)
 - ClinPGx (formerly PharmGKB), API api.clinpgx.org/v1, accessed 2026-12-14.
 - CTD (Comparative Toxicogenomics Database), Batch Query, downloaded manually by the user under the
   non-commercial terms, accessed 2026-12-14. Cite reference 6 with it.
-- GEO (NCBI), GSE174409, GSE87194, GSE101521, accessed 2026-12-14. All three accessions were
-  confirmed live in GEO on 2026-12-15 (human; 80, 38 and 86 samples).
+- GEO (NCBI), GSE174409, GSE87194, GSE101521, accessed 2026-12-14. All three accessions were confirmed live in GEO on
+  2026-12-15. The SERIES hold 80, 38 and 86 samples; the case/control numbers ANALYSED here are 40,
+  38 and 59 (fact sheet section 7). Those are different counts of different things - do not mix them.
 - PubMed / NCBI E-utilities, accessed 2026-12-14.
 - FDA drug labels and DailyMed (NLM), accessed 2026-12-14 and 2026-12-15.
 - INCB Yellow and Green Lists of internationally controlled substances.
@@ -62,16 +63,43 @@ What they say, and the one claim they do NOT support, is recorded in
 
 ## Literature cited in the pair notes
 
-Every PMID below was fetched from PubMed, not recalled. Keep them exactly as written.
+Every record below was fetched from PubMed on 2026-12-15 (esummary + abstract), not recalled.
+Copy the citation, not just the PMID.
 
-- PMID 3039122 - levorphanol NMDA antagonist activity, mouse cortical neurons.
-- PMID 33059356 - ketanserin before LSD, human study.
-- PMID 36342343 - ketanserin after LSD, human study.
-- PMID 10731626 - citalopram before MDMA, human study.
-- PMID 11106307 - paroxetine before MDMA, human study.
-- PMID 17890444 - SSRI + MDMA, human study.
-- PMID 17047932 - Tancer and Johanson 2007, fluoxetine + MDMA, human study.
+7.  Choi DW, Peters S, Viseskul V. Dextrorphan and levorphanol selectively block N-methyl-D-aspartate
+    receptor-mediated neurotoxicity on cortical neurons. J Pharmacol Exp Ther. 1987;242(2):713-720.
+    PMID 3039122. (levorphanol blocks NMDA-mediated neurotoxicity; mouse cortical neurons, in vitro)
+8.  Preller KH, Burt JB, Ji JL, et al. Changes in global and thalamic brain connectivity in LSD-induced
+    altered states of consciousness are attributable to the 5-HT2A receptor. eLife. 2018;7:e35082.
+    doi:10.7554/eLife.35082. PMID 30355445. (ketanserin given BEFORE 100 ug LSD fully blocked the
+    subjective and neural effects)
+9.  Becker AM, Klaiber A, Holze F, et al. Ketanserin reverses the acute response to LSD in a randomized,
+    double-blind, placebo-controlled, crossover study in healthy participants. Int J Neuropsychopharmacol.
+    2023;26(2):97-106. doi:10.1093/ijnp/pyac075. PMID 36342343. (ketanserin 40 mg 1 h AFTER 100 ug LSD cut
+    the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics)
+10. Holze F, Vizeli P, Ley L, et al. Acute dose-dependent effects of lysergic acid diethylamide in a
+    double-blind placebo-controlled study in healthy subjects. Neuropsychopharmacology. 2021;46(3):537-544.
+    doi:10.1038/s41386-020-00883-6. PMID 33059356. (LSD dose-response; cited ONLY for 'LSD activates
+    HTR2A' in direction_curated.csv - it is NOT a ketanserin study)
+11. Liechti ME, Baumann C, Gamma A, Vollenweider FX. Acute psychological effects of MDMA are attenuated by
+    the serotonin uptake inhibitor citalopram. Neuropsychopharmacology. 2000;22(5):513-521. PMID 10731626.
+12. Liechti ME, Vollenweider FX. The serotonin uptake inhibitor citalopram reduces acute cardiovascular and
+    vegetative effects of MDMA in healthy volunteers. J Psychopharmacol. 2000;14(3):269-274. PMID 11106307.
+    (CITALOPRAM, not paroxetine - an earlier draft of this list mislabelled it)
+13. Farre M, Abanades S, Roset PN, et al. Pharmacological interaction between MDMA (ecstasy) and paroxetine:
+    pharmacological effects and pharmacokinetics. J Pharmacol Exp Ther. 2007;323(3):954-962.
+    doi:10.1124/jpet.107.129056. PMID 17890444. (this is the paroxetine study)
+14. Tancer M, Johanson CE. The effects of fluoxetine on the subjective and physiological effects of MDMA in
+    humans. Psychopharmacology (Berl). 2007;189(4):565-573. doi:10.1007/s00213-006-0576-z. PMID 17047932.
+    (print the year as 2007, the issue year; the epub was 2006 Oct 18)
 
+Two errors were found and fixed on 2026-12-15, both of them descriptions rather than numbers:
+
+- PMID 33059356 was described as 'ketanserin before LSD'. It is Holze 2021, an LSD dose-response study
+  with no ketanserin arm. The ketanserin-pretreatment evidence is reference 8 (PMID 30355445), and the
+  doses previously printed for it (40 mg ketanserin, 200 ug LSD) were in neither paper.
+- PMID 11106307 was described as 'paroxetine before MDMA'. It is a CITALOPRAM study. The answer-key CSV
+  had it right all along; only the reference list was wrong.
 ## What is still not verified
 
 Say this in Limitations rather than hiding it:
@@ -221,62 +249,8 @@ A layer marked NOT collected / NOT used must be named in Limitations and must no
 - Structure grouping: Morgan fingerprint radius 2, 2048 bits, Tanimoto distance, average linkage; cut 0.7 (INCB) and 0.8 (psychiatric).
 - All thresholds (10, 5, 0.7, 0.8, cap 2) are the authors' choices, not taken from the literature.
 
-## 4. Extracted records (Table 1, Fig. S1)
 
-COPY THE TABLE BELOW INTO THE REPORT AS Table 1, EVERY ROW. It must name every database whose
-rows enter the pair score, not only the target-gene ones: a Table 1 with three rows understates
-the database diversity. Counts come straight from the profile files.
+---
 
-| Database | entity type | rows | compounds |
-|---|---|---|---|
-| STRING enrichment (KEGG, Reactome, WikiPathways) | pathway | 2503 | 42 |
-| PubChem BioAssay | gene | 1419 | 48 |
-| CTD | gene | 732 | 44 |
-| ChEMBL | gene | 531 | 39 |
-| PubChem BioAssay | enzyme | 38 | 18 |
-| ClinPGx | enzyme | 31 | 17 |
-| ChEMBL | enzyme | 23 | 9 |
-| **total** | | **5277** | |
-
-- Target-gene rows: 1950 (ChEMBL 531; PubChem BioAssay 1419). Pathway rows: 2503.
-- Median distinct genes per compound by arm: narcotic 7, pesticide 20, psychiatric 44, psychotropic 18.
-- Evidence tiers (rows): ChEMBL: tier 1=531; PubChem BioAssay: tier 1=1326, tier 2=93.
-- PubChem rule: active with potency <= 10 uM = tier 1; active without potency = tier 2; potency > 10 uM dropped.
-- Hub genes removed in the 'no-hub' run (present in >= 25% of compounds): 25 (ABCB1, ADRA1A, ADRA2A, ADRA2B, ADRA2C, AR, CYP2B6, CYP2C19, CYP2C9, CYP2D6, CYP3A4, DRD1, DRD3, HTR1A, HTR2A ...).
-- PubChem BioAssay contains ChEMBL records, so agreement of the two sources is NOT independent confirmation.
-
-## 5. Pair scores (Fig. 2)
-
-- score = 0.4 x target weighted-Jaccard + 0.3 x pathway weighted-Jaccard + 0.3 x mechanism; weights renormalised over layers that have data (target 0.571, pathway 0.429, mechanism 0) for the MAJORITY of pairs, which have no documented enzyme relation. Where one exists the score becomes 0.7 x score_base + 0.3 x mechanism - see section 9 and its CIRCULARITY WARNING; `score_noenzyme` is the enzyme-free, independent score. Entity weights = evidence weight x IDF.
-- Pairs with target-overlap FDR < 0.05: 325 (all genes), 77 (hub genes removed). Robust (top 100 in both runs): 82.
-- The hypergeometric background is the union of observed genes (~400, pharmacologically biased), so p-values are optimistic; rely on ranks and the no-hub run.
-
-Top 10 pairs by score:
-
-| pair | score | shared targets | shared pathways | robust |
-|---|---|---|---|---|
-| levorphanol + phencyclidine | 0.686 | 8 | 49 | True |
-| 2c-b + dmt | 0.577 | 12 | 30 | True |
-| alprazolam + zolpidem | 0.564 | 9 | 14 | True |
-| 2c-b + mescaline | 0.539 | 8 | 27 | False |
-| LSD (lysergide) + mianserin | 0.526 | 16 | 36 | True |
-| dmt + mescaline | 0.516 | 8 | 25 | False |
-| LSD (lysergide) + aripiprazole | 0.499 | 23 | 39 | True |
-| 2c-b + psilocin | 0.486 | 14 | 33 | True |
-| clozapine + fluoxetine | 0.481 | 45 | 87 | True |
-| psilocin + mianserin | 0.477 | 14 | 34 | True |
-
-Robust pairs between different arms (red boxes in Fig. 2), 40 total, strongest first:
-
-| pair | score | shared targets | shared pathways |
-|---|---|---|---|
-| levorphanol + phencyclidine | 0.686 | 8 | 49 |
-| LSD (lysergide) + mianserin | 0.526 | 16 | 36 |
-| LSD (lysergide) + aripiprazole | 0.499 | 23 | 39 |
-| psilocin + mianserin | 0.477 | 14 | 34 |
-| mdma + sertraline | 0.470 | 18 | 35 |
-| mdma + mianserin | 0.462 | 14 | 29 |
-| cocaine + mazindol | 0.450 | 4 | 9 |
-| psilocin + aripiprazole | 0.428 | 17 | 36 |
-| psilocin + sertraline | 0.423 | 11 | 35 |
-| LSD (lysergide) + citalopram | 0.413 | 7 | 24 |
+END OF PART 3 OF 8. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 4 of 8.

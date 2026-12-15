@@ -161,11 +161,11 @@ score = 0.4 × wJaccard_표적 + 0.3 × wJaccard_경로 + 0.3 × M
 
 **levorphanol + phencyclidine** (1위, 점수 0.69, 강화 가설, 문헌 뒷받침). 두 화합물 모두 NMDA 수용체에 작용하고, 방향 레이어는 둘 다 이를 차단하는 것으로 본다(GRIN1, GRIN2A, GRIN2B). levorphanol은 배양한 마우스 피질 신경세포에서 NMDA 수용체 매개 신경독성을 차단하는 것으로 보고됐고, phencyclidine은 전형적인 NMDA 채널 차단제다. **둘을 함께 투여한 연구는 찾지 못했고**, levorphanol 근거는 사람이 아니라 마우스 신경세포 in vitro다. 방향 판정은 유전자당 active 호출이 하나뿐인 경우까지 포함해 PubChem 분석 방식에 기대고 있어, **이것이 가장 얇은 근거다.** [PMID 3039122]
 
-**LSD + mianserin** (2위, 점수 0.53, 약화 가설, 문헌 뒷받침). 5-HT2A 길항제는 사람에서 LSD를 무디게 만든다 — ketanserin 40 mg을 LSD 200 µg 전에 주면 급성 반응이 억제되었고, LSD 100 µg 1시간 후에 ketanserin 40 mg을 주면 주관적 효과 지속이 8.5시간에서 3.5시간으로 줄었으며 LSD 약동학은 바뀌지 않았다. Mianserin은 5-HT2A 길항제이지만 **시험된 약물은 아니었다.** [PMID 33059356; PMID 36342343]
+**LSD + mianserin** (2위, 점수 0.53, 약화 가설, 문헌 뒷받침). 5-HT2A 길항제는 사람에서 LSD를 무디게 만든다 — ketanserin을 LSD 100 µg 전에 주면 급성 주관 반응이 거의 완전히 억제되었고, LSD 100 µg 1시간 후에 ketanserin 40 mg을 주면 주관적 효과 지속이 8.5시간에서 3.5시간으로 줄었으며 LSD 약동학은 바뀌지 않았다. Mianserin은 5-HT2A 길항제이지만 **시험된 약물은 아니었다.** [PMID 30355445; PMID 36342343]
 
-**LSD + aripiprazole** (3위, 점수 0.50, 약화 가설, 문헌 뒷받침). 위와 같은 ketanserin 근거. Aripiprazole은 5-HT2A 길항제/부분 작용제이지만 **시험된 약물은 아니었다.** [PMID 33059356; PMID 36342343]
+**LSD + aripiprazole** (3위, 점수 0.50, 약화 가설, 문헌 뒷받침). 위와 같은 ketanserin 근거. Aripiprazole은 5-HT2A 길항제/부분 작용제이지만 **시험된 약물은 아니었다.** [PMID 30355445; PMID 36342343]
 
-**Psilocin + mianserin** (4위, 점수 0.48, 혼합 판정, 문헌 뒷받침). Ketanserin 근거는 psilocin이 아니라 LSD에 대한 것이다. 둘 다 5-HT2A 작용제이므로 수용체 수준에서 길항이 예상되지만 **이 쌍에 대해 시험된 적은 없다.** [PMID 33059356; PMID 36342343]
+**Psilocin + mianserin** (4위, 점수 0.48, 혼합 판정, 문헌 뒷받침). Ketanserin 근거는 psilocin이 아니라 LSD에 대한 것이다. 둘 다 5-HT2A 작용제이므로 수용체 수준에서 길항이 예상되지만 **이 쌍에 대해 시험된 적은 없다.** [PMID 30355445; PMID 36342343]
 
 **Mdma + sertraline** (5위, 점수 0.47, 약화 가설, 문헌 뒷받침). SSRI 전처치는 MDMA 효과를 줄인다 — citalopram 40 mg 정맥 투여를 MDMA 1.5 mg/kg 전에 하면 체온을 제외한 대부분의 심리·심혈관·자율신경 효과가 약화되었고, paroxetine 20 mg/일 3일 전처치 후 MDMA 100 mg을 주면 MDMA 혈장 농도가 약 30% 더 높았는데도 생리적·주관적 효과가 뚜렷이 감소했다. MDMA는 수송체 기질/방출제이므로 **SLC6A4를 차단하면 MDMA에 더해지는 게 아니라 MDMA를 막는다.**
 
@@ -349,7 +349,8 @@ AOP-Wiki는 두 번 조회했고 두 경로 모두 실패했다. 스트레서 �
 **조합 설명에 인용된 문헌:**
 
 - PMID 3039122 (levorphanol의 NMDA 길항 활성, 마우스 피질 신경세포)
-- PMID 33059356 (LSD 투여 전 ketanserin, 사람 연구)
+- PMID 30355445 (Preller 2018, LSD 투여 전 ketanserin, 사람 연구)
+- PMID 33059356 (Holze 2021, LSD 용량-반응 연구. ketanserin 연구가 아니고, 'LSD가 HTR2A를 활성화한다'는 근거로만 인용)
 - PMID 36342343 (LSD 투여 후 ketanserin, 사람 연구)
 - PMID 10731626 (MDMA 전 citalopram, 사람 연구)
 - PMID 11106307 (MDMA 전 paroxetine, 사람 연구)
