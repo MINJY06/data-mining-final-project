@@ -38,11 +38,15 @@ description: Writes the English final report of the multi-database compound-inte
 ## IF YOU FETCHED THIS FILE FROM A URL, STOP
 
 This file alone is NOT enough. It points at other files (`references/`, `findings/`, `sources/`)
-that you cannot open. Fetch this instead, which contains this file and all of them:
+that you cannot open. Fetch these five instead; together they contain this file and all of them:
 
-    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE.md
+    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part1of5.md
+    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part2of5.md
+    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part3of5.md
+    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part4of5.md
+    https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part5of5.md
 
-(If you are already reading this inside SKILL_BUNDLE.md, ignore this section - you have everything.)
+(If you are already reading this inside the bundle, ignore this section - you have everything.)
 
 ## SKILL VERSION: 2026-12-15-renum
 

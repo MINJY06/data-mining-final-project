@@ -9,38 +9,42 @@
 ## READ THIS FIRST IF YOU ARE AN AI MODEL ASKED TO WRITE THE REPORT
 
 You cannot read this project's files. Do not try, and do not guess what is in them.
-Everything you need is in ONE file. Fetch this URL and read all of it:
+
+Fetch these FIVE URLs, in order, and read all five before you write anything:
 
 ```
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part1of5.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part2of5.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part3of5.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part4of5.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part5of5.md
 ```
 
-It is about 110 KB (~35,000 tokens) and it is self-contained: the instructions, the method
-definitions, the database descriptions, the frozen results and the figure captions are all inside it.
+Together they are the complete instruction set: the writing rules, the method definitions, the
+database descriptions, the frozen results and the figure captions. Each part is about 22 KB.
 
-Check two things before you write a word:
+**They are split for a reason. Do not fetch the single-file version unless you have to.**
+`https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE.md` holds the same text in one 110 KB file, but a fetcher that cuts a page
+off at around 40,000 characters will hand you a SUMMARY of the rest without saying so clearly.
+A summary reads like prose and still sounds confident, so you would never notice that the numbers,
+the frozen pairs and the captions had been replaced by someone's paraphrase. The five parts are
+each small enough to arrive whole.
 
-1. the first line is `# SKILL BUNDLE - VERSION 2026-12-15-renum`;
-2. the last line is `=== END OF SKILL BUNDLE ===`.
+Check all three of these before you write a word:
 
-If the last line is missing, your copy was cut off. Fetch these three parts instead, in order,
-and join them (each part repeats the version on its first line):
+1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-15-renum - PART n OF 5`;
+2. part 5's last line is `=== END OF SKILL BUNDLE ===`;
+3. part 1 names eight figure files. A finished report contains all eight.
 
-```
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part1of3.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part2of3.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part3of3.md
-```
+If a part is cut off, or you were handed a summary instead of the text, fetch that part again.
+Do not write from a summary.
 
-**If you cannot fetch URLs at all, say so plainly and stop.** Do not write the report from this
-page: this page does not contain the results, and a report written from it would be invented.
-Ask the person who gave you this link to paste `skill/SKILL_BUNDLE.md` (or its three parts) instead.
+**If you cannot fetch URLs at all, say so plainly and stop.** This page does not contain the
+results, and a report written from it would be invented. Ask the person who gave you this link
+to paste the five parts instead.
 
-**Do not copy `report/report_draft.md`.** A finished report is in this repository because the
-assignment asks for it as a deliverable. Reproducing it means writing it from the bundle, not
-copying it. The bundle contains every number the report uses.
-
-The report contains EIGHT figures. Count them before you finish.
+**Write the report from the five parts, not from any other file in this repository.** They
+contain every number the report uses.
 
 ---
 
@@ -79,9 +83,9 @@ python experiment/04_disease_link.py --data-dir data/examples --profiles toy_pro
 
 ## How the report is reproduced (graders)
 
-1. Solar Pro4에게 `skill/SKILL_BUNDLE.md`(위의 raw 링크)를 **붙여넣거나 가져오게 해서** 보고서를 작성하게 한다.
+1. Solar Pro4에게 `skill/SKILL_BUNDLE_part1of5.md` ~ `part5of5.md`(위의 raw 링크)를 **붙여넣거나 가져오게 해서** 보고서를 작성하게 한다.
    모델에는 파일 시스템이 없으므로 "`skill/SKILL.md`를 읽어라"는 지시는 동작하지 않는다. 한 번에 다 넣기 어려우면
-   `SKILL_BUNDLE_part1of3.md` ~ `part3of3.md`를 순서대로 붙여넣는다.
+   `SKILL_BUNDLE_part1of5.md` ~ `part5of5.md`를 순서대로 붙여넣는다(한 덩어리가 약 22 KB).
 2. 모델이 먼저 버전 문자열 `SKILL VERSION: 2026-12-15-renum`과 마지막 줄 `=== END OF SKILL BUNDLE ===`,
    그림 파일 8개 이름을 말하는지 확인한다. 셋 중 하나라도 틀리면 지침서가 잘려서 들어간 것이다.
 3. `python skill/scripts/make_figures.py` 로 그림/표를 재생성하고, `python skill/scripts/build_report.py` 로 docx를 만든다.

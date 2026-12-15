@@ -90,7 +90,11 @@ def main():
     write_chunks(text, version)
 
 
-def write_chunks(text, version, target_kb=34):
+# 20 KB, not 34: a URL-fetch test on 2026-12-15 showed that the fetcher cut the 110 KB
+# single-file bundle off at about 40,000 characters and silently handed the reader a MODEL
+# SUMMARY of the rest. A part must stay well under that, because the summary is undetectable
+# from inside - it reads like prose and the reader never learns it lost the numbers.
+def write_chunks(text, version, target_kb=20):
     """Also write the bundle in paste-sized pieces.
 
     A chat box truncates a long paste silently, which is exactly the failure we
@@ -146,6 +150,9 @@ def write_chunks(text, version, target_kb=34):
         dst = SKILL / f"SKILL_BUNDLE_part{i}of{total}.md"
         dst.write_text("\n".join(head + body), encoding="utf-8")
         print(f"  part {i}/{total}: {dst.name}  {len('\n'.join(body).encode('utf-8')) / 1024:.1f} KB")
+        _kb = len('\n'.join(head + body).encode('utf-8')) / 1024
+        if _kb > 30:
+            print(f"  !! part {i} is {_kb:.1f} KB - over the ~30 KB a fetcher will take whole")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,235 @@
+# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 2 OF 5
+
+STOP. This is part 2 of 5. The instructions are incomplete until all 5 parts arrive.
+Reply with exactly `PART 2 OF 5 RECEIVED` and nothing else. Do NOT write the report yet,
+do not summarise, do not comment on the content.
+
+---
+
+## Style
+
+- Active voice, present tense for methods ("We map ..."), past tense for what was found.
+- One idea per paragraph, <= 5 sentences. Prefer "Table 2 lists ..." over repeating its numbers.
+- Use gene symbols in italics only if the symbol is a real HGNC symbol.
+- Report uncertainty explicitly ("candidate", "may", "consistent with").
+
+<!-- ===== END skill/references/report_spec.md ===== -->
+
+---
+
+<!-- ===== BEGIN skill/references/methods_definitions.md ===== -->
+
+# Methods definitions (use this wording; thresholds must match the scripts)
+
+## Identifiers
+- Compounds are identified by INCB IDS code (when available) and PubChem CID (`data/compounds.csv`).
+  Compounds with `cid_status` other than `confirmed` are excluded from scoring and listed as ambiguous/unmatched.
+- Genes/proteins are compared by upper-cased official symbol. Entities from other species are compared by symbol only
+  and flagged in `species`; this is an approximation and a stated limitation.
+
+## Evidence tiers and weights (`experiment/common.py`)
+| tier | meaning | weight |
+|---|---|---|
+| 1 | experimental or expert-curated (e.g. ChEMBL/BindingDB assay, ClinPGx, AOP-Wiki) | 1.0 |
+| 2 | literature text mining | 0.6 |
+| 3 | predicted or neighbour expansion (e.g. STRING neighbour) | 0.3 |
+
+## Differentially expressed genes (disease / neurotoxicity sets)
+A gene is retained if |log2 fold change| >= 1 (about a two-fold difference between treated and control)
+and FDR <= 0.05 (false discovery rate; the expected share of false positives among the retained genes).
+Records without these values (curated associations) are kept as given.
+Microarray and RNA-seq datasets are not merged within one context.
+
+## Evidence from PubChem BioAssay (`experiment/10_collect_profiles.py`)
+Active outcomes with potency <= 10 uM are tier 1; active without a potency value tier 2; potency above 10 uM is dropped (cytotoxic-burst control).
+ChEMBL: human targets with pChEMBL >= 5, tier 1. Pathways: STRING enrichment (KEGG, Reactome, WikiPathways), FDR <= 0.05, >= 2 genes, tier 2.
+
+## Pair score (`experiment/03_score_pairs.py`)
+For compounds A and B, per level L in {target (gene/protein), pathway}:
+
+    w_X(e) = evidence_weight(tier) * IDF(e),   IDF(e) = ln(N / df(e)) / ln(N)   (N = scored compounds, df = compounds containing e)
+    wJaccard_L(A,B) = sum_e min(w_A(e), w_B(e)) / sum_e max(w_A(e), w_B(e))
+
+Hypergeometric tail probability p = P(overlap >= observed) (equivalent to Fisher's exact test), Benjamini-Hochberg FDR over all pairs.
+The gene universe is the union of observed genes, which makes p-values optimistic; ranks are the primary output.
+
+    score = 0.4 * wJaccard_target + 0.3 * wJaccard_pathway + 0.3 * M
+
+M = mechanism term: 1.0 if one compound inhibits an enzyme that the other is a substrate of, 0.5 if both are substrates of one enzyme, else 0.
+Enzyme data: `substrate_of` from ClinPGx (CPIC/DPWG guideline, drug-label annotation or clinical annotation level 1A-2B = tier 1; level 3 of type Metabolism/PK or Dosage = tier 2; level 4 and pseudogenes ignored; genes CYP* and UGT* only);
+`inhibits` from tier-1 activity (ChEMBL pChEMBL >= 5 or PubChem potency <= 10 uM) on the five CYP-panel isoforms CYP1A2, 2C9, 2C19, 2D6, 3A4. Built by `experiment/17_collect_clinpgx.py` and `18_build_enzyme_profiles.py`.
+Combination rule: score_base = 0.571 x target + 0.429 x pathway (weights 0.4 : 0.3 renormalised over the two layers that exist for every pair). If M > 0: score = 0.7 x score_base + 0.3 x M, otherwise score = score_base.
+Reason: enzyme data are incomplete (illicit compounds and pesticides are mostly absent from ClinPGx), so a missing mechanism means "no data" and never lowers a pair. `score_noenzyme` (= score_base) is kept as an independent validation score because the enzyme data and the answer key are both label-based (circular).
+Two runs are always made: all genes, and "no-hub" (entities present in >= 25% of compounds removed). A pair is *robust* if it is in the top 100 of both.
+Weights are a modelling choice, not fitted. The score ranks candidates; it does not estimate effect size or direction.
+Primary analysis uses human genes only; `--species hmr` adds mouse and rat genes collapsed to human symbols (sensitivity analysis).
+
+## Validation (`experiment/06_validate_known_pairs.py`)
+AUROC (Mann-Whitney) of documented interacting pairs vs all other scored pairs, separately for metabolic (PK) and pharmacodynamic (PD) pairs.
+Other pairs contain unknown interactions, so AUROC is conservative. The reference list is `data/known_interactions.csv`.
+Its sources were graded in three steps: a PubMed search for a paper naming both drugs (`25_verify_known_sources.py`),
+a hand review whose verdicts are stored in `data/known_interaction_source_decisions.csv` and applied by
+`26_apply_verified_sources.py`, and finally reading the cited documents themselves (`27_read_source_documents.py`,
+results per document in `data/known_interaction_documents.csv`). Grades: `verified` = a label or paper naming both drugs,
+`class-level` = an official warning or study covering the drug class, `secondary-only` = a secondary document (all
+piperonyl butoxide + pyrethroid pairs). No pair is left without a source; the current counts are in the fact sheet, which
+also reports AUROC by evidence grade. For the additive-sedation pairs no pair-specific primary study exists, so that part
+of the key is class-level by nature. Reading the documents also exposed two defects that the report must state: three QT
+pairs cite a methadone label that names neither of their drugs, and two stored URLs were dead.
+
+## Disease linkage (`experiment/04_disease_link.py`)
+For each pair and disease context, we count shared target genes that belong to the disease gene set and report a
+hypergeometric p-value (background = distinct genes in profiles plus disease genes).
+
+## Direction of effect (`experiment/24_pair_direction.py`)
+For each shared target gene of a candidate pair we ask whether each compound ACTIVATES, BLOCKS or is RELEASED BY
+(is a substrate of) that gene product. The third category is not cosmetic: MDMA and the amphetamines are carried by
+a monoamine transporter and reverse it, so a blocker of that transporter stops them instead of adding to them.
+Sources in order: (0) `data/direction_curated.csv`, hand-entered rows that each carry a verbatim quote from a
+document in hand (FDA labels, one PubMed abstract); (1) ChEMBL curated mechanism (`action_type`, queried off both
+the molecule and its parent); (2) PubChem assay mode (agonist-, antagonist- or releaser-named assay in which the
+compound is Active); otherwise `unknown`. Direction is never guessed from the drug class.
+How two directions combine is stated in the script, not inferred: activates+activates, blocks+blocks and
+releases+releases give `same`; activates+blocks and blocks+releases give `opposite`; activates+releases is left
+unresolved, because a releaser and a receptor agonist do not act on the same axis. Annotated only for the top 12
+robust cross-class pairs. Coverage is low and that is itself a result: ChEMBL holds no curated mechanism row for
+LSD, psilocin, phencyclidine or mianserin, and mianserin is an approved phase-4 drug, so the gap is database
+coverage rather than the compounds being illicit.
+
+## Pharmacological class layer (`experiment/28_pharm_classes.py`, `29_class_layer_eval.py`)
+MeSH pharmacological classes per compound from PubChem PUG-View. Two pair-level variants:
+`class_overlap` = IDF-weighted Jaccard of the two class sets (fails on the blind spot: opioids and
+benzodiazepines share no class either); `cns_depressant` = a PRE-SPECIFIED rule that both compounds
+carry a class from a fixed CNS-depressant list (Narcotics; Analgesics, Opioid; Hypnotics and Sedatives;
+GABA Modulators; Anti-Anxiety Agents; Anesthetics, Intravenous; Adjuvants, Anesthesia; Central Nervous
+System Depressants; Barbiturates). The list was fixed before any AUROC was computed; Anticonvulsants and
+Antipsychotic Agents were deliberately excluded. A post-hoc sensitivity variant drops "Anti-Anxiety
+Agents" and is always labelled post-hoc. NEITHER variant is added to the pair score: both are
+label-based and the sedation pairs in the answer key come from a class-level regulatory warning, so the
+test is partly circular. Report the layer separately, with that caveat, exactly as the enzyme layer.
+
+Triviality check on the final pairs: selection rule 2 requires the two compounds to come from
+different source arms, but an arm records which list a compound came from, not its pharmacology.
+`05_freeze_findings.py` therefore attaches `shared_pharm_classes` and `class_caveat` to every final
+pair from the class layer. A shared class plus a `potentiation` verdict means the pair is close to
+trivial; a shared class with an `attenuation` or `mixed` verdict means the class label is coarse,
+not that the mechanism is shared. Repeat any non-empty caveat in the report text.
+
+## Final pair selection (`experiment/05_freeze_findings.py`)
+Four rules, applied in this order and printed as a funnel when the script runs:
+1. `robust` - top 100 in both the "all" and the "no-hub" ranking.
+2. cross-class - the two compounds belong to different arms (same-arm pairs score high trivially).
+3. evidence - score >= min-score (0.1) and shared entities from >= 2 databases.
+4. direction known - at least one shared target gene whose direction of effect is established for BOTH compounds.
+   Without this a pair cannot be called stronger or weaker, which is the question the project asks. Because
+   direction was annotated only for the top 12 pairs of rule 1-3, this rule selects from within those 12; it is a
+   ranking cut-off, not a hand-picked list.
+The top N by score (default 6) are frozen in `skill/findings/final_pairs.csv`, with per-pair counts of same /
+opposite / unknown shared genes, a `direction_verdict`, a `direction_caveat` (substrate-releaser rule), and
+hand-checked literature notes from `data/pair_literature_notes.csv`. `evidence_table.csv` carries the per-gene
+direction, which Fig. 3 stacks by colour.
+
+<!-- ===== END skill/references/methods_definitions.md ===== -->
+
+---
+
+<!-- ===== BEGIN skill/references/db_descriptions.md ===== -->
+
+# Database descriptions (general; describe only the databases present in the data)
+
+Adapt wording to what was actually extracted (see `data/provenance_log.csv`). One or two sentences each.
+
+- **PubChem (NIH/NLM)** - public chemical database; used for compound identifiers (CID) and structure identity checks via PUG REST.
+- **INCB Yellow/Green Lists** - International Narcotics Control Board lists of internationally controlled narcotic drugs (1961 Convention) and psychotropic substances (1971 Convention); used as the starting compound list. Not identical to national legal lists or to all clinical psychiatric drugs.
+- **AOP-Wiki** - knowledge base of Adverse Outcome Pathways: a molecular initiating event (MIE) leads through key events (KE) to an adverse outcome (AO). Key events can be shared between AOPs.
+- **ChEMBL** - manually curated bioactivity data of small molecules against protein targets (EMBL-EBI).
+- **BindingDB** - measured binding affinities between proteins and small molecules.
+- **LINCS (L1000)** - gene-expression signatures: sets of genes whose expression changes after chemical treatment of cell lines.
+- **GEO (NCBI)** - public repository of expression datasets, used here to derive differentially expressed genes for neurotoxicity or psychiatric disease contexts.
+- **CTD (Comparative Toxicogenomics Database)** - literature-curated chemical-gene-disease relationships.
+- **STRING** - protein association network. Edges combine evidence channels (experiments, curated databases, text mining, co-expression, gene fusion, ...); a combined score is thresholded. Physical and functional networks are distinguished.
+- **ClinPGx (formerly PharmGKB)** - pharmacogenomics knowledge: drug-metabolising genes, star-allele variants, population frequencies, drug label annotations. Used for enzyme relations and inter-individual variability.
+- **ClinicalTrials.gov** - registry of clinical studies; used only to check whether a combination has been studied clinically.
+- **WHO ATC classification** - drug classification; groups N05A (antipsychotics) and N06A (antidepressants) were used to define the psychiatric-drug pool.
+- **NCBI Gene** - gene records; used to determine the species of each PubChem gene ID.
+- **openFDA FAERS** - spontaneous adverse-event reports for drugs (FDA). Tested as an extra layer; not used in the score (see `project_record.md`).
+- **STRING enrichment** - functional enrichment of a gene set against KEGG, Reactome and WikiPathways; used to turn each compound's gene list into pathways.
+- **CTD (Comparative Toxicogenomics Database)** - literature-curated chemical-gene, chemical-disease and gene-disease relations (Davis et al., NAR; cite the current CTD paper and the download date). Used here: curated chemical-gene interactions from the Batch Query, human rows, direct actions only (binding, activity, reaction, response to substance, metabolism, transport), tier 2. Expression-only rows were set aside. The batch query is protected by a bot check; the user downloaded it manually under the non-commercial terms.
+- **AOP-Wiki** - Adverse Outcome Pathways: a molecular initiating event (MIE) leads through key events (KE) to an adverse outcome (AO), and two AOPs can share a key event. Queried through the public JSON API. Two routes were tried and BOTH must be described: (a) by stressor (`experiment/21_aop_wiki.py`) - only 11 of 49 compounds registered, no narcotic, rejected on coverage, fact sheet section 12; (b) by gene (`experiment/22_aop_mie_genes.py`, `23_aop_convergence.py`) - MIE proteins mapped to human genes through the Protein Ontology and UniProt, which lifts coverage to 41 of 49 compounds and produced 4 candidate pairs - ALL FOUR OF WHICH WERE THEN REJECTED on direction of effect, so the usable yield from AOP-Wiki is ZERO pairs (fact sheet section 13). Never list those four as findings. Neither route recovers the additive-sedation blind spot. Results are hypotheses; taxonomic applicability must be quoted for any AOP mentioned.
+- **MeSH Pharmacological Classification (NLM, via PubChem PUG-View)** - the pharmacological category a drug belongs to (for example Narcotics, Hypnotics and Sedatives, GABA Modulators, Hallucinogens). Used as a separate layer that links compounds which share no gene but belong to the same pharmacological category; this is the only layer that recovers the additive-sedation blind spot (fact sheet section 16). It is human-curated, partly circular with the answer key, and never merged into the pair score. The labels also contain errors: MDMA is classified there as an antidepressant and an SSRI, which it is not.
+- **PubMed / NCBI E-utilities** - bibliographic database of biomedical literature. Used to search for a primary source naming both drugs of each pair in the answer key, and to fetch the full bibliographic record (authors, journal, volume, pages) of every cited paper, so that no citation in this project is written from memory (`experiment/25_verify_known_sources.py`, `26_apply_verified_sources.py`, `data/pair_literature_notes.csv`).
+- **Not used:** BindingDB, LINCS, ClinicalTrials.gov - describe them only if the fact sheet's layer-status table says they were collected.
+
+<!-- ===== END skill/references/db_descriptions.md ===== -->
+
+---
+
+<!-- ===== BEGIN skill/references/safety_and_sources.md ===== -->
+
+# Safety scope and source rules
+
+## Scope
+The project analyses public databases and literature. It does not request, and the report must not contain:
+purchase, synthesis, handling, administration or self-experimentation instructions for controlled substances;
+doses; or searches for combinations intended to increase toxicity. Interaction candidates are computational
+hypotheses. They are not therapeutics, clinically validated antidotes, or guidance for treating poisoning or
+choosing medication.
+
+## Wording rules
+- Use: "candidate", "hypothesis", "may", "is consistent with", "shares targets with".
+- Avoid: "proves", "dangerous mixture", "safe", "antidote", "recommended combination".
+- Separate observed facts (database records) from computational predictions (scores, STRING neighbours).
+- Direction (stronger vs weaker effect) is stated only from the `direction_verdict` column of `final_pairs.csv` or a mechanism note there, and always as a hypothesis. Where `direction_caveat` or `class_caveat` is filled in, repeat it; where the verdict rests on genes whose direction is unknown, say so.
+
+## Mandatory disclaimer (put in Limitations, verbatim or very close)
+"These results are computational hypotheses derived from public databases. They do not establish clinical
+effects, are not validated antidotes or therapies, and must not be used for medical decisions or for responding
+to poisoning."
+
+## Allowed sources
+Peer-reviewed papers; official institutions (FDA, EMA, OECD, NIH/NLM/NCBI, EMBL-EBI, INCB, WHO); the databases
+listed in `db_descriptions.md`. Not allowed: blogs, forums, news, or any claim without a traceable source.
+When a blog points to a primary source, cite the primary source only.
+
+## INCB list caveats to mention if relevant
+List rows are not unique compounds; INCB lists differ from national legal lists and from all clinically used
+psychiatric drugs; unmatched or ambiguous PubChem links were excluded rather than guessed.
+
+<!-- ===== END skill/references/safety_and_sources.md ===== -->
+
+---
+
+<!-- ===== BEGIN skill/references/project_record.md ===== -->
+
+# Project record: what was done, why, and what did not work
+
+Use this file for the *reasoning* behind the pipeline (Linking method, Limitations, Conclusion). Numbers are NOT here:
+take them from `skill/findings/fact_sheet.md`. Dead ends are listed on purpose; the report states the important ones.
+
+## Question
+Which compounds (controlled narcotics, psychotropics, psychiatric drugs, pesticides) may interact - strengthening or weakening
+each other's effects - judged from public databases? "Interaction" is operationalised as **overlap of target genes and
+pathways**, plus metabolic (enzyme) evidence where available. The output is a ranked list of computational hypotheses.
+
+## Pipeline (script -> output)
+| step | script | what it does |
+|---|---|---|
+| 1 | `experiment/00*.py` | Build compound pools: INCB Yellow/Green lists matched to PubChem CIDs; WHO ATC N05A/N06A psychiatric drugs; course pesticide list. Count available data per compound. |
+| 2 | `00h_species_filter.py` | Look up the species of every PubChem gene ID in NCBI Gene (human / mouse / rat kept; rodent genes collapsed to the human symbol). |
+| 3 | `00f`, `00i` | Select the final 49 compounds with an explicit rule (see below). |
+| 4 | `10_collect_profiles.py` | Target genes per compound: ChEMBL human targets (pChEMBL >= 5, tier 1); PubChem BioAssay actives (potency <= 10 uM tier 1, active without potency tier 2, weaker dropped). |
+| 5 | `11_collect_pathways.py` | STRING enrichment of each compound's human gene set against KEGG, Reactome, WikiPathways (FDR <= 0.05, >= 2 genes). |
+| 6 | `03_score_pairs.py` | Weighted-Jaccard overlap per level, IDF down-weighting of common entities, hypergeometric p, Benjamini-Hochberg FDR, run with and without hub genes. |
+| 7 | `06_validate_known_pairs.py` | AUROC against `data/known_interactions.csv`. |
+| 8 | `12`, `13` | Adverse-event layer test (openFDA FAERS) - negative result. |
+| 9 | `05_freeze_findings.py` | freeze the final pairs into `skill/findings/` (done; see item 6 and fact sheet section 15). |
+
+## Selection rule for compounds (why these 49)
+- Pool: INCB rows with a PubChem CID; mixtures removed; footnote digits stripped from names.
+- Eligible: max(ChEMBL human targets, PubChem genes) >= 10 and min >= 5. A single database with many genes and nothing else was rejected because it
+  admitted data-poor compounds; requiring both >= 10 was rejected because it dropped clinically central drugs (e.g. methadone, cocaine, phenobarbital).
+- Diversity: cluster by structure (Morgan r=2, 2048 bits, Tanimoto, average linkage, cut 0.7); keep at most 2 per group, ranked by data availability.
+  Grouping by target-set similarity was tried and rejected (degenerate: 23 of 31 compounds fell in one cluster).
+- Psychiatric arm: WHO ATC N05A/N06A, cut 0.8, one per group, top 12. Pesticide arm: PubChem genes >= 10 (ChEMBL has almost no pesticide data - documented exception).
+- Reason for the rule: the professor supplied no psychiatric-drug list we could use, and hand-picking drugs is not defensible; an availability + diversity rule is reproducible.
+- Honest caveat: every threshold is the authors' choice.
