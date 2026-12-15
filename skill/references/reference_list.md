@@ -2,7 +2,10 @@
 
 Every entry below was checked against the publisher's own record (Crossref DOI lookup) or against
 NCBI E-utilities on 2026-12-15. Copy this list into the References section as it stands. Do not add
-a reference that is not here, and do not reword an entry: a citation written from memory is exactly
+a reference that is not here, and do not reword an entry. This governs the REFERENCES SECTION. The
+answer-key CSV cites perhaps ten further papers in its per-pair notes; cite any of those inline as a bare
+'PMID 12345678' where the note is used, and do NOT promote them to the reference list - we have not checked
+them, and a full record for one would have to be written from memory, which is a citation written from memory is exactly
 the error this file exists to prevent.
 
 If you need a source that is not in this list, say in the text that it was not verified rather than

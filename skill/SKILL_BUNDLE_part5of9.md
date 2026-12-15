@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 5 OF 8
+# SKILL BUNDLE - VERSION 2026-12-16-cites - PART 5 OF 9
 
-This is part 5 of 8. The instructions are incomplete until all 8 parts arrive.
+This is part 5 of 9. The instructions are incomplete until all 9 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 5 OF 8 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 5 OF 9 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 7 parts now and write only once you have all 8.
+other 8 parts now and write only once you have all 9.
 
 ---
 
@@ -15,7 +15,7 @@ other 7 parts now and write only once you have all 8.
 - Source: CTD Batch Query 'chemical-gene interactions, curated', exact terms, downloaded by the user from ctdbase.org (non-commercial terms; cite CTD). Human rows only; 732 compound-gene rows for 44 compounds went into the score (tier 2).
 - Only direct interactions (binding, activity, reaction, response to substance, metabolic processing, transport/uptake, synthesis, hydrolysis...) are scored. 3545 human rows that only describe changes in expression, secretion, phosphorylation, methylation or co-treatment were set aside (`data/ctd_expression_only.csv`), to keep the CTD genes closer to 'direct chemical-gene relations' and stop a few large transcriptome studies from supplying most genes of some compounds (e.g. phenobarbital 1,225 human genes before filtering, 29 after). No paper was found that tests this exact filter; CTD itself separates expression from binding/activity actions, but this is the authors' choice. Sensitivity (run 2026-12-14, data/ctd_filter_sensitivity.csv): adding the expression-only rows back as tier 3 changes the ranking very little (Spearman 0.988, top-50 overlap 45/50) and does not change validation (PK AUROC 0.86 vs 0.85), but it raises the number of pairs with target FDR < 0.05 from 325 to 580. So the filter is a precaution, not a decisive step; do not claim it was needed to avoid hub artefacts. CTD genes are 'chemical-related genes', not necessarily binding targets.
 - CTD genes per compound after filtering: median 9, max 68. Not in CTD or no human interaction: 2C-B, amineptine, cyphenothrin (not found), levorphanol and mescaline (no human gene).
-- Sensitivity (with vs without CTD genes): Spearman rank correlation of the pair score 0.969; top-50 pairs shared 45/50; robust pairs kept 76, new 6, lost 4. The ranking is stable, so CTD adds coverage and evidence for existing pairs more than it creates new ones.
+- Sensitivity (with vs without CTD genes): Spearman rank correlation of the pair score 0.969; top-50 pairs shared 45/50; robust pairs kept 76, new 6, lost 4 (i.e. 76+4=80 robust WITHOUT CTD, 76+6=82 WITH it - the 82 of section 5; the three numbers are not meant to sum). The ranking is stable, so CTD adds coverage and evidence for existing pairs more than it creates new ones.
 - Limitation: CTD curation depends on how much each chemical has been studied, so well-studied compounds (cocaine, clozapine, deltamethrin) get more genes than rarely studied ones.
 
 ## 11. Overlap with curated disease gene sets (CTD gene-disease)
@@ -66,7 +66,7 @@ Motivation: the score cannot see 'pharmacodynamic overlap' interactions, where t
 Section 12 entered AOP-Wiki through its stressor lists and failed on coverage. This second attempt enters through the GENE instead, which does not require our compounds to be registered: a compound 'enters' a molecular initiating event (MIE) when one of its human target genes is the protein of that MIE; the AOP's key-event relationships are then walked downstream to get the compound's effect set. A pair whose compounds share NO target gene but whose effect sets intersect is exactly the class the pair score is blind to. Criteria fixed before results were seen.
 
 - This recovers coverage: 41 of 49 compounds enter at least one AOP (vs 11 of 49 by the stressor route), with all four compound classes represented, over 94 AOPs.
-- Gene mapping (`22_aop_mie_genes.py`): of 1,966 AOP-Wiki events, 1,169 are molecular or cellular; only 184 of them carry a Protein Ontology object that resolves to a human gene (148 distinct genes). 607 events have no event components at all and 357 have components but no protein object (e.g. event 1353 'Binding to voltage-gated sodium channel' carries only a GO process), and 30 protein terms had no human descendant in the Protein Ontology. All are listed in `data/aop_mie_unmapped.csv`. Mapping used PR -> human descendant (PR:<UniProt accession>, label '... (human)') -> UniProt gene symbol; protein names were never guessed.
+- Gene mapping (`22_aop_mie_genes.py`): of 1,966 AOP-Wiki events, 1,169 are molecular or cellular; only 184 of them carry a Protein Ontology object that resolves to a human gene (148 distinct genes). 607 events have no event components at all and 357 have components but no protein object (e.g. event 1353 'Binding to voltage-gated sodium channel' carries only a GO process), and 30 protein terms had no human descendant in the Protein Ontology. These are ROW counts in `data/aop_mie_unmapped.csv` (994 rows over 990 events: an event with two protein terms gets a row per term, and a few events map through one term while another fails). Do not add them up and expect 1,169 - count events, not rows. Mapping used PR -> human descendant (PR:<UniProt accession>, label '... (human)') -> UniProt gene symbol; protein names were never guessed.
 
 - Result: 431 pairs share a downstream event, but 425 of them enter through the SAME MIE, i.e. they share a target and the pair score already finds them. Only 6 pairs enter at genuinely different points, and 4 share no target gene at all - the blind-spot class. All 4 of those sit on AOPs whose taxonomic applicability names human. They did not survive verification (see below), so the final count of usable effect-level candidate pairs from AOP-Wiki is ZERO.
 
@@ -153,5 +153,5 @@ Literature checked for these pairs (hand-checked PubMed records, `data/pair_lite
 
 ---
 
-END OF PART 5 OF 8. This part may stop in the middle of a file or a table; that is how it
-was split, not damage. Continue with part 6 of 8.
+END OF PART 5 OF 9. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 6 of 9.

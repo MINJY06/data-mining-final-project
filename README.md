@@ -12,22 +12,23 @@
 
 You cannot read this project's files. Do not try, and do not guess what is in them.
 
-Fetch these 8 URLs, in order, and read all 8 before you write anything:
+Fetch these 9 URLs, in order, and read all 9 before you write anything:
 
 ```
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part1of8.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part2of8.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part3of8.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part4of8.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part5of8.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part6of8.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part7of8.md
-https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part8of8.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part1of9.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part2of9.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part3of9.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part4of9.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part5of9.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part6of9.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part7of9.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part8of9.md
+https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE_part9of9.md
 ```
 
 Together they are the complete instruction set: the writing rules, the method definitions, the
 database descriptions, the frozen results, the figure captions and the tables the report must
-copy. No part is larger than 28 KB.
+copy. No part is larger than 28 KB (28,881 bytes - a fetcher counting CHARACTERS will report a similar but not identical number; that is not a mismatch).
 
 **They are split for a reason. Do not fetch the single-file version unless you have to.**
 `https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE.md` holds the same text in one large file, but a fetcher that cuts a page
@@ -38,8 +39,8 @@ each small enough to arrive whole.
 
 Check all three of these before you write a word:
 
-1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-15-renum - PART n OF 8`;
-2. part 8's last line is `=== END OF SKILL BUNDLE ===`;
+1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-16-cites - PART n OF 9`;
+2. part 9's last line is `=== END OF SKILL BUNDLE ===`;
 3. part 1 names eight figure files. A finished report contains all eight.
 
 If a part is cut off, or you were handed a summary instead of the text, fetch that part again.
@@ -49,7 +50,7 @@ Do not write from a summary.
 results, and a report written from it would be invented. Ask the person who gave you this link
 to paste the parts instead.
 
-**Write the report from those 8 parts, not from any other file in this repository.** They
+**Write the report from those 9 parts, not from any other file in this repository.** They
 contain every number the report uses.
 
 <!-- END bundle-entry -->

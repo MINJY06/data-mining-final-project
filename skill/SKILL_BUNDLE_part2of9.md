@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 2 OF 8
+# SKILL BUNDLE - VERSION 2026-12-16-cites - PART 2 OF 9
 
-This is part 2 of 8. The instructions are incomplete until all 8 parts arrive.
+This is part 2 of 9. The instructions are incomplete until all 9 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 2 OF 8 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 2 OF 9 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 7 parts now and write only once you have all 8.
+other 8 parts now and write only once you have all 9.
 
 ---
 
@@ -168,7 +168,7 @@ through PubChem. The abstract says TWELVE; do not recount from this list.
 - **MeSH Pharmacological Classification (NLM, via PubChem PUG-View)** - the pharmacological category a drug belongs to (for example Narcotics, Hypnotics and Sedatives, GABA Modulators, Hallucinogens). Used as a separate layer that links compounds which share no gene but belong to the same pharmacological category; this is the only layer that recovers the additive-sedation blind spot (fact sheet section 16). It is human-curated, partly circular with the answer key, and never merged into the pair score. The labels also contain errors: MDMA is classified there as an antidepressant and an SSRI, which it is not.
 - **PubMed / NCBI E-utilities** - bibliographic database of biomedical literature. Used to search for a primary source naming both drugs of each pair in the answer key, and to fetch the full bibliographic record (authors, journal, volume, pages) of every cited paper, so that no citation in this project is written from memory (`experiment/25_verify_known_sources.py`, `26_apply_verified_sources.py`, `data/pair_literature_notes.csv`).
 - **FDA drug labels (accessdata.fda.gov) and DailyMed (NLM)** - official prescribing information. Used as the official source behind the documented interactions in the answer key and behind enzyme (CYP) substrate and inhibitor statements, so that a claim rests on a label rather than on memory. Retrieval dates are in `provenance_log.csv`.
-- **WHO documents (extranet.who.int)** - World Health Organization technical documents, used here as the official source for one answer-key mechanism: the WHO Prequalification Vector Control Products assessment of piperonyl butoxide (8 June 2021), which states that it is a synergist that inhibits cytochrome P450 and so raises exposure to a co-applied pyrethroid. Downloaded with permission.
+- **WHO documents (extranet.who.int)** - World Health Organization technical documents, used here as the official source for one answer-key mechanism: the WHO Prequalification Vector Control Products assessment of piperonyl butoxide (8 June 2021), which states that it is a synergist that inhibits the oxidative and esterase-based metabolism of pyrethroids and so prolongs their insecticidal action. NOTE: the document never uses the words 'cytochrome', 'P450' or 'oxidase' (fact sheet section 6). The P450 reading is OURS, inferred from 'oxidative metabolism'; do not attribute it to WHO. Downloaded with permission.
 
 ## QUERIED AND REJECTED - report these as negative results, never as findings
 
@@ -190,7 +190,11 @@ through PubChem. The abstract says TWELVE; do not recount from this list.
 ## Scope
 The project analyses public databases and literature. It does not request, and the report must not contain:
 purchase, synthesis, handling, administration or self-experimentation instructions for controlled substances;
-doses; or searches for combinations intended to increase toxicity. Interaction candidates are computational
+dosing instructions, recommendations or regimens for anyone to follow; or searches for combinations
+intended to increase toxicity. This does NOT ban the dose used in a published human study when it is
+quoted as evidence from a cited paper ('ketanserin 40 mg one hour after 100 ug LSD'): that is a
+description of what an experiment did, and the literature blocks under Table 2 contain several.
+Copy those as they stand. Never turn one into advice, a comparison of strengths, or a suggestion. Interaction candidates are computational
 hypotheses. They are not therapeutics, clinically validated antidotes, or guidance for treating poisoning or
 choosing medication.
 
@@ -224,7 +228,10 @@ psychiatric drugs; unmatched or ambiguous PubChem links were excluded rather tha
 
 Every entry below was checked against the publisher's own record (Crossref DOI lookup) or against
 NCBI E-utilities on 2026-12-15. Copy this list into the References section as it stands. Do not add
-a reference that is not here, and do not reword an entry: a citation written from memory is exactly
+a reference that is not here, and do not reword an entry. This governs the REFERENCES SECTION. The
+answer-key CSV cites perhaps ten further papers in its per-pair notes; cite any of those inline as a bare
+'PMID 12345678' where the note is used, and do NOT promote them to the reference list - we have not checked
+them, and a full record for one would have to be written from memory, which is a citation written from memory is exactly
 the error this file exists to prevent.
 
 If you need a source that is not in this list, say in the text that it was not verified rather than
@@ -257,5 +264,5 @@ Notes from the check, which you may use but need not print:
 
 ---
 
-END OF PART 2 OF 8. This part may stop in the middle of a file or a table; that is how it
-was split, not damage. Continue with part 3 of 8.
+END OF PART 2 OF 9. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 3 of 9.

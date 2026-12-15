@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 7 OF 8
+# SKILL BUNDLE - VERSION 2026-12-16-cites - PART 7 OF 9
 
-This is part 7 of 8. The instructions are incomplete until all 8 parts arrive.
+This is part 7 of 9. The instructions are incomplete until all 9 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 7 OF 8 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 7 OF 9 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 7 parts now and write only once you have all 8.
+other 8 parts now and write only once you have all 9.
 
 ---
 
@@ -169,10 +169,10 @@ fluvoxamine,phenelzine,PD,serotonin syndrome (SSRI + MAOI),drug labels,class-lev
 pethidine,phenelzine,PD,serotonin syndrome / hypertensive crisis with MAOI,drug labels,verified,https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/005010s055lbl.pdf,Demerol label: contraindicated with MAOIs (boxed warning),2026-12-14,drug label naming both drugs,human (label); supporting animal study,3345281,"US prescribing information for NARDIL (phenelzine sulfate), FDA label 011909s036: concomitant use with meperidine is contraindicated. US prescribing information for DEMEROL (meperidine), FDA label 005010s055: boxed warning on MAOI interactions, contraindicated within 14 days. Supporting animal study: Mackenzie JE, Frank LW. Br J Anaesth. 1988;60(2):216-21.","Both labels were read and both name the other drug: NARDIL contraindicates concomitant meperidine, and the DEMEROL boxed warning states that concomitant MAOI use can result in coma, severe respiratory depression, cyanosis and hypotension. This replaces the earlier note that the pair rested on a rabbit study.",2026-12-14
 mdma,phenelzine,PD,serotonin syndrome / hypertensive crisis with MAOI,drug labels,class-level,,"only MDMA + moclobemide fatal cases (Finland, Australia) found; moclobemide is a reversible MAOI-A, not phenelzine",2026-12-14,class document or class-level study,human,12603236;21570786,"Vuori E, Henry JA, Ojanpera I, Nieminen R, Savolainen T, Wahlsten P, Jantti M. Death following ingestion of MDMA (ecstasy) and moclobemide. Addiction. 2003;98(3):365-8. / Pilgrim JL, Gerostamoulos D, Woodford N, Drummer OH. Serotonin toxicity involving MDMA (ecstasy) and moclobemide. Forensic Sci Int. 2012;215(1-3):184-8.","Fatal serotonin toxicity is documented for MDMA with the MAOI moclobemide, not with phenelzine. Supported at MAOI class level only. Was 'not-found'.",2026-12-14
 amphetamine,phenelzine,PD,serotonin syndrome / hypertensive crisis with MAOI,drug labels,verified,https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/021303s032lbl.pdf,"Adderall XR (mixed amphetamine salts) label: contraindicated with MAOIs, hypertensive crisis; single-ingredient amphetamine label not checked",2026-12-14,primary pair-specific,human,14304064,"Lloyd JT, Walker DR. Death after combined dexamphetamine and phenelzine. Br Med J. 1965;2(5454):168-9.",Fatal case report naming both drugs.,2026-12-14
-mdma,fluoxetine,PD,serotonergic interaction (MDMA + SSRI),literature,verified,https://link.springer.com/content/pdf/10.1007/s00213-006-0576-z.pdf,Tancer & Johanson 2006 Psychopharmacology: fluoxetine attenuated most positive MDMA effects (n=8),2026-12-14,primary pair-specific,human,17047932,"Tancer M, Johanson CE. The effects of fluoxetine on the subjective and physiological effects of 3,4-methylenedioxymethamphetamine (MDMA) in humans. Psychopharmacology (Berl). 2007;189(4):565-73.","CORRECTION of an earlier decision in this file. The PubMed relevance search did not surface this paper, so the pair was briefly downgraded to class-level. Reading the document stored in the answer key showed it IS a controlled human study of exactly this pair: fluoxetine 20 mg daily attenuated most positive subjective effects of 1.5 mg/kg MDMA and reduced the heart-rate increase, in 8 recreational MDMA users. Restored to verified.",2026-12-14
+mdma,fluoxetine,PD,serotonergic interaction (MDMA + SSRI),literature,verified,https://link.springer.com/content/pdf/10.1007/s00213-006-0576-z.pdf,Tancer & Johanson 2007 (epub 2006) Psychopharmacology: fluoxetine attenuated most positive MDMA effects (n=8),2026-12-14,primary pair-specific,human,17047932,"Tancer M, Johanson CE. The effects of fluoxetine on the subjective and physiological effects of 3,4-methylenedioxymethamphetamine (MDMA) in humans. Psychopharmacology (Berl). 2007;189(4):565-73.","CORRECTION of an earlier decision in this file. The PubMed relevance search did not surface this paper, so the pair was briefly downgraded to class-level. Reading the document stored in the answer key showed it IS a controlled human study of exactly this pair: fluoxetine 20 mg daily attenuated most positive subjective effects of 1.5 mg/kg MDMA and reduced the heart-rate increase, in 8 recreational MDMA users. Restored to verified.",2026-12-14
 mdma,sertraline,PD,serotonergic interaction (MDMA + SSRI),literature,class-level,,no sertraline/paroxetine-MDMA study found in this search,2026-12-14,class document or class-level study,human,10731626;17890444,"Liechti ME, Baumann C, Gamma A, Vollenweider FX. Acute psychological effects of MDMA are attenuated by the serotonin uptake inhibitor citalopram. Neuropsychopharmacology. 2000;22(5):513-21. / Farre M et al. J Pharmacol Exp Ther. 2007;323(3):954-62.","No human study of MDMA with sertraline specifically was found. Human evidence exists for two other SSRIs (citalopram, paroxetine), so the pair is supported at the SSRI class level only. Was 'not-found'.",2026-12-14
 
 ---
 
-END OF PART 7 OF 8. This part may stop in the middle of a file or a table; that is how it
-was split, not damage. Continue with part 8 of 8.
+END OF PART 7 OF 9. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 8 of 9.

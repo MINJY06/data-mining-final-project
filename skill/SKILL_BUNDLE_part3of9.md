@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 3 OF 8
+# SKILL BUNDLE - VERSION 2026-12-16-cites - PART 3 OF 9
 
-This is part 3 of 8. The instructions are incomplete until all 8 parts arrive.
+This is part 3 of 9. The instructions are incomplete until all 9 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 3 OF 8 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 3 OF 9 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 7 parts now and write only once you have all 8.
+other 8 parts now and write only once you have all 9.
 
 ---
 
@@ -252,5 +252,5 @@ A layer marked NOT collected / NOT used must be named in Limitations and must no
 
 ---
 
-END OF PART 3 OF 8. This part may stop in the middle of a file or a table; that is how it
-was split, not damage. Continue with part 4 of 8.
+END OF PART 3 OF 9. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 4 of 9.

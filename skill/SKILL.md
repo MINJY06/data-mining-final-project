@@ -19,9 +19,9 @@ guess returns 404 with no fallback.
 
 (If you are already reading this inside the bundle, ignore this section - you have everything.)
 
-## SKILL VERSION: 2026-12-15-renum
+## SKILL VERSION: 2026-12-16-cites
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-15-renum`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-16-cites`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -42,7 +42,10 @@ reproducibility from this skill, and brevity. Prefer figures and tables over pro
 8. `skill/references/reference_list.md` - the VERIFIED reference list. The References section is a copy of it. Never write a citation from memory, and never add one that is not in that file.
 9. `skill/findings/final_pairs.csv` and `evidence_table.csv` - the FROZEN final pairs, with direction counts, verdict, caveats and literature notes (`evidence_table.csv` also carries the per-gene direction)
 10. `skill/sources/attempt_log.md`        - table of attempts, failures and decisions (use for Limitations and Methods)
-11. `skill/sources/` also holds everything else the report needs, copied in on every build so that this skill is self-contained:
+11. `skill/sources/` also holds everything else the report needs, copied in on every build so that this skill is
+    self-contained. IF YOU ARE READING THE BUNDLE rather than the repository, you hold only the files the bundle
+    lists in its header - that is the complete set you are expected to write from, and nothing else is needed.
+    Do not go looking for a file the bundle does not carry, and do not report its absence as a defect:
     - `provenance_log.csv` - retrieval dates for the database citations in the References section
     - `pair_literature_notes.csv`, `direction_curated.csv` - the PubMed IDs and document quotes behind the pairs and the direction calls
     - `known_interactions.csv`, `known_interaction_documents.csv` - the reference pairs, their source URLs, verification grades and access dates

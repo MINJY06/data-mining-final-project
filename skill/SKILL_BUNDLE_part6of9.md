@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 6 OF 8
+# SKILL BUNDLE - VERSION 2026-12-16-cites - PART 6 OF 9
 
-This is part 6 of 8. The instructions are incomplete until all 8 parts arrive.
+This is part 6 of 9. The instructions are incomplete until all 9 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 6 OF 8 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 6 OF 9 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 7 parts now and write only once you have all 8.
+other 8 parts now and write only once you have all 9.
 
 ---
 
@@ -19,7 +19,7 @@ The blind spot of this project is that the score asks only 'do these two compoun
 Two variants were computed, and only the second one works:
 
 - `class_overlap` (IDF-weighted Jaccard of the two class sets, the same shape as the target and pathway levels): sedation pairs AUROC 0.55. It FAILS, and the reason is instructive: opioids are classed as Narcotics / Analgesics, Opioid and benzodiazepines as GABA Modulators / Hypnotics and Sedatives, so the two groups share no class either. Sharing a label is just as blind as sharing a gene.
-- `cns_depressant` (a PRE-SPECIFIED rule: both compounds carry a class from a fixed list of CNS-depressant classes): sedation pairs AUROC **0.98** (p 9.9e-100, n=28), against **0.37** for the main score on the same pairs. All 28 sedation pairs are flagged.
+- `cns_depressant` (a PRE-SPECIFIED rule: both compounds carry a class from a fixed list of CNS-depressant classes): sedation pairs AUROC **0.98** (p 9.9e-100, n=28), The p-value is scipy mannwhitneyu's NORMAL APPROXIMATION on an almost binary rule, where the tie correction shrinks the variance; read it as 'very small', never as a calibrated number, and never report it to two digits as if it were one. The AUROC is the result; the p is not. against **0.37** for the main score on the same pairs. All 28 sedation pairs are flagged.
 
 Three things must be said with this result, in the report:
 
@@ -175,5 +175,5 @@ that also shares a MeSH pharmacological class is less cross-mechanism than its a
 
 ---
 
-END OF PART 6 OF 8. This part may stop in the middle of a file or a table; that is how it
-was split, not damage. Continue with part 7 of 8.
+END OF PART 6 OF 9. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 7 of 9.

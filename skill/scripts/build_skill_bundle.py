@@ -37,6 +37,9 @@ PARTS = [
     "sources/table_pgx.md",
     "sources/pair_literature_notes.csv",
     "sources/known_interactions.csv",
+    # The fact sheet tells the reader the live replacements for two dead FDA URLs are "in the
+    # document table". Without this file that sentence points at nothing a fetching reader can reach.
+    "sources/known_interaction_documents.csv",
     "sources/provenance_log.csv",
 ]
 
@@ -217,7 +220,7 @@ def write_readme_block(version):
     body += ["```", "",
              "Together they are the complete instruction set: the writing rules, the method definitions, the",
              "database descriptions, the frozen results, the figure captions and the tables the report must",
-             f"copy. No part is larger than {kb:.0f} KB.", "",
+             f"copy. No part is larger than {kb:.0f} KB ({kb * 1024:,.0f} bytes - a fetcher counting CHARACTERS will report a similar but not identical number; that is not a mismatch).", "",
              "**They are split for a reason. Do not fetch the single-file version unless you have to.**",
              f"`{RAW}SKILL_BUNDLE.md` holds the same text in one large file, but a fetcher that cuts a page",
              "off at around 40,000 characters will hand you a SUMMARY of the rest without saying so clearly.",

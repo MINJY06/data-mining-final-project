@@ -3,7 +3,11 @@
 ## Scope
 The project analyses public databases and literature. It does not request, and the report must not contain:
 purchase, synthesis, handling, administration or self-experimentation instructions for controlled substances;
-doses; or searches for combinations intended to increase toxicity. Interaction candidates are computational
+dosing instructions, recommendations or regimens for anyone to follow; or searches for combinations
+intended to increase toxicity. This does NOT ban the dose used in a published human study when it is
+quoted as evidence from a cited paper ('ketanserin 40 mg one hour after 100 ug LSD'): that is a
+description of what an experiment did, and the literature blocks under Table 2 contain several.
+Copy those as they stand. Never turn one into advice, a comparison of strengths, or a suggestion. Interaction candidates are computational
 hypotheses. They are not therapeutics, clinically validated antidotes, or guidance for treating poisoning or
 choosing medication.
 

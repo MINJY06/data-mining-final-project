@@ -1,22 +1,22 @@
-# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 1 OF 8
+# SKILL BUNDLE - VERSION 2026-12-16-cites - PART 1 OF 9
 
-This is part 1 of 8. The instructions are incomplete until all 8 parts arrive.
+This is part 1 of 9. The instructions are incomplete until all 9 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 1 OF 8 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 1 OF 9 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 7 parts now and write only once you have all 8.
+other 8 parts now and write only once you have all 9.
 
 ---
 
-# SKILL BUNDLE - VERSION 2026-12-15-renum
+# SKILL BUNDLE - VERSION 2026-12-16-cites
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-15-renum`.
+1. State the version: `SKILL VERSION: 2026-12-16-cites`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -65,9 +65,9 @@ guess returns 404 with no fallback.
 
 (If you are already reading this inside the bundle, ignore this section - you have everything.)
 
-## SKILL VERSION: 2026-12-15-renum
+## SKILL VERSION: 2026-12-16-cites
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-15-renum`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-16-cites`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -88,7 +88,10 @@ reproducibility from this skill, and brevity. Prefer figures and tables over pro
 8. `skill/references/reference_list.md` - the VERIFIED reference list. The References section is a copy of it. Never write a citation from memory, and never add one that is not in that file.
 9. `skill/findings/final_pairs.csv` and `evidence_table.csv` - the FROZEN final pairs, with direction counts, verdict, caveats and literature notes (`evidence_table.csv` also carries the per-gene direction)
 10. `skill/sources/attempt_log.md`        - table of attempts, failures and decisions (use for Limitations and Methods)
-11. `skill/sources/` also holds everything else the report needs, copied in on every build so that this skill is self-contained:
+11. `skill/sources/` also holds everything else the report needs, copied in on every build so that this skill is
+    self-contained. IF YOU ARE READING THE BUNDLE rather than the repository, you hold only the files the bundle
+    lists in its header - that is the complete set you are expected to write from, and nothing else is needed.
+    Do not go looking for a file the bundle does not carry, and do not report its absence as a defect:
     - `provenance_log.csv` - retrieval dates for the database citations in the References section
     - `pair_literature_notes.csv`, `direction_curated.csv` - the PubMed IDs and document quotes behind the pairs and the direction calls
     - `known_interactions.csv`, `known_interaction_documents.csv` - the reference pairs, their source URLs, verification grades and access dates
@@ -197,5 +200,5 @@ Captions: at most two sentences, state what is plotted and the key take-away.
 
 ---
 
-END OF PART 1 OF 8. This part may stop in the middle of a file or a table; that is how it
-was split, not damage. Continue with part 2 of 8.
+END OF PART 1 OF 9. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 2 of 9.
