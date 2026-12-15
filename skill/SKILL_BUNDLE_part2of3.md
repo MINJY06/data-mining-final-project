@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-15-fig6 - PART 2 OF 3
+# SKILL BUNDLE - VERSION 2026-12-15-renum - PART 2 OF 3
 
 STOP. This is part 2 of 3. The instructions are incomplete until all 3 parts arrive.
 Reply with exactly `PART 2 OF 3 RECEIVED` and nothing else. Do NOT write the report yet,
@@ -220,7 +220,7 @@ Robust pairs between different arms (red boxes in Fig. 2), 40 total, strongest f
 | psilocin + sertraline | 0.423 | 11 | 35 |
 | LSD (lysergide) + citalopram | 0.413 | 7 | 24 |
 
-## 6. Validation against documented interactions (Fig. 4)
+## 6. Validation against documented interactions (Fig. 5)
 
 - Reference list `data/known_interactions.csv`: 60 pairs (46 pharmacodynamic, 14 metabolic). Sources were searched but only partly verified (see status counts below); the report must cite the URLs in the CSV and say which pairs are class-level only.
 - Metric: AUROC of documented pairs vs all other pairs (other pairs include unknown interactions, so AUROC is conservative). 0.5 = chance.
@@ -274,7 +274,7 @@ Combined-score AUROC by evidence quality of the reference pairs (n = pairs; top1
 | verified only (drug-specific primary source) | 0.95 (0.00084), n=4, 3 | 0.81 (0.00061), n=9, 5 |
 | all except the 7 piperonyl-butoxide pairs | 0.92 (5.1e-05), n=7, 4 | 0.56 (0.086), n=46, 9 |
 
-Split of the PD pairs: sedation pairs (opioid/barbiturate + benzodiazepine, 28 pairs) AUROC 0.37; serotonergic, MAOI and QT pairs (18 pairs) AUROC 0.86 (p 1.1e-07), top10% 9. The SAME split on `score_noenzyme`, which is what the Fig. 4 take-away quotes because that is the independent score: sedation 0.41, serotonergic/MAOI/QT 0.76; and PK on verified+class-level pairs without the piperonyl-butoxide rows 0.80. So the PD failure is concentrated in additive-sedation pairs (the two drugs act on different targets: opioid receptors vs GABA-A); pairs that share serotonin or monoamine targets are ranked well. All these pairs are class-level or verified, but the split was chosen after seeing the data (exploratory).
+Split of the PD pairs: sedation pairs (opioid/barbiturate + benzodiazepine, 28 pairs) AUROC 0.37; serotonergic, MAOI and QT pairs (18 pairs) AUROC 0.86 (p 1.1e-07), top10% 9. The SAME split on `score_noenzyme`, which is what the Fig. 5 take-away quotes because that is the independent score: sedation 0.41, serotonergic/MAOI/QT 0.76; and PK on verified+class-level pairs without the piperonyl-butoxide rows 0.80. So the PD failure is concentrated in additive-sedation pairs (the two drugs act on different targets: opioid receptors vs GABA-A); pairs that share serotonin or monoamine targets are ranked well. All these pairs are class-level or verified, but the split was chosen after seeing the data (exploratory).
 
 Note: the high PK result in the full list is helped by the 7 piperonyl-butoxide pairs, which have the weakest sources; without them PK has only 7 pairs and the estimate is unstable. State this in the report.
 

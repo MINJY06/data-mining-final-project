@@ -3,7 +3,7 @@
 Why this exists. The reader we test with (Solar) has no access to the file
 system: it only sees what is pasted into the message. So "read skill/SKILL.md"
 is not a thing it can do, and any file left out of the paste simply does not
-exist for it. Two reproduction runs in a row silently dropped Fig. 6 because
+exist for it. Two reproduction runs in a row silently dropped Fig. 4 because
 the instruction naming it was in a file that never reached the model.
 
 This writes skill/SKILL_BUNDLE.md: every instruction file, in reading order,

@@ -8,7 +8,7 @@ to see what is missing before trusting it:
 
 It reports, from the frozen data rather than from a hard-coded list:
   - every figure file that exists but is not inserted
-  - whether Fig. 6 opens Results 5.3, as the spec requires
+  - whether Fig. 4 opens Results 5.3, as the spec requires
   - whether every figure is cited in the body text, not only inserted
   - whether each final pair and each mandatory caveat is written up
   - the body word count against the limit
@@ -41,13 +41,13 @@ def main(path):
     for f in set(inserted) - set(figs):
         checks.append((f"figure referenced but no such file: {f}", False, "file does not exist"))
 
-    # 2. Fig. 6 has to open Results 5.3 (it is the map for the per-pair paragraphs)
+    # 2. Fig. 4 has to open Results 5.3 (it is the map for the per-pair paragraphs)
     body = text
-    if "fig6_pair_paths.png" in body and "### 5.3" in body:
+    if "fig4_pair_paths.png" in body and "### 5.3" in body:
         after = body.split("### 5.3", 1)[1]
         first_pair = after.find("**")
-        fig6 = after.find("fig6_pair_paths.png")
-        checks.append(("Fig. 6 opens Results 5.3", 0 <= fig6 < first_pair,
+        fig6 = after.find("fig4_pair_paths.png")
+        checks.append(("Fig. 4 opens Results 5.3", 0 <= fig6 < first_pair,
                        "yes" if 0 <= fig6 < first_pair else "not at the start of 5.3"))
 
     # 3. figures must be cited in the text, not only pasted in

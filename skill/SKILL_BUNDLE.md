@@ -1,10 +1,10 @@
-# SKILL BUNDLE - VERSION 2026-12-15-fig6
+# SKILL BUNDLE - VERSION 2026-12-15-renum
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-15-fig6`.
+1. State the version: `SKILL VERSION: 2026-12-15-renum`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -13,9 +13,9 @@ The figure files that must each appear once in the report, inserted AND cited in
   - figures/fig1_selection_funnel.png
   - figures/fig2_top_pairs.png
   - figures/fig3_evidence_breakdown.png
-  - figures/fig4_validation_ranks.png
-  - figures/fig5_pgx_matrix.png
-  - figures/fig6_pair_paths.png
+  - figures/fig4_pair_paths.png
+  - figures/fig5_validation_ranks.png
+  - figures/fig6_pgx_matrix.png
   - figures/figS1_data_coverage.png
   - figures/figS2_score_distribution.png
 
@@ -35,9 +35,9 @@ description: Writes the English final report of the multi-database compound-inte
 <!-- 한국어 메모: 이 파일은 Solar Pro4가 읽는 지침서입니다. 영문 보고서 품질을 위해 본문은 영어로 둡니다.
      보고서 문장이 마음에 안 들면 report/ 파일을 고치지 말고 이 파일(또는 references/)의 지침을 고치세요. -->
 
-## SKILL VERSION: 2026-12-15-fig6
+## SKILL VERSION: 2026-12-15-renum
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-15-fig6`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-15-renum`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -71,7 +71,7 @@ reproducibility from this skill, and brevity. Prefer figures and tables over pro
 1. **Do not choose or change the conclusions.** The final pairs are exactly the rows of `final_pairs.csv`, in that order. The overall conclusion (which layers work, which do not) is the one in `fact_sheet.md`; do not soften or reverse it.
 2. **Every number must come from a file** listed above, preferably `fact_sheet.md` (counts, scores, p-values, thresholds). Never estimate or invent numbers, genes, pathways, trials or citations.
 3. Describe as *used* only the databases listed as done in the layer-status table of `fact_sheet.md`. Layers whose status in that table contains NOT USED (for example FAERS, AOP-Wiki) go into Limitations or Negative results, never into Results. No layer is marked 'NOT collected'; resources that were never collected at all are listed at the end of `db_descriptions.md` and belong in Limitations as future work.
-4. Use the generated figures and tables unchanged (`report/figures/*.png`; the tables are copied into `skill/sources/`). THERE ARE EIGHT FIGURE FILES - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_validation_ranks, fig5_pgx_matrix, fig6_pair_paths, figS1_data_coverage, figS2_score_distribution - and a finished report contains all eight. Count them before you finish. Every figure that exists must be inserted with the caption from `figure_captions.md`, cited in the text, and followed by its take-away in your own words. Do not mention a figure whose file does not exist.
+4. Use the generated figures and tables unchanged (`report/figures/*.png`; the tables are copied into `skill/sources/`). THERE ARE EIGHT FIGURE FILES - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution - and a finished report contains all eight. Count them before you finish. Every figure that exists must be inserted with the caption from `figure_captions.md`, cited in the text, and followed by its take-away in your own words. Do not mention a figure whose file does not exist.
 5. Language: English only. Neutral, concise academic style. Call results *candidates* or *hypotheses*; never "proven", "dangerous combination" or "antidote".
 6. No dosage, synthesis, acquisition or use instructions. Include the mandatory disclaimer from `safety_and_sources.md`.
 7. Outside sources: only peer-reviewed papers or official institutions (e.g. FDA, OECD, NIH). No blogs or sources without provenance. If a claim has no source in the provided files, omit it.
@@ -81,22 +81,22 @@ reproducibility from this skill, and brevity. Prefer figures and tables over pro
 
 ```powershell
 python skill/scripts/make_figures.py        # writes report/figures/*.png and report/tables/*.md  (Fig. 1, 2, 4, S1, Table 1; Fig. 3 and Table 2 after freezing)
-python skill/scripts/make_pair_path_figure.py   # writes report/figures/fig6_pair_paths.png (needs networkx; run after freezing)
+python skill/scripts/make_pair_path_figure.py   # writes report/figures/fig4_pair_paths.png (needs networkx; run after freezing)
 python skill/scripts/build_fact_sheet.py    # writes skill/findings/fact_sheet.md and figure_captions.md
 # write report/report_draft.md following report_spec.md
 python skill/scripts/build_report.py --max-words 3500   # writes report/final_report.docx and warns on length
-python experiment/check_report.py            # checks the draft: all eight figures inserted AND cited, Fig. 6 opening 5.3,
+python experiment/check_report.py            # checks the draft: all eight figures inserted AND cited, Fig. 4 opening 5.3,
                                              # every frozen pair and caveat present, word count. Run it before calling the report done.
 ```
 
 # Pending parts (state of the project when this skill was written)
 
-The compound list, target/pathway profiles, pair scores, validation and figures 1, 2, 4, 5, S1, S2 are finished. Figures 3 and 6 exist as well (both need the frozen pairs, which are frozen): Fig. 3 goes in Results 5.2 and Fig. 6 in Results 5.3. There are EIGHT figures in total (1, 2, 3, 4, 5, 6, S1, S2) and every one of them must appear in the report. The enzyme + pharmacogenomics layer (ClinPGx) is finished (fact sheet section 9, Fig. 5, Table PGx); mind its CIRCULARITY WARNING.
+The compound list, target/pathway profiles, pair scores, validation and figures 1, 2, 5, 6, S1, S2 are finished. Figures 3 and 4 exist as well (both need the frozen pairs, which are frozen): Fig. 3 goes in Results 5.2 and Fig. 4 in Results 5.3. There are EIGHT figures in total (1, 2, 3, 4, 5, 6, S1, S2) and every one of them must appear in the report. The enzyme + pharmacogenomics layer (ClinPGx) is finished (fact sheet section 9, Fig. 6, Table PGx); mind its CIRCULARITY WARNING.
 The CTD chemical-gene layer (section 10), the CTD disease-gene analysis (section 11) and the GEO disease layer (section 7). Frame section 7 exactly as the fact sheet does: the pair-level overlap test is a NULL result (no compound reaches significance) and must be reported as such, while the individual genes it names may still be listed descriptively, together with the explicit statement that no pair-level association was found and that the pair-level p-values are not evidence are finished. AOP-Wiki was tried twice: the stressor route failed on coverage (section 12) and the gene route (section 13) gave 41/49 coverage and 4 effect-level candidates, all of which were then REJECTED because the direction of effect was opposite to what the AOP requires. Describe both routes and the rejection; AOP-Wiki contributes no pair, and neither route fixes the additive-sedation blind spot. Never list the four AOP-58 pairs as findings.
-The pharmacological class layer (fact sheet section 16) is the one repair of the blind spot that worked: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the sedation pairs the score misses (0.37). Whenever the blind spot or Fig. 4 is discussed, give BOTH numbers and the three caveats in section 16 - it is partly circular, it fixes only that one case, and our own pre-specified class list has a flaw we left visible. Never merge it into the pair score and never call it a discovery. The pairs the rule flags beyond the answer key are split into three groups in section 16 and must be written up that way: list ONLY the 6 opioid + phenobarbital pairs of group B, as the concrete face of the blind spot (three of them share no gene at all and score 0.00); give group A one sentence as trivial; present group C as our own false positives, not as candidates. Never print all 38 as one table and never add any of them to the frozen final pairs. The same class data is also attached to the final pairs as a triviality check (`shared_pharm_classes`, `class_caveat`): every non-empty `class_caveat` must appear in the text of 5.3, and cocaine + mazindol must be written up as near-trivial in mechanism (both dopamine uptake inhibitors, direction layer agreeing) as well as the only final pair with no literature.
+The pharmacological class layer (fact sheet section 16) is the one repair of the blind spot that worked: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the sedation pairs the score misses (0.37). Whenever the blind spot or Fig. 5 is discussed, give BOTH numbers and the three caveats in section 16 - it is partly circular, it fixes only that one case, and our own pre-specified class list has a flaw we left visible. Never merge it into the pair score and never call it a discovery. The pairs the rule flags beyond the answer key are split into three groups in section 16 and must be written up that way: list ONLY the 6 opioid + phenobarbital pairs of group B, as the concrete face of the blind spot (three of them share no gene at all and score 0.00); give group A one sentence as trivial; present group C as our own false positives, not as candidates. Never print all 38 as one table and never add any of them to the frozen final pairs. The same class data is also attached to the final pairs as a triviality check (`shared_pharm_classes`, `class_caveat`): every non-empty `class_caveat` must appear in the text of 5.3, and cocaine + mazindol must be written up as near-trivial in mechanism (both dopamine uptake inhibitors, direction layer agreeing) as well as the only final pair with no literature.
 Direction of effect (fact sheet section 14) annotates the top 12 cross-class pairs only: use it whenever those pairs are discussed, and ALWAYS repeat the MDMA + SSRI correction stated there (high score does not mean potentiation).
-The final pairs are now FROZEN (fact sheet section 15, `skill/findings/final_pairs.csv`, Fig. 3, Fig. 6, Table 2). Write Results 5.2 and 5.3 from them, and:
-- OPEN 5.3 WITH Fig. 6 (`figures/fig6_pair_paths.png`), before the per-pair paragraphs. It is the map of every route between the two compounds of a pair, and it prints each pair's unknown-direction count under its panel. A report that reaches the per-pair paragraphs without this figure is INCOMPLETE. Because the figure prints those counts, do NOT also write them out pair by pair in the body - there is no word budget for both;
+The final pairs are now FROZEN (fact sheet section 15, `skill/findings/final_pairs.csv`, Fig. 3, Fig. 4, Table 2). Write Results 5.2 and 5.3 from them, and:
+- OPEN 5.3 WITH Fig. 4 (`figures/fig4_pair_paths.png`), before the per-pair paragraphs. It is the map of every route between the two compounds of a pair, and it prints each pair's unknown-direction count under its panel. A report that reaches the per-pair paragraphs without this figure is INCOMPLETE. Because the figure prints those counts, do NOT also write them out pair by pair in the body - there is no word budget for both;
 - state the four selection rules (robust, cross-class, evidence, direction known) and the funnel given in section 15;
 - state that the direction of effect is UNKNOWN for most shared genes (the grey part of every Fig. 3 bar). Bar length is not evidence of potentiation;
 - copy the caveat block printed under Table 2. The `mdma + sertraline` row is flagged SUBSTRATE/RELEASER and must never be presented as a dangerous potentiation - its verdict is attenuation and it agrees with three human studies;
@@ -113,9 +113,9 @@ The final pairs are now FROZEN (fact sheet section 15, `skill/findings/final_pai
    - Each final pair has: shared targets, shared pathways/key events, mechanism note (if any), source databases, and at least one limitation or counter-evidence sentence.
    - Total body words <= 3,500 (tables and captions excluded). Paragraphs <= 5 sentences.
    - No table repeats information that a figure already shows.
-   - The Limitations section states: species mixing, ID-mapping ambiguity, author-chosen thresholds, unverified reference list, that pharmacodynamic pairs were not detected (Fig. 4), the layers not collected, the negative results, and the non-clinical nature.
+   - The Limitations section states: species mixing, ID-mapping ambiguity, author-chosen thresholds, unverified reference list, that pharmacodynamic pairs were not detected (Fig. 5), the layers not collected, the negative results, and the non-clinical nature.
    - Disclaimer present.
-   - All EIGHT figures in `report/figures/` appear once each, in the section named in `report_spec.md`, with their captions, and each is cited in the text. Count the image lines in your draft: fewer than eight means one is missing, and the one most often forgotten is Fig. 6 in Results 5.3.
+   - All EIGHT figures in `report/figures/` appear once each, in the section named in `report_spec.md`, with their captions, and each is cited in the text. Count the image lines in your draft: fewer than eight means one is missing, and the one most often forgotten is Fig. 4 in Results 5.3.
    - The Methods text mentions: the selection rule (Fig. 1), evidence tiers, potency filter, IDF + hub-excluded run, FDR, and that PubChem includes ChEMBL data.
 
 <!-- ===== END skill/SKILL.md ===== -->
@@ -135,8 +135,8 @@ when quality is equal, so cut prose before cutting figures.
 | 2 | Introduction | <= 200 words | why interactions between psychoactive / controlled compounds and neurotoxic or psychiatric adverse effects matter; the question; scope (public data, hypotheses only) |
 | 3 | Data sources | <= 300 words + Table 1 + Fig. 1 | each database used and its role (compound list: INCB, WHO ATC, PubChem, NCBI Gene; profiles: ChEMBL, PubChem BioAssay; pathways: STRING), what was extracted, record counts (`table1_coverage.md`), the selection rule (Fig. 1, `project_record.md`) |
 | 4 | Linking method | <= 400 words | identifier mapping (CID, gene symbols), species handling, evidence tiers and weights, STRING expansion if used, thresholds, score formula (copy from `methods_definitions.md`) |
-| 5 | Results | <= 1,400 words | 5.1 overview heatmap (Fig. 2) and the robust cross-class pairs; 5.2 final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen; 5.3 Fig. 6 FIRST (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 120 words each): shared targets/pathways, mechanism, the direction verdict and whether literature supports or contradicts it, sources, caveat. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 6 prints it under each panel, and the body has no room for it; 5.4 validation against documented interactions (Fig. 4, with its caveats) AND the pharmacological class layer of fact-sheet section 16 - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 neuro/psychiatric link and individual variability (only if the data exist - see layer status) |
-| 6 | Limitations and counter-evidence | <= 300 words | species mixing, ID mapping, absence of experimental validation, DB coverage bias, author-chosen thresholds, unverified reference list, PD pairs not detected (Fig. 4) and the fact that only a human-curated class layer recovers them (section 16, with its circularity), every layer whose status in the fact-sheet layer table contains NOT USED, plus the never-collected resources listed at the end of db_descriptions.md, negative results (FAERS, pathways, CTD), counter-evidence (Cheng 2019), the mandatory disclaimer |
+| 5 | Results | <= 1,400 words | 5.1 overview heatmap (Fig. 2) and the robust cross-class pairs; 5.2 final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen; 5.3 Fig. 4 FIRST (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 120 words each): shared targets/pathways, mechanism, the direction verdict and whether literature supports or contradicts it, sources, caveat. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 4 prints it under each panel, and the body has no room for it; 5.4 validation against documented interactions (Fig. 5, with its caveats) AND the pharmacological class layer of fact-sheet section 16 - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 neuro/psychiatric link and individual variability (only if the data exist - see layer status) |
+| 6 | Limitations and counter-evidence | <= 300 words | species mixing, ID mapping, absence of experimental validation, DB coverage bias, author-chosen thresholds, unverified reference list, PD pairs not detected (Fig. 5) and the fact that only a human-curated class layer recovers them (section 16, with its circularity), every layer whose status in the fact-sheet layer table contains NOT USED, plus the never-collected resources listed at the end of db_descriptions.md, negative results (FAERS, pathways, CTD), counter-evidence (Cheng 2019), the mandatory disclaimer |
 | 7 | Conclusion | <= 120 words | which pairs, why they are worth follow-up, what would falsify them |
 | 8 | References | - | peer-reviewed or official sources only; database citations with retrieval dates from `provenance_log.csv` |
 
@@ -146,12 +146,12 @@ Figures live in `report/figures/` (made by `skill/scripts/make_figures.py`); cap
 
 - Fig. 1  `fig1_selection_funnel.png`   flow chart: how 49 compounds were selected by rule (Data sources)
 - Fig. 2  `fig2_top_pairs.png`          strongest cross-class candidate pairs with their shared genes (Results 5.1)
-- Fig. S2 `figS2_score_distribution.png`      supplement: score of all pairs (same-class blocks are expected)
 - Fig. 3  `fig3_evidence_breakdown.png` shared target genes per FINAL pair, split by direction of effect (Results 5.2; only after final pairs are frozen)
-- Fig. 4  `fig4_validation_ranks.png`   answer-key test: where documented pairs rank in our list (Results 5.4 and Limitations)
-- Fig. 5  `fig5_pgx_matrix.png`         individual differences: genes with PGx evidence per compound (Results 5.5, bonus item); full list in `report/tables/table_pgx.md`
-- Fig. 6  `fig6_pair_paths.png`       every connection between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect (Results 5.3)
+- Fig. 4  `fig4_pair_paths.png`         every connection between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect (Results 5.3)
+- Fig. 5  `fig5_validation_ranks.png`   answer-key test: where documented pairs rank in our list (Results 5.4 and Limitations)
+- Fig. 6  `fig6_pgx_matrix.png`         individual differences: genes with PGx evidence per compound (Results 5.5, bonus item); full list in `report/tables/table_pgx.md`
 - Fig. S1 `figS1_data_coverage.png`     records per database. It is generated on every run, so by hard rule 4 it must be inserted, in the Data sources section or an appendix. 'Optional' here means it may go in an appendix, NOT that it may be omitted.
+- Fig. S2 `figS2_score_distribution.png` supplement: the score over all 1128 pairs, and split by class combination (being in the same class does NOT raise the score: p = 0.52)
 - Table 1 `table1_coverage.md`          database x entity-type counts and number of compounds covered
 - Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and literature notes (only after freezing). Copy the table AND the caveat / literature blocks printed under it; the caveat block is mandatory.
 
@@ -532,7 +532,7 @@ Robust pairs between different arms (red boxes in Fig. 2), 40 total, strongest f
 | psilocin + sertraline | 0.423 | 11 | 35 |
 | LSD (lysergide) + citalopram | 0.413 | 7 | 24 |
 
-## 6. Validation against documented interactions (Fig. 4)
+## 6. Validation against documented interactions (Fig. 5)
 
 - Reference list `data/known_interactions.csv`: 60 pairs (46 pharmacodynamic, 14 metabolic). Sources were searched but only partly verified (see status counts below); the report must cite the URLs in the CSV and say which pairs are class-level only.
 - Metric: AUROC of documented pairs vs all other pairs (other pairs include unknown interactions, so AUROC is conservative). 0.5 = chance.
@@ -586,7 +586,7 @@ Combined-score AUROC by evidence quality of the reference pairs (n = pairs; top1
 | verified only (drug-specific primary source) | 0.95 (0.00084), n=4, 3 | 0.81 (0.00061), n=9, 5 |
 | all except the 7 piperonyl-butoxide pairs | 0.92 (5.1e-05), n=7, 4 | 0.56 (0.086), n=46, 9 |
 
-Split of the PD pairs: sedation pairs (opioid/barbiturate + benzodiazepine, 28 pairs) AUROC 0.37; serotonergic, MAOI and QT pairs (18 pairs) AUROC 0.86 (p 1.1e-07), top10% 9. The SAME split on `score_noenzyme`, which is what the Fig. 4 take-away quotes because that is the independent score: sedation 0.41, serotonergic/MAOI/QT 0.76; and PK on verified+class-level pairs without the piperonyl-butoxide rows 0.80. So the PD failure is concentrated in additive-sedation pairs (the two drugs act on different targets: opioid receptors vs GABA-A); pairs that share serotonin or monoamine targets are ranked well. All these pairs are class-level or verified, but the split was chosen after seeing the data (exploratory).
+Split of the PD pairs: sedation pairs (opioid/barbiturate + benzodiazepine, 28 pairs) AUROC 0.37; serotonergic, MAOI and QT pairs (18 pairs) AUROC 0.86 (p 1.1e-07), top10% 9. The SAME split on `score_noenzyme`, which is what the Fig. 5 take-away quotes because that is the independent score: sedation 0.41, serotonergic/MAOI/QT 0.76; and PK on verified+class-level pairs without the piperonyl-butoxide rows 0.80. So the PD failure is concentrated in additive-sedation pairs (the two drugs act on different targets: opioid receptors vs GABA-A); pairs that share serotonin or monoamine targets are ranked well. All these pairs are class-level or verified, but the split was chosen after seeing the data (exploratory).
 
 Note: the high PK result in the full list is helped by the 7 piperonyl-butoxide pairs, which have the weakest sources; without them PK has only 7 pairs and the estimate is unstable. State this in the report.
 
@@ -879,27 +879,6 @@ Use the caption text unchanged under the figure. The report text should then add
 **How to read:** Longer bar = higher interaction-potential score. The right-hand column names some of the shared genes, so each bar can be traced to a biological reason.
 **Take-away:** The top pairs are explained by recognisable shared targets (e.g. NMDA-receptor genes GRIN* for levorphanol + phencyclidine; monoamine transporters SLC6A2/3/4 for cocaine + mazindol; serotonin, dopamine and adrenergic receptors for LSD or DMT + mianserin). Some pairs rest on a few unusual genes (e.g. carbonic anhydrases for amphetamine + sulpiride) and should be treated with more caution; each needs a literature check before being called a final pair. Fig. S2 puts these scores in the context of all pairs.
 
-## Fig. 5  `figures/fig5_pgx_matrix.png`  (section: Results 5.5 individual differences)
-
-**Caption:** Individual differences. Dark cells mark genes for which a CPIC/DPWG dosing guideline or a drug-label annotation exists; lighter cells are ClinPGx clinical annotations of high, moderate or low evidence. 23 compounds have ClinPGx evidence.
-
-**How to read:** One row per compound, one column per gene (rows sorted by strongest evidence). A coloured cell means variants of that gene are documented to change a person's exposure or response; an empty cell means no ClinPGx evidence, not 'no effect'.
-**Take-away:** CYP2D6 is the dominant gene (guidelines for most antipsychotics, SSRIs and codeine). Because many of our top enzyme-mechanism pairs involve a CYP2D6 inhibitor and a CYP2D6 substrate, a person's genotype (poor vs ultrarapid metaboliser) and phenoconversion by the inhibitor could make the same pair more or less hazardous. Illicit substances are mostly absent, which is a data gap, not evidence of no variation. This is a hypothesis, not clinical advice.
-
-## Fig. 6  `figures/fig6_pair_paths.png`  (section: Results 5.3, place it before the per-pair paragraphs)
-
-**How to read it:** one panel per final pair. Every node is something BOTH compounds reach - a shared target gene (box), a CYP enzyme (purple), or a shared pathway (small grey dot). Link shape gives the direction of effect: arrowhead activates, bar blocks, dashed arrow releases (substrate/releaser), dotted unknown. A green gene box means both compounds push it the same way (effects may ADD), red means opposite ways (effects may CANCEL), pale means unknown on at least one side. The layout is a spring layout with the compounds pinned left and right, so position itself carries no meaning.
-
-**Take-away:** The web looks dense, but almost all of it is pale or grey: across the six pairs only 16 of 83 shared (pair, gene) links have a direction on both sides. The verdicts therefore rest on a handful of resolved links, not on the size of the web, and the per-panel footers give that count pair by pair. Say this when citing the figure; do not let it look like more evidence than it is.
-
-## Fig. S2  `figures/figS2_score_distribution.png`  (supplement)
-
-**Caption:** All 1128 compound pairs. Panel A is the distribution of the interaction-potential score, with the six final pairs marked in red. Panel B is the same score split by which two compound classes meet.
-
-**How to read it:** In panel A the y-axis is a log scale, so the tall bars near zero hold hundreds of pairs and the short bars on the right hold one or two. The red stems are the final six. In panel B each row is a class combination, the box is the middle half of its pairs and the line in the box is the median.
-
-**Take-away:** The score is bimodal - most pairs sit near zero, but a few hundred form a second group above 0.30, so a high score is common enough that the freeze rules, not the score alone, pick the final pairs. Being in the SAME class does not by itself raise the score (same-class median 0.032 vs different-class 0.030, Mann-Whitney p = 0.52); what runs high is particular class COMBINATIONS. Do not write that same-class pairs score higher in general - that was the old heatmap caption and it is not what the numbers say.
-
 ## Fig. 3  `figures/fig3_evidence_breakdown.png`  (section: Results 5.2; exists only after the final pairs are frozen)
 
 **Caption:** Evidence behind each final pair. The left panel splits the shared target genes by direction of effect: blue = both compounds activate or both block the gene product (effects may add), orange = one activates and the other blocks (effects may cancel), grey = the direction could not be established for at least one of the two. The right panel counts shared pathways, for which no direction is available.
@@ -908,21 +887,41 @@ Use the caption text unchanged under the figure. The report text should then add
 
 **Take-away:** Grey dominates every bar, so for most shared genes the direction of effect is unknown - this is the main limitation of the analysis and must be stated, not hidden. Where the colours are readable they split the final pairs into potentiation candidates (levorphanol + phencyclidine, cocaine + mazindol), attenuation candidates (LSD (lysergide) + mianserin, LSD (lysergide) + aripiprazole, mdma + sertraline) and mixed ones (psilocin + mianserin). Bars whose row carries a caveat are marked in orange: see the caveat block under Table 2 and fact sheet sections 14 to 16.
 
-## Fig. 4  `figures/fig4_validation_ranks.png`  (section: Results 5.4 / Limitations)
+## Fig. 4  `figures/fig4_pair_paths.png`  (section: Results 5.3, place it before the per-pair paragraphs)
+
+**How to read it:** one panel per final pair. Every node is something BOTH compounds reach - a shared target gene (box), a CYP enzyme (purple), or a shared pathway (small grey dot). Link shape gives the direction of effect: arrowhead activates, bar blocks, dashed arrow releases (substrate/releaser), dotted unknown. A green gene box means both compounds push it the same way (effects may ADD), red means opposite ways (effects may CANCEL), pale means unknown on at least one side. The layout is a spring layout with the compounds pinned left and right, so position itself carries no meaning.
+
+**Take-away:** The web looks dense, but almost all of it is pale or grey: across the six pairs only 16 of 83 shared (pair, gene) links have a direction on both sides. The verdicts therefore rest on a handful of resolved links, not on the size of the web, and the per-panel footers give that count pair by pair. Say this when citing the figure; do not let it look like more evidence than it is.
+
+## Fig. 5  `figures/fig5_validation_ranks.png`  (section: Results 5.4 / Limitations)
 
 **Caption:** Answer-key test. Each dot is a documented interacting pair (60 pairs; filled dot = official source found, hollow = weak or no source); its position is where our score ranks it among all 1128 pairs (100% = highest). Blue = metabolic, orange = pharmacodynamic.
 
 **How to read:** Dots to the right of the dashed line (50%) mean our score ranked the known pair higher than a random pair; dots stacked at about 10% are pairs that share no gene at all.
 **Take-away:** Using the score WITHOUT the enzyme layer (an independent test), pairs whose drugs share targets or enzymes rank high (serotonergic, MAOI and QT pairs: AUROC 0.76; metabolic pairs with official sources and no piperonyl butoxide: AUROC 0.80, n=7), while additive-sedation pairs (opioid or barbiturate + benzodiazepine) rank at or below chance (AUROC 0.41) because the two drugs act on different receptors. Adding the enzyme layer (drug-label-based, so partly circular with the answer key) raises these to 0.92 and 0.86. The score finds shared-target and metabolic overlap, not every interaction; the sedation result is a built-in blind spot, and the metabolic result rests on few pairs. That blind spot is repaired, outside the score, by the pharmacological class layer of section 16: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the same sedation pairs. State both numbers together, with the circularity caveat.
 
+## Fig. 6  `figures/fig6_pgx_matrix.png`  (section: Results 5.5 individual differences)
+
+**Caption:** Individual differences. Dark cells mark genes for which a CPIC/DPWG dosing guideline or a drug-label annotation exists; lighter cells are ClinPGx clinical annotations of high, moderate or low evidence. 23 compounds have ClinPGx evidence.
+
+**How to read:** One row per compound, one column per gene (rows sorted by strongest evidence). A coloured cell means variants of that gene are documented to change a person's exposure or response; an empty cell means no ClinPGx evidence, not 'no effect'.
+**Take-away:** CYP2D6 is the dominant gene (guidelines for most antipsychotics, SSRIs and codeine). Because many of our top enzyme-mechanism pairs involve a CYP2D6 inhibitor and a CYP2D6 substrate, a person's genotype (poor vs ultrarapid metaboliser) and phenoconversion by the inhibitor could make the same pair more or less hazardous. Illicit substances are mostly absent, which is a data gap, not evidence of no variation. This is a hypothesis, not clinical advice.
+
 ## Fig. S1  `figures/figS1_data_coverage.png`  (section: Data sources, or an appendix - but it must be inserted)
 
 **Caption:** Records extracted per database and entity type (1950 gene rows from ChEMBL and PubChem BioAssay, 2503 pathway rows from STRING enrichment).
+## Fig. S2  `figures/figS2_score_distribution.png`  (supplement)
+
+**Caption:** All 1128 compound pairs. Panel A is the distribution of the interaction-potential score, with the six final pairs marked in red. Panel B is the same score split by which two compound classes meet.
+
+**How to read it:** In panel A the y-axis is a log scale, so the tall bars near zero hold hundreds of pairs and the short bars on the right hold one or two. The red stems are the final six. In panel B each row is a class combination, the box is the middle half of its pairs and the line in the box is the median.
+
+**Take-away:** The score is bimodal - most pairs sit near zero, but a few hundred form a second group above 0.30, so a high score is common enough that the freeze rules, not the score alone, pick the final pairs. Being in the SAME class does not by itself raise the score (same-class median 0.032 vs different-class 0.030, Mann-Whitney p = 0.52); what runs high is particular class COMBINATIONS. Do not write that same-class pairs score higher in general - that was the old heatmap caption and it is not what the numbers say.
 
 <!-- ===== END skill/findings/figure_captions.md ===== -->
 
 ---
 
-Bundle complete: 8 files, version 2026-12-15-fig6.
+Bundle complete: 8 files, version 2026-12-15-renum.
 
 === END OF SKILL BUNDLE ===

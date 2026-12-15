@@ -2,6 +2,8 @@
 
 Kept in the style of the course example (`attempt_log.md`): every dead end is recorded because the report must justify its method choices.
 
+Figure numbers below are the ones in use at the time of each attempt. On 2026-12-15 the figures were renumbered so that they follow the order they are cited in: the pair-path figure became Fig. 4 (was Fig. 6), validation became Fig. 5 (was Fig. 4) and the PGx matrix became Fig. 6 (was Fig. 5).
+
 | # | Step | What we did | Result | Decision |
 |---|---|---|---|---|
 | 1 | Compound list v0 | 40 compounds chosen from memory (pesticide, narcotic, psychotropic, psychiatric) | all 40 resolved to one PubChem CID; INCB arm matched the INCB workbook 18/18 | rejected: no objective criterion for *why these* |

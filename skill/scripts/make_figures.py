@@ -1,7 +1,7 @@
 """Report figures and tables (all numbers are read from data/ and experiment/results, none typed in).
 
 Fig. 1 selection funnel | Fig. 2 pair-score heatmap | Fig. 3 evidence breakdown of the FROZEN final pairs (only if
-skill/findings/final_pairs.csv exists) | Fig. 4 validation AUROC | Fig. S1 records per database | Table 1 coverage.
+skill/findings/final_pairs.csv exists) | Fig. 5 validation AUROC | Fig. S1 records per database | Table 1 coverage.
 Usage: python skill/scripts/make_figures.py   -> report/figures/*.png, report/tables/*.md
 """
 import re
@@ -175,9 +175,9 @@ ax.set_yticks(range(len(order))); ax.set_yticklabels(["\n".join(textwrap.wrap(m_
 ax.set_xlim(0, 100); ax.set_xlabel("position of the pair in our ranking of all 1,035 pairs   (100% = ranked highest, 0% = lowest)")
 ax.scatter([], [], color="#0072B2", label="metabolic (CYP / exposure) interaction"); ax.scatter([], [], color="#E69F00", label="pharmacodynamic interaction (sedation, serotonin, QT)")
 ax.scatter([], [], facecolor="white", edgecolor="#555", lw=1.4, label="hollow = weak or no source found"); ax.plot([], [], color="#222", lw=2.4, label="median of the group"); ax.legend(loc="lower center", bbox_to_anchor=(0.5, -0.33), ncol=2, frameon=False, fontsize=8.5)
-fig.suptitle("Fig. 4  Answer-key test: shared-target pairs rank high, additive-sedation pairs do not", x=0.01, ha="left", fontsize=12, fontweight="bold")
+fig.suptitle("Fig. 5  Answer-key test: shared-target pairs rank high, additive-sedation pairs do not", x=0.01, ha="left", fontsize=12, fontweight="bold")
 fig.text(0.01, 0.005, f"Each dot is one documented interacting pair ({len(K)} pairs; sources searched, see data/known_interactions.csv). Dots on the right = our score found it.\nPairs that share nothing tie at the same low position (the stack at about 10%).", fontsize=7.5, color="#444")
-fig.tight_layout(rect=(0, 0.04, 0.93, 0.94)); fig.savefig(OUT / "fig4_validation_ranks.png", dpi=300); plt.close(fig)
+fig.tight_layout(rect=(0, 0.04, 0.93, 0.94)); fig.savefig(OUT / "fig5_validation_ranks.png", dpi=300); plt.close(fig)
 
 # ---------------------------------------------------------------- Table 1 + Fig. S1: records per database
 def md_table(df, fmt="{:.2f}"):
@@ -316,6 +316,6 @@ if pg.exists():
     from matplotlib.patches import Patch
     ax.legend(handles=[Patch(color=cols[0], label="dosing guideline (CPIC / DPWG)"), Patch(color=cols[1], label="drug label mentions the gene"), Patch(color=cols[2], label="clinical annotation, high (1A-1B)"),
                        Patch(color=cols[3], label="clinical annotation, moderate (2A-2B)"), Patch(color=cols[4], label="clinical annotation, low (3)")], loc="upper center", bbox_to_anchor=(0.5, -0.01), ncol=2, frameon=False, fontsize=8.5)
-    fig.suptitle("Fig. 5  Individual differences: genes whose variants change how a person responds to each compound", x=0.01, ha="left", fontsize=11.5, fontweight="bold")
+    fig.suptitle("Fig. 6  Individual differences: genes whose variants change how a person responds to each compound", x=0.01, ha="left", fontsize=11.5, fontweight="bold")
     fig.text(0.01, 0.005, "Source: ClinPGx. Empty = no ClinPGx evidence (not 'no effect'). Illicit substances and pesticides are mostly absent from ClinPGx.", fontsize=7.5, color="#444")
-    fig.tight_layout(rect=(0, 0.06, 1, 0.94)); fig.savefig(OUT / "fig5_pgx_matrix.png", dpi=300); plt.close(fig)
+    fig.tight_layout(rect=(0, 0.06, 1, 0.94)); fig.savefig(OUT / "fig6_pgx_matrix.png", dpi=300); plt.close(fig)
