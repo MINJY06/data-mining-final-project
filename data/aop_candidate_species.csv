@@ -1,0 +1,72 @@
+aop_id,taxonomic_applicability
+8,rat; Rattus norvegicus; NCBI
+10,human; Homo sapiens; High; NCBI; mouse; Mus musculus; High; NCBI; rat; Rattus norvegicus; High; NCBI; bobwhite quail; Colinus virginianus; High; NCBI; zebrafish; Danio rerio; Moderate; NCBI
+14,
+19,Male
+23,Pimephales promelas; Pimephales promelas; NCBI
+28,
+29,fathead minnow; Pimephales promelas; High; NCBI; Japanese quail; Coturnix japonica; High; NCBI; northern leopard frog; Rana pipiens; High; NCBI; medaka; Oryzias latipes; High; NCBI; zebrafish; Danio rerio; High; NCBI
+30,zebra danio; Danio rerio; NCBI; fathead minnow; Pimephales promelas; NCBI; medaka; Oryzias latipes; NCBI
+33,
+34,
+36,
+58,"human, mouse, rat; human, mouse, rat; Moderate; NCBI"
+60,
+61,
+63,"goldfish; Carassius auratus; Moderate; NCBI; human, mouse, rat; human, mouse, rat; NCBI"
+64,Rattus norvegicus; Rattus norvegicus; NCBI
+72,
+91,medaka; Oryzias latipes; Moderate; NCBI; Gammarus pulex; Gammarus pulex; Moderate; NCBI; hydra; hydra; NCBI
+93,
+94,"Human, rat, mouse; Human, rat, mouse; NCBI"
+95,
+96,insects; insects; NCBI; fish; fish; NCBI
+97,Mytilus galloprovincialis; Mytilus galloprovincialis; NCBI; tritonea diomedea; tritonea diomedea; NCBI; Lymnaea stagnalis; Lymnaea stagnalis; NCBI; Melibe leonine; Melibe leonine; NCBI; Helix lucorum; Helix lucorum; NCBI; Lampsilis fasciola; Lampsilis fasciola; NCBI
+98,Pimephales promelas; Pimephales promelas; NCBI; Echinogammarus marinus; Gammarus marinus; NCBI
+99,zebrafish; Danio rerio; NCBI
+100,goldfish; Carassius auratus; High; NCBI
+101,goldfish; Carassius auratus; High; NCBI
+102,"Human, rat, mouse; Human, rat, mouse; NCBI; goldfish; Carassius auratus; Low; NCBI"
+103,"Human, rat, mouse; Human, rat, mouse; NCBI; goldfish; Carassius auratus; Low; NCBI"
+104,Unspecific
+107,Rattus norvegicus; Rattus norvegicus; High; NCBI; Mus musculus; Mus musculus; High; NCBI
+117,Mus musculus; Mus musculus; NCBI; Rattus norvegicus; Rattus norvegicus; NCBI
+163,Rattus rattus; Rattus rattus; High; NCBI; mouse; Mus musculus; Moderate; NCBI
+164,CD-1 mouse; Mus musculus; High; NCBI; SD rat; Rattus norvegicus; High; NCBI
+167,mouse; Mus musculus; High; NCBI; human; Homo sapiens; High; NCBI; Vertebrates; Vertebrates; Not Specified; NCBI; mammals; mammals; Low; NCBI
+187,humans; Homo sapiens; High; NCBI; Rodentia spp.; Rodentia sp.; High; NCBI; birds; Tachycineta bicolor; Moderate; NCBI; mammals; mammals; High; NCBI
+195,Argopecten irradians; Argopecten irradians; Low; NCBI; Mercenaria mercenaria; Mercenaria mercenaria; Low; NCBI; Arctica islandica; Arctica islandica; Low; NCBI; Spisula solidissima; Spisula solidissima; Low; NCBI; Anodonta cygnea; Anodonta cygnea; Low; NCBI; Dreissena polymorpha; Dreissena polymorpha; Low; NCBI
+197,
+200,human; Homo sapiens; High; NCBI; cat; Felis catus; High; NCBI; dog; Canis lupus familiaris; High; NCBI
+203,
+204,
+306,human; Homo sapiens; Moderate; NCBI; rat; Rattus norvegicus; High; NCBI; mouse; Mus musculus; Moderate; NCBI; mammals; mammals; Moderate; NCBI
+318,
+334,teleost fish; teleost fish; High; NCBI
+344,rat; Rattus norvegicus; High; NCBI; mouse; Mus musculus; Low; NCBI
+345,mammals; mammals; High; NCBI
+376,medaka; Oryzias latipes; Low; NCBI; fathead minnow; Pimephales promelas; Low; NCBI; channel catfish; Ictalurus punctatus; Low; NCBI; Oreochromis niloticus; Oreochromis niloticus; Low; NCBI; Chinook salmon; Oncorhynchus tshawytscha; Low; NCBI; zebrafish; Danio rerio; High; NCBI
+440,human; Homo sapiens; High; NCBI; rat; Rattus norvegicus; High; NCBI; mice; Mus sp.; High; NCBI
+477,human; Homo sapiens; High; NCBI; rat; Rattus norvegicus; High; NCBI; mouse; Mus musculus; Moderate; NCBI
+495,
+496,zebrafish; Danio rerio; High; NCBI
+510,human; Homo sapiens; High; NCBI; mouse; Mus musculus; High; NCBI; zebrafish; Danio rerio; High; NCBI
+517,Vertebrates; Vertebrates; High; NCBI
+522,Homo sapiens; Homo sapiens; Moderate; NCBI
+536,
+537,
+545,mammals; mammals; High; NCBI
+547,rat; Rattus norvegicus; High; NCBI; human; Homo sapiens; Low; NCBI
+548,mammals; mammals; High; NCBI
+551,"human, mouse, rat; human, mouse, rat; Moderate; NCBI"
+553,human; Homo sapiens; High; NCBI; rodents; rodents; High; NCBI; dogs; Canis lupus familiaris; High; NCBI; pigs; Sus scrofa; High; NCBI; fish; fish; Moderate; NCBI; insects; insects; Low; NCBI
+554,human and other cells in culture; human and other cells in culture; High; NCBI; rodents; rodents; High; NCBI; Macaca mulatta; Macaca mulatta; High; NCBI; zebrafish; Danio rerio; Moderate; NCBI; Gallus gallus; Gallus gallus; Moderate; NCBI
+555,human and other cells in culture; human and other cells in culture; High; NCBI; dogs; Canis lupus familiaris; High; NCBI; zebrafish; Danio rerio; Moderate; NCBI; rat; Rattus norvegicus; High; NCBI; guinea pig; Cavia porcellus; High; NCBI; rabbits; Oryctolagus cuniculus; High; NCBI
+568,fish; fish; High; NCBI
+595,
+604,human; Homo sapiens; High; NCBI; rat; Rattus norvegicus; High; NCBI; mouse; Mus musculus; High; NCBI
+618,
+619,Mus musculus; Mus musculus; High; NCBI; Rattus norvegicus; Rattus norvegicus; High; NCBI; Homo sapiens; Homo sapiens; Moderate; NCBI; rodentia; rodentia; High; NCBI
+625,human; Homo sapiens; Moderate; NCBI; mouse; Mus musculus; High; NCBI
+627,human; Homo sapiens; Moderate; NCBI; mouse; Mus musculus; Moderate; NCBI; rat; Rattus norvegicus; High; NCBI
+651,mammals; mammals; High; NCBI; Vertebrates; Vertebrates; Moderate; NCBI

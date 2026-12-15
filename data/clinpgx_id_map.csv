@@ -1,0 +1,50 @@
+compound_id,name,clinpgx_id,clinpgx_name
+F001,cocaine,PA449072,cocaine
+F002,codeine,PA449088,codeine
+F003,dextropropoxyphene,PA451142,propoxyphene
+F004,fentanyl,PA449599,fentanyl
+F005,levorphanol,PA164744368,levorphanol
+F006,methadone,PA450401,methadone
+F007,pethidine,PA450369,meperidine
+F008,2c-b,,
+F009,GHB,PA166236501,sodium oxybate
+F010,LSD (lysergide),PA166366902,lysergic acid diethylamide
+F011,MDA (tenamfetamine),,
+F012,alprazolam,PA448333,alprazolam
+F013,amineptine,,
+F014,amphetamine,PA448408,amphetamine
+F015,carisoprodol,PA448809,carisoprodol
+F016,diazepam,PA449283,diazepam
+F017,dmt,,
+F018,mazindol,PA450326,mazindol
+F019,mdma,PA131887008,"3,4-methylenedioxymethamphetamine"
+F020,mescaline,,
+F021,nordazepam,,
+F022,oxazepam,PA450731,oxazepam
+F023,pentobarbital,PA450859,pentobarbital
+F024,phencyclidine,PA128406980,phencyclidine
+F025,phenobarbital,PA450911,phenobarbital
+F026,pma,,
+F027,psilocin,PA166338901,psilocin
+F028,zolpidem,PA451976,zolpidem
+F029,aripiprazole,PA10026,aripiprazole
+F030,chlorpromazine,PA448964,chlorpromazine
+F031,citalopram,PA449015,citalopram
+F032,clozapine,PA449061,clozapine
+F033,fluoxetine,PA449673,fluoxetine
+F034,fluvoxamine,PA449690,fluvoxamine
+F035,haloperidol,PA449841,haloperidol
+F036,mianserin,PA134687937,mianserin
+F037,paroxetine,PA450801,paroxetine
+F038,phenelzine,PA450903,phenelzine
+F039,sertraline,PA451333,sertraline
+F040,sulpiride,PA164745485,sulpiride
+F041,bifenthrin,,
+F042,cypermethrin,,
+F043,cyphenothrin,,
+F044,deltamethrin,,
+F045,etofenprox,,
+F046,permethrin,PA164743137,permethrin
+F047,phenothrin,,
+F048,piperonyl butoxide,,
+F049,prallethrin,,

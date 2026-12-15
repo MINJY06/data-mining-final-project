@@ -1,0 +1,945 @@
+compound_id,compound,arm,aop_id,mie_event_id,mie_event,mie_genes,matched_genes,n_downstream
+F001,cocaine,narcotic,10,667,"Binding at picrotoxin site, iGABAR chloride channel",GABRA1; GABRA5; GABRA6,GABRA1,5
+F011,MDA (tenamfetamine),psychotropic,10,667,"Binding at picrotoxin site, iGABAR chloride channel",GABRA1; GABRA5; GABRA6,GABRA1,5
+F012,alprazolam,psychotropic,10,667,"Binding at picrotoxin site, iGABAR chloride channel",GABRA1; GABRA5; GABRA6,GABRA1; GABRA5,5
+F014,amphetamine,psychotropic,10,667,"Binding at picrotoxin site, iGABAR chloride channel",GABRA1; GABRA5; GABRA6,GABRA1,5
+F015,carisoprodol,psychotropic,10,667,"Binding at picrotoxin site, iGABAR chloride channel",GABRA1; GABRA5; GABRA6,GABRA1,5
+F016,diazepam,psychotropic,10,667,"Binding at picrotoxin site, iGABAR chloride channel",GABRA1; GABRA5; GABRA6,GABRA1; GABRA5; GABRA6,5
+F019,mdma,psychotropic,10,667,"Binding at picrotoxin site, iGABAR chloride channel",GABRA1; GABRA5; GABRA6,GABRA1,5
+F028,zolpidem,psychotropic,10,667,"Binding at picrotoxin site, iGABAR chloride channel",GABRA1; GABRA5; GABRA6,GABRA1,5
+F023,pentobarbital,psychotropic,10,667,"Binding at picrotoxin site, iGABAR chloride channel",GABRA1; GABRA5; GABRA6,GABRA1,5
+F011,MDA (tenamfetamine),psychotropic,100,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1; PTGS2,6
+F034,fluvoxamine,psychiatric,100,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,6
+F035,haloperidol,psychiatric,100,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,6
+F038,phenelzine,psychiatric,100,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1,6
+F011,MDA (tenamfetamine),psychotropic,101,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1; PTGS2,6
+F034,fluvoxamine,psychiatric,101,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,6
+F035,haloperidol,psychiatric,101,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,6
+F038,phenelzine,psychiatric,101,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1,6
+F011,MDA (tenamfetamine),psychotropic,102,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1; PTGS2,9
+F034,fluvoxamine,psychiatric,102,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,9
+F035,haloperidol,psychiatric,102,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,9
+F038,phenelzine,psychiatric,102,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1,9
+F011,MDA (tenamfetamine),psychotropic,103,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1; PTGS2,9
+F034,fluvoxamine,psychiatric,103,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,9
+F035,haloperidol,psychiatric,103,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,9
+F038,phenelzine,psychiatric,103,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1,9
+F001,cocaine,narcotic,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F002,codeine,narcotic,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F003,dextropropoxyphene,narcotic,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F004,fentanyl,narcotic,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F006,methadone,narcotic,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F007,pethidine,narcotic,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F029,aripiprazole,psychiatric,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F030,chlorpromazine,psychiatric,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F031,citalopram,psychiatric,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F032,clozapine,psychiatric,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F033,fluoxetine,psychiatric,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F034,fluvoxamine,psychiatric,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F035,haloperidol,psychiatric,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F037,paroxetine,psychiatric,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F039,sertraline,psychiatric,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F040,sulpiride,psychiatric,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F023,pentobarbital,psychotropic,104,697,"impaired, ion channels",KCNH2; KCNJ1,KCNH2,3
+F030,chlorpromazine,psychiatric,107,715,"Activation, Constitutive androstane receptor",NR1I3,NR1I3,4
+F046,permethrin,pesticide,107,715,"Activation, Constitutive androstane receptor",NR1I3,NR1I3,4
+F048,piperonyl butoxide,pesticide,107,715,"Activation, Constitutive androstane receptor",NR1I3,NR1I3,4
+F025,phenobarbital,psychotropic,107,715,"Activation, Constitutive androstane receptor",NR1I3,NR1I3,4
+F044,deltamethrin,pesticide,107,715,"Activation, Constitutive androstane receptor",NR1I3,NR1I3,4
+F045,etofenprox,pesticide,107,715,"Activation, Constitutive androstane receptor",NR1I3,NR1I3,4
+F047,phenothrin,pesticide,107,715,"Activation, Constitutive androstane receptor",NR1I3,NR1I3,4
+F049,prallethrin,pesticide,107,715,"Activation, Constitutive androstane receptor",NR1I3,NR1I3,4
+F042,cypermethrin,pesticide,110,424,"Inhibition, Na+/I- symporter (NIS)",SLC5A5,SLC5A5,6
+F044,deltamethrin,pesticide,110,424,"Inhibition, Na+/I- symporter (NIS)",SLC5A5,SLC5A5,6
+F012,alprazolam,psychotropic,117,25,"Agonism, Androgen receptor",AR,AR,3
+F022,oxazepam,psychotropic,117,25,"Agonism, Androgen receptor",AR,AR,3
+F029,aripiprazole,psychiatric,117,25,"Agonism, Androgen receptor",AR,AR,3
+F032,clozapine,psychiatric,117,25,"Agonism, Androgen receptor",AR,AR,3
+F035,haloperidol,psychiatric,117,25,"Agonism, Androgen receptor",AR,AR,3
+F037,paroxetine,psychiatric,117,25,"Agonism, Androgen receptor",AR,AR,3
+F046,permethrin,pesticide,117,25,"Agonism, Androgen receptor",AR,AR,3
+F041,bifenthrin,pesticide,117,25,"Agonism, Androgen receptor",AR,AR,3
+F042,cypermethrin,pesticide,117,25,"Agonism, Androgen receptor",AR,AR,3
+F044,deltamethrin,pesticide,117,25,"Agonism, Androgen receptor",AR,AR,3
+F045,etofenprox,pesticide,117,25,"Agonism, Androgen receptor",AR,AR,3
+F047,phenothrin,pesticide,117,25,"Agonism, Androgen receptor",AR,AR,3
+F049,prallethrin,pesticide,117,25,"Agonism, Androgen receptor",AR,AR,3
+F025,phenobarbital,psychotropic,123,801,"modulation, Unknown",HIF1A,HIF1A,10
+F032,clozapine,psychiatric,124,804,"Inhibition, HMG-CoA reductase",HMGCR,HMGCR,5
+F035,haloperidol,psychiatric,124,804,"Inhibition, HMG-CoA reductase",HMGCR,HMGCR,5
+F031,citalopram,psychiatric,131,18,"Activation, AhR",AHR,AHR,5
+F025,phenobarbital,psychotropic,131,18,"Activation, AhR",AHR,AHR,5
+F042,cypermethrin,pesticide,131,18,"Activation, AhR",AHR,AHR,5
+F042,cypermethrin,pesticide,134,424,"Inhibition, Na+/I- symporter (NIS)",SLC5A5,SLC5A5,8
+F044,deltamethrin,pesticide,134,424,"Inhibition, Na+/I- symporter (NIS)",SLC5A5,SLC5A5,8
+F016,diazepam,psychotropic,138,877,"Inhibition, organic anion transporter 1 (OAT1)",SLC22A6,SLC22A6,7
+F036,mianserin,psychiatric,138,877,"Inhibition, organic anion transporter 1 (OAT1)",SLC22A6,SLC22A6,7
+F012,alprazolam,psychotropic,14,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F031,citalopram,psychiatric,14,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F032,clozapine,psychiatric,14,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F033,fluoxetine,psychiatric,14,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F035,haloperidol,psychiatric,14,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F048,piperonyl butoxide,pesticide,14,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F025,phenobarbital,psychotropic,14,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F041,bifenthrin,pesticide,14,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F042,cypermethrin,pesticide,14,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F031,citalopram,psychiatric,150,18,"Activation, AhR",AHR,AHR,6
+F025,phenobarbital,psychotropic,150,18,"Activation, AhR",AHR,AHR,6
+F042,cypermethrin,pesticide,150,18,"Activation, AhR",AHR,AHR,6
+F031,citalopram,psychiatric,151,18,"Activation, AhR",AHR,AHR,6
+F025,phenobarbital,psychotropic,151,18,"Activation, AhR",AHR,AHR,6
+F042,cypermethrin,pesticide,151,18,"Activation, AhR",AHR,AHR,6
+F030,chlorpromazine,psychiatric,16,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,6
+F033,fluoxetine,psychiatric,16,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,6
+F044,deltamethrin,pesticide,16,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,6
+F022,oxazepam,psychotropic,163,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,7
+F032,clozapine,psychiatric,163,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,7
+F033,fluoxetine,psychiatric,163,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,7
+F046,permethrin,pesticide,163,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,7
+F041,bifenthrin,pesticide,163,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,7
+F042,cypermethrin,pesticide,163,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,7
+F044,deltamethrin,pesticide,163,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,7
+F049,prallethrin,pesticide,163,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,7
+F010,LSD (lysergide),psychotropic,164,1038,"Activation, beta-2 adrenergic receptor",ADRB2,ADRB2,5
+F029,aripiprazole,psychiatric,164,1038,"Activation, beta-2 adrenergic receptor",ADRB2,ADRB2,5
+F032,clozapine,psychiatric,164,1038,"Activation, beta-2 adrenergic receptor",ADRB2,ADRB2,5
+F037,paroxetine,psychiatric,164,1038,"Activation, beta-2 adrenergic receptor",ADRB2,ADRB2,5
+F010,LSD (lysergide),psychotropic,167,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F012,alprazolam,psychotropic,167,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F016,diazepam,psychotropic,167,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F022,oxazepam,psychotropic,167,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F035,haloperidol,psychiatric,167,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F046,permethrin,pesticide,167,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F041,bifenthrin,pesticide,167,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F042,cypermethrin,pesticide,167,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F047,phenothrin,pesticide,167,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F049,prallethrin,pesticide,167,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F006,methadone,narcotic,173,1495,Substance interaction with the lung resident cell membrane components,TLR4,TLR4,7
+F042,cypermethrin,pesticide,176,424,"Inhibition, Na+/I- symporter (NIS)",SLC5A5,SLC5A5,4
+F044,deltamethrin,pesticide,176,424,"Inhibition, Na+/I- symporter (NIS)",SLC5A5,SLC5A5,4
+F011,MDA (tenamfetamine),psychotropic,177,1103,"Inhibition, Cyclooxygenase 1 activity",PTGS1,PTGS1,9
+F038,phenelzine,psychiatric,177,1103,"Inhibition, Cyclooxygenase 1 activity",PTGS1,PTGS1,9
+F046,permethrin,pesticide,18,227,"Activation, PPARα",PPARA,PPARA,7
+F042,cypermethrin,pesticide,18,227,"Activation, PPARα",PPARA,PPARA,7
+F012,alprazolam,psychotropic,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F022,oxazepam,psychotropic,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F029,aripiprazole,psychiatric,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F032,clozapine,psychiatric,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F035,haloperidol,psychiatric,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F037,paroxetine,psychiatric,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F046,permethrin,pesticide,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F041,bifenthrin,pesticide,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F042,cypermethrin,pesticide,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F044,deltamethrin,pesticide,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F045,etofenprox,pesticide,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F047,phenothrin,pesticide,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F049,prallethrin,pesticide,187,1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",AR,AR,7
+F012,alprazolam,psychotropic,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F022,oxazepam,psychotropic,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F029,aripiprazole,psychiatric,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F032,clozapine,psychiatric,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F035,haloperidol,psychiatric,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F037,paroxetine,psychiatric,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F046,permethrin,pesticide,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F041,bifenthrin,pesticide,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F042,cypermethrin,pesticide,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F044,deltamethrin,pesticide,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F045,etofenprox,pesticide,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F047,phenothrin,pesticide,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F049,prallethrin,pesticide,19,26,"Antagonism, Androgen receptor",AR,AR,4
+F001,cocaine,narcotic,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F005,levorphanol,narcotic,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F007,pethidine,narcotic,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F011,MDA (tenamfetamine),psychotropic,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F014,amphetamine,psychotropic,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F017,dmt,psychotropic,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F018,mazindol,psychotropic,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F019,mdma,psychotropic,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F024,phencyclidine,psychotropic,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F027,psilocin,psychotropic,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F029,aripiprazole,psychiatric,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F030,chlorpromazine,psychiatric,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F031,citalopram,psychiatric,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F032,clozapine,psychiatric,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F033,fluoxetine,psychiatric,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F034,fluvoxamine,psychiatric,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F035,haloperidol,psychiatric,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F036,mianserin,psychiatric,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F037,paroxetine,psychiatric,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F038,phenelzine,psychiatric,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F039,sertraline,psychiatric,195,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F030,chlorpromazine,psychiatric,197,584,"Inhibition, sodium channel",SCN1A,SCN1A,2
+F035,haloperidol,psychiatric,197,584,"Inhibition, sodium channel",SCN1A,SCN1A,2
+F036,mianserin,psychiatric,197,584,"Inhibition, sodium channel",SCN1A,SCN1A,2
+F010,LSD (lysergide),psychotropic,200,111,"Agonism, Estrogen receptor",ESR1,ESR1,16
+F012,alprazolam,psychotropic,200,111,"Agonism, Estrogen receptor",ESR1,ESR1,16
+F016,diazepam,psychotropic,200,111,"Agonism, Estrogen receptor",ESR1,ESR1,16
+F022,oxazepam,psychotropic,200,111,"Agonism, Estrogen receptor",ESR1,ESR1,16
+F035,haloperidol,psychiatric,200,111,"Agonism, Estrogen receptor",ESR1,ESR1,16
+F046,permethrin,pesticide,200,111,"Agonism, Estrogen receptor",ESR1,ESR1,16
+F041,bifenthrin,pesticide,200,111,"Agonism, Estrogen receptor",ESR1,ESR1,16
+F042,cypermethrin,pesticide,200,111,"Agonism, Estrogen receptor",ESR1,ESR1,16
+F047,phenothrin,pesticide,200,111,"Agonism, Estrogen receptor",ESR1,ESR1,16
+F049,prallethrin,pesticide,200,111,"Agonism, Estrogen receptor",ESR1,ESR1,16
+F001,cocaine,narcotic,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F005,levorphanol,narcotic,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F007,pethidine,narcotic,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F011,MDA (tenamfetamine),psychotropic,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F014,amphetamine,psychotropic,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F017,dmt,psychotropic,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F018,mazindol,psychotropic,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F019,mdma,psychotropic,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F024,phencyclidine,psychotropic,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F027,psilocin,psychotropic,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F029,aripiprazole,psychiatric,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F030,chlorpromazine,psychiatric,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F031,citalopram,psychiatric,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F032,clozapine,psychiatric,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F033,fluoxetine,psychiatric,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F034,fluvoxamine,psychiatric,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F035,haloperidol,psychiatric,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F036,mianserin,psychiatric,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F037,paroxetine,psychiatric,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F038,phenelzine,psychiatric,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F039,sertraline,psychiatric,203,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F001,cocaine,narcotic,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F005,levorphanol,narcotic,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F007,pethidine,narcotic,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F011,MDA (tenamfetamine),psychotropic,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F014,amphetamine,psychotropic,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F017,dmt,psychotropic,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F018,mazindol,psychotropic,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F019,mdma,psychotropic,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F024,phencyclidine,psychotropic,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F027,psilocin,psychotropic,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F029,aripiprazole,psychiatric,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F030,chlorpromazine,psychiatric,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F031,citalopram,psychiatric,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F032,clozapine,psychiatric,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F033,fluoxetine,psychiatric,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F034,fluvoxamine,psychiatric,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F035,haloperidol,psychiatric,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F036,mianserin,psychiatric,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F037,paroxetine,psychiatric,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F038,phenelzine,psychiatric,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F039,sertraline,psychiatric,204,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,7
+F031,citalopram,psychiatric,21,18,"Activation, AhR",AHR,AHR,4
+F025,phenobarbital,psychotropic,21,18,"Activation, AhR",AHR,AHR,4
+F042,cypermethrin,pesticide,21,18,"Activation, AhR",AHR,AHR,4
+F012,alprazolam,psychotropic,23,25,"Agonism, Androgen receptor",AR,AR,9
+F022,oxazepam,psychotropic,23,25,"Agonism, Androgen receptor",AR,AR,9
+F029,aripiprazole,psychiatric,23,25,"Agonism, Androgen receptor",AR,AR,9
+F032,clozapine,psychiatric,23,25,"Agonism, Androgen receptor",AR,AR,9
+F035,haloperidol,psychiatric,23,25,"Agonism, Androgen receptor",AR,AR,9
+F037,paroxetine,psychiatric,23,25,"Agonism, Androgen receptor",AR,AR,9
+F046,permethrin,pesticide,23,25,"Agonism, Androgen receptor",AR,AR,9
+F041,bifenthrin,pesticide,23,25,"Agonism, Androgen receptor",AR,AR,9
+F042,cypermethrin,pesticide,23,25,"Agonism, Androgen receptor",AR,AR,9
+F044,deltamethrin,pesticide,23,25,"Agonism, Androgen receptor",AR,AR,9
+F045,etofenprox,pesticide,23,25,"Agonism, Androgen receptor",AR,AR,9
+F047,phenothrin,pesticide,23,25,"Agonism, Androgen receptor",AR,AR,9
+F049,prallethrin,pesticide,23,25,"Agonism, Androgen receptor",AR,AR,9
+F006,methadone,narcotic,237,1495,Substance interaction with the lung resident cell membrane components,TLR4,TLR4,4
+F006,methadone,narcotic,25,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F013,amineptine,psychotropic,25,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F031,citalopram,psychiatric,25,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F033,fluoxetine,psychiatric,25,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F034,fluvoxamine,psychiatric,25,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F037,paroxetine,psychiatric,25,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F039,sertraline,psychiatric,25,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F025,phenobarbital,psychotropic,25,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F042,cypermethrin,pesticide,25,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F032,clozapine,psychiatric,27,41,"Inhibition, Bile Salt Export Pump (ABCB11)",ABCB11,ABCB11,7
+F034,fluvoxamine,psychiatric,27,41,"Inhibition, Bile Salt Export Pump (ABCB11)",ABCB11,ABCB11,7
+F011,MDA (tenamfetamine),psychotropic,28,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1; PTGS2,5
+F034,fluvoxamine,psychiatric,28,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,5
+F035,haloperidol,psychiatric,28,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,5
+F038,phenelzine,psychiatric,28,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1,5
+F030,chlorpromazine,psychiatric,281,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,9
+F033,fluoxetine,psychiatric,281,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,9
+F044,deltamethrin,pesticide,281,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,9
+F010,LSD (lysergide),psychotropic,29,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F012,alprazolam,psychotropic,29,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F016,diazepam,psychotropic,29,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F022,oxazepam,psychotropic,29,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F035,haloperidol,psychiatric,29,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F046,permethrin,pesticide,29,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F041,bifenthrin,pesticide,29,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F042,cypermethrin,pesticide,29,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F047,phenothrin,pesticide,29,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F049,prallethrin,pesticide,29,111,"Agonism, Estrogen receptor",ESR1,ESR1,6
+F046,permethrin,pesticide,297,1880,"Decreased, ALDH1A (RALDH) enzyme activity",ALDH1A1,ALDH1A1,5
+F048,piperonyl butoxide,pesticide,297,1880,"Decreased, ALDH1A (RALDH) enzyme activity",ALDH1A1,ALDH1A1,5
+F044,deltamethrin,pesticide,297,1880,"Decreased, ALDH1A (RALDH) enzyme activity",ALDH1A1,ALDH1A1,5
+F010,LSD (lysergide),psychotropic,30,112,"Antagonism, Estrogen receptor",ESR1,ESR1,5
+F012,alprazolam,psychotropic,30,112,"Antagonism, Estrogen receptor",ESR1,ESR1,5
+F016,diazepam,psychotropic,30,112,"Antagonism, Estrogen receptor",ESR1,ESR1,5
+F022,oxazepam,psychotropic,30,112,"Antagonism, Estrogen receptor",ESR1,ESR1,5
+F035,haloperidol,psychiatric,30,112,"Antagonism, Estrogen receptor",ESR1,ESR1,5
+F046,permethrin,pesticide,30,112,"Antagonism, Estrogen receptor",ESR1,ESR1,5
+F041,bifenthrin,pesticide,30,112,"Antagonism, Estrogen receptor",ESR1,ESR1,5
+F042,cypermethrin,pesticide,30,112,"Antagonism, Estrogen receptor",ESR1,ESR1,5
+F047,phenothrin,pesticide,30,112,"Antagonism, Estrogen receptor",ESR1,ESR1,5
+F049,prallethrin,pesticide,30,112,"Antagonism, Estrogen receptor",ESR1,ESR1,5
+F012,alprazolam,psychotropic,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F022,oxazepam,psychotropic,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F029,aripiprazole,psychiatric,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F032,clozapine,psychiatric,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F035,haloperidol,psychiatric,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F037,paroxetine,psychiatric,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F046,permethrin,pesticide,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F041,bifenthrin,pesticide,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F042,cypermethrin,pesticide,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F044,deltamethrin,pesticide,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F045,etofenprox,pesticide,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F047,phenothrin,pesticide,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F049,prallethrin,pesticide,306,26,"Antagonism, Androgen receptor",AR,AR,3
+F031,citalopram,psychiatric,310,18,"Activation, AhR",AHR,AHR,11
+F025,phenobarbital,psychotropic,310,18,"Activation, AhR",AHR,AHR,11
+F042,cypermethrin,pesticide,310,18,"Activation, AhR",AHR,AHR,11
+F030,chlorpromazine,psychiatric,312,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,5
+F033,fluoxetine,psychiatric,312,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,5
+F044,deltamethrin,pesticide,312,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,5
+F012,alprazolam,psychotropic,318,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,4
+F031,citalopram,psychiatric,318,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,4
+F032,clozapine,psychiatric,318,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,4
+F033,fluoxetine,psychiatric,318,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,4
+F035,haloperidol,psychiatric,318,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,4
+F048,piperonyl butoxide,pesticide,318,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,4
+F025,phenobarbital,psychotropic,318,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,4
+F041,bifenthrin,pesticide,318,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,4
+F042,cypermethrin,pesticide,318,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,4
+F046,permethrin,pesticide,323,227,"Activation, PPARα",PPARA,PPARA,5
+F042,cypermethrin,pesticide,323,227,"Activation, PPARα",PPARA,PPARA,5
+F008,2c-b,psychotropic,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F010,LSD (lysergide),psychotropic,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F011,MDA (tenamfetamine),psychotropic,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F013,amineptine,psychotropic,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F017,dmt,psychotropic,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F019,mdma,psychotropic,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F020,mescaline,psychotropic,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F027,psilocin,psychotropic,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F029,aripiprazole,psychiatric,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F030,chlorpromazine,psychiatric,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F031,citalopram,psychiatric,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F032,clozapine,psychiatric,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F033,fluoxetine,psychiatric,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F035,haloperidol,psychiatric,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F036,mianserin,psychiatric,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F039,sertraline,psychiatric,33,9,"Activation, 5HT2c",HTR2C,HTR2C,2
+F012,alprazolam,psychotropic,334,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F031,citalopram,psychiatric,334,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F032,clozapine,psychiatric,334,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F033,fluoxetine,psychiatric,334,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F035,haloperidol,psychiatric,334,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F048,piperonyl butoxide,pesticide,334,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F025,phenobarbital,psychotropic,334,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F041,bifenthrin,pesticide,334,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F042,cypermethrin,pesticide,334,122,"Increase, Glucocorticoid receptor activation",NR3C1,NR3C1,5
+F022,oxazepam,psychotropic,34,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,4
+F032,clozapine,psychiatric,34,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,4
+F033,fluoxetine,psychiatric,34,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,4
+F046,permethrin,pesticide,34,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,4
+F041,bifenthrin,pesticide,34,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,4
+F042,cypermethrin,pesticide,34,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,4
+F044,deltamethrin,pesticide,34,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,4
+F049,prallethrin,pesticide,34,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,4
+F012,alprazolam,psychotropic,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F022,oxazepam,psychotropic,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F029,aripiprazole,psychiatric,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F032,clozapine,psychiatric,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F035,haloperidol,psychiatric,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F037,paroxetine,psychiatric,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F046,permethrin,pesticide,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F041,bifenthrin,pesticide,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F042,cypermethrin,pesticide,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F044,deltamethrin,pesticide,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F045,etofenprox,pesticide,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F047,phenothrin,pesticide,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F049,prallethrin,pesticide,344,26,"Antagonism, Androgen receptor",AR,AR,3
+F012,alprazolam,psychotropic,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F022,oxazepam,psychotropic,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F029,aripiprazole,psychiatric,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F032,clozapine,psychiatric,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F035,haloperidol,psychiatric,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F037,paroxetine,psychiatric,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F046,permethrin,pesticide,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F041,bifenthrin,pesticide,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F042,cypermethrin,pesticide,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F044,deltamethrin,pesticide,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F045,etofenprox,pesticide,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F047,phenothrin,pesticide,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F049,prallethrin,pesticide,345,26,"Antagonism, Androgen receptor",AR,AR,5
+F006,methadone,narcotic,346,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,4
+F013,amineptine,psychotropic,346,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,4
+F031,citalopram,psychiatric,346,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,4
+F033,fluoxetine,psychiatric,346,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,4
+F034,fluvoxamine,psychiatric,346,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,4
+F037,paroxetine,psychiatric,346,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,4
+F039,sertraline,psychiatric,346,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,4
+F025,phenobarbital,psychotropic,346,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,4
+F042,cypermethrin,pesticide,346,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,4
+F046,permethrin,pesticide,36,231,"Decrease, Peroxisome proliferator-activated receptor alpha activity",PPARA,PPARA,5
+F042,cypermethrin,pesticide,36,231,"Decrease, Peroxisome proliferator-activated receptor alpha activity",PPARA,PPARA,5
+F041,bifenthrin,pesticide,36,232,"Decreased, PPAR-beta activation",PPARD,PPARD,5
+F042,cypermethrin,pesticide,36,232,"Decreased, PPAR-beta activation",PPARD,PPARD,5
+F022,oxazepam,psychotropic,36,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,5
+F032,clozapine,psychiatric,36,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,5
+F033,fluoxetine,psychiatric,36,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,5
+F046,permethrin,pesticide,36,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,5
+F041,bifenthrin,pesticide,36,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,5
+F042,cypermethrin,pesticide,36,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,5
+F044,deltamethrin,pesticide,36,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,5
+F049,prallethrin,pesticide,36,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,5
+F046,permethrin,pesticide,37,227,"Activation, PPARα",PPARA,PPARA,4
+F042,cypermethrin,pesticide,37,227,"Activation, PPARα",PPARA,PPARA,4
+F012,alprazolam,psychotropic,376,25,"Agonism, Androgen receptor",AR,AR,3
+F022,oxazepam,psychotropic,376,25,"Agonism, Androgen receptor",AR,AR,3
+F029,aripiprazole,psychiatric,376,25,"Agonism, Androgen receptor",AR,AR,3
+F032,clozapine,psychiatric,376,25,"Agonism, Androgen receptor",AR,AR,3
+F035,haloperidol,psychiatric,376,25,"Agonism, Androgen receptor",AR,AR,3
+F037,paroxetine,psychiatric,376,25,"Agonism, Androgen receptor",AR,AR,3
+F046,permethrin,pesticide,376,25,"Agonism, Androgen receptor",AR,AR,3
+F041,bifenthrin,pesticide,376,25,"Agonism, Androgen receptor",AR,AR,3
+F042,cypermethrin,pesticide,376,25,"Agonism, Androgen receptor",AR,AR,3
+F044,deltamethrin,pesticide,376,25,"Agonism, Androgen receptor",AR,AR,3
+F045,etofenprox,pesticide,376,25,"Agonism, Androgen receptor",AR,AR,3
+F047,phenothrin,pesticide,376,25,"Agonism, Androgen receptor",AR,AR,3
+F049,prallethrin,pesticide,376,25,"Agonism, Androgen receptor",AR,AR,3
+F046,permethrin,pesticide,398,1880,"Decreased, ALDH1A (RALDH) enzyme activity",ALDH1A1,ALDH1A1,6
+F048,piperonyl butoxide,pesticide,398,1880,"Decreased, ALDH1A (RALDH) enzyme activity",ALDH1A1,ALDH1A1,6
+F044,deltamethrin,pesticide,398,1880,"Decreased, ALDH1A (RALDH) enzyme activity",ALDH1A1,ALDH1A1,6
+F030,chlorpromazine,psychiatric,405,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,4
+F033,fluoxetine,psychiatric,405,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,4
+F044,deltamethrin,pesticide,405,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,4
+F031,citalopram,psychiatric,41,165,"Activation, Long term AHR receptor driven direct and indirect gene expression changes",AHR,AHR,4
+F025,phenobarbital,psychotropic,41,165,"Activation, Long term AHR receptor driven direct and indirect gene expression changes",AHR,AHR,4
+F042,cypermethrin,pesticide,41,165,"Activation, Long term AHR receptor driven direct and indirect gene expression changes",AHR,AHR,4
+F046,permethrin,pesticide,436,1880,"Decreased, ALDH1A (RALDH) enzyme activity",ALDH1A1,ALDH1A1,4
+F048,piperonyl butoxide,pesticide,436,1880,"Decreased, ALDH1A (RALDH) enzyme activity",ALDH1A1,ALDH1A1,4
+F044,deltamethrin,pesticide,436,1880,"Decreased, ALDH1A (RALDH) enzyme activity",ALDH1A1,ALDH1A1,4
+F031,citalopram,psychiatric,439,18,"Activation, AhR",AHR,AHR,8
+F025,phenobarbital,psychotropic,439,18,"Activation, AhR",AHR,AHR,8
+F042,cypermethrin,pesticide,439,18,"Activation, AhR",AHR,AHR,8
+F010,LSD (lysergide),psychotropic,440,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,8
+F012,alprazolam,psychotropic,440,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,8
+F016,diazepam,psychotropic,440,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,8
+F022,oxazepam,psychotropic,440,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,8
+F035,haloperidol,psychiatric,440,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,8
+F046,permethrin,pesticide,440,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,8
+F041,bifenthrin,pesticide,440,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,8
+F042,cypermethrin,pesticide,440,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,8
+F047,phenothrin,pesticide,440,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,8
+F049,prallethrin,pesticide,440,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,8
+F030,chlorpromazine,psychiatric,450,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,6
+F033,fluoxetine,psychiatric,450,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,6
+F044,deltamethrin,pesticide,450,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,6
+F006,methadone,narcotic,451,1495,Substance interaction with the lung resident cell membrane components,TLR4,TLR4,8
+F031,citalopram,psychiatric,455,18,"Activation, AhR",AHR,AHR,5
+F025,phenobarbital,psychotropic,455,18,"Activation, AhR",AHR,AHR,5
+F042,cypermethrin,pesticide,455,18,"Activation, AhR",AHR,AHR,5
+F031,citalopram,psychiatric,456,18,"Activation, AhR",AHR,AHR,5
+F025,phenobarbital,psychotropic,456,18,"Activation, AhR",AHR,AHR,5
+F042,cypermethrin,pesticide,456,18,"Activation, AhR",AHR,AHR,5
+F031,citalopram,psychiatric,458,18,"Activation, AhR",AHR,AHR,7
+F025,phenobarbital,psychotropic,458,18,"Activation, AhR",AHR,AHR,7
+F042,cypermethrin,pesticide,458,18,"Activation, AhR",AHR,AHR,7
+F031,citalopram,psychiatric,459,18,"Activation, AhR",AHR,AHR,8
+F025,phenobarbital,psychotropic,459,18,"Activation, AhR",AHR,AHR,8
+F042,cypermethrin,pesticide,459,18,"Activation, AhR",AHR,AHR,8
+F012,alprazolam,psychotropic,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F022,oxazepam,psychotropic,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F029,aripiprazole,psychiatric,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F032,clozapine,psychiatric,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F035,haloperidol,psychiatric,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F037,paroxetine,psychiatric,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F046,permethrin,pesticide,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F041,bifenthrin,pesticide,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F042,cypermethrin,pesticide,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F044,deltamethrin,pesticide,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F045,etofenprox,pesticide,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F047,phenothrin,pesticide,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F049,prallethrin,pesticide,477,26,"Antagonism, Androgen receptor",AR,AR,3
+F048,piperonyl butoxide,pesticide,491,2040,"Decrease, GLI1/2 target gene expression",GLI1; GLI2,GLI1,5
+F031,citalopram,psychiatric,494,18,"Activation, AhR",AHR,AHR,5
+F025,phenobarbital,psychotropic,494,18,"Activation, AhR",AHR,AHR,5
+F042,cypermethrin,pesticide,494,18,"Activation, AhR",AHR,AHR,5
+F012,alprazolam,psychotropic,495,25,"Agonism, Androgen receptor",AR,AR,8
+F022,oxazepam,psychotropic,495,25,"Agonism, Androgen receptor",AR,AR,8
+F029,aripiprazole,psychiatric,495,25,"Agonism, Androgen receptor",AR,AR,8
+F032,clozapine,psychiatric,495,25,"Agonism, Androgen receptor",AR,AR,8
+F035,haloperidol,psychiatric,495,25,"Agonism, Androgen receptor",AR,AR,8
+F037,paroxetine,psychiatric,495,25,"Agonism, Androgen receptor",AR,AR,8
+F046,permethrin,pesticide,495,25,"Agonism, Androgen receptor",AR,AR,8
+F041,bifenthrin,pesticide,495,25,"Agonism, Androgen receptor",AR,AR,8
+F042,cypermethrin,pesticide,495,25,"Agonism, Androgen receptor",AR,AR,8
+F044,deltamethrin,pesticide,495,25,"Agonism, Androgen receptor",AR,AR,8
+F045,etofenprox,pesticide,495,25,"Agonism, Androgen receptor",AR,AR,8
+F047,phenothrin,pesticide,495,25,"Agonism, Androgen receptor",AR,AR,8
+F049,prallethrin,pesticide,495,25,"Agonism, Androgen receptor",AR,AR,8
+F012,alprazolam,psychotropic,496,25,"Agonism, Androgen receptor",AR,AR,1
+F022,oxazepam,psychotropic,496,25,"Agonism, Androgen receptor",AR,AR,1
+F029,aripiprazole,psychiatric,496,25,"Agonism, Androgen receptor",AR,AR,1
+F032,clozapine,psychiatric,496,25,"Agonism, Androgen receptor",AR,AR,1
+F035,haloperidol,psychiatric,496,25,"Agonism, Androgen receptor",AR,AR,1
+F037,paroxetine,psychiatric,496,25,"Agonism, Androgen receptor",AR,AR,1
+F046,permethrin,pesticide,496,25,"Agonism, Androgen receptor",AR,AR,1
+F041,bifenthrin,pesticide,496,25,"Agonism, Androgen receptor",AR,AR,1
+F042,cypermethrin,pesticide,496,25,"Agonism, Androgen receptor",AR,AR,1
+F044,deltamethrin,pesticide,496,25,"Agonism, Androgen receptor",AR,AR,1
+F045,etofenprox,pesticide,496,25,"Agonism, Androgen receptor",AR,AR,1
+F047,phenothrin,pesticide,496,25,"Agonism, Androgen receptor",AR,AR,1
+F049,prallethrin,pesticide,496,25,"Agonism, Androgen receptor",AR,AR,1
+F022,oxazepam,psychotropic,510,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,9
+F032,clozapine,psychiatric,510,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,9
+F033,fluoxetine,psychiatric,510,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,9
+F046,permethrin,pesticide,510,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,9
+F041,bifenthrin,pesticide,510,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,9
+F042,cypermethrin,pesticide,510,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,9
+F044,deltamethrin,pesticide,510,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,9
+F049,prallethrin,pesticide,510,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,9
+F004,fentanyl,narcotic,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F014,amphetamine,psychotropic,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F016,diazepam,psychotropic,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F019,mdma,psychotropic,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F030,chlorpromazine,psychiatric,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F032,clozapine,psychiatric,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F035,haloperidol,psychiatric,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F046,permethrin,pesticide,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F048,piperonyl butoxide,pesticide,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F025,phenobarbital,psychotropic,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F041,bifenthrin,pesticide,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F042,cypermethrin,pesticide,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F044,deltamethrin,pesticide,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F045,etofenprox,pesticide,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F047,phenothrin,pesticide,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F049,prallethrin,pesticide,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F023,pentobarbital,psychotropic,517,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F010,LSD (lysergide),psychotropic,522,112,"Antagonism, Estrogen receptor",ESR1,ESR1,4
+F012,alprazolam,psychotropic,522,112,"Antagonism, Estrogen receptor",ESR1,ESR1,4
+F016,diazepam,psychotropic,522,112,"Antagonism, Estrogen receptor",ESR1,ESR1,4
+F022,oxazepam,psychotropic,522,112,"Antagonism, Estrogen receptor",ESR1,ESR1,4
+F035,haloperidol,psychiatric,522,112,"Antagonism, Estrogen receptor",ESR1,ESR1,4
+F046,permethrin,pesticide,522,112,"Antagonism, Estrogen receptor",ESR1,ESR1,4
+F041,bifenthrin,pesticide,522,112,"Antagonism, Estrogen receptor",ESR1,ESR1,4
+F042,cypermethrin,pesticide,522,112,"Antagonism, Estrogen receptor",ESR1,ESR1,4
+F047,phenothrin,pesticide,522,112,"Antagonism, Estrogen receptor",ESR1,ESR1,4
+F049,prallethrin,pesticide,522,112,"Antagonism, Estrogen receptor",ESR1,ESR1,4
+F010,LSD (lysergide),psychotropic,536,111,"Agonism, Estrogen receptor",ESR1,ESR1,5
+F012,alprazolam,psychotropic,536,111,"Agonism, Estrogen receptor",ESR1,ESR1,5
+F016,diazepam,psychotropic,536,111,"Agonism, Estrogen receptor",ESR1,ESR1,5
+F022,oxazepam,psychotropic,536,111,"Agonism, Estrogen receptor",ESR1,ESR1,5
+F035,haloperidol,psychiatric,536,111,"Agonism, Estrogen receptor",ESR1,ESR1,5
+F046,permethrin,pesticide,536,111,"Agonism, Estrogen receptor",ESR1,ESR1,5
+F041,bifenthrin,pesticide,536,111,"Agonism, Estrogen receptor",ESR1,ESR1,5
+F042,cypermethrin,pesticide,536,111,"Agonism, Estrogen receptor",ESR1,ESR1,5
+F047,phenothrin,pesticide,536,111,"Agonism, Estrogen receptor",ESR1,ESR1,5
+F049,prallethrin,pesticide,536,111,"Agonism, Estrogen receptor",ESR1,ESR1,5
+F010,LSD (lysergide),psychotropic,537,111,"Agonism, Estrogen receptor",ESR1,ESR1,4
+F012,alprazolam,psychotropic,537,111,"Agonism, Estrogen receptor",ESR1,ESR1,4
+F016,diazepam,psychotropic,537,111,"Agonism, Estrogen receptor",ESR1,ESR1,4
+F022,oxazepam,psychotropic,537,111,"Agonism, Estrogen receptor",ESR1,ESR1,4
+F035,haloperidol,psychiatric,537,111,"Agonism, Estrogen receptor",ESR1,ESR1,4
+F046,permethrin,pesticide,537,111,"Agonism, Estrogen receptor",ESR1,ESR1,4
+F041,bifenthrin,pesticide,537,111,"Agonism, Estrogen receptor",ESR1,ESR1,4
+F042,cypermethrin,pesticide,537,111,"Agonism, Estrogen receptor",ESR1,ESR1,4
+F047,phenothrin,pesticide,537,111,"Agonism, Estrogen receptor",ESR1,ESR1,4
+F049,prallethrin,pesticide,537,111,"Agonism, Estrogen receptor",ESR1,ESR1,4
+F042,cypermethrin,pesticide,54,424,"Inhibition, Na+/I- symporter (NIS)",SLC5A5,SLC5A5,9
+F044,deltamethrin,pesticide,54,424,"Inhibition, Na+/I- symporter (NIS)",SLC5A5,SLC5A5,9
+F004,fentanyl,narcotic,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F014,amphetamine,psychotropic,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F016,diazepam,psychotropic,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F019,mdma,psychotropic,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F030,chlorpromazine,psychiatric,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F032,clozapine,psychiatric,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F035,haloperidol,psychiatric,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F046,permethrin,pesticide,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F048,piperonyl butoxide,pesticide,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F025,phenobarbital,psychotropic,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F041,bifenthrin,pesticide,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F042,cypermethrin,pesticide,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F044,deltamethrin,pesticide,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F045,etofenprox,pesticide,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F047,phenothrin,pesticide,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F049,prallethrin,pesticide,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F023,pentobarbital,psychotropic,545,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F012,alprazolam,psychotropic,547,25,"Agonism, Androgen receptor",AR,AR,2
+F022,oxazepam,psychotropic,547,25,"Agonism, Androgen receptor",AR,AR,2
+F029,aripiprazole,psychiatric,547,25,"Agonism, Androgen receptor",AR,AR,2
+F032,clozapine,psychiatric,547,25,"Agonism, Androgen receptor",AR,AR,2
+F035,haloperidol,psychiatric,547,25,"Agonism, Androgen receptor",AR,AR,2
+F037,paroxetine,psychiatric,547,25,"Agonism, Androgen receptor",AR,AR,2
+F046,permethrin,pesticide,547,25,"Agonism, Androgen receptor",AR,AR,2
+F041,bifenthrin,pesticide,547,25,"Agonism, Androgen receptor",AR,AR,2
+F042,cypermethrin,pesticide,547,25,"Agonism, Androgen receptor",AR,AR,2
+F044,deltamethrin,pesticide,547,25,"Agonism, Androgen receptor",AR,AR,2
+F045,etofenprox,pesticide,547,25,"Agonism, Androgen receptor",AR,AR,2
+F047,phenothrin,pesticide,547,25,"Agonism, Androgen receptor",AR,AR,2
+F049,prallethrin,pesticide,547,25,"Agonism, Androgen receptor",AR,AR,2
+F004,fentanyl,narcotic,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F014,amphetamine,psychotropic,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F016,diazepam,psychotropic,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F019,mdma,psychotropic,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F030,chlorpromazine,psychiatric,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F032,clozapine,psychiatric,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F035,haloperidol,psychiatric,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F046,permethrin,pesticide,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F048,piperonyl butoxide,pesticide,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F025,phenobarbital,psychotropic,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F041,bifenthrin,pesticide,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F042,cypermethrin,pesticide,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F044,deltamethrin,pesticide,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F045,etofenprox,pesticide,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F047,phenothrin,pesticide,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F049,prallethrin,pesticide,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F023,pentobarbital,psychotropic,548,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,4
+F006,methadone,narcotic,549,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F013,amineptine,psychotropic,549,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F031,citalopram,psychiatric,549,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F033,fluoxetine,psychiatric,549,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F034,fluvoxamine,psychiatric,549,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F037,paroxetine,psychiatric,549,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F039,sertraline,psychiatric,549,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F025,phenobarbital,psychotropic,549,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F042,cypermethrin,pesticide,549,36,"Inhibition, Aromatase",CYP19A1,CYP19A1,7
+F029,aripiprazole,psychiatric,551,1602,Increased Muscarinic Acetylcholine Receptors,CHRM2,CHRM2,4
+F030,chlorpromazine,psychiatric,551,1602,Increased Muscarinic Acetylcholine Receptors,CHRM2,CHRM2,4
+F031,citalopram,psychiatric,551,1602,Increased Muscarinic Acetylcholine Receptors,CHRM2,CHRM2,4
+F032,clozapine,psychiatric,551,1602,Increased Muscarinic Acetylcholine Receptors,CHRM2,CHRM2,4
+F035,haloperidol,psychiatric,551,1602,Increased Muscarinic Acetylcholine Receptors,CHRM2,CHRM2,4
+F036,mianserin,psychiatric,551,1602,Increased Muscarinic Acetylcholine Receptors,CHRM2,CHRM2,4
+F037,paroxetine,psychiatric,551,1602,Increased Muscarinic Acetylcholine Receptors,CHRM2,CHRM2,4
+F039,sertraline,psychiatric,551,1602,Increased Muscarinic Acetylcholine Receptors,CHRM2,CHRM2,4
+F030,chlorpromazine,psychiatric,553,584,"Inhibition, sodium channel",SCN1A,SCN1A,3
+F035,haloperidol,psychiatric,553,584,"Inhibition, sodium channel",SCN1A,SCN1A,3
+F036,mianserin,psychiatric,553,584,"Inhibition, sodium channel",SCN1A,SCN1A,3
+F010,LSD (lysergide),psychotropic,554,1038,"Activation, beta-2 adrenergic receptor",ADRB2,ADRB2,3
+F029,aripiprazole,psychiatric,554,1038,"Activation, beta-2 adrenergic receptor",ADRB2,ADRB2,3
+F032,clozapine,psychiatric,554,1038,"Activation, beta-2 adrenergic receptor",ADRB2,ADRB2,3
+F037,paroxetine,psychiatric,554,1038,"Activation, beta-2 adrenergic receptor",ADRB2,ADRB2,3
+F001,cocaine,narcotic,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F002,codeine,narcotic,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F003,dextropropoxyphene,narcotic,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F004,fentanyl,narcotic,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F006,methadone,narcotic,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F007,pethidine,narcotic,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F029,aripiprazole,psychiatric,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F030,chlorpromazine,psychiatric,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F031,citalopram,psychiatric,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F032,clozapine,psychiatric,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F033,fluoxetine,psychiatric,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F034,fluvoxamine,psychiatric,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F035,haloperidol,psychiatric,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F037,paroxetine,psychiatric,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F039,sertraline,psychiatric,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F040,sulpiride,psychiatric,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F023,pentobarbital,psychotropic,555,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,4
+F030,chlorpromazine,psychiatric,559,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,4
+F033,fluoxetine,psychiatric,559,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,4
+F044,deltamethrin,pesticide,559,12,Acetylcholinesterase (AchE) Inhibition,ACHE,ACHE,4
+F006,methadone,narcotic,561,2293,"Aromatase, induction",CYP19A1,CYP19A1,4
+F013,amineptine,psychotropic,561,2293,"Aromatase, induction",CYP19A1,CYP19A1,4
+F031,citalopram,psychiatric,561,2293,"Aromatase, induction",CYP19A1,CYP19A1,4
+F033,fluoxetine,psychiatric,561,2293,"Aromatase, induction",CYP19A1,CYP19A1,4
+F034,fluvoxamine,psychiatric,561,2293,"Aromatase, induction",CYP19A1,CYP19A1,4
+F037,paroxetine,psychiatric,561,2293,"Aromatase, induction",CYP19A1,CYP19A1,4
+F039,sertraline,psychiatric,561,2293,"Aromatase, induction",CYP19A1,CYP19A1,4
+F025,phenobarbital,psychotropic,561,2293,"Aromatase, induction",CYP19A1,CYP19A1,4
+F042,cypermethrin,pesticide,561,2293,"Aromatase, induction",CYP19A1,CYP19A1,4
+F031,citalopram,psychiatric,563,18,"Activation, AhR",AHR,AHR,5
+F025,phenobarbital,psychotropic,563,18,"Activation, AhR",AHR,AHR,5
+F042,cypermethrin,pesticide,563,18,"Activation, AhR",AHR,AHR,5
+F001,cocaine,narcotic,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F005,levorphanol,narcotic,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F007,pethidine,narcotic,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F011,MDA (tenamfetamine),psychotropic,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F014,amphetamine,psychotropic,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F017,dmt,psychotropic,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F018,mazindol,psychotropic,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F019,mdma,psychotropic,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F024,phencyclidine,psychotropic,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F027,psilocin,psychotropic,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F029,aripiprazole,psychiatric,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F030,chlorpromazine,psychiatric,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F031,citalopram,psychiatric,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F032,clozapine,psychiatric,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F033,fluoxetine,psychiatric,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F034,fluvoxamine,psychiatric,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F035,haloperidol,psychiatric,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F036,mianserin,psychiatric,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F037,paroxetine,psychiatric,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F038,phenelzine,psychiatric,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F039,sertraline,psychiatric,568,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,3
+F031,citalopram,psychiatric,57,18,"Activation, AhR",AHR,AHR,12
+F025,phenobarbital,psychotropic,57,18,"Activation, AhR",AHR,AHR,12
+F042,cypermethrin,pesticide,57,18,"Activation, AhR",AHR,AHR,12
+F031,citalopram,psychiatric,577,18,"Activation, AhR",AHR,AHR,3
+F025,phenobarbital,psychotropic,577,18,"Activation, AhR",AHR,AHR,3
+F042,cypermethrin,pesticide,577,18,"Activation, AhR",AHR,AHR,3
+F031,citalopram,psychiatric,578,18,"Activation, AhR",AHR,AHR,4
+F025,phenobarbital,psychotropic,578,18,"Activation, AhR",AHR,AHR,4
+F042,cypermethrin,pesticide,578,18,"Activation, AhR",AHR,AHR,4
+F030,chlorpromazine,psychiatric,58,456,"Suppression, Constitutive androstane receptor, NR1I3",NR1I3,NR1I3,15
+F046,permethrin,pesticide,58,456,"Suppression, Constitutive androstane receptor, NR1I3",NR1I3,NR1I3,15
+F048,piperonyl butoxide,pesticide,58,456,"Suppression, Constitutive androstane receptor, NR1I3",NR1I3,NR1I3,15
+F025,phenobarbital,psychotropic,58,456,"Suppression, Constitutive androstane receptor, NR1I3",NR1I3,NR1I3,15
+F044,deltamethrin,pesticide,58,456,"Suppression, Constitutive androstane receptor, NR1I3",NR1I3,NR1I3,15
+F045,etofenprox,pesticide,58,456,"Suppression, Constitutive androstane receptor, NR1I3",NR1I3,NR1I3,15
+F047,phenothrin,pesticide,58,456,"Suppression, Constitutive androstane receptor, NR1I3",NR1I3,NR1I3,15
+F049,prallethrin,pesticide,58,456,"Suppression, Constitutive androstane receptor, NR1I3",NR1I3,NR1I3,15
+F046,permethrin,pesticide,58,468,"Inhibition, PPAR alpha",PPARA,PPARA,4
+F042,cypermethrin,pesticide,58,468,"Inhibition, PPAR alpha",PPARA,PPARA,4
+F022,oxazepam,psychotropic,58,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,6
+F032,clozapine,psychiatric,58,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,6
+F033,fluoxetine,psychiatric,58,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,6
+F046,permethrin,pesticide,58,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,6
+F041,bifenthrin,pesticide,58,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,6
+F042,cypermethrin,pesticide,58,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,6
+F044,deltamethrin,pesticide,58,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,6
+F049,prallethrin,pesticide,58,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,6
+F012,alprazolam,psychotropic,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F022,oxazepam,psychotropic,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F029,aripiprazole,psychiatric,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F032,clozapine,psychiatric,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F035,haloperidol,psychiatric,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F037,paroxetine,psychiatric,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F046,permethrin,pesticide,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F041,bifenthrin,pesticide,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F042,cypermethrin,pesticide,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F044,deltamethrin,pesticide,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F045,etofenprox,pesticide,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F047,phenothrin,pesticide,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F049,prallethrin,pesticide,595,26,"Antagonism, Androgen receptor",AR,AR,3
+F046,permethrin,pesticide,6,998,"Binding of antagonist, PPAR alpha",PPARA,PPARA,7
+F042,cypermethrin,pesticide,6,998,"Binding of antagonist, PPAR alpha",PPARA,PPARA,7
+F004,fentanyl,narcotic,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F014,amphetamine,psychotropic,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F016,diazepam,psychotropic,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F019,mdma,psychotropic,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F030,chlorpromazine,psychiatric,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F032,clozapine,psychiatric,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F035,haloperidol,psychiatric,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F046,permethrin,pesticide,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F048,piperonyl butoxide,pesticide,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F025,phenobarbital,psychotropic,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F041,bifenthrin,pesticide,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F042,cypermethrin,pesticide,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F044,deltamethrin,pesticide,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F045,etofenprox,pesticide,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F047,phenothrin,pesticide,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F049,prallethrin,pesticide,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F023,pentobarbital,psychotropic,60,245,"Activation, PXR/SXR",NR1I2,NR1I2,11
+F003,dextropropoxyphene,narcotic,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F004,fentanyl,narcotic,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F007,pethidine,narcotic,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F010,LSD (lysergide),psychotropic,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F016,diazepam,psychotropic,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F017,dmt,psychotropic,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F028,zolpidem,psychotropic,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F029,aripiprazole,psychiatric,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F030,chlorpromazine,psychiatric,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F031,citalopram,psychiatric,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F032,clozapine,psychiatric,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F033,fluoxetine,psychiatric,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F034,fluvoxamine,psychiatric,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F035,haloperidol,psychiatric,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F036,mianserin,psychiatric,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F037,paroxetine,psychiatric,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F039,sertraline,psychiatric,604,2370,"Agonism binding, α1-Adrenoreceptor ",ADRA1A,ADRA1A,4
+F032,clozapine,psychiatric,61,478,"Activation, NRF2",NFE2L2,NFE2L2,7
+F046,permethrin,pesticide,61,478,"Activation, NRF2",NFE2L2,NFE2L2,7
+F048,piperonyl butoxide,pesticide,61,478,"Activation, NRF2",NFE2L2,NFE2L2,7
+F042,cypermethrin,pesticide,61,478,"Activation, NRF2",NFE2L2,NFE2L2,7
+F046,permethrin,pesticide,61,479,"Activation, NR1H4",NR1H4,NR1H4,6
+F041,bifenthrin,pesticide,61,479,"Activation, NR1H4",NR1H4,NR1H4,6
+F042,cypermethrin,pesticide,61,479,"Activation, NR1H4",NR1H4,NR1H4,6
+F044,deltamethrin,pesticide,61,479,"Activation, NR1H4",NR1H4,NR1H4,6
+F047,phenothrin,pesticide,61,479,"Activation, NR1H4",NR1H4,NR1H4,6
+F046,permethrin,pesticide,612,227,"Activation, PPARα",PPARA,PPARA,6
+F042,cypermethrin,pesticide,612,227,"Activation, PPARα",PPARA,PPARA,6
+F046,permethrin,pesticide,613,227,"Activation, PPARα",PPARA,PPARA,6
+F042,cypermethrin,pesticide,613,227,"Activation, PPARα",PPARA,PPARA,6
+F046,permethrin,pesticide,614,227,"Activation, PPARα",PPARA,PPARA,4
+F042,cypermethrin,pesticide,614,227,"Activation, PPARα",PPARA,PPARA,4
+F022,oxazepam,psychotropic,618,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,6
+F032,clozapine,psychiatric,618,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,6
+F033,fluoxetine,psychiatric,618,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,6
+F046,permethrin,pesticide,618,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,6
+F041,bifenthrin,pesticide,618,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,6
+F042,cypermethrin,pesticide,618,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,6
+F044,deltamethrin,pesticide,618,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,6
+F049,prallethrin,pesticide,618,1028,"Activation of specific nuclear receptors, PPAR-gamma activation",PPARG,PPARG,6
+F012,alprazolam,psychotropic,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F022,oxazepam,psychotropic,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F029,aripiprazole,psychiatric,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F032,clozapine,psychiatric,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F035,haloperidol,psychiatric,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F037,paroxetine,psychiatric,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F046,permethrin,pesticide,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F041,bifenthrin,pesticide,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F042,cypermethrin,pesticide,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F044,deltamethrin,pesticide,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F045,etofenprox,pesticide,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F047,phenothrin,pesticide,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F049,prallethrin,pesticide,619,26,"Antagonism, Androgen receptor",AR,AR,4
+F010,LSD (lysergide),psychotropic,625,112,"Antagonism, Estrogen receptor",ESR1,ESR1,3
+F012,alprazolam,psychotropic,625,112,"Antagonism, Estrogen receptor",ESR1,ESR1,3
+F016,diazepam,psychotropic,625,112,"Antagonism, Estrogen receptor",ESR1,ESR1,3
+F022,oxazepam,psychotropic,625,112,"Antagonism, Estrogen receptor",ESR1,ESR1,3
+F035,haloperidol,psychiatric,625,112,"Antagonism, Estrogen receptor",ESR1,ESR1,3
+F046,permethrin,pesticide,625,112,"Antagonism, Estrogen receptor",ESR1,ESR1,3
+F041,bifenthrin,pesticide,625,112,"Antagonism, Estrogen receptor",ESR1,ESR1,3
+F042,cypermethrin,pesticide,625,112,"Antagonism, Estrogen receptor",ESR1,ESR1,3
+F047,phenothrin,pesticide,625,112,"Antagonism, Estrogen receptor",ESR1,ESR1,3
+F049,prallethrin,pesticide,625,112,"Antagonism, Estrogen receptor",ESR1,ESR1,3
+F046,permethrin,pesticide,626,231,"Decrease, Peroxisome proliferator-activated receptor alpha activity",PPARA,PPARA,6
+F042,cypermethrin,pesticide,626,231,"Decrease, Peroxisome proliferator-activated receptor alpha activity",PPARA,PPARA,6
+F022,oxazepam,psychotropic,627,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,4
+F032,clozapine,psychiatric,627,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,4
+F033,fluoxetine,psychiatric,627,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,4
+F046,permethrin,pesticide,627,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,4
+F041,bifenthrin,pesticide,627,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,4
+F042,cypermethrin,pesticide,627,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,4
+F044,deltamethrin,pesticide,627,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,4
+F049,prallethrin,pesticide,627,233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",PPARG,PPARG,4
+F011,MDA (tenamfetamine),psychotropic,63,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1; PTGS2,4
+F034,fluvoxamine,psychiatric,63,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,4
+F035,haloperidol,psychiatric,63,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS2,4
+F038,phenelzine,psychiatric,63,79,"Inhibition, Cyclooxygenase activity",PTGS1; PTGS2,PTGS1,4
+F012,alprazolam,psychotropic,64,494,"Glucocorticoid Receptor Agonist, Activation",NR3C1,NR3C1,6
+F031,citalopram,psychiatric,64,494,"Glucocorticoid Receptor Agonist, Activation",NR3C1,NR3C1,6
+F032,clozapine,psychiatric,64,494,"Glucocorticoid Receptor Agonist, Activation",NR3C1,NR3C1,6
+F033,fluoxetine,psychiatric,64,494,"Glucocorticoid Receptor Agonist, Activation",NR3C1,NR3C1,6
+F035,haloperidol,psychiatric,64,494,"Glucocorticoid Receptor Agonist, Activation",NR3C1,NR3C1,6
+F048,piperonyl butoxide,pesticide,64,494,"Glucocorticoid Receptor Agonist, Activation",NR3C1,NR3C1,6
+F025,phenobarbital,psychotropic,64,494,"Glucocorticoid Receptor Agonist, Activation",NR3C1,NR3C1,6
+F041,bifenthrin,pesticide,64,494,"Glucocorticoid Receptor Agonist, Activation",NR3C1,NR3C1,6
+F042,cypermethrin,pesticide,64,494,"Glucocorticoid Receptor Agonist, Activation",NR3C1,NR3C1,6
+F010,LSD (lysergide),psychotropic,651,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,2
+F012,alprazolam,psychotropic,651,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,2
+F016,diazepam,psychotropic,651,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,2
+F022,oxazepam,psychotropic,651,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,2
+F035,haloperidol,psychiatric,651,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,2
+F046,permethrin,pesticide,651,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,2
+F041,bifenthrin,pesticide,651,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,2
+F042,cypermethrin,pesticide,651,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,2
+F047,phenothrin,pesticide,651,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,2
+F049,prallethrin,pesticide,651,1046,"Suppression, Estrogen receptor (ER) activity",ESR1,ESR1,2
+F031,citalopram,psychiatric,660,18,"Activation, AhR",AHR,AHR,10
+F025,phenobarbital,psychotropic,660,18,"Activation, AhR",AHR,AHR,10
+F042,cypermethrin,pesticide,660,18,"Activation, AhR",AHR,AHR,10
+F006,methadone,narcotic,7,408,"reduction in ovarian granulosa cells, Aromatase (Cyp19a1)",CYP19A1,CYP19A1,4
+F013,amineptine,psychotropic,7,408,"reduction in ovarian granulosa cells, Aromatase (Cyp19a1)",CYP19A1,CYP19A1,4
+F031,citalopram,psychiatric,7,408,"reduction in ovarian granulosa cells, Aromatase (Cyp19a1)",CYP19A1,CYP19A1,4
+F033,fluoxetine,psychiatric,7,408,"reduction in ovarian granulosa cells, Aromatase (Cyp19a1)",CYP19A1,CYP19A1,4
+F034,fluvoxamine,psychiatric,7,408,"reduction in ovarian granulosa cells, Aromatase (Cyp19a1)",CYP19A1,CYP19A1,4
+F037,paroxetine,psychiatric,7,408,"reduction in ovarian granulosa cells, Aromatase (Cyp19a1)",CYP19A1,CYP19A1,4
+F039,sertraline,psychiatric,7,408,"reduction in ovarian granulosa cells, Aromatase (Cyp19a1)",CYP19A1,CYP19A1,4
+F025,phenobarbital,psychotropic,7,408,"reduction in ovarian granulosa cells, Aromatase (Cyp19a1)",CYP19A1,CYP19A1,4
+F042,cypermethrin,pesticide,7,408,"reduction in ovarian granulosa cells, Aromatase (Cyp19a1)",CYP19A1,CYP19A1,4
+F022,oxazepam,psychotropic,72,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,3
+F032,clozapine,psychiatric,72,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,3
+F033,fluoxetine,psychiatric,72,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,3
+F046,permethrin,pesticide,72,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,3
+F041,bifenthrin,pesticide,72,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,3
+F042,cypermethrin,pesticide,72,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,3
+F044,deltamethrin,pesticide,72,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,3
+F049,prallethrin,pesticide,72,228,peroxisome proliferator activated receptor promoter demethylation,PPARG,PPARG,3
+F004,fentanyl,narcotic,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F014,amphetamine,psychotropic,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F016,diazepam,psychotropic,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F019,mdma,psychotropic,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F030,chlorpromazine,psychiatric,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F032,clozapine,psychiatric,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F035,haloperidol,psychiatric,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F046,permethrin,pesticide,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F048,piperonyl butoxide,pesticide,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F025,phenobarbital,psychotropic,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F041,bifenthrin,pesticide,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F042,cypermethrin,pesticide,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F044,deltamethrin,pesticide,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F045,etofenprox,pesticide,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F047,phenothrin,pesticide,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F049,prallethrin,pesticide,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F023,pentobarbital,psychotropic,8,239,"Activation, Pregnane-X receptor, NR1I2",NR1I2,NR1I2,8
+F030,chlorpromazine,psychiatric,91,584,"Inhibition, sodium channel",SCN1A,SCN1A,5
+F035,haloperidol,psychiatric,91,584,"Inhibition, sodium channel",SCN1A,SCN1A,5
+F036,mianserin,psychiatric,91,584,"Inhibition, sodium channel",SCN1A,SCN1A,5
+F030,chlorpromazine,psychiatric,93,584,"Inhibition, sodium channel",SCN1A,SCN1A,3
+F035,haloperidol,psychiatric,93,584,"Inhibition, sodium channel",SCN1A,SCN1A,3
+F036,mianserin,psychiatric,93,584,"Inhibition, sodium channel",SCN1A,SCN1A,3
+F030,chlorpromazine,psychiatric,94,584,"Inhibition, sodium channel",SCN1A,SCN1A,5
+F035,haloperidol,psychiatric,94,584,"Inhibition, sodium channel",SCN1A,SCN1A,5
+F036,mianserin,psychiatric,94,584,"Inhibition, sodium channel",SCN1A,SCN1A,5
+F001,cocaine,narcotic,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F002,codeine,narcotic,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F003,dextropropoxyphene,narcotic,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F004,fentanyl,narcotic,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F006,methadone,narcotic,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F007,pethidine,narcotic,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F029,aripiprazole,psychiatric,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F030,chlorpromazine,psychiatric,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F031,citalopram,psychiatric,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F032,clozapine,psychiatric,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F033,fluoxetine,psychiatric,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F034,fluvoxamine,psychiatric,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F035,haloperidol,psychiatric,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F037,paroxetine,psychiatric,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F039,sertraline,psychiatric,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F040,sulpiride,psychiatric,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F023,pentobarbital,psychotropic,95,593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",KCNH2,KCNH2,5
+F030,chlorpromazine,psychiatric,96,598,"modulation, sodium channel",SCN1A,SCN1A,5
+F035,haloperidol,psychiatric,96,598,"modulation, sodium channel",SCN1A,SCN1A,5
+F036,mianserin,psychiatric,96,598,"modulation, sodium channel",SCN1A,SCN1A,5
+F001,cocaine,narcotic,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F005,levorphanol,narcotic,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F007,pethidine,narcotic,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F011,MDA (tenamfetamine),psychotropic,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F014,amphetamine,psychotropic,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F017,dmt,psychotropic,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F018,mazindol,psychotropic,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F019,mdma,psychotropic,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F024,phencyclidine,psychotropic,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F027,psilocin,psychotropic,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F029,aripiprazole,psychiatric,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F030,chlorpromazine,psychiatric,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F031,citalopram,psychiatric,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F032,clozapine,psychiatric,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F033,fluoxetine,psychiatric,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F034,fluvoxamine,psychiatric,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F035,haloperidol,psychiatric,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F036,mianserin,psychiatric,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F037,paroxetine,psychiatric,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F038,phenelzine,psychiatric,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F039,sertraline,psychiatric,97,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,9
+F001,cocaine,narcotic,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F005,levorphanol,narcotic,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F007,pethidine,narcotic,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F011,MDA (tenamfetamine),psychotropic,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F014,amphetamine,psychotropic,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F017,dmt,psychotropic,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F018,mazindol,psychotropic,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F019,mdma,psychotropic,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F024,phencyclidine,psychotropic,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F027,psilocin,psychotropic,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F029,aripiprazole,psychiatric,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F030,chlorpromazine,psychiatric,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F031,citalopram,psychiatric,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F032,clozapine,psychiatric,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F033,fluoxetine,psychiatric,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F034,fluvoxamine,psychiatric,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F035,haloperidol,psychiatric,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F036,mianserin,psychiatric,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F037,paroxetine,psychiatric,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F038,phenelzine,psychiatric,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F039,sertraline,psychiatric,98,619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",SLC6A4,SLC6A4,4
+F003,dextropropoxyphene,narcotic,99,638,"Antagonism, Histamine Receptor (H2)",HRH2,HRH2,6
+F029,aripiprazole,psychiatric,99,638,"Antagonism, Histamine Receptor (H2)",HRH2,HRH2,6
+F030,chlorpromazine,psychiatric,99,638,"Antagonism, Histamine Receptor (H2)",HRH2,HRH2,6
+F031,citalopram,psychiatric,99,638,"Antagonism, Histamine Receptor (H2)",HRH2,HRH2,6
+F032,clozapine,psychiatric,99,638,"Antagonism, Histamine Receptor (H2)",HRH2,HRH2,6
+F033,fluoxetine,psychiatric,99,638,"Antagonism, Histamine Receptor (H2)",HRH2,HRH2,6
+F035,haloperidol,psychiatric,99,638,"Antagonism, Histamine Receptor (H2)",HRH2,HRH2,6
+F036,mianserin,psychiatric,99,638,"Antagonism, Histamine Receptor (H2)",HRH2,HRH2,6
+F037,paroxetine,psychiatric,99,638,"Antagonism, Histamine Receptor (H2)",HRH2,HRH2,6

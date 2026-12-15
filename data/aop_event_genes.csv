@@ -1,0 +1,257 @@
+event_id,event,level,pr_id,pr_term,uniprot,gene,status
+8,"Decreased, 3-hydroxyacyl-CoA dehydrogenase type-2 activity",Cellular,PR:000008774,3-hydroxyacyl-CoA dehydrogenase type-2,Q99714,HSD17B10,mapped
+9,"Activation, 5HT2c",Molecular,PR:000001168,5-hydroxytryptamine receptor 2C,P28335,HTR2C,mapped
+12,Acetylcholinesterase (AchE) Inhibition,Cellular,PR:000003626,acetylcholinesterase,P22303,ACHE,mapped
+18,"Activation, AhR",Molecular,PR:000003858,aryl hydrocarbon receptor,P35869,AHR,mapped
+18,"Activation, AhR",Molecular,PR:000003858,aryl hydrocarbon receptor,P35869,AHR,mapped
+21,"Altered regulation, Alpha hemoglobin",Cellular,PR:P69905,hemoglobin subunit alpha (human),P69905,HBA1,mapped
+25,"Agonism, Androgen receptor",Molecular,PR:000004191,androgen receptor,P10275,AR,mapped
+26,"Antagonism, Androgen receptor",Molecular,PR:000004191,androgen receptor,P10275,AR,mapped
+36,"Inhibition, Aromatase",Molecular,PR:000006100,aromatase,P11511,CYP19A1,mapped
+41,"Inhibition, Bile Salt Export Pump (ABCB11)",Molecular,PR:000003549,bile salt export pump,O95342,ABCB11,mapped
+54,"Up Regulation, CD36",Molecular,PR:000001905,platelet glycoprotein 4,P16671,CD36,mapped
+66,"Activation, ChREBP",Molecular,PR:000010460,carbohydrate-responsive element-binding protein,Q9NP71,MLXIPL,mapped
+79,"Inhibition, Cyclooxygenase activity",Molecular,PR:000013427,prostaglandin G/H synthase 1,P23219,PTGS1,mapped
+79,"Inhibition, Cyclooxygenase activity",Molecular,PR:000013428,prostaglandin G/H synthase 2,P35354,PTGS2,mapped
+80,"Up Regulation, CYP1A1",Molecular,PR:000006101,cytochrome P450 1A1,P04798,CYP1A1,mapped
+111,"Agonism, Estrogen receptor",Molecular,PR:000007204,estrogen receptor,P03372,ESR1,mapped
+111,"Agonism, Estrogen receptor",Molecular,PR:000007204,estrogen receptor,P03372,ESR1,mapped
+112,"Antagonism, Estrogen receptor",Molecular,PR:000007204,estrogen receptor,P03372,ESR1,mapped
+116,"Activation, FAS",Molecular,PR:000007348,fatty acid synthase,P49327,FASN,mapped
+122,"Increase, Glucocorticoid receptor activation",Molecular,PR:000011406,glucocorticoid receptor,P04150,NR3C1,mapped
+131,"Down Regulation, Gulcose-6-phosphate dehydrogenase",Cellular,PR:000007749,glucose-6-phosphate 1-dehydrogenase,P11413,G6PD,mapped
+140,"Decreased, HSD17B10 expression",Cellular,PR:000008774,3-hydroxyacyl-CoA dehydrogenase type-2,Q99714,HSD17B10,mapped
+145,"Induction, IKB inhibitory protein",Cellular,PR:000003292,NF-kappa-B inhibitor,O00221,NFKBIE,mapped
+147,"Inhibition, Inducible Nitric Oxide Synthase by Metabolite CGA 265307",Cellular,PR:000011326,"nitric oxide synthase, brain",P29475,NOS1,mapped
+165,"Activation, Long term AHR receptor driven direct and indirect gene expression changes",Cellular,PR:000003858,aryl hydrocarbon receptor,P35869,AHR,mapped
+167,"Activation, LXR",Molecular,PR:000011394,oxysterols receptor LXR-beta,P55055,NR1H2,mapped
+167,"Activation, LXR",Molecular,PR:000011395,oxysterols receptor LXR-alpha,Q13133,NR1H3,mapped
+202,"Inhibition, Nuclear factor kappa B (NF-kB)",Molecular,PR:000001753,transcription factor NF-kappa-B subunit,P19838,NFKB1,mapped
+216,"Decreased, PCK1 expression (control point for glycolysis/gluconeogenesis pathway)",Cellular,PR:000012416,"phosphoenolpyruvate carboxykinase, cytosolic [GTP]",P35558,PCK1,mapped
+227,"Activation, PPARα",Molecular,PR:000013056,peroxisome proliferator-activated receptor alpha,Q07869,PPARA,mapped
+228,peroxisome proliferator activated receptor promoter demethylation,Molecular,PR:000013058,peroxisome proliferator-activated receptor gamma,P37231,PPARG,mapped
+231,"Decrease, Peroxisome proliferator-activated receptor alpha activity",Molecular,PR:000013056,peroxisome proliferator-activated receptor alpha,Q07869,PPARA,mapped
+232,"Decreased, PPAR-beta activation",Molecular,PR:000013057,peroxisome proliferator-activated receptor delta,Q03181,PPARD,mapped
+233,"Decrease, Peroxisome proliferator-activated receptor gamma activity",Molecular,PR:000013058,peroxisome proliferator-activated receptor gamma,P37231,PPARG,mapped
+239,"Activation, Pregnane-X receptor, NR1I2",Molecular,PR:000011397,nuclear receptor subfamily 1 group I member 2,O75469,NR1I2,mapped
+245,"Activation, PXR/SXR",Molecular,PR:000011397,nuclear receptor subfamily 1 group I member 2,O75469,NR1I2,mapped
+258,"Activation, SCD-1",Molecular,PR:000014497,acyl-CoA desaturase,O00767,SCD,mapped
+264,"Activation, SREBP-1c",Molecular,PR:000015611,sterol regulatory element-binding protein 1,P36956,SREBF1,mapped
+266,"Decrease, Steroidogenic acute regulatory protein (STAR)",Cellular,PR:000015715,STAR,P49675,STAR,mapped
+276,"Up Regulation, TGFbeta1 expression",Cellular,PR:000000182,TGF-beta 1,P01137,TGFB1,mapped
+279,"Thyroperoxidase, Inhibition",Molecular,PR:000016584,thyroid peroxidase,P07202,TPO,mapped
+288,"Activation of specific nuclear receptors, Transcriptional change",Cellular,PR:000011396,bile acid receptor,Q96RI1,NR1H4,mapped
+289,"Decrease, Translocator protein (TSPO)",Cellular,PR:000016757,translocator protein,,,no human descendant
+295,"Induction, Upregulation of glucuronyltransferase activity",Molecular,PR:000001325,"beta-1,3-glucuronyltransferase",O94766,B3GAT3,mapped
+295,"Induction, Upregulation of glucuronyltransferase activity",Molecular,PR:000001325,"beta-1,3-glucuronyltransferase",O94766,B3GAT3,mapped
+305,"Inhibition, VegfR2",Molecular,PR:000002112,vascular endothelial growth factor receptor 2,P35968,KDR,mapped
+305,"Inhibition, VegfR2",Molecular,PR:000007563,vascular endothelial growth factor receptor 1,P17948,FLT1,mapped
+376,"Increased, Induced Mutations in Critical Genes",Cellular,PR:000003035,cellular tumor antigen p53,,,no human descendant
+381,Reduced levels of BDNF,Molecular,PR:000004716,brain-derived neurotrophic factor,P23560,BDNF,mapped
+381,Reduced levels of BDNF,Molecular,PR:000004716,brain-derived neurotrophic factor,P23560,BDNF,mapped
+408,"reduction in ovarian granulosa cells, Aromatase (Cyp19a1)",Cellular,PR:000006100,aromatase,P11511,CYP19A1,mapped
+408,"reduction in ovarian granulosa cells, Aromatase (Cyp19a1)",Cellular,PR:000006100,aromatase,P11511,CYP19A1,mapped
+424,"Inhibition, Na+/I- symporter (NIS)",Molecular,PR:000015171,sodium/iodide cotransporter,Q92911,SLC5A5,mapped
+456,"Suppression, Constitutive androstane receptor, NR1I3",Molecular,PR:000011398,nuclear receptor subfamily 1 group I member 3,Q14994,NR1I3,mapped
+457,"Activation, SREBF1",Molecular,PR:000015611,sterol regulatory element-binding protein 1,P36956,SREBF1,mapped
+457,"Activation, SREBF1",Molecular,PR:000015611,sterol regulatory element-binding protein 1,P36956,SREBF1,mapped
+461,"Suppression, HNF4alpha",Molecular,PR:000008654,hepatocyte nuclear factor 4-alpha,P41235,HNF4A,mapped
+462,"Up Regulation, SCD-1",Molecular,PR:000014497,acyl-CoA desaturase,O00767,SCD,mapped
+463,"Up Regulation, FAS",Molecular,PR:000007348,fatty acid synthase,P49327,FASN,mapped
+466,"Up Regulation, LDLR (low density lipoprotein receptor)",Molecular,PR:000009744,low-density lipoprotein receptor,P01130,LDLR,mapped
+468,"Inhibition, PPAR alpha",Molecular,PR:000013056,peroxisome proliferator-activated receptor alpha,Q07869,PPARA,mapped
+470,"Up Regulation, Acetyl-CoA carboxylase-1 (ACC-1)",Molecular,PR:000003596,acetyl-CoA carboxylase 1,Q13085,ACACA,mapped
+471,"Inhibition, FoxA2",Molecular,PR:000007603,hepatocyte nuclear factor 3-beta,Q9Y261,FOXA2,mapped
+472,"Down Regulation, CPT1A",Molecular,PR:000005835,"carnitine O-palmitoyltransferase 1, liver isoform",,,no human descendant
+474,"Down Regulation, HMGCS2",Molecular,PR:000008638,"hydroxymethylglutaryl-CoA synthase, mitochondrial",P54868,HMGCS2,mapped
+478,"Activation, NRF2",Molecular,PR:000011170,nuclear factor erythroid 2-related factor 2,Q16236,NFE2L2,mapped
+479,"Activation, NR1H4",Molecular,PR:000011396,bile acid receptor,Q96RI1,NR1H4,mapped
+480,"Activation, SHP",Molecular,PR:000011391,nuclear receptor subfamily 0 group B member 2,Q15466,NR0B2,mapped
+482,"Decreased, DHB4/HSD17B4",Molecular,PR:000008778,17-beta-hydroxysteroid dehydrogenase 14,Q9BPX1,HSD17B14,mapped
+483,"Activation, LXR alpha",Molecular,PR:000011395,oxysterols receptor LXR-alpha,Q13133,NR1H3,mapped
+484,"Activation, AKT2",Molecular,PR:000003912,RAC-beta serine/threonine-protein kinase,P31751,AKT2,mapped
+494,"Glucocorticoid Receptor Agonist, Activation",Molecular,PR:000011406,glucocorticoid receptor,P04150,NR3C1,mapped
+526,"Inhibition, Inhibition of Dopamine-beta-hydroxylase",Molecular,PR:000006294,dopamine beta-hydroxylase,P09172,DBH,mapped
+529,"Decreased, GnRH cfos activity",Molecular,PR:P01101,proto-oncogene c-Fos (mouse),P01101,Fos,mapped
+541,"Decreased testosterone by the fetal Leydig cells, Decreased COUP-TFII stem Leydig cells",Cellular,PR:000011405,COUP transcription factor 2,P24468,NR2F2,mapped
+584,"Inhibition, sodium channel",Molecular,PR:000002095,sodium channel protein type 1 subunit alpha,P35498,SCN1A,mapped
+584,"Inhibition, sodium channel",Molecular,PR:000002095,sodium channel protein type 1 subunit alpha,P35498,SCN1A,mapped
+593,"Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel ",Molecular,PR:Q12809,potassium voltage-gated channel subfamily H member 2 (human),Q12809,KCNH2,mapped
+598,"modulation, sodium channel",Molecular,PR:000002095,sodium channel protein type 1 subunit alpha,P35498,SCN1A,mapped
+619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",Molecular,PR:000015189,sodium-dependent serotonin transporter,P31645,SLC6A4,mapped
+619,"Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)",Molecular,PR:000015189,sodium-dependent serotonin transporter,P31645,SLC6A4,mapped
+626,"Increased, serotonin (5-HT) ",Cellular,PR:000015189,sodium-dependent serotonin transporter,P31645,SLC6A4,mapped
+638,"Antagonism, Histamine Receptor (H2)",Molecular,PR:000001423,histamine H2 receptor,P25021,HRH2,mapped
+651,"Glucocorticoid Receptor mediated alterations in steriodogenic enzymes, Decreased testosterone by adult Leydig cells",Cellular,PR:000011406,glucocorticoid receptor,P04150,NR3C1,mapped
+654,"Decreased testosterone by the fetal Leydig cells, Activation by other glucocorticoid receptor agonists",Cellular,PR:000011406,glucocorticoid receptor,P04150,NR3C1,mapped
+655,"Decreased testosterone by the fetal Leydig cells, Increased COUP-TFII in fetal Leydig cells",Cellular,PR:000011405,COUP transcription factor 2,P24468,NR2F2,mapped
+656,"Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII)",Cellular,PR:000011405,COUP transcription factor 2,P24468,NR2F2,mapped
+658,"Decreased testosterone by the fetal Leydig cells, Increased estradiol",Cellular,PR:000007204,estrogen receptor,P03372,ESR1,mapped
+659,"Decreased testosterone by the fetal Leydig cells, Activation by other estradiol agonists",Cellular,PR:000007204,estrogen receptor,P03372,ESR1,mapped
+667,"Binding at picrotoxin site, iGABAR chloride channel",Molecular,PR:000007766,gamma-aminobutyric acid receptor subunit alpha-1,P14867,GABRA1,mapped
+667,"Binding at picrotoxin site, iGABAR chloride channel",Molecular,PR:000007770,gamma-aminobutyric acid receptor subunit alpha-5,P31644,GABRA5,mapped
+667,"Binding at picrotoxin site, iGABAR chloride channel",Molecular,PR:000007771,gamma-aminobutyric acid receptor subunit alpha-6,Q16445,GABRA6,mapped
+695,"Upregulated, Spindle assembly checkpoint protein Mad2-oocyte",Molecular,PR:Q9VNE1,MAD2 like protein (fruit fly),Q9VNE1,PolZ2,mapped
+697,"impaired, ion channels",Cellular,PR:Q12809,potassium voltage-gated channel subfamily H member 2 (human),Q12809,KCNH2,mapped
+697,"impaired, ion channels",Cellular,PR:000001978,ATP-sensitive inward rectifier potassium channel 1,P48048,KCNJ1,mapped
+714,"Increased, Binding of chemicals to 2u (serum)",Molecular,PR:P02761,major urinary protein (rat),P02761,,no gene symbol
+715,"Activation, Constitutive androstane receptor",Molecular,PR:000011398,nuclear receptor subfamily 1 group I member 3,Q14994,NR1I3,mapped
+718,"Binding, Tubulin",Molecular,PR:000028799,tubulin,,,no human descendant
+724,"Inhibition, Pyruvate dehydrogenase kinase (PDK) enzyme",Cellular,PR:Q63065,"Pyruvate dehydrogenase (acetyl-transferring)] kinase isozyme 1, mitochondrial (rat)",Q63065,Pdk1,mapped
+726,"Increased, Induction of pyruvate dehydrogenase (PDH)",Molecular,PR:000023575,pyruvate dehydrogenase [ubiquinone],,,no human descendant
+748,"Increased, Estrogen receptor (ER) activity",Molecular,PR:000007204,estrogen receptor,P03372,ESR1,mapped
+760,"Activation, Glutamate-gated chloride channel",Molecular,PR:Q94900,glutamate-gated chloride channel (fruit fly),Q94900,GluClalpha,mapped
+766,"Inhibition, 4-hydroxyphenyl-pyruvate dioxygenase (HPPD) enzyme",Molecular,PR:P32755,4-hydroxyphenylpyruvate dioxygenase (rat),P32755,Hpd,mapped
+788,"Decrease, Incorporation of active iodide into iodotyrosines",Cellular,PR:Q9DCX8,iodotyrosine deiodinase 1 (mouse),Q9DCX8,Iyd,mapped
+799,"Increased, HIF-1 heterodimer",Cellular,PR:G5EGD2,hypoxia-inducible factor 1 (Caenorhabditis elegans),G5EGD2,hif-1,mapped
+799,"Increased, HIF-1 heterodimer",Cellular,PR:000008555,hypoxia-inducible factor 1-alpha,Q16665,HIF1A,mapped
+800,"Decreased, Aromatase (Cyp19a1) mRNA",Cellular,PR:000038849,aromatase isoform 1,,,no human descendant
+800,"Decreased, Aromatase (Cyp19a1) mRNA",Cellular,PR:000006100,aromatase,P11511,CYP19A1,mapped
+801,"modulation, Unknown",Molecular,PR:000008555,hypoxia-inducible factor 1-alpha,Q16665,HIF1A,mapped
+802,"Increased, HIF-1 alpha transcription",Cellular,PR:000008555,hypoxia-inducible factor 1-alpha,Q16665,HIF1A,mapped
+804,"Inhibition, HMG-CoA reductase",Cellular,PR:000008636,3-hydroxy-3-methylglutaryl-coenzyme A reductase,P04035,HMGCR,mapped
+828,"Inhibition, Phospholipase A",Molecular,PR:Q53H76,phospholipase A1 member A (human),Q53H76,PLA1A,mapped
+845,"Inhibition, UROD",Molecular,PR:000017134,uroporphyrinogen decarboxylase,P06132,UROD,mapped
+849,"Inhibition, Antgonism of NE receptor",Molecular,PR:000001186,alpha-2A adrenergic receptor,P08913,ADRA2A,mapped
+850,"Induction, CYP1A2/CYP1A5",Molecular,PR:000006102,cytochrome P450 1A2,P05177,CYP1A2,mapped
+850,"Induction, CYP1A2/CYP1A5",Molecular,PR:P79761,cytochrome P450 1A5 (chicken),P79761,CYP1A5,mapped
+858,"Decreased, PPARalpha transactivation of gene expression",Molecular,PR:000013056,peroxisome proliferator-activated receptor alpha,Q07869,PPARA,mapped
+877,"Inhibition, organic anion transporter 1 (OAT1)",Molecular,PR:000014993,solute carrier family 22 member 6,Q4U2R8,SLC22A6,mapped
+878,"Inhibition, SREBP1c",Molecular,PR:000015611,sterol regulatory element-binding protein 1,P36956,SREBF1,mapped
+879,"Activation, MTTP",Cellular,PR:000003392,microsomal triglyceride transfer protein large subunit MTTP,P55157,MTTP,mapped
+887,"Inhibition, NADH-ubiquinone oxidoreductase  (complex I)",Cellular,PR:000031316,NADH-ubiquinone oxidoreductase chain 1,P03886,MT-ND1,mapped
+888,"Binding of inhibitor, NADH-ubiquinone oxidoreductase (complex I)",Molecular,PR:000031316,NADH-ubiquinone oxidoreductase chain 1,P03886,MT-ND1,mapped
+924,"Activation, Sp1",Molecular,PR:000000133,transcription factor Sp1,P08047,SP1,mapped
+927,"KE1 : S-Glutathionylation, eNOS",Molecular,PR:000011328,"nitric oxide synthase, endothelial",P29474,NOS3,mapped
+932,"KE4 : Uncoupling, eNOS",Cellular,PR:000011328,"nitric oxide synthase, endothelial",P29474,NOS3,mapped
+935,"KE2 : Decrease, GTPCH-1",Cellular,PR:000007893,GTP cyclohydrolase 1,P30793,GCH1,mapped
+941,"Activation, EGFR",Molecular,PR:000006933,epidermal growth factor receptor,,,no human descendant
+941,"Activation, EGFR",Molecular,PR:000006933,epidermal growth factor receptor,,,no human descendant
+944,"dimerization, AHR/ARNT",Molecular,PR:000003858,aryl hydrocarbon receptor,P35869,AHR,mapped
+944,"dimerization, AHR/ARNT",Molecular,PR:000004303,aryl hydrocarbon receptor nuclear translocator,P27540,ARNT,mapped
+945,"reduced dimerization, ARNT/HIF1-alpha",Molecular,PR:000008555,hypoxia-inducible factor 1-alpha,Q16665,HIF1A,mapped
+945,"reduced dimerization, ARNT/HIF1-alpha",Molecular,PR:000004303,aryl hydrocarbon receptor nuclear translocator,P27540,ARNT,mapped
+948,"reduced production, VEGF",Cellular,PR:000017284,vascular endothelial growth factor A,P15692,VEGFA,mapped
+948,"reduced production, VEGF",Cellular,PR:000017284,vascular endothelial growth factor A,P15692,VEGFA,mapped
+957,"Binding, Transthyretin in serum",Molecular,PR:000016801,transthyretin,P02766,TTR,mapped
+962,"Increase, Mucin production",Cellular,PR:000031343,mucin-5AC,P98088,MUC5AC,mapped
+962,"Increase, Mucin production",Cellular,PR:000031343,mucin-5AC,P98088,MUC5AC,mapped
+964,"Inhibition of Aromatase Enzyme, Chemical exposure during critical window of estrous cycle between diestrus 2 and proestrus inhibits aromatase conversion of testosterone to estradiol",Molecular,PR:000006100,aromatase,P11511,CYP19A1,mapped
+973,"KE5 : Decrease, AKT/eNOS activity",Cellular,PR:000011328,"nitric oxide synthase, endothelial",P29474,NOS3,mapped
+973,"KE5 : Decrease, AKT/eNOS activity",Cellular,PR:000029189,AKT kinase,P31749,AKT1,mapped
+979,"Interference, nuclear localization of NFAT",Molecular,PR:000003112,NFAT protein,O95644,NFATC1,mapped
+980,"Inhibition, Calcineurin Activity",Molecular,PR:000007535,FK506-binding protein 15,Q5T1M5,FKBP15,mapped
+981,"Reduction, NFAT/AP-1 complex formation",Cellular,PR:000011161,NFAT activation molecule 1,Q8NET5,NFAM1,mapped
+998,"Binding of antagonist, PPAR alpha",Molecular,PR:000013056,peroxisome proliferator-activated receptor alpha,Q07869,PPARA,mapped
+1000,"stabilization, PPAR alpha co-repressor",Molecular,PR:000011048,nuclear receptor corepressor 2,Q9Y618,NCOR2,mapped
+1000,"stabilization, PPAR alpha co-repressor",Molecular,PR:000011047,nuclear receptor corepressor 1,O75376,NCOR1,mapped
+1002,"Inhibition, Deiodinase 2",Molecular,PR:000006481,type II iodothyronine deiodinase,Q92813,DIO2,mapped
+1009,"Inhibition, Deiodinase 1",Molecular,PR:000006480,type I iodothyronine deiodinase,P49895,DIO1,mapped
+1018,"Activation, Glutamate-gated chloride channels",Molecular,PR:Q94900,glutamate-gated chloride channel (fruit fly),Q94900,GluClalpha,mapped
+1020,"Increased, induction of UDPGT's in liver",Cellular,PR:000024849,UDP-glucuronosyltransferase,,,no human descendant
+1028,"Activation of specific nuclear receptors, PPAR-gamma activation",Molecular,PR:000013058,peroxisome proliferator-activated receptor gamma,P37231,PPARG,mapped
+1032,"Increased, secretion of local growth factors",Cellular,PR:000036194,eukaryotic protein,,,no human descendant
+1034,"Increased, IGF-1 (mouse)",Cellular,PR:Q3U4N7,IGF-like family receptor 1 (mouse),Q3U4N7,Igflr1,mapped
+1038,"Activation, beta-2 adrenergic receptor",Molecular,PR:000001193,beta-2 adrenergic receptor,P07550,ADRB2,mapped
+1039,"Increased activity, beta-2 adrenergic receptor",Molecular,PR:000001193,beta-2 adrenergic receptor,P07550,ADRB2,mapped
+1046,"Suppression, Estrogen receptor (ER) activity",Molecular,PR:000007204,estrogen receptor,P03372,ESR1,mapped
+1057,"Increased, PPAR-alpha activation",Molecular,PR:000013056,peroxisome proliferator-activated receptor alpha,Q07869,PPARA,mapped
+1065,"Activation, estrogen receptor alpha",Molecular,PR:000027727,estrogen receptor alpha complex,,,no human descendant
+1065,"Activation, estrogen receptor alpha",Molecular,PR:000027727,estrogen receptor alpha complex,,,no human descendant
+1066,"Promotion, Sine oculis homeobox 1 positive progenitor cells in endometrium",Cellular,PR:000014896,homeobox protein SIX1,Q15475,SIX1,mapped
+1103,"Inhibition, Cyclooxygenase 1 activity",Molecular,PR:000013427,prostaglandin G/H synthase 1,P23219,PTGS1,mapped
+1131,"Failure in gamma-glutamyl carboxylation of  clotting factors II, VII, IX and X, Under carboxylation of clotting factors (e.g., des-gamma-carboxy prothrombin) ",Molecular,PR:000007299,prothrombin,P00734,F2,mapped
+1131,"Failure in gamma-glutamyl carboxylation of  clotting factors II, VII, IX and X, Under carboxylation of clotting factors (e.g., des-gamma-carboxy prothrombin) ",Molecular,PR:P70375,coagulation factor VII (mouse),P70375,F7,mapped
+1131,"Failure in gamma-glutamyl carboxylation of  clotting factors II, VII, IX and X, Under carboxylation of clotting factors (e.g., des-gamma-carboxy prothrombin) ",Molecular,PR:P16294,coagulation factor IX (mouse),P16294,F9,mapped
+1131,"Failure in gamma-glutamyl carboxylation of  clotting factors II, VII, IX and X, Under carboxylation of clotting factors (e.g., des-gamma-carboxy prothrombin) ",Molecular,PR:O88947,coagulation factor X (mouse),O88947,F10,mapped
+1134,"Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone",Molecular,PR:000004191,androgen receptor,P10275,AR,mapped
+1152,"Inhibition, Iodotyrosine deiodinase (IYD)",Molecular,PR:Q6PHW0,iodotyrosine deiodinase 1 (human),Q6PHW0,IYD,mapped
+1153,"Inhibition, Deiodinase 3",Molecular,PR:000006482,type III iodothyronine deiodinase,P55073,DIO3,mapped
+1155,"Inhibition, Pendrin",Molecular,PR:000015039,pendrin,O43511,SLC26A4,mapped
+1156,"Inhibition, Dual oxidase",Molecular,PR:000006727,dual oxidase 1,Q9NRD9,DUOX1,mapped
+1157,"Activation, Hepatic nuclear receptor(s)",Molecular,PR:000000001,protein,,,no human descendant
+1169,"Anticoagulant rodenticide interferes with carboxylation of Gla proteins in bone, Impairment of post-translational modification (carboxylation) of osteocalcin",Molecular,PR:000030444,osteocalcin,P02818,BGLAP,mapped
+1169,"Anticoagulant rodenticide interferes with carboxylation of Gla proteins in bone, Impairment of post-translational modification (carboxylation) of osteocalcin",Molecular,PR:P19788,matrix Gla protein (mouse),P19788,Mgp,mapped
+1188,"Increased, ER binding to T.F. to DNA (non-classical pathway)",Molecular,PR:000016261,serotransferrin,,,no human descendant
+1202,"Suppression, IL-2 and IL-4 production",Cellular,PR:000001379,interleukin-2,P60568,IL2,mapped
+1202,"Suppression, IL-2 and IL-4 production",Cellular,PR:000001391,interleukin-4,P05112,IL4,mapped
+1206,"Induction, Doublesex1 gene",Molecular,PR:P23023,protein doublesex (fruit fly),P23023,dsx,mapped
+1215,"TRPA1 activation, TRPA1 Receptor",Molecular,PR:000001065,transient receptor potential cation channel TRPV1,Q8NER1,TRPV1,mapped
+1230,"TRPV1 activation, TRPV1",Molecular,PR:000001065,transient receptor potential cation channel TRPV1,Q8NER1,TRPV1,mapped
+1238,Activation of oxidative stress pathway,Molecular,PR:000000001,protein,,,no human descendant
+1240,"Altered, Protein Production",Cellular,PR:000000001,protein,,,no human descendant
+1243,"Altered, Ca2+-calmodulin activated signal transduction",Cellular,PR:000004978,calmodulin,P0DP23,CALM1,mapped
+1265,"Decrease, Fushi tarazu factor-1 gene expression",Molecular,PR:P33244,nuclear hormone receptor FTZ-F1 (fruit fly),P33244,ftz-f1,mapped
+1269,"Increase, COX-2 expression",Molecular,PR:000013428,prostaglandin G/H synthase 2,P35354,PTGS2,mapped
+1279,"Increase, Oxidative Stress / Activation, PMK-1 P38 MAPK",Cellular,PR:000003106,map kinase p38,O15264,MAPK13,mapped
+1280,"Activation, HIF-1",Cellular,PR:G5EGD2,hypoxia-inducible factor 1 (Caenorhabditis elegans),G5EGD2,hif-1,mapped
+1282,"Activation, JAK/STAT pathway",Cellular,PR:000025748,Janus kinase,,,no human descendant
+1282,"Activation, JAK/STAT pathway",Cellular,PR:000001933,signal transducer and transcription activator STAT,,,no human descendant
+1283,"Activation, TGF-beta pathway",Cellular,PR:000000046,TGF-beta,,,no human descendant
+1284,"Up Regulation, SREBF2",Cellular,PR:000021564,sterol regulatory element-binding protein 2 proteolytic cleavage product,,,no human descendant
+1286,"Down Regulation, GSS and GSTs gene",Cellular,PR:000008293,glutathione synthetase,P48637,GSS,mapped
+1286,"Down Regulation, GSS and GSTs gene",Cellular,PR:000029945,glutathione S-transferase,,,no human descendant
+1288,"Activation, 3-hydroxy-3-methylglutaryl-CoA reductase gene",Cellular,PR:000008774,3-hydroxyacyl-CoA dehydrogenase type-2,Q99714,HSD17B10,mapped
+1293,"Activation, FOXO",Cellular,PR:O16850,forkhead box protein O (Caenorhabditis elegans),O16850,daf-16,mapped
+1329,"Brain-derived neurotrophic factor (BDNF) gene expression, reduced",Molecular,PR:000004716,brain-derived neurotrophic factor,P23560,BDNF,mapped
+1394,"Induction, persistent proliferation/sustained proliferation",Cellular,PR:000008555,hypoxia-inducible factor 1-alpha,Q16665,HIF1A,mapped
+1394,"Induction, persistent proliferation/sustained proliferation",Cellular,PR:000017294,von Hippel-Lindau disease tumor suppressor,P40337,VHL,mapped
+1495,Substance interaction with the lung resident cell membrane components,Molecular,PR:000001096,Toll-like receptor,,,no human descendant
+1495,Substance interaction with the lung resident cell membrane components,Molecular,PR:000001155,Toll-like receptor 4,O00206,TLR4,mapped
+1502,Histone deacetylase inhibition,Molecular,PR:000008478,histone deacetylase 1,Q13547,HDAC1,mapped
+1504,"p21 (CDKN1A) expression, increase",Cellular,PR:000000014,cyclin-dependent kinase inhibitor,P42772,CDKN2B,mapped
+1505,"Increase, Cell cycle disruption",Cellular,PR:000029191,cell cycle-related cyclin,,,no human descendant
+1602,Increased Muscarinic Acetylcholine Receptors,Molecular,PR:000001488,muscarinic acetylcholine receptor,P08172,CHRM2,mapped
+1700,Impaired IL-1R1 signaling in T cell,Molecular,PR:000001363,interleukin-1 receptor type I,P14778,IL1R1,mapped
+1715,Inhibition of JAK3,Molecular,PR:000009198,tyrosine-protein kinase JAK3,P52333,JAK3,mapped
+1716,Blockade of STAT5 phosphorylation,Cellular,PR:000001933,signal transducer and transcription activator STAT,,,no human descendant
+1718,Suppression of IL-4 production,Cellular,PR:000001391,interleukin-4,P05112,IL4,mapped
+1738,SARS-CoV-2 cell entry ,Cellular,PR:000016456,transmembrane protease serine 2,O15393,TMPRSS2,mapped
+1738,SARS-CoV-2 cell entry ,Cellular,PR:P07711,cathepsin L1 (human),P07711,CTSL,mapped
+1738,SARS-CoV-2 cell entry ,Cellular,PR:000036197,viral protein,,,no human descendant
+1739,Binding to ACE2,Molecular,PR:000003622,angiotensin-converting enzyme 2,Q9BYF1,ACE2,mapped
+1754,"Increase, porcupine-induced Wnt secretion and Wnt signaling activation",Cellular,PR:000030936,protein-serine O-palmitoleoyltransferase porcupine,Q9H237,PORCN,mapped
+1854,"Dysregulation, ACE2 expression and activity",Molecular,PR:000003622,angiotensin-converting enzyme 2,Q9BYF1,ACE2,mapped
+1854,"Dysregulation, ACE2 expression and activity",Molecular,PR:000003622,angiotensin-converting enzyme 2,Q9BYF1,ACE2,mapped
+1854,"Dysregulation, ACE2 expression and activity",Molecular,PR:000003622,angiotensin-converting enzyme 2,Q9BYF1,ACE2,mapped
+1854,"Dysregulation, ACE2 expression and activity",Molecular,PR:000003622,angiotensin-converting enzyme 2,Q9BYF1,ACE2,mapped
+1880,"Decreased, ALDH1A (RALDH) enzyme activity",Molecular,PR:000003920,retinal dehydrogenase 1,P00352,ALDH1A1,mapped
+1884,Inhibition of Fyna,Molecular,PR:Q6EWH2,tyrosine-protein kinase fyna (zebrafish),Q6EWH2,fyna,mapped
+1901,"Interferon-I antiviral response, antagonized by SARS-CoV-2",Cellular,PR:000024938,interferon alpha,A0A087WWS6,IFNA13,mapped
+1901,"Interferon-I antiviral response, antagonized by SARS-CoV-2",Cellular,PR:000024939,interferon beta,P01574,IFNB1,mapped
+1911,"FOXJ1 Protein, Decreased",Cellular,PR:000007628,forkhead box protein J1,Q92949,FOXJ1,mapped
+1972,"Increased, Steroidogenic acute regulatory protein (StAR) ",Cellular,PR:000015718,StAR-related lipid transfer protein 3,Q14849,STARD3,mapped
+1972,"Increased, Steroidogenic acute regulatory protein (StAR) ",Cellular,PR:000015719,StAR-related lipid transfer protein 4,Q96DR4,STARD4,mapped
+1972,"Increased, Steroidogenic acute regulatory protein (StAR) ",Cellular,PR:000015720,StAR-related lipid transfer protein 5,Q9NSY2,STARD5,mapped
+1972,"Increased, Steroidogenic acute regulatory protein (StAR) ",Cellular,PR:000015721,StAR-related lipid transfer protein 6,P59095,STARD6,mapped
+2027,"Antagonism, Smoothened receptor",Molecular,PR:000015288,smoothened,Q99835,SMO,mapped
+2028,"Decrease, GLI1/2 translocation to nucleus ",Molecular,PR:000008026,zinc finger protein GLI1,P08151,GLI1,mapped
+2028,"Decrease, GLI1/2 translocation to nucleus ",Molecular,PR:000008027,zinc finger protein GLI2,P10070,GLI2,mapped
+2040,"Decrease, GLI1/2 target gene expression",Cellular,PR:000008026,zinc finger protein GLI1,P08151,GLI1,mapped
+2040,"Decrease, GLI1/2 target gene expression",Cellular,PR:000008027,zinc finger protein GLI2,P10070,GLI2,mapped
+2043,"Decrease, Sonic Hedgehog second messenger production",Cellular,PR:000014841,sonic hedgehog protein,Q15465,SHH,mapped
+2044,"Decrease, Smoothend relocation and activation ",Cellular,PR:000015288,smoothened,Q99835,SMO,mapped
+2078,Loss of drebrin,Cellular,PR:000006296,drebrin,Q16643,DBN1,mapped
+2124,"increased, Bax expression",Molecular,PR:000002193,apoptosis regulator BAX,Q07812,BAX,mapped
+2155,Inhibition of Sulfotransferase E1 (SULT1E1),Molecular,PR:000032783,estrogen sulfotransferase,P49888,SULT1E1,mapped
+2159,Influenza A virus (IAV) cell entry,Cellular,PR:000049750,influenzavirus hemagglutinin,,,no human descendant
+2180,Immune mechanisms antagonized by viral proteins,Molecular,PR:000044794,influenzavirus NS gene translation product,,,no human descendant
+2180,Immune mechanisms antagonized by viral proteins,Molecular,PR:000044794,influenzavirus NS gene translation product,,,no human descendant
+2242,"Abnormality, dendritic spine morphology",Cellular,PR:000006296,drebrin,Q16643,DBN1,mapped
+2242,"Abnormality, dendritic spine morphology",Cellular,PR:000006296,drebrin,Q16643,DBN1,mapped
+2242,"Abnormality, dendritic spine morphology",Cellular,PR:000006296,drebrin,Q16643,DBN1,mapped
+2258,"Inhibition, monocarboxylate transporter 8 (MCT8)",Molecular,PR:000014950,monocarboxylate transporter 8,P36021,SLC16A2,mapped
+2262," Neuropathy target esterase, inhibited",Molecular,PR:000012946,neuropathy target esterase,Q8IY17,PNPLA6,mapped
+2268,"Decreased, insulin-induced gene 1 (INSIG1) protein activity",Cellular,PR:000009056,insulin-induced gene 1 protein,O15503,INSIG1,mapped
+2269,"Increased, Sterol Regulatory Element Binding Protein 2 (SREBP2) protein expression ",Cellular,PR:000015612,sterol regulatory element-binding protein 2,Q12772,SREBF2,mapped
+2276,"Increased, protein expression of proprotein convertase subtilisin/kexin type 9 (PCSK9)",Cellular,PR:000012440,proprotein convertase subtilisin/kexin type 9,Q8NBP7,PCSK9,mapped
+2293,"Aromatase, induction",Molecular,PR:000006100,aromatase,P11511,CYP19A1,mapped
+2323,Over-expression of PD-L1 in cancer cells,Molecular,PR:000001290,B7-related protein,O75144,ICOSLG,mapped
+2329,"Sine oculis homeobox 1 gene expression, increased",Molecular,PR:000014896,homeobox protein SIX1,Q15475,SIX1,mapped
+2330,"Sine oculis homeobox 1 protein expression, increased",Molecular,PR:000014896,homeobox protein SIX1,Q15475,SIX1,mapped
+2370,"Agonism binding, α1-Adrenoreceptor ",Molecular,PR:000001183,alpha-1A adrenergic receptor,P35348,ADRA1A,mapped
+2393,"Androgen receptor nuclear transcriptional activity in genital-tubercle tissues, reduced ",Cellular,PR:000004191,androgen receptor,P10275,AR,mapped
+2399,"Fibroblast growth factor 10, fibroblast growth factor receptor 2 isoform IIIb signaling in genital tissue, reduced",Cellular,PR:000001449,fibroblast growth factor receptor 2,,,no human descendant
+2399,"Fibroblast growth factor 10, fibroblast growth factor receptor 2 isoform IIIb signaling in genital tissue, reduced",Cellular,PR:000007480,fibroblast growth factor 10,O15520,FGF10,mapped
+2399,"Fibroblast growth factor 10, fibroblast growth factor receptor 2 isoform IIIb signaling in genital tissue, reduced",Cellular,PR:000007480,fibroblast growth factor 10,O15520,FGF10,mapped
+2399,"Fibroblast growth factor 10, fibroblast growth factor receptor 2 isoform IIIb signaling in genital tissue, reduced",Cellular,PR:000007489,fibroblast growth factor 2,P09038,FGF2,mapped

@@ -1,0 +1,995 @@
+event_id,event,level,reason,components
+3,"Reduction, 17beta-estradiol synthesis by ovarian granulosa cells",Cellular,no PR protein object,estrogen biosynthetic process
+10,Acetylcholine accumulation in synapses,Cellular,no PR protein object,
+17,"Altered gene expression, AHR nuclear translocator (ARNT)-dependent pathway",Molecular,no event components,
+28,"Reduction, Angiogenesis",Molecular,no PR protein object,angiogenesis
+40,"Mitochondrial ATP production, decreased",Cellular,no PR protein object,ATP biosynthetic process
+46,"Accumulation, Biological membranes",Cellular,no PR protein object,
+50,"Increase, Ca++ (intracellular)",Cellular,no PR protein object,
+51,"Inhibition, Ca++ ATPase",Molecular,no PR protein object,calcium-transporting ATPase activity
+52,"Decreased, Calcium influx",Cellular,no PR protein object,calcium ion transport
+55,"Increase, Cell injury/death",Cellular,no PR protein object,cell death
+57,"Proliferation, Cell proliferation in the absence of cytotoxicity",Cellular,no PR protein object,cell proliferation
+64,"Reduction, Ionotropic GABA receptor chloride channel conductance",Cellular,no PR protein object,GABA-gated chloride ion channel activity
+75,"N/A, Covalent binding to protein, possibly lysine residue",Molecular,no PR protein object,covalent binding
+77,"Production, Critical Metabolites (CGA 330050 and CGA 265307)",Cellular,no PR protein object,metabolic process; metabolic process
+84,"Up Regulation, CYP1B1",Molecular,no event components,
+87,"Release, Cytokine",Cellular,no PR protein object,cytokine secretion
+89,"Synthesis, De Novo Fatty Acid (FA)",Cellular,no PR protein object,fatty acid biosynthetic process
+97,"Alkylation, DNA",Molecular,no PR protein object,DNA alkylation
+103,"Increase, Ecdysone receptor hyperactivation",Molecular,no PR protein object,ecdysone receptor-mediated signaling pathway
+105,"Inhibition, Mitochondrial Electron Transport Chain Complexes",Molecular,no event components,
+110,"Impairment, Endothelial network",Cellular,no PR protein object,endothelium development
+115,"Increase, Fatty acid influx",Cellular,no PR protein object,positive regulation of fatty acid transport
+118,"Formation, Formation of hemoglobin adducts",Cellular,no PR protein object,hemoglobin biosynthetic process; hemoglobin binding
+130,"Depletion, GSH",Cellular,no PR protein object,abnormal glutathione level
+134,"Increase, Kupffer cell activation",Cellular,no PR protein object,macrophage activation
+149,"Increase, Inflammation",Cellular,no PR protein object,inflammatory response
+151,"Activation, Inflammatory cytokines, chemokines, cytoprotective gene pathways",Molecular,no PR protein object,chemokine activity; cytokine activity
+155,Inadequate DNA repair,Cellular,no PR protein object,DNA repair
+158,"N/A, Interferences with SH-/selen-proteins",Cellular,no PR protein object,protein domain specific binding
+169,"Disruption, Membrane integrity",Cellular,no PR protein object,
+177,"Increase, Mitochondrial dysfunction",Cellular,no PR protein object,
+178,"Mitochondrial electron transport chain, disrupted",Cellular,no PR protein object,
+179,"Decrease, Fatty acid beta-oxidation",Cellular,no PR protein object,fatty acid beta-oxidation
+185,"Increase, Mutations",Molecular,no PR protein object,mutation
+191,Neuronal dysfunction,Cellular,no PR protein object,neuron death in response to oxidative stress
+193,"Decreased, Nitric Oxide",Cellular,no PR protein object,
+195,"Inhibition, NMDARs",Molecular,no PR protein object,NMDA glutamate receptor activity
+201,"Binding of antagonist, NMDA receptors",Molecular,no event components,
+209,Peptide Oxidation,Molecular,no PR protein object,oxidative stress
+213,"N/A, Parent compound is converted to the reactive metabolite and forms free radicals leading to oxidation of heme iron(II) in hemoglobin to iron(III)",Molecular,no PR protein object,heme oxidation
+214,"Bile accumulation, Pathological condition",Cellular,no PR protein object,
+234,"Activation, PPARα & PPARγ",Molecular,no event components,
+244,"Alkylation, Protein",Molecular,no PR protein object,protein alkylation
+250,"Damaging, Red blood cells; hemolysis",Cellular,no PR protein object,
+261,"Binding, SH-/selen-proteins",Molecular,no PR protein object,protein binding
+265,"Increase, Hepatic stellate cell activation",Cellular,no PR protein object,hepatic stellate cell activation
+269,"Induction, Sustained Cell Proliferation",Cellular,no PR protein object,hepatocyte proliferation
+274,"Reduction, Testosterone synthesis by ovarian theca cells",Cellular,no PR protein object,testosterone biosynthetic process
+277,"Thyroid hormone synthesis, Decreased",Cellular,no PR protein object,thyroid hormone generation
+289,"Decrease, Translocator protein (TSPO)",Cellular,PR PR:000016757 (translocator protein) did not resolve to a human gene,
+291,"Accumulation, Triglyceride",Cellular,no PR protein object,
+294,"N/A, Unknown",Molecular,no event components,
+298,"Insufficiency, Vascular",Molecular,no PR protein object,blood circulation; 
+309,"Reduction, Vitellogenin accumulation into oocytes and oocyte growth/development",Cellular,no PR protein object,receptor-mediated endocytosis; oocyte growth; oocyte development
+310,"Alteration, Wnt pathway",Cellular,no PR protein object,Wnt signaling pathway
+373,"Formation, Pro-mutagenic DNA Adducts",Molecular,no PR protein object,DNA alkylation
+376,"Increased, Induced Mutations in Critical Genes",Cellular,PR PR:000003035 (cellular tumor antigen p53) did not resolve to a human gene,
+380,"Activation, Pre-MIE: Metabolism of AFB1",Molecular,no event components,
+382,"Aberrant, Dendritic morphology",Cellular,no PR protein object,dendrite morphogenesis
+383,"Reduced, Presynaptic release of glutamate",Molecular,no PR protein object,glutamate secretion
+385,Decrease of synaptogenesis,Cellular,no PR protein object,synapse assembly
+387,"Binding of agonist, NMDARs",Molecular,no event components,
+388,"Overactivation, NMDARs",Cellular,no PR protein object,NMDA glutamate receptor activity; abnormal excitatory postsynaptic current amplitude
+389,"Increased, Intracellular Calcium overload",Cellular,no PR protein object,calcium ion transport
+396,"Covalent Binding, Protein",Molecular,no PR protein object,protein binding
+397,"Response, Keratinocytes",Cellular,no event components,
+398,"Activation, Dendritic Cells",Cellular,no PR protein object,cell activation; MHC protein complex assembly
+409,"Metabolism of AFB1, Production of Reactive Electrophiles",Molecular,no PR protein object,metabolic process
+413,"Reduction, Testosterone synthesis in Leydig cells",Cellular,no PR protein object,testosterone biosynthetic process
+414,"Increase, Luteinizing hormone (LH) ",Cellular,no PR protein object,hormone biosynthetic process
+415,"Hyperplasia, Leydig cell",Cellular,no PR protein object,hyperplasia
+416,"Increase proliferation, Leydig cell ",Cellular,no PR protein object,cell proliferation
+418,"Increased, Vitellogenin synthesis",Cellular,no PR protein object,gene expression
+425,Decrease of Thyroidal iodide,Cellular,no PR protein object,iodide transport
+427,"Down Regulation, K-Cl co-transporter 2 (KCC2) ",Cellular,no event components,
+428,"Delay, Developmental GABA shift ",Cellular,no event components,
+447,"Reduction, Cholesterol transport in mitochondria",Cellular,no PR protein object,mitochondrial transport
+450,"Decrease, Very low-density lipoprotein export capacity",Cellular,no PR protein object,secretion
+451,"Inhibition, Mitochondrial fatty acid beta-oxidation",Molecular,no PR protein object,fatty acid beta-oxidation
+454,"Increased, Triglyceride formation",Cellular,no PR protein object,triglyceride biosynthetic process; biosynthetic process
+458,"Increased, De Novo FA synthesis",Cellular,no PR protein object,fatty acid biosynthetic process
+460,"Increased, Fatty acid uptake",Cellular,no event components,
+465,"Increased, Fatty acid influx",Cellular,no PR protein object,fatty acid transport
+467,"Increased, LDL uptake",Cellular,no PR protein object,receptor-mediated endocytosis
+472,"Down Regulation, CPT1A",Molecular,"PR PR:000005835 (carnitine O-palmitoyltransferase 1, liver isoform) did not resolve to a human gene",
+477,"Decreased, Ketogenesis",Cellular,no PR protein object,ketosis
+493,"Increased, Insufficient repair or mis-repair of pro-mutagenic DNA adducts",Molecular,no PR protein object,DNA repair
+495,Repressed expression of steroidogenic enzymes ,Cellular,no PR protein object,hormone biosynthetic process
+496,"Increased apoptosis, decreased fetal/adult Leydig Cells ",Cellular,no PR protein object,apoptotic process
+525,"Apoptosis of adult Leydig cells, Decreased testosterone by adult Leydig cells",Cellular,no PR protein object,; apoptotic process
+528,"Decreased, Synthesis of NE",Cellular,no PR protein object,norepinephrine biosynthetic process
+530,"Decreased, GnRH pulsatility/release",Cellular,no PR protein object,hormone secretion
+531,"Decreased, LH Surge",Cellular,no PR protein object,regulation of luteinizing hormone secretion; hormone secretion
+533,"Decreased, Cortical granule release/distribution upon fertilization",Cellular,no PR protein object,secretion
+534,"Altered, Formation of cortical envelope",Cellular,no PR protein object,
+535,"Abnormal, Sperm penetration (polyspermy)",Cellular,no PR protein object,sperm entry
+536,"Altered, Chromosome number (polyploid) zygote",Cellular,no PR protein object,abnormal chromosome number
+559,"Activation, Nicotinic acetylcholine receptor",Molecular,no PR protein object,acetylcholine receptor activity
+570,"Accumulation, Damaged mitochondrial DNA",Cellular,no PR protein object,response to wounding
+578,"Decreased, Glucose oxidase enzyme activity",Molecular,no PR protein object,glucose oxidase activity
+579,"Decreased, Hydrogen peroxide production",Molecular,no PR protein object,hydrogen peroxide biosynthetic process
+585,"Decreased, Sodium conductance 1",Cellular,no PR protein object,action potential
+599,"prolonged, Depolarization of neuronal membrane",Cellular,no PR protein object,membrane depolarization
+600,"Overactivation, Neuronotransmitter release",Molecular,no PR protein object,neurotransmitter secretion
+620,"Increased, serotonin (5-HT) 1 1",Molecular,no event components,
+633,"Decrease, histaminergic neuron excitation",Cellular,no PR protein object,rhythmic excitation
+640,"Decreased steroidogenesis, Proteomic alterations in the adult Leydig cell",Molecular,no PR protein object,steroid biosynthetic process
+642,"Decreased Cholesterol, Decreased De Novo Biosynthesis of Choleseterol",Molecular,no PR protein object,cholesterol biosynthetic process
+643,"Decreased Cholesterol, Decreased Uptake of Lipoproteins",Molecular,no PR protein object,lipoprotein transport
+644,"Decreased Cholesterol, Decreased Transport of Cholesterol to the Inner Mitochondrial Membrane",Molecular,no PR protein object,intracellular cholesterol transport
+645,"Decreased Cholesterol, Decreased Testosterone Production by Adult Leydig Cells",Cellular,no PR protein object,testosterone biosynthetic process
+647,"Decreased, steroidogenic protein expression",Cellular,no PR protein object,regulation of steroid biosynthetic process
+650,"Stimulation of adult Leydig cells via the Adrenal Corticosterone, Increased Glucocorticoid",Molecular,no PR protein object,glucocorticoid biosynthetic process; cell activation
+652,"Direct effects of Corticosterone on steroidogenesis, Decreased testosterone by adult Leydig cells",Cellular,no PR protein object,regulation of steroid biosynthetic process
+653,"Decreased testosterone by the fetal Leydig cells, Increased corticosterone",Cellular,no PR protein object,
+661,"Decreased testosterone by the fetal Leydig cells, Alterations in the fetal testis proteome",Molecular,no PR protein object,
+662,"Decreased testosterone by the fetal Leydig cells, Hypermethylation in the fetal testis",Molecular,no PR protein object,DNA hypermethylation
+663,"Desensitization, Nicotinic acetylcholine receptor",Molecular,no PR protein object,acetylcholine receptor activator activity; receptor regulator activity
+664,"Overwhelmed, Mitochondrial DNA repair mechanisms",Cellular,no PR protein object,DNA repair
+669,"Reduction, Neuronal synaptic inhibition",Cellular,no PR protein object,chemical synaptic transmission
+682,"Generation, Amplified excitatory postsynaptic potential (EPSP)",Cellular,no PR protein object,excitatory postsynaptic potential
+694,"Reduced, Meiotic prophase I/metaphase I transition, oocyte",Cellular,no PR protein object,G2/MI transition of meiotic cell cycle
+696,"Increased, Chromosome misseggregation",Cellular,no PR protein object,chromosome segregation
+698,"Altered, Action Potential",Cellular,no PR protein object,action potential
+709,"Increase, Cytotoxicity (renal tubular cell)",Cellular,no PR protein object,cell death
+710,"Increase, Regenerative cell proliferation (tubular epithelial cells)",Cellular,no PR protein object,epithelial cell proliferation
+714,"Increased, Binding of chemicals to 2u (serum)",Molecular,PR PR:P02761 (major urinary protein (rat)) did not resolve to a human gene,
+716,"Increase, cell proliferation (hepatocytes)",Cellular,no PR protein object,cell proliferation; hepatocyte proliferation
+718,"Binding, Tubulin",Molecular,PR PR:000028799 (tubulin) did not resolve to a human gene,
+720,"Disruption, Microtubule dynamics",Molecular,no PR protein object,microtubule depolymerization
+721,"Disorganization, Meiotic Spindle",Cellular,no PR protein object,spindle organization
+723,"Altered, Chromosome number",Cellular,no PR protein object,abnormal chromosome number
+726,"Increased, Induction of pyruvate dehydrogenase (PDH)",Molecular,PR PR:000023575 (pyruvate dehydrogenase [ubiquinone]) did not resolve to a human gene,
+733,"Increase, Necrosis (terminal bronchiolar cells)",Cellular,no PR protein object,cell death
+734,"Increase, Regenerative cell proliferation (terminal bronchiolar epithelial cells)",Cellular,no PR protein object,epithelial cell proliferation
+735,"Increase, Hyperplasia (terminal bronchiolar cells)",Cellular,no PR protein object,hyperplasia
+737,"Decreased, Uptake of inorganic iodide",Cellular,no PR protein object,iodide transport
+739,"Increase, Hypertrophy and proliferation (follicular cell)",Cellular,no PR protein object,cell proliferation; hypertrophy
+740,"Increase, Hyperplasia (follicular cells)",Cellular,no PR protein object,hyperplasia
+743,"Decreased, Testosterone binding to androgen receptor (hypothalamus)",Molecular,no PR protein object,receptor binding
+744,"Increase, Hyperplasia (Leydig cells)",Cellular,no PR protein object,Leydig cell hyperplasia
+745,"Increase, Leydig cell tumors",Cellular,no PR protein object,neoplasm
+746,"Increase, Dopaminergic activity",Cellular,no PR protein object,"synaptic transmission, dopaminergic"
+752,"Altered, Meiotic chromosome dynamics",Cellular,no PR protein object,chromosome movement towards spindle pole
+761,"Increased, Chloride conductance",Cellular,no PR protein object,chloride transmembrane transport
+762,"Activation, ionotropic GABA Receptor chloride channel",Molecular,no PR protein object,GABA-gated chloride ion channel activity
+763,"hyperpolarisation, neuron",Cellular,no PR protein object,membrane hyperpolarization
+767,"Increase, Hyperplasia (renal tubular cells)",Cellular,no PR protein object,hyperplasia
+768,"Increase, Cytotoxicity",Cellular,no PR protein object,cell death; leukocyte mediated cytotoxicity
+769,"Increase, Oxidative metabolism",Cellular,no PR protein object,cellular respiration
+770,"Increase, Cytotoxicity (club cells)",Cellular,no PR protein object,cell death
+772,"Increase, Hyperplasia (glandular epithelial cells of endometrium)",Cellular,no PR protein object,endometrium hyperplasia; hyperplasia
+774,"Increase, Preneoplastic foci (hepatocytes)",Cellular,no PR protein object,preneoplasia
+776,"Increase, Cytotoxicity (corneal cells)",Cellular,no PR protein object,cell death
+777,"Increase, Inflammation (corneal cells)",Cellular,no PR protein object,inflammatory response
+778,"Increase, Regenerative cell proliferation (corneal cells)",Cellular,no PR protein object,cell proliferation
+779,"Increase, Papillomas/carcinomas (squamous cells)",Cellular,no PR protein object,; 
+780,"Increase, Cytotoxicity (epithelial cells)",Cellular,no PR protein object,cell death
+781,"Increase, Regenerative cell proliferation (forestomach epithelial cells)",Cellular,no PR protein object,cell proliferation
+782,"Increase, Hyperplasia (forestomach epithelial cells)",Cellular,no PR protein object,stomach epithelial hyperplasia
+783,"Increase, Cytotoxicity (tubular epithelial cells)",Cellular,no PR protein object,cell death
+784,"Increase, Hyperplasia (tubular epithelial cells)",Cellular,no PR protein object,kidney epithelium hyperplasia
+786,"Increase, Cytotoxicity (hepatocytes)",Cellular,no PR protein object,cell death
+787,"Increase, Regenerative cell proliferation (hepatocytes)",Cellular,no PR protein object,cell proliferation
+794,"Increase, Cytotoxicity (urothelial cells)",Cellular,no PR protein object,cell death
+795,"Increase, Regenerative cell proliferation (urothelial cells)",Cellular,no PR protein object,cell proliferation
+796,"Increase, Hyperplasia (urothelial)",Cellular,no PR protein object,hyperplasia
+798,"Inhibition, Prolyl hydroxylases",Cellular,no PR protein object,catalytic activity
+800,"Decreased, Aromatase (Cyp19a1) mRNA",Cellular,PR PR:000038849 (aromatase isoform 1) did not resolve to a human gene,
+805,"Decreased, mevalonate",Cellular,no PR protein object,
+826,"Activation, Keratinocytes",Cellular,no PR protein object,keratinocyte activation; cytokine production involved in inflammatory response
+829,"Damage, Lipid bilayer",Cellular,no PR protein object,
+831,"Disturbance, Lysosomal function",Cellular,no PR protein object,
+833,"Occurrence, Cytoplasmic vacuolization (hepatocyte)",Cellular,no PR protein object,autophagic cell death
+835,"Occurrence, Ballooning degeneration (hepatocyte)",Cellular,no PR protein object,autophagic cell death
+836,"Occurrence, Cytoplasmic vacuolization (Bile duct cell)",Cellular,no PR protein object,autophagic cell death
+837,"Occurrence, Cytoplasmic vacuolization (kupffer cell)",Cellular,no PR protein object,autophagic cell death
+839,"Formation, Mallory body",Cellular,no PR protein object,Mallory bodies
+844,"Oxidation, Uroporphyrinogen",Cellular,no PR protein object,
+848,"Decreased, Binding of NE to NE receptors on GnRH neurons",Cellular,no PR protein object,norepinephrine binding
+851,Decrease of GABAergic interneurons,Cellular,no PR protein object,abnormal neuron morphology
+853,"Changes/Inhibition, Cellular Homeostasis and Apoptosis",Cellular,no PR protein object,cellular homeostasis; apoptotic process
+857,"Binding as antagonist, Antagonist binding to PPARalpha ligand binding domain",Molecular,no event components,
+859,"Decreased, Peroxisomal Fatty Acid Beta Oxidation of Fatty Acids",Molecular,no PR protein object,fatty acid beta-oxidation
+860,"Decreased, Mitochondrial Fatty Acid Beta Oxidation",Molecular,no PR protein object,fatty acid beta-oxidation
+861,"Decreased, Ketogenesis (production of ketone bodies)",Cellular,no PR protein object,ketosis
+867,"Decrease, Intracellular pH",Cellular,no PR protein object,regulation of intracellular pH
+870,"Increase, Cell Proliferation",Cellular,no PR protein object,cell proliferation; cell proliferation
+875,"Binding of agonist, Ionotropic glutamate receptors",Molecular,no PR protein object,ionotropic glutamate receptor activity
+876,"Increase, Mutations in Critical Genes",Molecular,no PR protein object,mutation
+881,"Increased, Triglyceride",Cellular,no PR protein object,biosynthetic process
+889,"Proteostasis, impaired",Cellular,no PR protein object,Proteostasis deficiencies
+898,"Disruption, Lysosome",Cellular,no PR protein object,organelle disassembly
+914,"Decrease, Apoptosis of ciliated epithelial cells",Cellular,no PR protein object,apoptotic process
+919,"Occurrence, Transdifferentiation of ciliated epithelial cells",Cellular,no PR protein object,transdifferentiation
+923,"Increase, Proliferation of goblet cells",Cellular,no PR protein object,cell proliferation
+926,"Oxidation, Glutathione (To be considered with MIE)",Molecular,no PR protein object,antioxidant activity
+933,"KE6 : Depletion, Nitric Oxide",Cellular,no PR protein object,nitric oxide biosynthetic process
+934,"KE3 : Decrease, Tetrahydrobiopterin",Cellular,no PR protein object,biosynthetic process
+941,"Activation, EGFR",Molecular,PR PR:000006933 (epidermal growth factor receptor) did not resolve to a human gene,
+941,"Activation, EGFR",Molecular,PR PR:000006933 (epidermal growth factor receptor) did not resolve to a human gene,
+958,"Displacement, Serum thyroxine (T4) from transthyretin",Molecular,no PR protein object,
+960,"Increased, Uptake of thyroxine into tissue",Cellular,no PR protein object,transport
+968,"Decreased, release of kisspeptin from anteroventral periventricular nucleus (AVPV) neurons ",Cellular,no PR protein object,neurotransmitter secretion
+969,"Decreased GnRH Release, Decreased Kisspeptin stimulation of GnRH neurons ",Cellular,no PR protein object,hormone secretion
+970,"Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs",Cellular,no PR protein object,luteinizing hormone secretion
+976,"Formation, The binding of FK506 with FKBP12",Molecular,no event components,
+978,"Activation, Suppression of NFAT activation and hindrance of nuclear localization",Molecular,no event components,
+982,"Suppression, Suppression in mixed lymphocyte reaction (MLR)",Cellular,no event components,
+983,"Suppression, Suppression of T-cell dependent antibody response (TDAR) ",Cellular,no event components,
+987,Metaplasia of goblet cells,Molecular,no event components,
+1001,"Increased, Developmental Defects",Molecular,no PR protein object,anatomical structure morphogenesis
+1012,"Increased, Inhibitory postsynaptic potential",Cellular,no PR protein object,inhibitory postsynaptic potential
+1015,"Increased, Neuronal synaptic inhibition",Cellular,no PR protein object,negative regulation of synaptic transmission
+1020,"Increased, induction of UDPGT's in liver",Cellular,PR PR:000024849 (UDP-glucuronosyltransferase) did not resolve to a human gene,
+1021,"Increased, T4/T3 catabolism",Cellular,no PR protein object,hormone catabolic process
+1024,"Increased, Hypertrophy and proliferation (follicular cell)",Cellular,no PR protein object,cell proliferation; hypertrophy
+1029,"Increased, adipogenesis",Cellular,no PR protein object,fat cell differentiation
+1032,"Increased, secretion of local growth factors",Cellular,PR PR:000036194 (eukaryotic protein) did not resolve to a human gene,
+1033,"Increased, proliferation of mesenchymal cells",Cellular,no PR protein object,mesenchymal cell proliferation
+1042,"Proliferation/Clonal Expansion, smooth muscle",Cellular,no PR protein object,cell proliferation
+1043,"Hypertrophy/hyperplasia, smooth muscle",Cellular,no PR protein object,hypertrophy
+1047,"Increased, secretion of GnRH from hypothalamus",Cellular,no PR protein object,hormone secretion
+1049,"Increased, secrection of FSH from anterior pituitary",Cellular,no PR protein object,follicle-stimulating hormone secretion
+1050,"Increased, secretion of LH from anterior pituitary",Cellular,no PR protein object,luteinizing hormone secretion
+1051,"Hyperplasia, ovarian stromal cells",Cellular,no PR protein object,hyperplasia
+1054,"Promotion, ovarian granular cell tumors",Cellular,no PR protein object,
+1060,"Alteration, lipid metabolism",Cellular,no PR protein object,lipid metabolic process
+1062,"Increased, Cellular proliferation / hyperplasia of acinar cells",Cellular,no PR protein object,cell proliferation
+1065,"Activation, estrogen receptor alpha",Molecular,PR PR:000027727 (estrogen receptor alpha complex) did not resolve to a human gene,
+1065,"Activation, estrogen receptor alpha",Molecular,PR PR:000027727 (estrogen receptor alpha complex) did not resolve to a human gene,
+1067,"Proliferation/Clonal Expansion, aberrant basal-type cells",Cellular,no PR protein object,cell proliferation
+1068,"Endometrial squamous metaplasia, Increase",Cellular,no PR protein object,Metaplasia; Metaplasia
+1069,"Increased, Hyperplasia (glandular epithelial cells of endometrium)",Cellular,no PR protein object,hyperplasia
+1071,"Decreased, GnRH pulsatility/release in hypothalamus",Cellular,no PR protein object,hormone secretion
+1072,"Decreased, LH Surge from anterior pituitary",Cellular,no PR protein object,hormone secretion
+1081,"Increased, lactotroph hyperplasia and hypertrophy",Cellular,no PR protein object,hyperplasia; hypertrophy
+1083,"Decreased, Dopaminergic activity",Cellular,no PR protein object,"synaptic transmission, dopaminergic"
+1086,"persistent, cytotoxicity (pleura or peritoneum)",Cellular,no PR protein object,cell death
+1087,"Increased, inflammation",Cellular,no PR protein object,inflammatory response
+1089,"Increased, Cell Proliferation (mesothelium)",Cellular,no PR protein object,cell proliferation
+1114,"Unknown, MIE",Molecular,no event components,
+1115,"Increase, Reactive oxygen species",Cellular,no PR protein object,reactive oxygen species biosynthetic process
+1132,"Blood loss and development of anemia, Impaired oxygen delivery and nutrient delivery to tissue, impaired carbon dioxide and waste product removal",Cellular,no PR protein object,transport; cellular detoxification; anemia
+1138,"Uncoupling of oxidative phosphorylation, Reduced ability to generate ATP",Molecular,no PR protein object,ATP biosynthetic process; oxidative phosphorylation uncoupler activity
+1157,"Activation, Hepatic nuclear receptor(s)",Molecular,PR PR:000000001 (protein) did not resolve to a human gene,
+1162,"Increased, cilia movement",Cellular,no event components,
+1170,"Increase, Phenotypic enzyme activity",Cellular,no event components,
+1171,"Increase, Clonal Expansion of Altered Hepatic Foci",Cellular,no event components,
+1172,"Increased activation, Nuclear factor kappa B (NF-kB)",Cellular,no PR protein object,regulation of I-kappaB kinase/NF-kappaB signaling
+1173,"Increase, Peroxisomal Fatty Acid Beta Oxidation of Fatty Acids",Molecular,no event components,
+1174,"Activation, NADPH Oxidase",Molecular,no PR protein object,signaling
+1175,"Increase, Genes involved in fatty acid oxidation",Cellular,no event components,
+1176,"Decreased, sodium conductance 2",Cellular,no PR protein object,transport
+1177,"Decreased, Ionotropic GABA receptor chloride channel conductance",Cellular,no event components,
+1179,"Decreased, GABA release",Cellular,no PR protein object,transport
+1182,"Increase, Cell Proliferation (Epithelial Cells)",Cellular,no PR protein object,cell proliferation
+1183,"Decreased, Apoptosis (Epithelial Cells)",Cellular,no PR protein object,apoptotic process
+1187,"Increased, ER binding to DNA (classical pathway) ",Molecular,no PR protein object,estrogen receptor binding
+1188,"Increased, ER binding to T.F. to DNA (non-classical pathway)",Molecular,PR PR:000016261 (serotransferrin) did not resolve to a human gene,
+1189,"Increased, Proliferation (Endothelial cells) ",Cellular,no PR protein object,endothelial cell proliferation
+1190,"Increased, Migration (Endothelial Cells)",Cellular,no PR protein object,endothelial cell migration
+1191,"Increased, Non-genomic signaling",Cellular,no PR protein object,signaling
+1194,"Increase, DNA damage",Molecular,no PR protein object,
+1195,"modulation, Extracellular Matrix Composition ",Cellular,no PR protein object,
+1196,"Increased, Invasion",Cellular,no PR protein object,
+1197,"Activation, Fibroblasts",Cellular,no PR protein object,cell activation
+1198,"Activation, Macrophages",Cellular,no PR protein object,macrophage activation
+1201,"Binding, Immunophilins",Molecular,no PR protein object,binding
+1204,"Suppression, Suppression of T-cell dependent antibody production",Cellular,no event components,
+1205,"Activation, Juvenile hormone receptor",Molecular,no PR protein object,signaling
+1212,"Reduced, Neuronal synaptic inhibition",Cellular,no event components,
+1213,"Increased, Angiogenesis",Cellular,no PR protein object,angiogenesis
+1214,"Altered gene expression specific to CAR activation, Hepatocytes",Cellular,no PR protein object,regulation of gene expression
+1218,"Opening of calcium channel, Calcium influx",Cellular,no PR protein object,calcium ion transport
+1222,"SP (Substance P) release, Local increase of SP",Cellular,no PR protein object,neuropeptide hormone activity
+1236,"Generation of novel epitopes , Antigen presentation",Cellular,no PR protein object,antigen processing and presentation
+1238,Activation of oxidative stress pathway,Molecular,PR PR:000000001 (protein) did not resolve to a human gene,
+1239,"Altered, Gene Expression",Molecular,no PR protein object,gene expression
+1240,"Altered, Protein Production",Cellular,PR PR:000000001 (protein) did not resolve to a human gene,
+1241,"Increased, Motility",Cellular,no PR protein object,cell motility
+1242,"Increased, Second Messenger Production",Cellular,no PR protein object,second-messenger-mediated signaling
+1252,Binding to (interferes with) topoisomerase II enzyme,Molecular,no PR protein object,DNA topoisomerase II activity
+1253, MLL chromosomal translocation,Cellular,no PR protein object,"Translocation, Genetic"
+1258,Decompartmentalization,Cellular,no PR protein object,cellular component organization
+1259,narcosis,Cellular,no PR protein object,plasma membrane organization
+1260,Direct mitochondrial inhibition,Molecular,no PR protein object,function
+1262,Apoptosis,Cellular,no PR protein object,apoptotic process
+1264,"Increase, Nuclear receptor E75b gene expression",Molecular,no PR protein object,gene expression
+1270,Inactivation of PPARγ,Molecular,no event components,
+1271,"Increase, Transforming growth factor-beta signaling",Molecular,no event components,
+1272,"Increase, Myofibroblast expansion",Cellular,no event components,
+1273,Expression of Collagen,Cellular,no event components,
+1274,Production of α-smooth muscle actin,Cellular,no event components,
+1281,"Increased, DNA Damage-Repair",Cellular,no PR protein object,DNA repair
+1282,"Activation, JAK/STAT pathway",Cellular,PR PR:000025748 (Janus kinase) did not resolve to a human gene,
+1282,"Activation, JAK/STAT pathway",Cellular,PR PR:000001933 (signal transducer and transcription activator STAT) did not resolve to a human gene,
+1283,"Activation, TGF-beta pathway",Cellular,PR PR:000000046 (TGF-beta) did not resolve to a human gene,
+1284,"Up Regulation, SREBF2",Cellular,PR PR:000021564 (sterol regulatory element-binding protein 2 proteolytic cleavage product) did not resolve to a human gene,
+1285,"Up Regulation, Unsaturated fatty acid",Cellular,no PR protein object,unsaturated fatty acid biosynthetic process
+1286,"Down Regulation, GSS and GSTs gene",Cellular,PR PR:000029945 (glutathione S-transferase) did not resolve to a human gene,
+1287,Glutathione synthesis,Cellular,no PR protein object,glutathione biosynthetic process
+1289,Perturbation of cholesterol,Cellular,no PR protein object,
+1290,Glutathione homeostasis,Cellular,no PR protein object,
+1291,Hepatotoxicity,Cellular,no event components,
+1292,"Activation, JNK",Cellular,no PR protein object,signaling
+1294,"Inhibition, Wnt pathway",Cellular,no PR protein object,signaling
+1296,"Increase, insulin",Molecular,no event components,
+1297,"Activation, insulin receptor ",Molecular,no event components,
+1298,"Activation, mTORC2",Molecular,no event components,
+1299,"Activation, AKT",Molecular,no event components,
+1300,"Activation, mTORC1",Molecular,no event components,
+1301,"Activation, SREBP-1",Molecular,no event components,
+1302,"Activation, L-FABP ",Molecular,no event components,
+1303,"Activation, HSD17B4",Molecular,no event components,
+1304,"Activation, FXR",Molecular,no event components,
+1305,"Increase, cytosolic fatty acid",Cellular,no event components,
+1306,"Increase, De novo lipogenesis",Cellular,no event components,
+1307,"Inhibition, LXR",Molecular,no event components,
+1308,"Inhibition, LRH-1",Molecular,no event components,
+1309,"Activation, aPKC",Molecular,no event components,
+1310,"Activation, PI3K",Molecular,no event components,
+1312,"Increase, Fatty acid beta-oxidation",Cellular,no event components,
+1313,"Decrease, cytosolic fatty acid",Molecular,no event components,
+1314,"Activation, LRH-1",Molecular,no event components,
+1315,"Increase, Selective Serotonin Reuptake Inhibitors (SSRIs)",Molecular,no event components,
+1316,"Inhibit, serotonin transporter activity",Molecular,no event components,
+1317,"Decreased, serotonin transporter activity",Molecular,no event components,
+1318,"Decreased, extracellular sodium (Na+) ",Molecular,no event components,
+1319,"Decreased, extracellular chloride (Cl-)",Molecular,no event components,
+1320,"Increased, extracellular serotonin",Molecular,no PR protein object,increased serotonin level; increased serotonin level
+1321,"Increased, intracellular sodium (Na+)",Molecular,no event components,
+1322,"Increased, intracellular chloride (Cl-)",Molecular,no event components,
+1323,"Decreased, intracellular serotonin",Molecular,no event components,
+1324,"Decreased, packaged serotonin",Molecular,no event components,
+1325,"Decreased, synaptic release",Molecular,no event components,
+1326,"Increased, 5-HT3 (5-hydroxytryptamine)",Molecular,no event components,
+1328,"Inactivated, 5-HTR (serotonin receptors)",Molecular,no event components,
+1330,"Decreased, neuroplasticity",Molecular,no event components,
+1334,"Increase, cortisone",Molecular,no event components,
+1336,"Activation, 5-HT2A (Serotonin 2A)",Molecular,no event components,
+1337,"Activate, PLC (Phospholipase C)",Molecular,no event components,
+1338,"Increase, inositol triphosphate",Molecular,no event components,
+1339,"Increase, intracellular calcium",Cellular,no PR protein object,calcium amount
+1340,"Activate, calmodulin",Molecular,no event components,
+1341,"Increase, myosin light chain phosphorylation",Molecular,no event components,
+1342,"Increase, vascular smooth muscle contraction",Molecular,no event components,
+1345,"Increased, agitation",Molecular,no event components,
+1347,"Decreased, extracellular serotonin",Molecular,no event components,
+1349,"Activated, presynaptic neuron 1",Molecular,no event components,
+1350,"Increased, glutamate",Molecular,no PR protein object,"synaptic transmission, glutamatergic"
+1351,"Activated, NMDA receptor",Molecular,no event components,
+1352,"Activated, voltage-gated sodium channel",Molecular,no event components,
+1353,Binding to voltage-gated sodium channel,Molecular,no PR protein object,voltage-gated sodium channel activity
+1354,"Treat, carbamazepine",Molecular,no event components,
+1355,"Activated, membrane depolarization",Cellular,no event components,
+1356,"Inactive, membrane depolarization",Molecular,no event components,
+1357,"Increased, RDX dose",Molecular,no event components,
+1358,"Repress, GABA-A receptor",Molecular,no event components,
+1359,"Activate, GABA-A receptor",Molecular,no event components,
+1360,"Activate, presynaptic neuron 2",Molecular,no event components,
+1361,"Increase, GABA",Molecular,no event components,
+1362,"Increased, hippocampal hyperdepolarization",Molecular,no event components,
+1365,"Increase, Apoptosis",Cellular,no event components,
+1368,"Inhibition, PTGS-1 (Prostaglandin-endoperoxide synthase 1)",Molecular,no event components,
+1369,"Activation, PTGS-1 (Prostaglandin-endoperoxide synthase 1)",Molecular,no event components,
+1370,"Activation, PTGS-2 (Prostaglandin-endoperoxide synthase 2)",Molecular,no event components,
+1371,"Inhibition, PTGS-2 (Prostaglandin-endoperoxide synthase 2)",Molecular,no event components,
+1372,"Increase, bicarbonate ",Molecular,no event components,
+1373,"Increase, mucous",Molecular,no event components,
+1379,"Activate, leukocyte ",Cellular,no event components,
+1381,"Increase, surfactant",Molecular,no event components,
+1382,"Decrease, surfactant",Molecular,no event components,
+1383,"Activate, phospholipase",Molecular,no event components,
+1384,"Increase, ammonium (NH4+)",Molecular,no event components,
+1386,"CYP7B activity, inhibition",Molecular,no event components,
+1387,"7α-hydroxypregnenolone synthesis in the brain, decreased",Cellular,no event components,
+1391,Activation of Cyp2E1,Molecular,no event components,
+1392,"Increase, Oxidative Stress ",Molecular,no PR protein object,oxidative stress
+1393,Hepatocytotoxicity,Cellular,no event components,
+1396,"Increased, glucocorticoid receptor activity",Molecular,no event components,
+1397,"Increased, serotonin transporter activity",Cellular,no event components,
+1398,"Increased, intracellular serotonin",Cellular,no event components,
+1399,"Increased, packaged serotonin",Cellular,no event components,
+1400,"Increased, synaptic release",Cellular,no event components,
+1402,"Reduced, PTGS1 function",Molecular,no event components,
+1408,"Reduced, PTGS2 function",Cellular,no event components,
+1413,"Reduced, presynaptic neuron 2 activity",Cellular,no event components,
+1414,"Decreased, GABA",Cellular,no event components,
+1415,"Reduced, GABA-A receptor activation",Molecular,no event components,
+1416,"Decreased, intracellular chloride",Cellular,no event components,
+1417,NFE2/Nrf2 repression,Molecular,no event components,
+1421,"Activated, LXR",Molecular,no event components,
+1422,"Reduced, PPARalpha",Molecular,no event components,
+1423,"Reduced, HSD17B4 activity",Molecular,no event components,
+1424,"Reduced, fatty acid beta oxidation",Molecular,no event components,
+1425,Mu Opioid Receptor Agonism,Molecular,no event components,
+1426,Release of G Proteins,Cellular,no event components,
+1427,Opening of G protein gated inward rectifying K channels,Cellular,no event components,
+1429,Inhibition of N-type Ca ion channels,Cellular,no event components,
+1430,Inhibition of neurotransmitter vesicle release,Cellular,no event components,
+1431,Serotonin 1A Receptor Agonism,Molecular,no event components,
+1433,"Increased CGRP, neuronal release of CGRP",Cellular,no PR protein object,neuropeptide hormone activity
+1435,Increased neurokinin A (NKA) by neuronal cells,Cellular,no PR protein object,neuropeptide hormone activity
+1436,neurogenic inflammation of sensory nerves,Cellular,no event components,
+1437,Sensing of the stressor by pulmonary cells,Molecular,no event components,
+1440,Formation of HDL-SAA,Cellular,no event components,
+1445,"Increase, Lipid peroxidation",Molecular,no PR protein object,lipid oxidation
+1446,"Decrease, Coupling of oxidative phosphorylation",Cellular,no PR protein object,proton binding; oxidative phosphorylation uncoupler activity; regulation of mitochondrial membrane potential
+1448,activation of CCAAT/enhancer-binding protein alpha,Molecular,no event components,
+1450,decreased dopamine,Molecular,no event components,
+1452,decreased DNA methylation of tyrosine hydroxylase,Cellular,no event components,
+1453,decreased methylation of dopamine transporter promoter,Cellular,no event components,
+1455,"Incudtion, Sustained inflammatory cytokine release",Molecular,no event components,
+1456,"Increase, Differentiation of fibroblasts",Cellular,no event components,
+1457,Epithelial Mesenchymal Transition,Cellular,no PR protein object,epithelial to mesenchymal transition
+1459,"Induction, Cell damage sensing",Molecular,no event components,
+1460,Increased Substance P (SP) by goblet cells,Cellular,no event components,
+1461,"Increase, DNA double-strand breaks",Molecular,no event components,
+1462,Thiol group of chemicals interact with sulfuhydryl groups of proteins to form thiol adducts,Molecular,no event components,
+1463,Inhibition of lysyl oxidase,Cellular,no event components,
+1468,"Activation, Latent Transforming Growth Factor Beta 1",Molecular,no event components,
+1469,"Activation, Transforming Growth Factor beta pathway",Molecular,no event components,
+1471,"Increase, Uncoupling of photophosphorylation",Cellular,no event components,
+1472,"Decrease, ATP production",Cellular,no PR protein object,ATP biosynthetic process
+1473,"Decrease, Chlorophyll synthesis",Cellular,no event components,
+1474,"Decrease, Light harvest capacity",Cellular,no event components,
+1475,"Decrease, Photosynthesis",Cellular,no event components,
+1476,"Decrease, Glycolysis",Cellular,no event components,
+1477,"Oxidative phosphorylation, decreased",Cellular,no event components,
+1481,Inhibition of mitochondrial DNA polymerase gamma (Pol gamma),Molecular,no event components,
+1482,"Depletion, mtDNA ",Cellular,no event components,
+1484,Receptor mediated endocytosis,Molecular,no event components,
+1485,"Binding of substrate, endocytotic receptor",Molecular,no event components,
+1486,"Binding of substrate, endocytic receptor",Molecular,no event components,
+1487,"Binding, Thiol/seleno-proteins involved in protection against oxidative stress",Molecular,no event components,
+1488,Glutamate dyshomeostasis,Cellular,no event components,
+1490,"Inhibition, Fatty Acid Beta Oxidation",Molecular,no event components,
+1492,Tissue resident cell activation,Cellular,no PR protein object,cell activation involved in immune response
+1494,Leukocyte recruitment/activation,Cellular,no PR protein object,cell activation involved in immune response
+1495,Substance interaction with the lung resident cell membrane components,Molecular,PR PR:000001096 (Toll-like receptor) did not resolve to a human gene,
+1496,"Increased, secretion of proinflammatory mediators",Cellular,no PR protein object,cytokine production involved in inflammatory response; chemokine secretion; complement activation; 
+1503,"Histone acetylation, increase",Cellular,no PR protein object,regulation of protein modification process
+1505,"Increase, Cell cycle disruption",Cellular,PR PR:000029191 (cell cycle-related cyclin) did not resolve to a human gene,
+1507,Activation of PPARγ,Molecular,no event components,
+1508,CYP2E1 Activation,Molecular,no event components,
+1509,Protein Adduct Formation,Molecular,no event components,
+1511,Lipid Peroxidation,Molecular,no event components,
+1512,Unfolded Protein Response,Molecular,no event components,
+1513,General Apoptosis,Cellular,no PR protein object,increased apoptosis
+1516,"Increase, D1 protein antagonism",Molecular,no event components,
+1519,Glycolysis,Cellular,no event components,
+1522,"Inhibition, Chitin synthase 1",Molecular,no PR protein object,chitin synthase activity
+1525,"Increase, Sulfonylurea receptor binding",Molecular,no event components,
+1526,"Increase, Opening of voltage-dependent calcium channel",Cellular,no event components,
+1527,"Increase, Cell membrane depolarization",Cellular,no event components,
+1528,"Fatty Acid Beta Oxidation, Decreased",Molecular,no PR protein object,fatty acid beta-oxidation
+1529,"Blockade, L-Type Calcium Channels ",Molecular,no event components,
+1530,"Decrease, Calcium currents",Cellular,no event components,
+1531,"Decrease, Calcium binding to Troponin C",Cellular,no event components,
+1536,"Disruption, Intracellular calcium mobilization",Cellular,no event components,
+1537,"Disruption, Sarcomere assembly",Cellular,no event components,
+1538,Decreased protection against oxidative stress,Cellular,no event components,
+1539,Endocytotic lysosomal uptake,Molecular,no PR protein object,endocytosis
+1540,lysosomal disruption EMPTY,Molecular,no event components,
+1541,Mitochondrial Complex I inhibition,Molecular,no event components,
+1542,"Inhibition, Mitochondrial complex III",Molecular,no PR protein object,Decreased activity of mitochondrial complex III
+1543,Mitochondrial Complex IV inhibition,Molecular,no event components,
+1544,Mitochondrial Complex V inhibition,Molecular,no event components,
+1545,"Decreased, mitochondrial oxidative phosphorylation",Cellular,no event components,
+1547,Mitochondrial Injury,Cellular,no event components,
+1550,Deposition of Ionizing Energy,Molecular,no event components,
+1552,"Inadequate DNA repair (deprecated, please use https://aopwiki.org/events/155)",Molecular,no event components,
+1553,Increase mutations,Molecular,no event components,
+1554,Increase Chromosomal Aberrations,Molecular,no event components,
+1555,Increase cell proliferation,Cellular,no event components,
+1557,"Neural crest cell migration, reduced",Cellular,no event components,
+1560,"Cell differentiation, altered",Cellular,no PR protein object,cell differentiation
+1562,Decreased Na/K ATPase activity,Cellular,no PR protein object,sodium:potassium-exchanging ATPase activity
+1565,Suppressed AP-1,Cellular,no event components,
+1566,Suppressed NF-kB,Cellular,no event components,
+1569,Impaired T cell activation,Cellular,no event components,
+1570,Blocking of IL-1R,Molecular,no event components,
+1571,Decreased IL-1 production,Cellular,no event components,
+1572,Impaired IL-1 signaling,Molecular,no event components,
+1573,Suppressed MyD88,Cellular,no event components,
+1574,"Inhibition, IKK complex",Molecular,no event components,
+1575,"Activation, Caspase 8 pathway",Molecular,no event components,
+1576,"Activation, Tissue resident cells (Kuppfer cells)",Cellular,no event components,
+1577,"Increased, proinflammatory mediators (TNFalpha)",Molecular,no event components,
+1579,"Increase, proinflammatory mediators (TNFalpha)",Molecular,no event components,
+1580,Binding of microtubule stabilizing agents (MSA) to microtubules,Molecular,no event components,
+1581,Disturbance in microtubule dynamic instability,Cellular,no event components,
+1582,Impaired axonial transport,Cellular,no event components,
+1584,Interaction of α-diketones with arginine residues,Molecular,no event components,
+1585,Proteasomal dysfunction,Molecular,no event components,
+1586,Airway epithelial injury,Cellular,no event components,
+1589,Systemic or topical administration of chemicals,Molecular,no event components,
+1590,Distribution and deposition of chemicals to skin and/or eyes,Molecular,no event components,
+1591,Absorption of photon energy,Molecular,no event components,
+1593,Radicals of target chemicals,Molecular,no event components,
+1594,Oxidation of membrane lipids,Cellular,no event components,
+1595,Oxidation/denatuation of membrane proteins,Cellular,no event components,
+1596,Oxidation of DNA,Cellular,no event components,
+1597,Formation of DNA photo-adducts,Cellular,no event components,
+1598,Formation of protein photo-adducts,Cellular,no event components,
+1604,Inhibition of N-linked glycosylation,Molecular,no event components,
+1605,Accumulation of misfolded proteins,Cellular,no event components,
+1606,"Activation, Stellate cell",Cellular,no event components,
+1609,"Inhibition, Cytochrome P450 enzyme (CYP17A1) activity",Molecular,no event components,
+1617,"Inhibition, 5α-reductase",Molecular,no event components,
+1619,"Increase, DNA methyltransferase inhibition",Molecular,no event components,
+1620,"Increase, DNA hypomethylation",Molecular,no event components,
+1621,"Increase, Gene expression",Molecular,no event components,
+1622,"Decrease, Transgenerational DNA methylation",Molecular,no event components,
+1624,Tyrosinase inhibition leads to L-Dopaquinone reduction ,Molecular,no event components,
+1625,Reduction of L-Dopaquinone leads to melanin reduction,Cellular,no event components,
+1627,Inhibition of tyrosinase ,Molecular,no event components,
+1628,Reduction of L-Dopaquinone,Cellular,no event components,
+1629,Reduction in melanin level,Cellular,no event components,
+1632,Increase in reactive oxygen and nitrogen species (RONS),Molecular,no event components,
+1634,"Increase, Oxidative DNA damage",Molecular,no PR protein object,regulation of response to reactive oxygen species
+1635,"Increase, DNA strand breaks",Molecular,no PR protein object,DNA Strand Break
+1636,"Increase, Chromosomal aberrations",Cellular,no PR protein object,chromosome breakage
+1637,Retinaldehyde dehydrogenase inhibition,Molecular,no event components,
+1638,Retinoic acid (RA) synthesis decreased,Cellular,no event components,
+1640,"Altered, Photoreceptor patterning",Cellular,no event components,
+1641,Decreased retinoic acid (RA) synthesis,Cellular,no event components,
+1644,Impaired Ab production,Cellular,no event components,
+1645,Wnt ligand stimulation,Molecular,no event components,
+1646,Frizzled activation,Molecular,no event components,
+1647,GSK3beta inactivation,Molecular,no event components,
+1648,β-catenin activation,Molecular,no event components,
+1649,"Snail, Zeb, Twist activation",Molecular,no event components,
+1652,"Increase, S-adenosylmethionine depletion",Molecular,no event components,
+1653,Binding of inhibitor to mitochondrial complex III,Molecular,no event components,
+1654,Binding of inhibitor to mitochondrial complex IV,Molecular,no event components,
+1655,Binding of inhibitor to mitochondrial complex V,Molecular,no event components,
+1656,"Antagonism, Thyroid Receptor ",Molecular,no event components,
+1657,Inhibition of cystathionine beta-synthase,Molecular,no event components,
+1658,Inhibition of Methionine synthase,Molecular,no event components,
+1659,Inhibition of Methylenetetrahydrofolate reductase,Molecular,no event components,
+1660,Inhibition of betaine-homocysteine methyltransferase,Molecular,no event components,
+1661,Increased Homocysteine level ,Cellular,no event components,
+1668,Frustrated phagocytosis,Cellular,no PR protein object,phagocytosis
+1669,"Increased, DNA damage and mutation",Cellular,no PR protein object,"DNA damage response, detection of DNA damage; mutation; chromosome breakage; chromosomal instability; abnormal DNA repair"
+1671,Substance - lung surfactant interaction,Molecular,no event components,
+1672,Inhibition of lung surfactant function,Molecular,no event components,
+1673,Alveolar collapse,Cellular,no event components,
+1680,"Inhibition, TBX1",Molecular,no event components,
+1681,"Disruption, Neural crest cell migration",Cellular,no event components,
+1682,"Disruption, Progenitor cells of second heart field",Cellular,no event components,
+1686,Deposition of Energy,Molecular,no PR protein object,energy deposition event
+1691,"Antagonism,LH receptor",Molecular,no event components,
+1692,"Reduction, Progesterone synthesis",Cellular,no event components,
+1694,"Reduction, progesterone uptake, decresed maturation ",Cellular,no event components,
+1697,"Increase, DNA methyltransferase expression",Molecular,no event components,
+1698,"Increase, hypermethylation of the promotor region of gonadotropin releasing hormone receptor",Molecular,no event components,
+1699,"Decrease, expression of gonadotropin releasing hormone receptor",Molecular,no event components,
+1701,Suppression of  NF-kB,Molecular,no event components,
+1702,Suppression of  T cell activation,Cellular,no PR protein object,T cell activation involved in immune response
+1704,testJF,Molecular,no event components,
+1706,"Stimulation, TLR7/8",Molecular,no event components,
+1707,"Increase, IL-23 from matured dendritic cells",Cellular,no event components,
+1708,Th17 cell migration and inflammation induction,Cellular,no event components,
+1710,Binding to estrogen receptor (ER)-α in immune cells,Molecular,no event components,
+1711,Induction of GATA3 expression,Cellular,no event components,
+1712,Increase of Th2 cells producing IL-4,Cellular,no event components,
+1713,Increase of anti-DNA antibody from autoreactive B cell,Cellular,no event components,
+1716,Blockade of STAT5 phosphorylation,Cellular,PR PR:000001933 (signal transducer and transcription activator STAT) did not resolve to a human gene,
+1717,Suppression of STAT5 binding to cytokine gene promoters,Cellular,no PR protein object,negative regulation of DNA binding
+1720,Trypsin inhibition,Molecular,no event components,
+1723,Increased exocrine secretion from pancreatic acinar cells,Cellular,no event components,
+1724,Acinar cell proliferation,Cellular,no event components,
+1725,Pancreatic acinar cell tumors,Molecular,no event components,
+1738,SARS-CoV-2 cell entry ,Cellular,PR PR:000036197 (viral protein) did not resolve to a human gene,
+1740,Induced dysregulation of ACE2 ,Molecular,no event components,
+1745,"Increase,collagen synthesis",Cellular,no event components,
+1752,Increased Angiotensin II ,Cellular,no event components,
+1753,Chronic reactive oxygen species,Molecular,no PR protein object,response to reactive oxygen species
+1755,beta-catenin activation,Cellular,no PR protein object,regulation of beta-catenin-TCF complex assembly
+1762,Urothelial cell injury/death,Cellular,no event components,
+1765,"Increase, Formation of DNA photoproducts",Molecular,no event components,
+1767,"Increase, Protein oxidation",Molecular,no PR protein object,protein oxidation
+1770,"Decrease, Mitochondrial membrane potential",Cellular,no event components,
+1771,"Decrease, Adenosine triphosphate pool",Cellular,no PR protein object,ATP biosynthetic process
+1772,"Decrease, Triglyceride",Cellular,no event components,
+1773,"Decrease, Global DNA methylation",Molecular,no event components,
+1774,"Increase, Caspase transcription",Molecular,no event components,
+1775,"Increase, Oocyte apoptosis",Cellular,no event components,
+1776,"Increase, Ovarian somatic cell apoptosis",Cellular,no event components,
+1778,"Decrease, Heritable DNA methylation (F3)",Molecular,no event components,
+1779,"Increase, Caspase transcription (F3)",Molecular,no event components,
+1780,"Increase, Oocyte apoptosis (F3)",Cellular,no event components,
+1783,"Increase, Ovarian somatic cell apoptosis (F3)",Cellular,no event components,
+1785,"Increase, Mitochondrial ATP synthase antagonism",Molecular,no event components,
+1787,"Downregulation, ACE2",Cellular,no event components,
+1789,"Reduction, 17beta-estradiol synthesis by the undifferentiated gonad ",Cellular,no PR protein object,estrogen biosynthetic process
+1792,Toll-like receptor 4 activation,Molecular,no event components,
+1793,Activator protein 1 activation,Cellular,no event components,
+1794,Pin-1 activation,Cellular,no event components,
+1795,Latent Transforming growth Factor beta expression,Cellular,no event components,
+1796,11β-hydroxylase inhibition,Molecular,no event components,
+1799,Inhibition of 11β-HSD ,Molecular,no event components,
+1800,"Granulosa cell proliferation of gonadotropin-independent follicles, Reduced",Cellular,no PR protein object,ovarian follicle development
+1806,"Inhibition, Chitinase ",Molecular,no event components,
+1807,"Inhibition, Chitobiase",Molecular,no event components,
+1808,"Decrease, ATP synthase activity",Molecular,no event components,
+1810,"Decrease, Plasma membrane ATPase activity",Cellular,no event components,
+1811,"Increase, Mitochondrial complex III dysfunction",Molecular,no event components,
+1812,"Increase, Cytochrome c release",Cellular,no event components,
+1813,"Increase, Mitochondrial complex I dysfunction",Molecular,no event components,
+1814,benzoquinone imine and acylglucuronide metabolites,Molecular,no event components,
+1815,"Increase, Endoplasmic reticulum stress",Cellular,no event components,
+1816,Mitochondrial dysfunction EMPTY,Cellular,no event components,
+1817,Apoptotic cell death,Cellular,no event components,
+1818,Immune cell activation,Cellular,no event components,
+1819,IFNγ signaling,Cellular,no event components,
+1821,"Decrease, Cell proliferation",Cellular,no PR protein object,cell proliferation
+1822,Maturation of TNF/iNOS-Producing Dendritic Cells,Cellular,no event components,
+1824,"Decrease, Fatty acid β-oxidation",Cellular,no event components,
+1825,"Increase, Cell death",Cellular,no PR protein object,cell death; cell death
+1826,"Increase, Oxygen consumption",Cellular,no event components,
+1827,"Increase, Global DNA methylation",Molecular,no event components,
+1829,"Altered, Thyroid hormone-dependent gene expression",Molecular,no event components,
+1830,"Displacement, Serum thyroxine (T4) from carrier protein",Molecular,no event components,
+1831,"Binding, Thyroid binding globulin in serum",Molecular,no event components,
+1832,Coordinated gene expression changes by PPARα activation,Molecular,no PR protein object,gene expression
+1834,"Decrease, Acyl-CoA dehydrogenases",Molecular,no event components,
+1835,Cortisol and 11β-(OH) testosterone decreased,Cellular,no event components,
+1840,"Inhibition, cytochrome oxidase",Molecular,no PR protein object,cytochrome-c oxidase activity
+1842,Prolonged TLR9 activation,Molecular,no event components,
+1847,Increased SARS-CoV-2 production,Cellular,no PR protein object,viral RNA genome replication; positive stranded viral RNA replication; viral RNA genome packaging; mRNA transcription; viral translation
+1848,Toll Like Receptor (TLR) Dysregulation,Molecular,no event components,
+1851,"Binding of agonist, Angiotensin II receptor type 1 receptor (AT1R)",Molecular,no event components,
+1853,Hyperactivation of ACE/Ang-II/AT1R axis,Molecular,no event components,
+1857,"Platelet-neutrophil interactions, Increased ",Cellular,no event components,
+1858,Increased viral transcription and replication,Cellular,no event components,
+1859,Excitation of intracellular water ,Molecular,no event components,
+1860,"Increase, Excitation of intracellular water ",Molecular,no event components,
+1861,"Increase, D1 protein deactivation",Cellular,no event components,
+1862,"Decrease, Photosystem II efficiency",Cellular,no event components,
+1864,"Increase, Programmed cell death",Cellular,no event components,
+1865,"Increase, Oxygen-evolving complex damage",Molecular,no event components,
+1866,"Fibrinolysis, decreased",Molecular,no PR protein object,negative regulation of fibrinolysis; negative regulation of blood coagulation
+1867,"Bradykinin system, hyperactivated",Molecular,no PR protein object,increased vascular permeability; vasodilation; vascular inflammation
+1869,Diminished protective oxidative stress response,Cellular,no PR protein object,cellular response to oxidative stress; response to reactive oxygen species; cellular response to oxidative stress
+1870,"Sustentacular cells, decrease ",Cellular,no event components,
+1871,"olfactory sensory neurons, decrease ",Cellular,no event components,
+1874,blood brain barrier disruption ,Cellular,no event components,
+1876,ACE2 shedding effects on viral entry,Cellular,no event components,
+1879,"Bulky DNA adducts, increase",Molecular,no PR protein object,
+1882,"Disrupted, initiation of meiosis of oogonia in the ovary",Cellular,no PR protein object,meiosis I
+1885,Inhibition of Plxna2,Molecular,no event components,
+1886,Overexpression of rasl11b,Molecular,no event components,
+1887,Inhibition of CYP26B1 activity,Molecular,no event components,
+1889,Increased premature meiotic initiation in fetal male germ cells,Cellular,no event components,
+1890,Decrease (loss of) fetal male germ cells,Cellular,no event components,
+1895,"NLRP3 inflammasome activity, increased",Molecular,no PR protein object,NLRP3 inflammasome complex assembly
+1896,Genomic instability,Cellular,no PR protein object,chromosomal instability
+1897,increased MyD88 activation,Molecular,no event components,
+1899,formation of neutrophil extracellular traps (NETs),Cellular,no event components,
+1900,increased platelet surface TLR9 expression,Cellular,no event components,
+1902,Repression of Gbx2 expression,Molecular,no event components,
+1903,"foxi1 expression, increased",Molecular,no event components,
+1904,"six1b expression, increased",Molecular,no event components,
+1905,"eya1 expression, inhibited",Molecular,no event components,
+1906,"Cystic Fibrosis Transmembrane Regulator Function, Decreased",Molecular,no PR protein object,chloride channel activity
+1908,"Cilia Beat Frequency, Decreased",Cellular,no PR protein object,Abnormal ciliary motility
+1912,"Motile Cilia Number/Length, Decreased",Cellular,no PR protein object,
+1913,Endothelial cell dysfunction ,Cellular,no event components,
+1914,"Platelet activation, Increased",Cellular,no event components,
+1915,"Neutrophil activation, Increased ",Cellular,no event components,
+1917,"Altered gene expression, NRF2 dependent antioxidant pathway",Molecular,no event components,
+1918,Increased，Myocardial apoptosis,Cellular,no event components,
+1920,"Altered gene expression, TGF-β dependent fibrosis pathway",Molecular,no event components,
+1921,"Altered gene expression, NF-kB dependent Interleukin-6 pathway",Molecular,no event components,
+1922,"Increased, Reactive metabolites production",Cellular,no event components,
+1923,"Altered gene expression, P53 dependent apoptosis pathway",Molecular,no event components,
+1925,Increased，Vascular smooth muscle cell activation,Cellular,no event components,
+1927,Increased，Vascular endothelial cell autophagy dysfunction,Cellular,no event components,
+1933,"Increased, Interleukin-6 production",Cellular,no event components,
+1935,Angiotensin (1-7) levels diminished,Molecular,no event components,
+1936,Angiotensin II degradation reduced,Molecular,no event components,
+1937,ADAM17 expression induction,Cellular,no event components,
+1938,ACE2 increased shedding,Molecular,no event components,
+1942,"Accumulation, Cytosolic toxic Tau oligomers",Cellular,no event components,
+1943,Hyperphosphorylation of Tau,Cellular,no event components,
+1945,Dysfunctional Autophagy,Cellular,no event components,
+1946,Impaired mechanotransduction of pericytes,Cellular,no event components,
+1947,Pericyte dysfunction,Cellular,no event components,
+1948,Increased ACE2 expression,Molecular,no event components,
+1949,"Decrease, GLUT4",Cellular,no event components,
+1950,"Increase, TNF",Molecular,no event components,
+1951,"Decrease, Glucose uptake",Cellular,no event components,
+1956,Binding to hERG channel,Molecular,no event components,
+1957,hERG channel biogenesis interference,Molecular,no event components,
+1958,Direct hERG channel blockage,Cellular,no event components,
+1959,Induction of hERG trafficking defects,Cellular,no event components,
+1967,Pyroptosis,Cellular,no event components,
+1973,"Increased, estrogens ",Cellular,no PR protein object,estrogen secretion
+1974,Activation of Tumor Protein 53,Cellular,no event components,
+1977,Disruption of sodium channel gating kinetics,Cellular,no PR protein object,sodium channel activity
+1980,Increased microRNA expression,Cellular,no event components,
+1981,Decreased SIRT1 expression,Cellular,no event components,
+1983,"Disruption, action potential generation",Cellular,no PR protein object,action potential
+1984,"Agonism, Estrogen Receptor alpha",Molecular,no event components,
+1985,Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV),Cellular,no PR protein object,neurotransmitter secretion
+1987,"Decreased, Androgen and Progestin ",Cellular,no event components,
+1994,"Increase, Ferroptosis",Cellular,no event components,
+1995,Abnormal lipid metabolism,Cellular,no event components,
+1998,"Activation, Microglia",Cellular,no event components,
+2004,"Increased, secretion of catecholamine",Cellular,no event components,
+2005,Altered neurotransmission in development,Cellular,no PR protein object,
+2006,Secondary genotoxicity,Cellular,no PR protein object,"DNA damage response, detection of DNA damage"
+2007,Non-coding RNA expression profile alteration,Molecular,no event components,
+2009,Activation of inflammation pathway,Cellular,no event components,
+2012,Fibroblast proliferation and differentiation,Cellular,no event components,
+2014,Intestinal epithelial cell apoptosis,Cellular,no event components,
+2016,Hepatocyte cell apoptosis ,Cellular,no event components,
+2017,Endoplasmic reticulum stress,Cellular,no event components,
+2020,"Decrease, sox9 expression",Molecular,no PR protein object,gene expression
+2021,"Increase, slincR expression",Molecular,no PR protein object,gene expression
+2023,Inhibition of Ceramide Synthase ,Molecular,no event components,
+2024,Reduced complex sphingolipids,Cellular,no event components,
+2025,Affected folate transporter,Cellular,no event components,
+2026,decreased folate uptake,Cellular,no event components,
+2029,protein-coupled estrogen receptor 1 (GPER) activation,Molecular,no event components,
+2030,"Activation, PARP1",Molecular,no event components,
+2031,"Releasing, Apoptosis-Inducing Factor (AIF)",Molecular,no event components,
+2033,Increased sphingolipid-1-phosphate,Cellular,no event components,
+2036,Activation of metabotropic glutamate receptor,Molecular,no event components,
+2037,Inositol triphosphate receptor activation,Molecular,no event components,
+2038,Activation of calpain signalling,Cellular,no event components,
+2039,Inhibition GABAA receptor,Molecular,no event components,
+2045,"Increase, Alcohol dehydrogenase",Molecular,no event components,
+2046,"Increase, Vitellogenin mRNA",Molecular,no event components,
+2047,"Delay, Ovarian maturation",Cellular,no event components,
+2051,"Decrease, Tyrosine",Molecular,no event components,
+2052,"Decrease, dopa decarboxylase",Cellular,no event components,
+2058,"Decrease, 20-hydroxyecdysone",Molecular,no event components,
+2059,"Decrease, knickkopf gene",Cellular,no event components,
+2064,"Increase, Cytosolic calcium",Cellular,no event components,
+2065,"Inhibition, Fatty acid oxidation ",Cellular,no event components,
+2066,Altered Signaling Pathways,Molecular,no event components,
+2067,"Altered, Nitric Oxide Levels",Cellular,no PR protein object,nitric oxide homeostasis
+2070,"Increase, Glycolysis",Cellular,no event components,
+2071,"Decrease, Glucose pool",Cellular,no event components,
+2072,"Increase, Mitochondrial swelling",Cellular,no event components,
+2073,increase oxidation of the di-copper moiety of the hemocyanin active site ,Molecular,no event components,
+2074,"Decreased, oxygen binding capacity by hemocyanin",Molecular,no event components,
+2079,"Increased, glycolipid levels",Cellular,no event components,
+2081,Increased Modified Proteins,Molecular,no PR protein object,protein modification process
+2085,Pulmonary epithelial injury,Cellular,no event components,
+2089,Altered Bone Cell Homeostasis,Cellular,no PR protein object,osteoblast differentiation; osteoclast differentiation
+2094,"Abnormal, neuroblast migration",Cellular,no event components,
+2099,hERG channel blockade,Molecular,no event components,
+2100,Inhibition of rapid delayed rectifying potassium current ,Cellular,no event components,
+2101,Conformational changes of thyroid receptor,Molecular,no event components,
+2102,Cytotoxicity (human trophoblast cells),Cellular,no event components,
+2103,Decreased trophoblast invasion/migration,Cellular,no event components,
+2104,"Decreased, thyroid hormone binding to thyroid hormone receptor",Molecular,no event components,
+2105,"Decreased, myelin basic protein expression in oligodendrocytes",Molecular,no event components,
+2106,"Impaired, oligodendrocyte maturation",Cellular,no event components,
+2109,"Binding, extracellular matrix protein laminin",Molecular,no event components,
+2110,"Disrupted binding, laminin-beta1-integrin receptors with laminin",Molecular,no event components,
+2111,"Decreased, neural progenitor cell adhesion to laminin",Cellular,no event components,
+2112,"Disturbed, radial glia cell alignment and migration",Cellular,no event components,
+2113,"Decreased, radial glia cell density",Cellular,no event components,
+2115,"Altered, cholesterol metabolism",Molecular,no event components,
+2116,"Decreased, oligodendrocyte differentiation",Cellular,no event components,
+2117,"Increase, goblet cell number",Cellular,no PR protein object,
+2118,"Succinate dehydrogenase, inhibited",Molecular,no PR protein object,succinate dehydrogenase activity; FAD metabolic process; succinate metabolic process
+2120,"Superoxide generation, increased",Cellular,no PR protein object,respiratory electron transport chain
+2123,"decreased, Bcl-2 expression",Molecular,no event components,
+2126,Estrogen receptor alpha inactivation,Molecular,no event components,
+2127,Increased adipocyte size,Cellular,no event components,
+2128,Increased adipocyte numbers,Cellular,no event components,
+2130,increased lipid accumulation,Cellular,no event components,
+2131,"Conjugation, GSH",Cellular,no PR protein object,glutathione binding
+2132,Increased pro-inflammatory cytokine expression,Cellular,no event components,
+2133,"Increase, Glucuronidation of T4",Molecular,no event components,
+2134,"Increase, Androgen receptor protein expression/abundance",Cellular,no event components,
+2137,"Increase, Gonadotropins concentration in plasma",Cellular,no PR protein object,hormone secretion
+2141,"Disruption, Estrogen receptor",Molecular,no event components,
+2142,"Depletion, Ectoplasmic specialization (ES)",Cellular,no event components,
+2144,Impaired insulin signaling,Cellular,no event components,
+2146,"Activation of mitogen-activated protein kinase kinase, extracellular signal-regulated kinase 1/2",Molecular,no PR protein object,kinase activity
+2148,Increased LCN2/iron complex  binds to SLC22A17 receptor in neuron ,Molecular,no event components,
+2149,Increased intracelluar Iron accumulation,Cellular,no event components,
+2151,"Disruption, neurotransmitter release",Molecular,no PR protein object,signaling
+2152,Epigenetic modification process,Cellular,no event components,
+2153,"Expression of factors ruling proliferation, modified",Cellular,no event components,
+2158,Influenza A Virus (IAV) binds sialic acid glycan receptor,Molecular,no PR protein object,receptor binding
+2159,Influenza A virus (IAV) cell entry,Cellular,PR PR:000049750 (influenzavirus hemagglutinin) did not resolve to a human gene,
+2162,"Activation, HIF1α",Cellular,no event components,
+2163,Activation Sema6A,Cellular,no event components,
+2164,"Activation, Dll4-Notch pathway",Cellular,no event components,
+2165,Activation of PPAR,Cellular,no event components,
+2166,Abnormal expression of NO,Cellular,no event components,
+2167,Activation of MMP-2 MMP-9,Cellular,no event components,
+2168,Activation of angiopoietin like protein 4,Cellular,no event components,
+2169,Activation of Angiogenic cytokines,Cellular,no event components,
+2170,Activated ANG/Tie2 pathway,Molecular,no event components,
+2171,Activated BMP/TGF-beta pathway,Cellular,no event components,
+2172,Activated Wnt/Frizzled pathway,Cellular,no event components,
+2173,Activated AKT/ERK/PI3K pathway,Cellular,no event components,
+2174,Inhibition VEGF/VEGFR pathway,Cellular,no event components,
+2175,Endothelial cell death,Cellular,no event components,
+2176,Decreased endothelial cell proliferation,Cellular,no event components,
+2177,Adhesion disfunction,Cellular,no event components,
+2180,Immune mechanisms antagonized by viral proteins,Molecular,PR PR:000044794 (influenzavirus NS gene translation product) did not resolve to a human gene,
+2180,Immune mechanisms antagonized by viral proteins,Molecular,PR PR:000044794 (influenzavirus NS gene translation product) did not resolve to a human gene,
+2182,Phenotype switching of vascular smooth muscle cells,Cellular,no event components,
+2184,Apoptosis of vascular smooth muscle cells,Cellular,no event components,
+2185,Proliferation of vascular smooth muscle cells,Cellular,no event components,
+2186,Ryanodine receptor activation,Molecular,no event components,
+2187,"Opening, voltage-gated calcium channels",Molecular,no event components,
+2188,"Activation, caspases",Cellular,no event components,
+2189,Development-related pathway alterations,Cellular,no event components,
+2190,Cardiomyocyte differentiation  inhibition,Cellular,no event components,
+2191,Inhibition of the Wnt/β-catenin pathway,Cellular,no event components,
+2192,Influenza A Virus production increased,Molecular,no PR protein object,"protein import into nucleus; transcription, RNA-templated; viral mRNA export from host cell nucleus; virus maturation"
+2193,Influenza A Virus (IAV) budding,Cellular,no PR protein object,viral budding from plasma membrane
+2195,"Increase, CNS Neural cell death",Cellular,no event components,
+2196,"Decrease, elavl3 ",Molecular,no event components,
+2197,"Decrease, sox10",Molecular,no event components,
+2198,"Decrease, mbp",Molecular,no event components,
+2199,"Increased, Expression of LXR activated genes",Molecular,no PR protein object,gene expression
+2201,"Agonism, Retinoic acid receptor",Molecular,no event components,
+2202,Altered expression of cell cycle genes,Molecular,no event components,
+2203,Decreased proliferation of cortical neural progenitor cells,Cellular,no event components,
+2205,"Increased, essential element imbalance",Molecular,no event components,
+2207,"inhibition, EKR1/2 signaling pathway",Cellular,no event components,
+2214,"Decreased, Insulin-like peptide 3 (INSL3)",Molecular,no PR protein object,gene expression
+2216,Binding of antagonist to thyroid hormone receptor,Molecular,no event components,
+2217,Binding of antagonist to glucocorticoid hormone receptor,Molecular,no event components,
+2218,Binding of (ant)agonist to liver X receptor,Molecular,no event components,
+2219,Binding of (ant)agonist to peroxisome proliferator–activated receptor alpha,Molecular,no event components,
+2220,"Antagonism, Glucocorticoid hormone receptor",Molecular,no event components,
+2221,Altered Liver X receptor activity,Molecular,no event components,
+2222,Altered peroxisome proliferator–activated receptor alpha activity,Molecular,no event components,
+2223,Reduced number of oligodendrocytes,Cellular,no event components,
+2224,Dysregulation of transcriptional expression within PPAR signaling network,Molecular,no PR protein object,regulation of gene expression
+2225,Disrupted Lipid Storage,Cellular,no PR protein object,lipid storage
+2226,Stressor binding PPAR isoforms ,Molecular,no PR protein object,receptor binding
+2227,Disrupted PPAR isoform nuclear signaling,Molecular,no PR protein object,peroxisome proliferator activated receptor signaling pathway
+2228,Cerebellar gene expression. Altered,Molecular,no event components,
+2232,"Antagonism, Retinoic acid receptors",Molecular,no event components,
+2233,"Decreased, ERαβ heterodimers",Molecular,no event components,
+2234,Malignant transformation of cells,Cellular,no event components,
+2236,"Decreased, Sodium uptake in gills",Cellular,no PR protein object,sodium ion import
+2240,The NO synthase pathway activation,Cellular,no event components,
+2241,Ferroptosis related pathways activation,Cellular,no event components,
+2243,Succinate Accumulation,Cellular,no event components,
+2244,Altered Stress Response Signaling,Molecular,no PR protein object,cell surface receptor signaling pathway
+2245,Altered Cell Differentiation Signaling,Molecular,no PR protein object,cell differentiation; cell surface receptor signaling pathway
+2246,Increased sympathetic nerve activity,Cellular,no event components,
+2248,Increased stress hormone,Cellular,no event components,
+2249,Activation of sensory receptors,Molecular,no event components,
+2250,"17β-Hydroxysteroid dehydrogenase 2, inhibition",Molecular,no event components,
+2252,"Human leukocyte antigen DQ2/8-gluten complexes, formation",Molecular,no PR protein object,antigen presentation trait
+2253,"Gluten-reactive T cell receptors, generation",Molecular,no PR protein object,gene conversion
+2254,"Gluten-reactive and transglutaminase 2 reactive B cell receptors, generation",Molecular,no PR protein object,gene conversion of immunoglobulin genes
+2255,"Innate immune response, activation",Cellular,no PR protein object,immune system process
+2256,"Gluten-reactive B cells and transglutaminase 2-reactive B cells, activation",Cellular,no PR protein object,B cell activation involved in immune response
+2259,"Altered, Microbial Bile Acid Metabolism",Molecular,no event components,
+2260,"Gluten-reactive CD4+ T cells, activation",Cellular,no PR protein object,T cell activation involved in immune response
+2263," Lysolecithin, increased",Cellular,no PR protein object,
+2264," Lysolecithin cell membrane integration, increased",Cellular,no event components,
+2265," Oligodendrocyte death, increased",Cellular,no PR protein object,cell death
+2266,"Demyelination, increased",Cellular,no PR protein object,demyelination; CNS demyelination
+2270,"Increased, cholesterol synthesis enzymes ",Cellular,no PR protein object,cholesterol biosynthetic process
+2275,"Gluten reactive adaptive T-cells with antigen presenting cells, co-localization",Cellular,no PR protein object,T cell migration; dendritic cell migration
+2278,Increased LMNA Mutation,Molecular,no event components,
+2279,Structural changes in lamin A/C,Cellular,no event components,
+2282,Cardiac ion channels blockade ,Molecular,no event components,
+2283,Increased the early premature depolarizations during repolarization,Cellular,no event components,
+2284, Increased Intracellular cAMP Levels,Cellular,no event components,
+2285,Increased the delayed and early afterdepolarizations,Cellular,no event components,
+2286,Inhibition of Na⁺/K⁺-ATPase,Molecular,no event components,
+2287,Impaired Sodium-Calcium Exchange,Cellular,no event components,
+2288,Phosphodiesterase inhibition,Molecular,no event components,
+2289,Hyperphosphorylation of ryanodine receptor (RyR2),Cellular,no event components,
+2290,Inhibition of Funny current (If),Molecular,no event components,
+2294,"Plasma estradiol, increased",Cellular,no PR protein object,increased circulating estradiol level
+2295,HCN Channel Inhibition,Molecular,no event components,
+2296,Reduced Pacemaker Activity in SA Node,Cellular,no event components,
+2297,"Serum bile acid levels, Altered",Cellular,no event components,
+2299,"Altered, Redox Homeostasis",Molecular,no PR protein object,cell redox homeostasis
+2300,"Disruption, Glucolipid metabolism",Cellular,no PR protein object,glucose metabolic process; abnormal lipid metabolism
+2307,Binding of plastoquinone B (QB) within D1 protein of Photosystem II,Molecular,no event components,
+2309,Decreased DNA methylation of FAM50B/PTCHD3,Molecular,no event components,
+2310,Elevated gene expression of FAM50B/PTCHD3,Molecular,no event components,
+2311,Inhibition of PI3K-Akt pathway,Molecular,no event components,
+2320,"Decreased, 17-beta-HSD3 activity",Molecular,no event components,
+2321,"Decreased, CYP11A1 activity",Molecular,no event components,
+2324,Increased of Treg/Th17 cell ratio,Cellular,no PR protein object,Abnormality of cellular immune system
+2325,Decreased number of  LT CD8+ cells,Cellular,no event components,
+2326,CTL cytotoxic activity disruption,Cellular,no PR protein object,Abnormality of cellular immune system
+2327,"Decrease, Cell growth",Cellular,no event components,
+2331,"Activation, Mineralocorticoid Receptor",Molecular,no event components,
+2332,"Increase, Lipid droplet",Cellular,no event components,
+2334,"Increase, DGAT1",Molecular,no event components,
+2336,"Increase, SREBF1",Molecular,no event components,
+2337,"Increase, perilipin-2",Molecular,no event components,
+2339,"Intracellular copper, increased",Cellular,no event components,
+2340,"Oligomerisation of dihydrolipoamide acetyltransferase (DLAT), increased",Molecular,no event components,
+2341,"Tricarboxylic acid (TCA) cycle, disrupted",Molecular,no event components,
+2342,"Iron-sulfur cluster assembly, impaired",Molecular,no event components,
+2343,"Cuproptosis, increased",Cellular,no event components,
+2344,"Upregulation, growth arrest and DNA-damage-inducible beta a",Molecular,no event components,
+2345,"Activation, MAPK",Molecular,no event components,
+2346,"Decrease, Proliferating Cell Nuclear Antigen",Molecular,no event components,
+2347,"Increase, Lipid degradation",Cellular,no event components,
+2349,Inhibition of  LDH activity,Molecular,no event components,
+2350,"Decreased, Glycolysis",Cellular,no event components,
+2351,"Increased, OXPHOS",Cellular,no event components,
+2352,"Increased, MMP",Cellular,no event components,
+2353,"Disrupted, energy metabolism",Cellular,no event components,
+2354,"Activation, Apoptosis signaling",Cellular,no event components,
+2356,vitellogenin,Molecular,no event components,
+2357,ovary ,Molecular,no event components,
+2358,endocrine disruption,Molecular,no event components,
+2359,HPG axis,Molecular,no event components,
+2360,Activation of  steroidogenesis,Cellular,no event components,
+2362,Redox cycling of a chemical by mitochondria,Molecular,no event components,
+2363,Elevated mitochondrial ROS and dysfunction,Cellular,no PR protein object,
+2367,Steroidogenesis Dysregulation,Cellular,no event components,
+2368,immature oocyte,Cellular,no event components,
+2369,Granulosa cell damage,Cellular,no event components,
+2371,Increased cortisol,Cellular,no PR protein object,peptide biosynthetic process; receptor binding
+2372,"Squamous metaplasia, Increase",Cellular,no PR protein object,Metaplasia
+2373,"Increase, Mis-timed ecdysone receptor-responsive nuclear receptor cascade",Cellular,no event components,
+2374,"Increase, Ecdysone receptor antagonism",Molecular,no event components,
+2375,"Decrease, Mis-timed ecdysone receptor-responsive nuclear receptor cascade",Cellular,no event components,
+2376,"Inhibition, organic anion-transporting polypeptide 1C1 (OATP1C1)",Molecular,no event components,
+2379,Disruption of the regulatory function of dopamine signaling components.,Molecular,no event components,
+2380,"Increase, transcription of the dopamine transporter (SLC6A3) gene",Molecular,no event components,
+2381,"Increase, transcription of the dopamine receptor (drd) gene.",Molecular,no event components,
+2385,Suppression of Keap1 cysteine oxidation,Molecular,no event components,
+2386,Lipid-peroxidation overload,Cellular,no event components,
+2387,"MIE-A: Direct ligand interaction with nuclear hormone receptors (ERα/ERβ, AR) or interference with steroidogenic enzymes (e.g., CYP19A1) → receptor activation/antagonism or enzyme inhibition.",Molecular,no event components,
+2388,MIE-B: Photoactivation / photoproduct formation leading to ROS generation,Molecular,no event components,
+2389,KE1: Altered steroidogenesis (gene/protein level),Cellular,no event components,
+2394,Diminished survival of naive B lymphocytes,Cellular,no event components,
+2395,Diminished proliferation of activated B lymphocytes ,Cellular,no event components,
+2396,Diminished differentiation of activated B lymphocytes ,Cellular,no event components,
+2398,Reduced antibody production,Cellular,no event components,
+2399,"Fibroblast growth factor 10, fibroblast growth factor receptor 2 isoform IIIb signaling in genital tissue, reduced",Cellular,PR PR:000001449 (fibroblast growth factor receptor 2) did not resolve to a human gene,
+2400,"Preputial epithelial morphogenesis, disrupted",Cellular,no PR protein object,external genitalia morphogenesis
+2403,Metabolic impairment ,Cellular,no event components,
+2405,"Increase, Hepatocellular lipotoxicity",Cellular,no event components,
+2409,"Decrease, 11β-Hydroxysteroid dehydrogenase type 2 activity",Molecular,no event components,
+2410,"Increase, 11β-Hydroxysteroid dehydrogenase type 1 activity ",Molecular,no event components,
+2412,"Increase, Hepatic intracellular active glucocorticoids",Cellular,no event components,
+2414,COL3A1 Signaling Pathway,Molecular,no PR protein object,Hepatic bridging fibrosis
+2421," Inhibition, Intestinal FXR",Molecular,no event components,
+2422,"Ileal FGF15/FGF19 secretion, decreased",Cellular,no event components,
+2423,"Hepatic SHP, decreased",Cellular,no event components,
+2424,"Hepatic CYP7A1, increased",Cellular,no event components,
+2425,"Intrahepatic bile acid burden, increased",Cellular,no event components,
+2426,"Hepatic BSEP (ABCB11), decreased",Cellular,no event components,
+2427,"Bile acid composition in bile and intestine, altered",Cellular,no event components,
+2428,"Gut derived PAMPs, increased",Cellular,no event components,
+2429,Instability/dysfunction of INSIG1 ,Molecular,no event components,
+2430,Aryl hydrocarbon receptor（AhR）activation,Molecular,no event components,
+2431,Impact on sirtuins-related aging signaling pathway gene expression,Molecular,no event components,
+2432,"Increase, Cell cycle arrest",Cellular,no event components,
+2433,"Decrease, Telomere attrition",Molecular,no event components,
+2434,"Disruption, Mitochondrial dysfunction",Cellular,no event components,
+2436,"Increase, Systemic inflammation",Cellular,no event components,
+2439,"Increase, Telomere attrition",Molecular,no event components,
+2444,"Increase, Progesterone resistance",Cellular,no event components,
+2447,"Increase, Keap1 cysteine modification",Molecular,no event components,
+2448,"Brain insulin-degrading enzyme (IDE), inhibition",Molecular,no event components,
+2449,"Brain amyloid-beta (Aβ) accumulation, increased",Cellular,no event components,
+2451,"Increase, TDP-43 aggregation",Cellular,no event components,
+2452,Inhibition to Microsomal Triglyceride Transfer Protein,Molecular,no event components,
+2453,reduced efflux of lipid ,Cellular,no event components,
+2456,Photosystem II inhibition,Molecular,no PR protein object,"photosynthesis, light reaction"
+2457,"Decreased, electron transport in photosystem II",Cellular,no PR protein object,photosynthetic electron transport chain
+2458,"Reduced, assimilatory power",Cellular,no PR protein object,ATP biosynthetic process
+2459,Reduced carbon fixation in Calvin cycle,Cellular,no PR protein object,carbon fixation
+2464,"Increase, tubular epithelial cells exhibiting a failed-repair phenotype",Cellular,no event components,
+2465,"Increase, renal tubular epithelial cell injury",Cellular,no event components,
+2467,"Decreased, MMP",Cellular,no event components,
+2468,"Decrease, Cellular testosterone",Cellular,no event components,
+2469,"Decrease, 11β-Hydroxysteroid dehydrogenase type 1 reductase activity",Molecular,no event components,
+2470,"Decrease, Adiponectin receptor 2 signaling",Molecular,no event components,
+2471,"Agonism, Leptin receptor",Molecular,no event components,
+2472,"Decrease, Glucocorticoid receptor transcriptional activity",Molecular,no event components,
+2473,"Increase, Methionine adenosyltransferase 2A protein abundance",Molecular,no event components,
+2474,"Decrease, Period circadian regulator 1 expression",Molecular,no event components,

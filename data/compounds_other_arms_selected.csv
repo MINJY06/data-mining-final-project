@@ -1,0 +1,22 @@
+﻿cid,name,arm,atc,chembl_n_targets,n_genes_hmr,group,score,selection_rule
+3559,haloperidol,psychiatric,N05AD01,282,192,20.0,1.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+2726,chlorpromazine,psychiatric,N05AA01,188,121,16.0,0.970873786407767,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+135398737,clozapine,psychiatric,N05AH02,194,84,17.0,0.9490291262135923,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+3386,fluoxetine,psychiatric,N06AB03,165,72,9.0,0.8883495145631068,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+4184,mianserin,psychiatric,N06AX03,144,56,15.0,0.8203883495145631,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+68617,sertraline,psychiatric,N06AB06,161,42,11.0,0.8155339805825244,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+43815,paroxetine,psychiatric,N06AB05,147,51,13.0,0.8106796116504854,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+60795,aripiprazole,psychiatric,N05AX12,123,83,18.0,0.8058252427184467,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+2771,citalopram,psychiatric,N06AB04,138,22,19.0,0.6407766990291262,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+5355,sulpiride,psychiatric,N05AL01,136,22,4.0,0.6286407766990292,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+5324346,fluvoxamine,psychiatric,N06AB08,78,31,3.0,0.5898058252427185,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+3675,phenelzine,psychiatric,N06AF03,126,16,10.0,0.5388349514563107,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+40326,permethrin,pesticide,,68,42,,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+40585,deltamethrin,pesticide,,8,44,,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+2912,cypermethrin,pesticide,,8,52,,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+6442842,bifenthrin,pesticide,,0,49,,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+5794,piperonyl butoxide,pesticide,,8,69,,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+9839306,prallethrin,pesticide,,0,116,,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+4767,phenothrin,pesticide,,5,35,,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+71245,etofenprox,pesticide,,0,30,,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+38283,cyphenothrin,pesticide,,0,11,,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)

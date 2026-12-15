@@ -1,0 +1,5 @@
+context,series,region,condition,n_case,n_control,n_tested,n_fdr05,n_selected,n_fdr10
+OUD_NAC_GSE174409,GSE174409,NAC,opioid use disorder,20,20,22048,2210,272,3216
+OUD_DLPFC_GSE174409,GSE174409,DLPFC,opioid use disorder,20,20,21548,1592,170,2498
+SCZ_DLPFC_GSE87194,GSE87194,DLPFC,schizophrenia,19,19,27779,0,0,26
+MDD_BA9_GSE101521,GSE101521,BA9 (DLPFC),major depressive disorder,30,29,21305,31,29,33

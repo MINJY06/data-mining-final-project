@@ -1,0 +1,50 @@
+compound_id,name,arm,pubchem_cid,n_classes,has_classes,classes
+F001,cocaine,narcotic,446220,3,yes,"Anesthetics, Local; Vasoconstrictor Agents; Dopamine Uptake Inhibitors"
+F002,codeine,narcotic,5284371,3,yes,"Analgesics, Opioid; Antitussive Agents; Narcotics"
+F003,dextropropoxyphene,narcotic,10100,2,yes,"Analgesics, Opioid; Narcotics"
+F004,fentanyl,narcotic,3345,4,yes,"Analgesics, Opioid; Adjuvants, Anesthesia; Narcotics; Anesthetics, Intravenous"
+F005,levorphanol,narcotic,5359272,2,yes,"Analgesics, Opioid; Narcotics"
+F006,methadone,narcotic,4095,3,yes,"Analgesics, Opioid; Antitussive Agents; Narcotics"
+F007,pethidine,narcotic,4058,3,yes,"Analgesics, Opioid; Adjuvants, Anesthesia; Narcotics"
+F008,2c-b,psychotropic,98527,2,yes,Serotonin 5-HT2 Receptor Agonists; Adrenergic alpha-1 Receptor Agonists
+F009,GHB,psychotropic,10413,0,no,
+F010,LSD (lysergide),psychotropic,5761,3,yes,Hallucinogens; Serotonin Antagonists; Serotonin Receptor Agonists
+F011,MDA (tenamfetamine),psychotropic,1614,3,yes,Hallucinogens; Serotonin Agents; Adrenergic Uptake Inhibitors
+F012,alprazolam,psychotropic,2118,3,yes,Hypnotics and Sedatives; Anti-Anxiety Agents; GABA Modulators
+F013,amineptine,psychotropic,34870,2,yes,"Antidepressive Agents, Tricyclic; Psychotropic Drugs"
+F014,amphetamine,psychotropic,3007,6,yes,Central Nervous System Stimulants; Sympathomimetics; Dopamine Agents; Adrenergic Agents; Adrenergic Uptake Inhibitors; Dopamine Uptake Inhibitors
+F015,carisoprodol,psychotropic,2576,1,yes,"Muscle Relaxants, Central"
+F016,diazepam,psychotropic,3016,8,yes,"Adjuvants, Anesthesia; Anticonvulsants; Antiemetics; Hypnotics and Sedatives; Muscle Relaxants, Central; Anti-Anxiety Agents; Anesthetics, Intravenous; GABA Modulators"
+F017,dmt,psychotropic,6089,3,yes,Hallucinogens; Serotonin Antagonists; Serotonin Receptor Agonists
+F018,mazindol,psychotropic,4020,3,yes,Central Nervous System Stimulants; Adrenergic Uptake Inhibitors; Dopamine Uptake Inhibitors
+F019,mdma,psychotropic,1615,3,yes,Hallucinogens; Serotonin Agents; Adrenergic Uptake Inhibitors
+F020,mescaline,psychotropic,4076,2,yes,Hallucinogens; Serotonin Receptor Agonists
+F021,nordazepam,psychotropic,2997,2,yes,Anti-Anxiety Agents; GABA Modulators
+F022,oxazepam,psychotropic,4616,3,yes,Hypnotics and Sedatives; Anti-Anxiety Agents; GABA Modulators
+F023,pentobarbital,psychotropic,4737,0,no,
+F024,phencyclidine,psychotropic,6468,3,yes,Enzyme Inhibitors; Hallucinogens; Excitatory Amino Acid Antagonists
+F025,phenobarbital,psychotropic,4763,6,yes,Anticonvulsants; Hypnotics and Sedatives; Excitatory Amino Acid Antagonists; GABA Modulators; Cytochrome P-450 CYP2B6 Inducers; Cytochrome P-450 CYP3A Inducers
+F026,pma,psychotropic,31721,1,yes,Hallucinogens
+F027,psilocin,psychotropic,4980,1,yes,Hallucinogens
+F028,zolpidem,psychotropic,5732,2,yes,"Sleep Aids, Pharmaceutical; GABA-A Receptor Agonists"
+F029,aripiprazole,psychiatric,60795,6,yes,Antidepressive Agents; Antipsychotic Agents; Serotonin 5-HT1 Receptor Agonists; Dopamine Agonists; Serotonin 5-HT2 Receptor Antagonists; Dopamine D2 Receptor Antagonists
+F030,chlorpromazine,psychiatric,2726,3,yes,Antiemetics; Antipsychotic Agents; Dopamine Antagonists
+F031,citalopram,psychiatric,2771,2,yes,"Antidepressive Agents, Second-Generation; Selective Serotonin Reuptake Inhibitors"
+F032,clozapine,psychiatric,135398737,3,yes,Serotonin Antagonists; Antipsychotic Agents; GABA Antagonists
+F033,fluoxetine,psychiatric,3386,3,yes,"Antidepressive Agents, Second-Generation; Selective Serotonin Reuptake Inhibitors; Cytochrome P-450 CYP2D6 Inhibitors"
+F034,fluvoxamine,psychiatric,5324346,5,yes,"Anti-Anxiety Agents; Antidepressive Agents, Second-Generation; Selective Serotonin Reuptake Inhibitors; Cytochrome P-450 CYP1A2 Inhibitors; Cytochrome P-450 CYP2C19 Inhibitors"
+F035,haloperidol,psychiatric,3559,4,yes,Antiemetics; Antipsychotic Agents; Dopamine Antagonists; Anti-Dyskinesia Agents
+F036,mianserin,psychiatric,4184,4,yes,"Adrenergic alpha-Antagonists; Histamine H1 Antagonists; Serotonin Antagonists; Antidepressive Agents, Second-Generation"
+F037,paroxetine,psychiatric,43815,3,yes,"Antidepressive Agents, Second-Generation; Selective Serotonin Reuptake Inhibitors; Cytochrome P-450 CYP2D6 Inhibitors"
+F038,phenelzine,psychiatric,3675,2,yes,Antidepressive Agents; Monoamine Oxidase Inhibitors
+F039,sertraline,psychiatric,68617,2,yes,Antidepressive Agents; Selective Serotonin Reuptake Inhibitors
+F040,sulpiride,psychiatric,5355,3,yes,"Antipsychotic Agents; Dopamine Antagonists; Antidepressive Agents, Second-Generation"
+F041,bifenthrin,pesticide,6442842,0,no,
+F042,cypermethrin,pesticide,2912,1,yes,Insecticides
+F043,cyphenothrin,pesticide,38283,0,no,
+F044,deltamethrin,pesticide,40585,1,yes,Insecticides
+F045,etofenprox,pesticide,71245,0,no,
+F046,permethrin,pesticide,40326,2,yes,Enzyme Inhibitors; Insecticides
+F047,phenothrin,pesticide,4767,1,yes,Insecticides
+F048,piperonyl butoxide,pesticide,5794,1,yes,Pesticide Synergists
+F049,prallethrin,pesticide,9839306,0,no,

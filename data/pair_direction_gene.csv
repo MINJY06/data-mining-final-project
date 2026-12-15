@@ -1,0 +1,148 @@
+pair,gene,direction_a,source_a,detail_a,direction_b,source_b,detail_b,verdict
+levorphanol + phencyclidine,GRIN1,blocks,PubChem assay mode,1 active call(s),blocks,PubChem assay mode,3 active call(s),same direction
+levorphanol + phencyclidine,GRIN2A,blocks,PubChem assay mode,1 active call(s),blocks,PubChem assay mode,2 active call(s),same direction
+levorphanol + phencyclidine,GRIN2B,blocks,PubChem assay mode,1 active call(s),blocks,PubChem assay mode,1 active call(s),same direction
+levorphanol + phencyclidine,GRIN2C,blocks,PubChem assay mode,1 active call(s),unknown,,,unknown
+levorphanol + phencyclidine,GRIN2D,blocks,PubChem assay mode,1 active call(s),unknown,,,unknown
+levorphanol + phencyclidine,GRIN3A,blocks,PubChem assay mode,1 active call(s),unknown,,,unknown
+levorphanol + phencyclidine,GRIN3B,blocks,PubChem assay mode,1 active call(s),unknown,,,unknown
+levorphanol + phencyclidine,SLC6A4,unknown,,,unknown,,,unknown
+LSD (lysergide) + mianserin,ADRA1A,unknown,,,blocks,PubChem assay mode,3 active call(s),unknown
+LSD (lysergide) + mianserin,ADRA1B,unknown,,,unknown,,,unknown
+LSD (lysergide) + mianserin,ADRA2A,unknown,,,blocks,PubChem assay mode,2 active call(s),unknown
+LSD (lysergide) + mianserin,CYP2D6,unknown,,,unknown,,,unknown
+LSD (lysergide) + mianserin,DRD1,unknown,,,unknown,,,unknown
+LSD (lysergide) + mianserin,DRD2,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+LSD (lysergide) + mianserin,DRD3,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+LSD (lysergide) + mianserin,DRD4,unknown,,,unknown,,,unknown
+LSD (lysergide) + mianserin,HRH1,unknown,,,blocks,PubChem assay mode,2 active call(s),unknown
+LSD (lysergide) + mianserin,HTR1A,unknown,,,activates,PubChem assay mode,1 active call(s),unknown
+LSD (lysergide) + mianserin,HTR1D,unknown,,,unknown,,,unknown
+LSD (lysergide) + mianserin,HTR2A,activates,curated (document quote),"PMID 33059356 (Holze et al., abstract retrieved via PubMed E-utilities)",blocks,PubChem assay mode,4 active call(s),OPPOSITE
+LSD (lysergide) + mianserin,HTR2B,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+LSD (lysergide) + mianserin,HTR2C,unknown,,,blocks,PubChem assay mode,3 active call(s),unknown
+LSD (lysergide) + mianserin,HTR6,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+LSD (lysergide) + mianserin,HTR7,unknown,,,blocks,PubChem assay mode,2 active call(s),unknown
+LSD (lysergide) + aripiprazole,ADRA1A,unknown,,,blocks,curated (document quote),"FDA ABILIFY label, NDA 021436s030 (downloaded, data/source_documents/fda_label_021436s030_etc.txt)",unknown
+LSD (lysergide) + aripiprazole,ADRA1B,unknown,,,unknown,,,unknown
+LSD (lysergide) + aripiprazole,ADRA2A,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+LSD (lysergide) + aripiprazole,ADRB1,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+LSD (lysergide) + aripiprazole,ADRB2,unknown,,,unknown,,,unknown
+LSD (lysergide) + aripiprazole,CYP2D6,unknown,,,unknown,,,unknown
+LSD (lysergide) + aripiprazole,DRD1,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+LSD (lysergide) + aripiprazole,DRD2,unknown,,,activates,curated (document quote),"FDA ABILIFY label, NDA 021436s048 (downloaded, data/source_documents/fda_label_021436s048.txt)",unknown
+LSD (lysergide) + aripiprazole,DRD3,unknown,,,mixed (activates leading),PubChem assay mode,"{'activates': 5, 'blocks': 1}",unknown
+LSD (lysergide) + aripiprazole,DRD4,unknown,,,mixed (activates leading),PubChem assay mode,"{'activates': 1, 'blocks': 1}",unknown
+LSD (lysergide) + aripiprazole,DRD5,unknown,,,unknown,,,unknown
+LSD (lysergide) + aripiprazole,HRH1,unknown,,,blocks,PubChem assay mode,4 active call(s),unknown
+LSD (lysergide) + aripiprazole,HTR1A,unknown,,,activates,curated (document quote),"FDA ABILIFY label, NDA 021436s048 (downloaded, data/source_documents/fda_label_021436s048.txt)",unknown
+LSD (lysergide) + aripiprazole,HTR1B,unknown,,,unknown,,,unknown
+LSD (lysergide) + aripiprazole,HTR1D,unknown,,,unknown,,,unknown
+LSD (lysergide) + aripiprazole,HTR2A,activates,curated (document quote),"PMID 33059356 (Holze et al., abstract retrieved via PubMed E-utilities)",blocks,curated (document quote),"FDA ABILIFY label, NDA 021436s048 (downloaded, data/source_documents/fda_label_021436s048.txt)",OPPOSITE
+LSD (lysergide) + aripiprazole,HTR2B,unknown,,,mixed (activates leading),PubChem assay mode,"{'activates': 1, 'blocks': 1}",unknown
+LSD (lysergide) + aripiprazole,HTR2C,unknown,,,blocks,PubChem assay mode,3 active call(s),unknown
+LSD (lysergide) + aripiprazole,HTR5A,unknown,,,unknown,,,unknown
+LSD (lysergide) + aripiprazole,HTR6,unknown,,,unknown,,,unknown
+LSD (lysergide) + aripiprazole,HTR7,unknown,,,unknown,,,unknown
+LSD (lysergide) + aripiprazole,RAD54L,unknown,,,unknown,,,unknown
+LSD (lysergide) + aripiprazole,XRCC6P1,unknown,,,unknown,,,unknown
+psilocin + mianserin,ADRA2A,unknown,,,blocks,PubChem assay mode,2 active call(s),unknown
+psilocin + mianserin,ADRA2B,unknown,,,unknown,,,unknown
+psilocin + mianserin,ADRA2C,unknown,,,blocks,PubChem assay mode,2 active call(s),unknown
+psilocin + mianserin,CYP2D6,unknown,,,unknown,,,unknown
+psilocin + mianserin,DRD1,activates,PubChem assay mode,1 active call(s),unknown,,,unknown
+psilocin + mianserin,DRD3,activates,PubChem assay mode,1 active call(s),blocks,PubChem assay mode,1 active call(s),OPPOSITE
+psilocin + mianserin,HTR1A,activates,PubChem assay mode,1 active call(s),activates,PubChem assay mode,1 active call(s),same direction
+psilocin + mianserin,HTR1D,activates,PubChem assay mode,1 active call(s),unknown,,,unknown
+psilocin + mianserin,HTR2A,mixed (activates leading),PubChem assay mode,"{'activates': 10, 'blocks': 1}",blocks,PubChem assay mode,4 active call(s),unknown
+psilocin + mianserin,HTR2B,mixed (activates leading),PubChem assay mode,"{'activates': 1, 'blocks': 1}",blocks,PubChem assay mode,1 active call(s),unknown
+psilocin + mianserin,HTR2C,activates,PubChem assay mode,1 active call(s),blocks,PubChem assay mode,3 active call(s),OPPOSITE
+psilocin + mianserin,HTR6,activates,PubChem assay mode,1 active call(s),blocks,PubChem assay mode,1 active call(s),OPPOSITE
+psilocin + mianserin,HTR7,activates,PubChem assay mode,1 active call(s),blocks,PubChem assay mode,2 active call(s),OPPOSITE
+psilocin + mianserin,SLC6A4,blocks,PubChem assay mode,1 active call(s),unknown,,,unknown
+mdma + sertraline,ABCB1,unknown,,,unknown,,,unknown
+mdma + sertraline,ADRA2A,unknown,,,unknown,,,unknown
+mdma + sertraline,ADRA2B,unknown,,,unknown,,,unknown
+mdma + sertraline,ADRA2C,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+mdma + sertraline,CASP3,unknown,,,unknown,,,unknown
+mdma + sertraline,CHRM4,unknown,,,unknown,,,unknown
+mdma + sertraline,CHRM5,unknown,,,unknown,,,unknown
+mdma + sertraline,CYP2D6,unknown,,,blocks,PubChem assay mode,2 active call(s),unknown
+mdma + sertraline,CYP3A4,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+mdma + sertraline,HTR2A,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+mdma + sertraline,HTR2B,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+mdma + sertraline,HTR2C,unknown,,,unknown,,,unknown
+mdma + sertraline,MAOA,unknown,,,unknown,,,unknown
+mdma + sertraline,MAOB,unknown,,,unknown,,,unknown
+mdma + sertraline,SLC6A2,releases,ChEMBL mechanism,RELEASING AGENT,blocks,PubChem assay mode,2 active call(s),OPPOSITE
+mdma + sertraline,SLC6A3,releases,ChEMBL mechanism,RELEASING AGENT,blocks,PubChem assay mode,2 active call(s),OPPOSITE
+mdma + sertraline,SLC6A4,releases,ChEMBL mechanism,RELEASING AGENT,blocks,ChEMBL mechanism,INHIBITOR,OPPOSITE
+mdma + sertraline,SQSTM1,unknown,,,unknown,,,unknown
+mdma + mianserin,ADRA2A,unknown,,,blocks,PubChem assay mode,2 active call(s),unknown
+mdma + mianserin,ADRA2B,unknown,,,unknown,,,unknown
+mdma + mianserin,ADRA2C,unknown,,,blocks,PubChem assay mode,2 active call(s),unknown
+mdma + mianserin,CHRM3,unknown,,,unknown,,,unknown
+mdma + mianserin,CHRM4,unknown,,,unknown,,,unknown
+mdma + mianserin,CHRM5,unknown,,,unknown,,,unknown
+mdma + mianserin,CYP2D6,unknown,,,unknown,,,unknown
+mdma + mianserin,DRD3,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+mdma + mianserin,DRD4,unknown,,,unknown,,,unknown
+mdma + mianserin,HTR2A,unknown,,,blocks,PubChem assay mode,4 active call(s),unknown
+mdma + mianserin,HTR2B,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+mdma + mianserin,HTR2C,unknown,,,blocks,PubChem assay mode,3 active call(s),unknown
+mdma + mianserin,SLC6A2,releases,ChEMBL mechanism,RELEASING AGENT,unknown,,,unknown
+mdma + mianserin,SLC6A4,releases,ChEMBL mechanism,RELEASING AGENT,unknown,,,unknown
+cocaine + mazindol,SIGMAR1,unknown,,,unknown,,,unknown
+cocaine + mazindol,SLC6A2,blocks,PubChem assay mode,26 active call(s),blocks,ChEMBL mechanism,INHIBITOR,same direction
+cocaine + mazindol,SLC6A3,blocks,PubChem assay mode,37 active call(s),blocks,ChEMBL mechanism,INHIBITOR,same direction
+cocaine + mazindol,SLC6A4,blocks,PubChem assay mode,28 active call(s),blocks,ChEMBL mechanism,INHIBITOR,same direction
+psilocin + aripiprazole,ADRA2A,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+psilocin + aripiprazole,ADRA2B,unknown,,,unknown,,,unknown
+psilocin + aripiprazole,ADRA2C,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+psilocin + aripiprazole,CYP2D6,unknown,,,unknown,,,unknown
+psilocin + aripiprazole,DRD1,activates,PubChem assay mode,1 active call(s),blocks,PubChem assay mode,1 active call(s),OPPOSITE
+psilocin + aripiprazole,DRD3,activates,PubChem assay mode,1 active call(s),mixed (activates leading),PubChem assay mode,"{'activates': 5, 'blocks': 1}",unknown
+psilocin + aripiprazole,HTR1A,activates,PubChem assay mode,1 active call(s),activates,curated (document quote),"FDA ABILIFY label, NDA 021436s048 (downloaded, data/source_documents/fda_label_021436s048.txt)",same direction
+psilocin + aripiprazole,HTR1B,activates,PubChem assay mode,1 active call(s),unknown,,,unknown
+psilocin + aripiprazole,HTR1D,activates,PubChem assay mode,1 active call(s),unknown,,,unknown
+psilocin + aripiprazole,HTR2A,mixed (activates leading),PubChem assay mode,"{'activates': 10, 'blocks': 1}",blocks,curated (document quote),"FDA ABILIFY label, NDA 021436s048 (downloaded, data/source_documents/fda_label_021436s048.txt)",unknown
+psilocin + aripiprazole,HTR2B,mixed (activates leading),PubChem assay mode,"{'activates': 1, 'blocks': 1}",mixed (activates leading),PubChem assay mode,"{'activates': 1, 'blocks': 1}",unknown
+psilocin + aripiprazole,HTR2C,activates,PubChem assay mode,1 active call(s),blocks,PubChem assay mode,3 active call(s),OPPOSITE
+psilocin + aripiprazole,HTR5A,activates,PubChem assay mode,1 active call(s),unknown,,,unknown
+psilocin + aripiprazole,HTR6,activates,PubChem assay mode,1 active call(s),unknown,,,unknown
+psilocin + aripiprazole,HTR7,activates,PubChem assay mode,1 active call(s),unknown,,,unknown
+psilocin + aripiprazole,MAOA,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+psilocin + aripiprazole,SLC6A4,blocks,PubChem assay mode,1 active call(s),unknown,,,unknown
+psilocin + sertraline,ADRA2A,unknown,,,unknown,,,unknown
+psilocin + sertraline,ADRA2B,unknown,,,unknown,,,unknown
+psilocin + sertraline,ADRA2C,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+psilocin + sertraline,CYP2C9,unknown,,,unknown,,,unknown
+psilocin + sertraline,CYP2D6,unknown,,,blocks,PubChem assay mode,2 active call(s),unknown
+psilocin + sertraline,DRD1,activates,PubChem assay mode,1 active call(s),unknown,,,unknown
+psilocin + sertraline,HTR2A,mixed (activates leading),PubChem assay mode,"{'activates': 10, 'blocks': 1}",blocks,PubChem assay mode,1 active call(s),unknown
+psilocin + sertraline,HTR2B,mixed (activates leading),PubChem assay mode,"{'activates': 1, 'blocks': 1}",blocks,PubChem assay mode,1 active call(s),unknown
+psilocin + sertraline,HTR2C,activates,PubChem assay mode,1 active call(s),unknown,,,unknown
+psilocin + sertraline,MAOA,unknown,,,unknown,,,unknown
+psilocin + sertraline,SLC6A4,blocks,PubChem assay mode,1 active call(s),blocks,ChEMBL mechanism,INHIBITOR,same direction
+LSD (lysergide) + citalopram,ADRA1A,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+LSD (lysergide) + citalopram,DRD1,unknown,,,unknown,,,unknown
+LSD (lysergide) + citalopram,DRD3,unknown,,,unknown,,,unknown
+LSD (lysergide) + citalopram,HRH1,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+LSD (lysergide) + citalopram,HTR2A,activates,curated (document quote),"PMID 33059356 (Holze et al., abstract retrieved via PubMed E-utilities)",unknown,,,unknown
+LSD (lysergide) + citalopram,HTR2B,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+LSD (lysergide) + citalopram,HTR2C,unknown,,,unknown,,,unknown
+mdma + paroxetine,ADRA2C,unknown,,,blocks,PubChem assay mode,1 active call(s),unknown
+mdma + paroxetine,CASP3,unknown,,,unknown,,,unknown
+mdma + paroxetine,CHRM3,unknown,,,unknown,,,unknown
+mdma + paroxetine,CHRM4,unknown,,,unknown,,,unknown
+mdma + paroxetine,CHRM5,unknown,,,unknown,,,unknown
+mdma + paroxetine,CYP2D6,unknown,,,blocks,PubChem assay mode,6 active call(s),unknown
+mdma + paroxetine,HTR2A,unknown,,,unknown,,,unknown
+mdma + paroxetine,HTR2B,unknown,,,activates,PubChem assay mode,1 active call(s),unknown
+mdma + paroxetine,SLC6A2,releases,ChEMBL mechanism,RELEASING AGENT,blocks,PubChem assay mode,1 active call(s),OPPOSITE
+mdma + paroxetine,SLC6A3,releases,ChEMBL mechanism,RELEASING AGENT,unknown,,,unknown
+mdma + paroxetine,SLC6A4,releases,ChEMBL mechanism,RELEASING AGENT,blocks,ChEMBL mechanism,INHIBITOR,OPPOSITE
+mdma + paroxetine,TNF,unknown,,,unknown,,,unknown
+fluvoxamine + etofenprox,CYP2C19,unknown,,,unknown,,,unknown
+fluvoxamine + etofenprox,CYP2C9,unknown,,,unknown,,,unknown
+fluvoxamine + etofenprox,CYP3A4,unknown,,,unknown,,,unknown

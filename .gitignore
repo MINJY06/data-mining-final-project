@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+experiment/results_toy/
+report/figures_toy/
+data/raw_downloads/
+*.zip
+*.tar.gz
+*.bz2
+cache/
+dm-final-project/

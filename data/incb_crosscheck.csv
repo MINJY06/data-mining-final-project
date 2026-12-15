@@ -1,0 +1,42 @@
+﻿compound_id,name,arm,matched,how,list,ids_code,schedule,incb_name,incb_cid,page
+C001,permethrin,pesticide,no,,,,,,,
+C002,deltamethrin,pesticide,no,,,,,,,
+C003,cypermethrin,pesticide,no,,,,,,,
+C004,bifenthrin,pesticide,no,,,,,,,
+C005,lambda-cyhalothrin,pesticide,no,,,,,,,
+C006,piperonyl butoxide,pesticide,no,,,,,,,
+C007,prallethrin,pesticide,no,,,,,,,
+C008,phenothrin,pesticide,no,,,,,,,
+C009,etofenprox,pesticide,no,,,,,,,
+C010,transfluthrin,pesticide,no,,,,,,,
+C011,metofluthrin,pesticide,no,,,,,,,
+C012,imiprothrin,pesticide,no,,,,,,,
+C013,cyphenothrin,pesticide,no,,,,,,,
+C014,morphine,narcotic,yes,CID,Yellow,NM 009,Schedule I,MORPHINE,5288826.0,5
+C015,codeine,narcotic,yes,CID,Yellow,NC 005,Schedule II,CODEINE,5284371.0,9
+C016,diacetylmorphine,narcotic,yes,CID,Yellow,NH 001,Schedule I,HEROIN,5462328.0,5
+C016,diacetylmorphine,narcotic,yes,CID,Yellow,NH 001,Schedule IV,HEROIN,5462328.0,9
+C017,fentanyl,narcotic,yes,CID,Yellow,NF 001,Schedule I,FENTANYL,3345.0,5
+C018,methadone,narcotic,yes,CID,Yellow,NM 002,Schedule I,METHADONE,4095.0,5
+C019,oxycodone,narcotic,yes,CID,Yellow,NO 002,Schedule I,OXYCODONE,5284603.0,6
+C020,cocaine,narcotic,yes,CID,Yellow,NC 004,Schedule I,COCAINE,446220.0,4
+C021,amphetamine,psychotropic,yes,CID,Green,PA 003,Schedule II,AMFETAMINE,3007.0,6
+C022,methamphetamine,psychotropic,yes,CID,Green,PM 005,Schedule II,METAMFETAMINE,10836.0,7
+C023,"3,4-methylenedioxymethamphetamine",psychotropic,yes,CID,Green,PM 011,Schedule I,MDMA,1615.0,5
+C024,methylphenidate,psychotropic,yes,CID,Green,PM 007,Schedule II,METHYLPHENIDATE,4158.0,7
+C025,diazepam,psychotropic,yes,CID,Green,PD 006,Schedule IV,DIAZEPAM,3016.0,10
+C026,alprazolam,psychotropic,yes,CID,Green,PA 004,Schedule IV,ALPRAZOLAM,2118.0,10
+C027,clonazepam,psychotropic,yes,CID,Green,PC 005,Schedule IV,CLONAZEPAM,2802.0,10
+C028,zolpidem,psychotropic,yes,CID,Green,PZ 002,Schedule IV,ZOLPIDEM,5732.0,12
+C029,phenobarbital,psychotropic,yes,CID,Green,PP 008,Schedule IV,PHENOBARBITAL,4763.0,11
+C030,lysergide,psychotropic,yes,CID,Green,PL 002,Schedule I,(+)-LYSERGIDE,5761.0,5
+C031,psilocybin,psychotropic,yes,CID,Green,PP 013,Schedule I,PSILOCYBINE,10624.0,5
+C032,haloperidol,psychiatric,no,,,,,,,
+C033,risperidone,psychiatric,no,,,,,,,
+C034,clozapine,psychiatric,no,,,,,,,
+C035,fluoxetine,psychiatric,no,,,,,,,
+C036,paroxetine,psychiatric,no,,,,,,,
+C037,fluvoxamine,psychiatric,no,,,,,,,
+C038,sertraline,psychiatric,no,,,,,,,
+C039,carbamazepine,psychiatric,no,,,,,,,
+C040,valproic acid,psychiatric,no,,,,,,,

@@ -1,0 +1,50 @@
+﻿compound_id,name,arm,pubchem_cid,ids_code,schedule,atc,chembl_n_targets,n_genes_hmr,structure_group,selection_rule
+F001,cocaine,narcotic,446220,NC 004,Schedule I,N01BC01; S02DA02; S01HA01; R02AD03,65,5,15.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F002,codeine,narcotic,5284371,NC 005,Schedule II,N02AA59; N02AA79; R05DA04,87,12,2.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F003,dextropropoxyphene,narcotic,10100,ND 004,Schedule II,N02AC04,68,6,12.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F004,fentanyl,narcotic,3345,NF 001,Schedule I,N02AB03; N01AH01; N01AH51,57,20,13.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F005,levorphanol,narcotic,5359272,NL 007,Schedule I,,62,14,2.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F006,methadone,narcotic,4095,NM 002,Schedule I,N02AC52; N07BC02,15,8,12.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F007,pethidine,narcotic,4058,NP 001,Schedule I,N02AB52; N02AB02; N02AB72,67,6,14.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F008,2c-b,psychotropic,98527,PB 008,Schedule II,,5,16,1.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F009,GHB,psychotropic,10413,PG 002,Schedule II,,6,17,17.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F010,LSD (lysergide),psychotropic,5761,PL 002,Schedule I,,20,42,8.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F011,MDA (tenamfetamine),psychotropic,1614,PM 014,Schedule I,,8,20,10.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F012,alprazolam,psychotropic,2118,PA 004,Schedule IV,N05BA12,133,27,5.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F013,amineptine,psychotropic,34870,PA 007,Schedule II,N06AA19,58,10,18.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F014,amphetamine,psychotropic,3007,PA 003,Schedule II,N06BA01,84,24,11.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F015,carisoprodol,psychotropic,2576,PC 018,Schedule IV,M03BA72; M03BA02; M03BA52,91,6,19.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F016,diazepam,psychotropic,3016,PD 006,Schedule IV,N05BA01,161,41,5.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F017,dmt,psychotropic,6089,PD 004,Schedule I,,5,24,7.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F018,mazindol,psychotropic,4020,PM 001,Schedule IV,A08AA05,83,9,6.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F019,mdma,psychotropic,1615,PM 011,Schedule I,,10,18,10.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F020,mescaline,psychotropic,4076,PM 004,Schedule I,,5,18,1.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F021,nordazepam,psychotropic,2997,PN 003,Schedule IV,N05BA16,89,24,4.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F022,oxazepam,psychotropic,4616,PO 001,Schedule IV,N05BA04,90,28,4.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F023,pentobarbital,psychotropic,4737,PP 002,Schedule III,N05CA01,67,15,9.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F024,phencyclidine,psychotropic,6468,PP 005,Schedule II,,60,18,3.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F025,phenobarbital,psychotropic,4763,PP 008,Schedule IV,N03AA02,114,7,9.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F026,pma,psychotropic,31721,PP 017,Schedule I,,64,15,11.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F027,psilocin,psychotropic,4980,PP 012,Schedule I,,20,43,7.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F028,zolpidem,psychotropic,5732,PZ 002,Schedule IV,N05CF02,111,27,16.0,"INCB Yellow/Green; max(ChEMBL,PubChem hmr)>=10 & min>=5; structure cut 0.7, cap 2; availability rank"
+F029,aripiprazole,psychiatric,60795,,,N05AX12,123,83,18.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F030,chlorpromazine,psychiatric,2726,,,N05AA01,188,121,16.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F031,citalopram,psychiatric,2771,,,N06AB04,138,22,19.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F032,clozapine,psychiatric,135398737,,,N05AH02,194,84,17.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F033,fluoxetine,psychiatric,3386,,,N06AB03,165,72,9.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F034,fluvoxamine,psychiatric,5324346,,,N06AB08,78,31,3.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F035,haloperidol,psychiatric,3559,,,N05AD01,282,192,20.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F036,mianserin,psychiatric,4184,,,N06AX03,144,56,15.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F037,paroxetine,psychiatric,43815,,,N06AB05,147,51,13.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F038,phenelzine,psychiatric,3675,,,N06AF03,126,16,10.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F039,sertraline,psychiatric,68617,,,N06AB06,161,42,11.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F040,sulpiride,psychiatric,5355,,,N05AL01,136,22,4.0,"ATC N05A/N06A; max>=10&min>=5; structure cut 0.8, cap 1; top 12 by availability"
+F041,bifenthrin,pesticide,6442842,,,,0,49,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+F042,cypermethrin,pesticide,2912,,,,8,52,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+F043,cyphenothrin,pesticide,38283,,,,0,11,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+F044,deltamethrin,pesticide,40585,,,,8,44,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+F045,etofenprox,pesticide,71245,,,,0,30,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+F046,permethrin,pesticide,40326,,,,68,42,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+F047,phenothrin,pesticide,4767,,,,5,35,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+F048,piperonyl butoxide,pesticide,5794,,,,8,69,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)
+F049,prallethrin,pesticide,9839306,,,,0,116,,course pesticide list; PubChem human+rodent genes >= 10 (ChEMBL not applicable)

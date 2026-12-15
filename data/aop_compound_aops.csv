@@ -1,0 +1,15 @@
+compound_id,compound,stressor_id,stressor_name,aop_id,aop_title,aop_url
+F033,fluoxetine,202,Fluoxetine,97,5-hydroxytryptamine transporter (5-HTT; SERT) inhibition leading to population decline,https://aopwiki.org/aops/97
+F025,phenobarbital,133,Phenobarbital,107,Constitutive androstane receptor activation leading to hepatocellular adenomas and carcinomas in the mouse and the rat,https://aopwiki.org/aops/107
+F025,phenobarbital,133,Phenobarbital,162,Enhanced hepatic clearance of thyroid hormones leading to thyroid follicular cell adenomas and carcinomas in the rat and mouse,https://aopwiki.org/aops/162
+F035,haloperidol,178,Haloperidol,170,Anti-dopaminergic activity leading to mammary adenomas and carcinomas in the SD rat,https://aopwiki.org/aops/170
+F033,fluoxetine,202,Fluoxetine,195,5-hydroxytryptamine transporter (5-HTT) inhibition leading to population increase,https://aopwiki.org/aops/195
+F034,fluvoxamine,203,Fluvoxamine,195,5-hydroxytryptamine transporter (5-HTT) inhibition leading to population increase,https://aopwiki.org/aops/195
+F033,fluoxetine,202,Fluoxetine,203,5-hydroxytryptamine transporter inhibition leading to decreased reproductive success and population decline,https://aopwiki.org/aops/203
+F039,sertraline,233,sertraline,203,5-hydroxytryptamine transporter inhibition leading to decreased reproductive success and population decline,https://aopwiki.org/aops/203
+F034,fluvoxamine,203,Fluvoxamine,203,5-hydroxytryptamine transporter inhibition leading to decreased reproductive success and population decline,https://aopwiki.org/aops/203
+F044,deltamethrin,762,Deltamethrin,489,Inhibition of voltage-gated sodium channels leading to decreased cognition,https://aopwiki.org/aops/489
+F035,haloperidol,178,Haloperidol,555,"Inhibition, Ether-a-go-go (ERG) Voltage-Gated Potassium Channel leading to heart failure",https://aopwiki.org/aops/555
+F042,cypermethrin,103,Cypermethrin,561,Aromatase induction leading to estrogen receptor alpha activation via increased estradiol,https://aopwiki.org/aops/561
+F046,permethrin,104,Permethrin,624,Decreased adiponectin receptor 2 signaling leading to increased liver fibrosis,https://aopwiki.org/aops/624
+F046,permethrin,104,Permethrin,626,Decreased peroxisome proliferator-activated receptor alpha activity leading to increased liver fibrosis,https://aopwiki.org/aops/626

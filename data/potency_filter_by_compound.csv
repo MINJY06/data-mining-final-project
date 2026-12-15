@@ -1,0 +1,50 @@
+compound_id,name,arm,n_active_genes,kept_le10uM,kept_no_potency,dropped_gt10uM,min_potency_uM_median,min_potency_uM_range
+F001,cocaine,narcotic,8,8,0,0,0.07,0.0005 - 8.83
+F002,codeine,narcotic,14,9,0,5,10.0,0.105 - 61.4
+F003,dextropropoxyphene,narcotic,6,6,0,0,3.346,0.17 - 8.05
+F004,fentanyl,narcotic,25,20,0,5,1.82,5.1e-05 - 26.5
+F005,levorphanol,narcotic,27,27,0,0,1.2,4e-06 - 9
+F006,methadone,narcotic,8,8,0,0,1.6,0.0041 - 10
+F007,pethidine,narcotic,13,13,0,0,0.5,0.315 - 2.56
+F008,2c-b,psychotropic,19,19,0,0,0.119,3.11e-05 - 7.12
+F009,GHB,psychotropic,18,17,1,0,4.3,3 - 4.3
+F010,LSD (lysergide),psychotropic,50,33,2,15,0.403,0.00089 - 165
+F011,MDA (tenamfetamine),psychotropic,26,26,0,0,0.355,0.091 - 3.76
+F012,alprazolam,psychotropic,36,29,0,7,0.003,0.0006 - 41.8
+F013,amineptine,psychotropic,12,5,0,7,11.925,0.17 - 26.3
+F014,amphetamine,psychotropic,25,25,0,0,5.37,0.094 - 9.15
+F015,carisoprodol,psychotropic,6,3,1,2,8.709,0.000121 - 57.3
+F016,diazepam,psychotropic,71,55,1,15,0.012,0.0021 - 80.2
+F017,dmt,psychotropic,31,31,0,0,1.0,0.0289 - 5.21
+F018,mazindol,psychotropic,13,10,1,2,0.233,0.00092 - 16.4
+F019,mdma,psychotropic,20,20,0,0,1.393,0.061 - 8.28
+F020,mescaline,psychotropic,22,22,0,0,2.239,0.02 - 8.93
+F021,nordazepam,psychotropic,25,18,0,7,0.0,9.4e-09 - 43.3
+F022,oxazepam,psychotropic,29,4,0,25,33.734,0.03 - 77.3
+F023,pentobarbital,psychotropic,15,15,0,0,1.7,1.7 - 1.7
+F024,phencyclidine,psychotropic,26,26,0,0,0.015,0.0098 - 10
+F025,phenobarbital,psychotropic,7,3,2,2,2.5,2.5 - 64.4
+F026,pma,psychotropic,15,15,0,0,7.079,0.173 - 7.08
+F027,psilocin,psychotropic,45,25,0,20,7.029,0.00195 - 89.1
+F028,zolpidem,psychotropic,34,28,0,6,0.025,0.014 - 28.4
+F029,aripiprazole,psychiatric,99,66,11,22,1.682,0.00036 - 32.9
+F030,chlorpromazine,psychiatric,146,114,7,25,2.7,0.0007 - 43.1
+F031,citalopram,psychiatric,24,17,7,0,1.9,0.0015 - 9.27
+F032,clozapine,psychiatric,123,88,19,16,0.121,0.0004 - 79.4
+F033,fluoxetine,psychiatric,85,54,9,22,4.73,0.0027 - 42.6
+F034,fluvoxamine,psychiatric,34,19,0,15,9.952,0.00146 - 30.9
+F035,haloperidol,psychiatric,225,113,7,105,9.223,6e-05 - 98.7
+F036,mianserin,psychiatric,81,57,6,18,1.413,6e-06 - 43.6
+F037,paroxetine,psychiatric,62,52,0,10,3.9,0.00011 - 34.2
+F038,phenelzine,psychiatric,17,11,4,2,1.2,0.0763 - 31.6
+F039,sertraline,psychiatric,46,29,12,5,4.154,0.00085 - 28.2
+F040,sulpiride,psychiatric,26,19,2,5,0.953,0.0008 - 54.5
+F041,bifenthrin,pesticide,50,18,0,32,12.446,0.345 - 81.2
+F042,cypermethrin,pesticide,54,26,1,27,10.836,0.579 - 68.5
+F043,cyphenothrin,pesticide,11,0,0,11,52.219,10 - 78.1
+F044,deltamethrin,pesticide,47,25,0,22,8.229,0.000147 - 82.2
+F045,etofenprox,pesticide,30,14,0,16,10.433,0.63 - 66.6
+F046,permethrin,pesticide,44,18,0,26,11.304,0.0052 - 100
+F047,phenothrin,pesticide,35,11,0,24,12.459,0.19 - 39.9
+F048,piperonyl butoxide,pesticide,70,33,0,37,12.377,0.0453 - 89.8
+F049,prallethrin,pesticide,118,22,0,96,34.344,0.32 - 93.4

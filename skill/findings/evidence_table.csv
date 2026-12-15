@@ -1,0 +1,286 @@
+compound_a,compound_b,level,entity,idf,sources_a,sources_b,tier_a,tier_b,rank,pair_label,direction,direction_a,direction_b
+F005,F024,pathway,ADHD AND AUTISM ASD PATHWAYS,0.097,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,ALCOHOLISM,0.463,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,ALZHEIMER 39 S DISEASE,0.537,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,ALZHEIMER 39 S DISEASE AND MIRNA EFFECTS,0.537,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,ALZHEIMER DISEASE,0.537,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,AMPHETAMINE ADDICTION,0.381,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,AMYOTROPHIC LATERAL SCLEROSIS,0.716,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,ASSEMBLY AND CELL SURFACE PRESENTATION OF NMDA RECEPTORS,0.716,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,CALCIUM SIGNALING PATHWAY,0.226,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,CAMP SIGNALING PATHWAY,0.284,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,CELL LINEAGE MAP FOR NEURONAL DIFFERENTIATION,0.226,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,CIRCADIAN ENTRAINMENT,0.642,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,COCAINE ADDICTION,0.405,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,COMMON PATHWAYS UNDERLYING DRUG ADDICTION,0.432,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,DISRUPTION OF POSTSYNAPTIC SIGNALING BY CNV,0.716,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,DOPAMINERGIC SYNAPSE,0.3,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,EPHB-MEDIATED FORWARD SIGNALING,0.716,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,FRAGILE X SYNDROME,0.537,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,GLUTAMATERGIC SYNAPSE,0.642,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,LONG-TERM POTENTIATION,0.716,STRING enrichment (KEGG);STRING enrichment (Reactome),STRING enrichment (KEGG);STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,MECP2 REGULATES NEURONAL RECEPTORS AND CHANNELS,0.716,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,MTHFR DEFICIENCY,0.642,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,NEGATIVE REGULATION OF NMDA RECEPTOR-MEDIATED NEURONAL TRANSMISSION,0.716,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,NEUREXINS AND NEUROLIGINS,0.716,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,NEUROACTIVE LIGAND SIGNALING,0.121,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,NEUROACTIVE LIGAND-RECEPTOR INTERACTION,0.158,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,NEUROINFLAMMATION AND GLUTAMATERGIC SIGNALING,0.584,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,NEUROTRANSMITTER CLEARANCE,0.3,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,NICOTINE ADDICTION,0.537,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,NO CGMP PKG MEDIATED NEUROPROTECTION,0.642,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,NRXN1 DELETION SYNDROME,0.716,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,PATHWAYS OF NEURODEGENERATION - MULTIPLE DISEASES,0.463,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,PHOSPHODIESTERASES IN NEURONAL FUNCTION,0.584,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,PRION DISEASE,0.584,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,RAP1 SIGNALING PATHWAY,0.716,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,RAS ACTIVATION UPON CA2+ INFLUX THROUGH NMDA RECEPTOR,0.716,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,RAS SIGNALING,0.716,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,RAS SIGNALING PATHWAY,0.716,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,RETT SYNDROME,0.642,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,SHANK3 PATHWAY INVOLVED IN PHELAN MCDERMID SYNDROME,0.821,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,SLC-MEDIATED TRANSPORT OF NEUROTRANSMITTERS,0.3,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,SPINOCEREBELLAR ATAXIA,0.716,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,SPLICING FACTOR NOVA REGULATED SYNAPTIC PROTEINS,0.821,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,SYNAPTIC ADHESION-LIKE MOLECULES,0.716,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,SYNAPTIC SIGNALING ASSOCIATED WITH AUTISM SPECTRUM DISORDER,0.716,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,SYSTEMIC LUPUS ERYTHEMATOSUS,0.821,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,TRANSMISSION ACROSS CHEMICAL SYNAPSES,0.642,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,"UNBLOCKING OF NMDA RECEPTORS, GLUTAMATE BINDING AND ACTIVATION",0.716,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,pathway,VITAMIN D SENSITIVE CALCIUM SIGNALING IN DEPRESSION,0.537,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,1,levorphanol + phencyclidine,,,
+F005,F024,target,GRIN1,0.716,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,1,levorphanol + phencyclidine,same,blocks,blocks
+F005,F024,target,GRIN2A,0.716,PubChem BioAssay,PubChem BioAssay,1,1,1,levorphanol + phencyclidine,same,blocks,blocks
+F005,F024,target,GRIN2B,0.642,PubChem BioAssay,PubChem BioAssay,1,1,1,levorphanol + phencyclidine,same,blocks,blocks
+F005,F024,target,GRIN2C,0.716,PubChem BioAssay,PubChem BioAssay,1,1,1,levorphanol + phencyclidine,unknown,blocks,unknown
+F005,F024,target,GRIN2D,0.716,PubChem BioAssay,PubChem BioAssay,1,1,1,levorphanol + phencyclidine,unknown,blocks,unknown
+F005,F024,target,GRIN3A,0.642,PubChem BioAssay,PubChem BioAssay,1,1,1,levorphanol + phencyclidine,unknown,blocks,unknown
+F005,F024,target,GRIN3B,0.716,PubChem BioAssay,PubChem BioAssay,1,1,1,levorphanol + phencyclidine,unknown,blocks,unknown
+F005,F024,target,SLC6A4,0.214,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,1,levorphanol + phencyclidine,unknown,unknown,unknown
+F010,F036,pathway,ADHD AND AUTISM ASD PATHWAYS,0.097,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,ADRENOCEPTORS,0.268,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,AMINE LIGAND-BINDING RECEPTORS,0.239,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,CALCIUM REGULATION IN CARDIAC CELLS,0.358,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,CALCIUM SIGNALING PATHWAY,0.226,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,CAMP SIGNALING PATHWAY,0.284,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,CELL LINEAGE MAP FOR NEURONAL DIFFERENTIATION,0.226,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,CGMP-PKG SIGNALING PATHWAY,0.284,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,CIRCADIAN RHYTHM GENES,0.405,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,COMMON PATHWAYS UNDERLYING DRUG ADDICTION,0.432,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,DOPAMINE RECEPTORS,0.405,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,DOPAMINERGIC SYNAPSE,0.3,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,G ALPHA (I) SIGNALLING EVENTS,0.318,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,G ALPHA (Q) SIGNALLING EVENTS,0.284,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,G ALPHA (S) SIGNALLING EVENTS,0.358,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,GAP JUNCTION,0.3,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,GPCR DOWNSTREAM SIGNALLING,0.239,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,GPCRS CLASS A RHODOPSIN LIKE,0.202,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,GPCRS OTHER,0.381,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,HORMONE SIGNALING,0.226,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,INFLAMMATORY MEDIATOR REGULATION OF TRP CHANNELS,0.3,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,MAJOR RECEPTORS TARGETED BY EPINEPHRINE AND NOREPINEPHRINE,0.3,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,MONOAMINE GPCRS,0.226,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,NEUROACTIVE LIGAND SIGNALING,0.121,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,NEUROACTIVE LIGAND-RECEPTOR INTERACTION,0.158,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,NICOTINE EFFECT ON DOPAMINERGIC NEURONS,0.497,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,SALIVARY SECRETION,0.463,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,SEROTONERGIC SYNAPSE,0.158,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,SEROTONIN AND ANXIETY,0.239,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,SEROTONIN AND ANXIETY RELATED EVENTS,0.3,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,SEROTONIN HTR1 GROUP AND FOS PATHWAY,0.358,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,SEROTONIN RECEPTOR 2 AND ELK SRF GATA4 SIGNALING,0.284,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,SEROTONIN RECEPTOR 4 6 7 AND NR3C SIGNALING,0.463,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,SEROTONIN RECEPTORS,0.284,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,SLEEP REGULATION,0.381,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,pathway,TASTE TRANSDUCTION,0.318,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,2,LSD (lysergide) + mianserin,,,
+F010,F036,target,ADRA1A,0.268,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,blocks
+F010,F036,target,ADRA1B,0.497,PubChem BioAssay,PubChem BioAssay,1,2,2,LSD (lysergide) + mianserin,unknown,unknown,unknown
+F010,F036,target,ADRA2A,0.268,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,blocks
+F010,F036,target,CYP2D6,0.179,PubChem BioAssay,PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,unknown
+F010,F036,target,DRD1,0.358,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,unknown
+F010,F036,target,DRD2,0.381,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,blocks
+F010,F036,target,DRD3,0.318,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,blocks
+F010,F036,target,DRD4,0.405,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,unknown
+F010,F036,target,HRH1,0.432,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,blocks
+F010,F036,target,HTR1A,0.337,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,activates
+F010,F036,target,HTR1D,0.463,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,unknown
+F010,F036,target,HTR2A,0.253,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,opposite,activates,blocks
+F010,F036,target,HTR2B,0.284,CTD;ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,blocks
+F010,F036,target,HTR2C,0.284,ChEMBL;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,blocks
+F010,F036,target,HTR6,0.381,CTD;ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,blocks
+F010,F036,target,HTR7,0.381,ChEMBL;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,2,LSD (lysergide) + mianserin,unknown,unknown,blocks
+F010,F029,pathway,ADHD AND AUTISM ASD PATHWAYS,0.097,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,ADRENERGIC SIGNALING IN CARDIOMYOCYTES,0.537,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,ADRENOCEPTORS,0.268,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,AMINE LIGAND-BINDING RECEPTORS,0.239,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,CALCIUM REGULATION IN CARDIAC CELLS,0.358,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,CALCIUM SIGNALING PATHWAY,0.226,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,CAMP SIGNALING PATHWAY,0.284,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,CARDIOMYOCYTE SIGNALING CONVERGING ON TITIN,0.821,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,CELL LINEAGE MAP FOR NEURONAL DIFFERENTIATION,0.226,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,CGMP-PKG SIGNALING PATHWAY,0.284,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,CIRCADIAN RHYTHM GENES,0.405,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,COMMON PATHWAYS UNDERLYING DRUG ADDICTION,0.432,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,DOPAMINE RECEPTORS,0.405,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,DOPAMINERGIC SYNAPSE,0.3,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,ENDOTHELIN PATHWAYS,0.716,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,G ALPHA (I) SIGNALLING EVENTS,0.318,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,G ALPHA (Q) SIGNALLING EVENTS,0.284,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,G ALPHA (S) SIGNALLING EVENTS,0.358,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,GAP JUNCTION,0.3,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,GPCR DOWNSTREAM SIGNALLING,0.239,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,GPCRS CLASS A RHODOPSIN LIKE,0.202,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,GPCRS OTHER,0.381,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,HORMONE SIGNALING,0.226,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,INFLAMMATORY MEDIATOR REGULATION OF TRP CHANNELS,0.3,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,MAJOR RECEPTORS TARGETED BY EPINEPHRINE AND NOREPINEPHRINE,0.3,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,MONOAMINE GPCRS,0.226,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,NEUROACTIVE LIGAND SIGNALING,0.121,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,NEUROACTIVE LIGAND-RECEPTOR INTERACTION,0.158,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,NICOTINE EFFECT ON DOPAMINERGIC NEURONS,0.497,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,SALIVARY SECRETION,0.463,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,SEROTONERGIC SYNAPSE,0.158,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,SEROTONIN AND ANXIETY,0.239,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,SEROTONIN AND ANXIETY RELATED EVENTS,0.3,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,SEROTONIN HTR1 GROUP AND FOS PATHWAY,0.358,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,SEROTONIN RECEPTOR 2 AND ELK SRF GATA4 SIGNALING,0.284,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,SEROTONIN RECEPTORS,0.284,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,SIGNAL TRANSDUCTION,0.268,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,SLEEP REGULATION,0.381,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,pathway,TASTE TRANSDUCTION,0.318,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,3,LSD (lysergide) + aripiprazole,,,
+F010,F029,target,ADRA1A,0.268,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,blocks
+F010,F029,target,ADRA1B,0.497,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,unknown
+F010,F029,target,ADRA2A,0.268,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,blocks
+F010,F029,target,ADRB1,0.642,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,blocks
+F010,F029,target,ADRB2,0.642,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,unknown
+F010,F029,target,CYP2D6,0.179,PubChem BioAssay,PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,unknown
+F010,F029,target,DRD1,0.358,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,blocks
+F010,F029,target,DRD2,0.381,ChEMBL;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,activates
+F010,F029,target,DRD3,0.318,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,mixed (activates leading)
+F010,F029,target,DRD4,0.405,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,mixed (activates leading)
+F010,F029,target,DRD5,0.584,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,unknown
+F010,F029,target,HRH1,0.432,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,blocks
+F010,F029,target,HTR1A,0.337,ChEMBL;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,activates
+F010,F029,target,HTR1B,0.584,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,unknown
+F010,F029,target,HTR1D,0.463,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,unknown
+F010,F029,target,HTR2A,0.253,ChEMBL;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,opposite,activates,blocks
+F010,F029,target,HTR2B,0.284,CTD;ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,mixed (activates leading)
+F010,F029,target,HTR2C,0.284,ChEMBL;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,blocks
+F010,F029,target,HTR5A,0.497,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,unknown
+F010,F029,target,HTR6,0.381,CTD;ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,unknown
+F010,F029,target,HTR7,0.381,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,unknown
+F010,F029,target,RAD54L,0.537,PubChem BioAssay,PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,unknown
+F010,F029,target,XRCC6P1,0.537,PubChem BioAssay,PubChem BioAssay,1,1,3,LSD (lysergide) + aripiprazole,unknown,unknown,unknown
+F027,F036,pathway,ADHD AND AUTISM ASD PATHWAYS,0.097,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,ADRENALINE SIGNALLING THROUGH ALPHA-2 ADRENERGIC RECEPTOR,0.337,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,ADRENOCEPTORS,0.268,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,AMINE LIGAND-BINDING RECEPTORS,0.239,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,CALCIUM SIGNALING PATHWAY,0.226,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,CAMP SIGNALING PATHWAY,0.284,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,CELL LINEAGE MAP FOR NEURONAL DIFFERENTIATION,0.226,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,CGMP-PKG SIGNALING PATHWAY,0.284,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,CIRCADIAN RHYTHM GENES,0.405,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,CLASS A/1 (RHODOPSIN-LIKE RECEPTORS),0.381,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,DOPAMINE RECEPTORS,0.405,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,G ALPHA (I) SIGNALLING EVENTS,0.318,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,G ALPHA (S) SIGNALLING EVENTS,0.358,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,G ALPHA (Z) SIGNALLING EVENTS,0.358,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,GAP JUNCTION,0.3,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,GPCR DOWNSTREAM SIGNALLING,0.239,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,GPCRS CLASS A RHODOPSIN LIKE,0.202,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,GPCRS OTHER,0.381,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,HORMONE SIGNALING,0.226,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,INFLAMMATORY MEDIATOR REGULATION OF TRP CHANNELS,0.3,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,MAJOR RECEPTORS TARGETED BY EPINEPHRINE AND NOREPINEPHRINE,0.3,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,MONOAMINE GPCRS,0.226,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,NEUROACTIVE LIGAND SIGNALING,0.121,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,NEUROACTIVE LIGAND-RECEPTOR INTERACTION,0.158,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,SEROTONERGIC SYNAPSE,0.158,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,SEROTONIN AND ANXIETY,0.239,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,SEROTONIN AND ANXIETY RELATED EVENTS,0.3,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,SEROTONIN HTR1 GROUP AND FOS PATHWAY,0.358,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,SEROTONIN RECEPTOR 2 AND ELK SRF GATA4 SIGNALING,0.284,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,SEROTONIN RECEPTOR 4 6 7 AND NR3C SIGNALING,0.463,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,SEROTONIN RECEPTORS,0.284,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,SLEEP REGULATION,0.381,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,SUDDEN INFANT DEATH SYNDROME SIDS SUSCEPTIBILITY PATHWAYS,0.284,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,4,psilocin + mianserin,,,
+F027,F036,pathway,TASTE TRANSDUCTION,0.318,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,4,psilocin + mianserin,,,
+F027,F036,target,ADRA2A,0.268,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,unknown,unknown,blocks
+F027,F036,target,ADRA2B,0.337,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,unknown,unknown,unknown
+F027,F036,target,ADRA2C,0.337,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,unknown,unknown,blocks
+F027,F036,target,CYP2D6,0.179,PubChem BioAssay,PubChem BioAssay,1,1,4,psilocin + mianserin,unknown,unknown,unknown
+F027,F036,target,DRD1,0.358,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,unknown,activates,unknown
+F027,F036,target,DRD3,0.318,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,opposite,activates,blocks
+F027,F036,target,HTR1A,0.337,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,same,activates,activates
+F027,F036,target,HTR1D,0.463,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,unknown,activates,unknown
+F027,F036,target,HTR2A,0.253,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,unknown,mixed (activates leading),blocks
+F027,F036,target,HTR2B,0.284,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,unknown,mixed (activates leading),blocks
+F027,F036,target,HTR2C,0.284,ChEMBL;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,opposite,activates,blocks
+F027,F036,target,HTR6,0.381,ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,opposite,activates,blocks
+F027,F036,target,HTR7,0.381,ChEMBL;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,4,psilocin + mianserin,opposite,activates,blocks
+F027,F036,target,SLC6A4,0.214,PubChem BioAssay,ChEMBL,1,1,4,psilocin + mianserin,unknown,blocks,unknown
+F019,F039,pathway,ADHD AND AUTISM ASD PATHWAYS,0.097,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,ADRENALINE SIGNALLING THROUGH ALPHA-2 ADRENERGIC RECEPTOR,0.337,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,"ADRENALINE,NORADRENALINE INHIBITS INSULIN SECRETION",0.405,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,ADRENOCEPTORS,0.268,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,AMINE LIGAND-BINDING RECEPTORS,0.239,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,CALCIUM REGULATION IN CARDIAC CELLS,0.358,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,CALCIUM SIGNALING PATHWAY,0.226,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,CELL LINEAGE MAP FOR NEURONAL DIFFERENTIATION,0.226,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,CGMP-PKG SIGNALING PATHWAY,0.284,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,CHOLINERGIC SYNAPSE,0.463,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,G ALPHA (I) SIGNALLING EVENTS,0.318,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,G ALPHA (Q) SIGNALLING EVENTS,0.284,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,G ALPHA (Z) SIGNALLING EVENTS,0.358,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,GAP JUNCTION,0.3,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,GPCR DOWNSTREAM SIGNALLING,0.239,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,GPCRS CLASS A RHODOPSIN LIKE,0.202,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,HORMONE SIGNALING,0.226,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,INFLAMMATORY MEDIATOR REGULATION OF TRP CHANNELS,0.3,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,MAJOR RECEPTORS TARGETED BY EPINEPHRINE AND NOREPINEPHRINE,0.3,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,MONOAMINE GPCRS,0.226,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,MONOAMINE TRANSPORT,0.268,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,MUSCARINIC ACETYLCHOLINE RECEPTORS,0.405,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,NEUROACTIVE LIGAND SIGNALING,0.121,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,NEUROACTIVE LIGAND-RECEPTOR INTERACTION,0.158,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,NEUROTRANSMITTER CLEARANCE,0.3,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,NRF2 PATHWAY,0.432,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,REGULATION OF ACTIN CYTOSKELETON,0.463,STRING enrichment (KEGG);STRING enrichment (WikiPathways),STRING enrichment (KEGG);STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,SEROTONERGIC SYNAPSE,0.158,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,SEROTONIN AND ANXIETY,0.239,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,SEROTONIN AND ANXIETY RELATED EVENTS,0.3,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,SEROTONIN RECEPTOR 2 AND ELK SRF GATA4 SIGNALING,0.284,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,SEROTONIN RECEPTORS,0.284,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,SIGNAL TRANSDUCTION,0.268,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,SLC-MEDIATED TRANSPORT OF NEUROTRANSMITTERS,0.3,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,5,mdma + sertraline,,,
+F019,F039,pathway,SYNAPTIC VESICLE CYCLE,0.358,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,5,mdma + sertraline,,,
+F019,F039,target,ABCB1,0.284,CTD,CTD;PubChem BioAssay,2,2,5,mdma + sertraline,unknown,unknown,unknown
+F019,F039,target,ADRA2A,0.268,PubChem BioAssay,ChEMBL,1,1,5,mdma + sertraline,unknown,unknown,unknown
+F019,F039,target,ADRA2B,0.337,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,5,mdma + sertraline,unknown,unknown,unknown
+F019,F039,target,ADRA2C,0.337,PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,5,mdma + sertraline,unknown,unknown,blocks
+F019,F039,target,CASP3,0.432,CTD,CTD,2,2,5,mdma + sertraline,unknown,unknown,unknown
+F019,F039,target,CHRM4,0.497,PubChem BioAssay,ChEMBL,1,1,5,mdma + sertraline,unknown,unknown,unknown
+F019,F039,target,CHRM5,0.463,PubChem BioAssay,ChEMBL,1,1,5,mdma + sertraline,unknown,unknown,unknown
+F019,F039,target,CYP2D6,0.179,CTD;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,5,mdma + sertraline,unknown,unknown,blocks
+F019,F039,target,CYP3A4,0.169,CTD,CTD;ChEMBL;PubChem BioAssay,2,1,5,mdma + sertraline,unknown,unknown,blocks
+F019,F039,target,HTR2A,0.253,CTD;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,5,mdma + sertraline,unknown,unknown,blocks
+F019,F039,target,HTR2B,0.284,CTD;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,5,mdma + sertraline,unknown,unknown,blocks
+F019,F039,target,HTR2C,0.284,CTD;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,5,mdma + sertraline,unknown,unknown,unknown
+F019,F039,target,MAOA,0.497,CTD,CTD,2,2,5,mdma + sertraline,unknown,unknown,unknown
+F019,F039,target,MAOB,0.537,CTD,CTD,2,2,5,mdma + sertraline,unknown,unknown,unknown
+F019,F039,target,SLC6A2,0.284,CTD;ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,5,mdma + sertraline,opposite,releases,blocks
+F019,F039,target,SLC6A3,0.214,CTD;ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,5,mdma + sertraline,opposite,releases,blocks
+F019,F039,target,SLC6A4,0.214,CTD;ChEMBL;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,5,mdma + sertraline,opposite,releases,blocks
+F019,F039,target,SQSTM1,0.821,CTD,CTD,2,2,5,mdma + sertraline,unknown,unknown,unknown
+F001,F018,pathway,ADHD AND AUTISM ASD PATHWAYS,0.097,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,6,cocaine + mazindol,,,
+F001,F018,pathway,CELL LINEAGE MAP FOR NEURONAL DIFFERENTIATION,0.226,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,6,cocaine + mazindol,,,
+F001,F018,pathway,MONOAMINE TRANSPORT,0.268,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,6,cocaine + mazindol,,,
+F001,F018,pathway,NEUROACTIVE LIGAND SIGNALING,0.121,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,6,cocaine + mazindol,,,
+F001,F018,pathway,NEUROTRANSMITTER CLEARANCE,0.3,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,6,cocaine + mazindol,,,
+F001,F018,pathway,NRF2 PATHWAY,0.432,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,6,cocaine + mazindol,,,
+F001,F018,pathway,NUCLEAR RECEPTORS META PATHWAY,0.253,STRING enrichment (WikiPathways),STRING enrichment (WikiPathways),2,2,6,cocaine + mazindol,,,
+F001,F018,pathway,SLC-MEDIATED TRANSPORT OF NEUROTRANSMITTERS,0.3,STRING enrichment (Reactome),STRING enrichment (Reactome),2,2,6,cocaine + mazindol,,,
+F001,F018,pathway,SYNAPTIC VESICLE CYCLE,0.358,STRING enrichment (KEGG),STRING enrichment (KEGG),2,2,6,cocaine + mazindol,,,
+F001,F018,target,SIGMAR1,0.337,CTD;ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,6,cocaine + mazindol,unknown,unknown,unknown
+F001,F018,target,SLC6A2,0.284,CTD;ChEMBL;PubChem BioAssay,ChEMBL;PubChem BioAssay,1,1,6,cocaine + mazindol,same,blocks,blocks
+F001,F018,target,SLC6A3,0.214,CTD;ChEMBL;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,6,cocaine + mazindol,same,blocks,blocks
+F001,F018,target,SLC6A4,0.214,CTD;ChEMBL;PubChem BioAssay,CTD;ChEMBL;PubChem BioAssay,1,1,6,cocaine + mazindol,same,blocks,blocks

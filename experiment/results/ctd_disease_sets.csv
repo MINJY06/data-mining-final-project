@@ -1,0 +1,16 @@
+variant,disease,n_disease_genes_direct,n_universe,n_disease_genes_in_universe
+profiles_only,Opioid-Related Disorders,21,299,4
+profiles_only,Substance-Related Disorders,413,299,55
+profiles_only,Major Depressive Disorder,25,299,4
+profiles_only,Schizophrenia,174,299,26
+profiles_only,Neurotoxicity Syndromes,134,299,17
+nonpesticide_universe,Opioid-Related Disorders,21,254,4
+nonpesticide_universe,Substance-Related Disorders,413,254,46
+nonpesticide_universe,Major Depressive Disorder,25,254,4
+nonpesticide_universe,Schizophrenia,174,254,22
+nonpesticide_universe,Neurotoxicity Syndromes,134,254,14
+profiles_plus_ctd,Opioid-Related Disorders,21,552,9
+profiles_plus_ctd,Substance-Related Disorders,413,552,114
+profiles_plus_ctd,Major Depressive Disorder,25,552,8
+profiles_plus_ctd,Schizophrenia,174,552,38
+profiles_plus_ctd,Neurotoxicity Syndromes,134,552,35

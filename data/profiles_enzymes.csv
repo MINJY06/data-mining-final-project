@@ -1,0 +1,93 @@
+﻿compound_id,entity_type,entity_id,entity_symbol,relation,source_db,evidence_type,evidence_tier,species,value,retrieval_date
+F002,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166135140 level 1A (Metabolism/PK),1,Homo sapiens,,2026-12-14
+F002,enzyme,UGT2B7,UGT2B7,substrate_of,ClinPGx,ClinPGx clinical annotation PA166136443 level 3 (Dosage),2,Homo sapiens,,2026-12-14
+F004,enzyme,CYP3A4,CYP3A4,substrate_of,ClinPGx,ClinPGx clinical annotation PA166185638 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F004,enzyme,CYP3A5,CYP3A5,substrate_of,ClinPGx,ClinPGx clinical annotation PA166179854 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F004,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166195261 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F006,enzyme,CYP2B6,CYP2B6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166135413 level 3 (Dosage),2,Homo sapiens,,2026-12-14
+F006,enzyme,UGT2B7,UGT2B7,substrate_of,ClinPGx,ClinPGx clinical annotation PA166178317 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F006,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166211201 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F012,enzyme,CYP3A4,CYP3A4,substrate_of,ClinPGx,ClinPGx clinical annotation PA166208701 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F015,enzyme,CYP2C19,CYP2C19,substrate_of,ClinPGx,ClinPGx label: testing: ? Annotation of FDA Drug Label for carisoprodol and CYP2C19,1,Homo sapiens,,2026-12-14
+F016,enzyme,CYP2C19,CYP2C19,substrate_of,ClinPGx,ClinPGx clinical annotation PA166135325 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F019,enzyme,CYP2B6,CYP2B6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166162606 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F019,enzyme,CYP2C19,CYP2C19,substrate_of,ClinPGx,ClinPGx clinical annotation PA166162608 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F022,enzyme,UGT2B15,UGT2B15,substrate_of,ClinPGx,ClinPGx clinical annotation PA166134390 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F029,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166135172 level 1A (Metabolism/PK),1,Homo sapiens,,2026-12-14
+F029,enzyme,CYP3A4,CYP3A4,substrate_of,ClinPGx,ClinPGx label: testing: ? Annotation of EMA Drug Label for aripiprazole and CYP2D6,1,Homo sapiens,,2026-12-14
+F031,enzyme,CYP2C19,CYP2C19,substrate_of,ClinPGx,ClinPGx clinical annotation PA166135184 level 1A (Metabolism/PK),1,Homo sapiens,,2026-12-14
+F031,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166240721 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F032,enzyme,CYP1A2,CYP1A2,substrate_of,ClinPGx,ClinPGx clinical annotation PA166134938 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F032,enzyme,UGT1A1,UGT1A1,substrate_of,ClinPGx,ClinPGx clinical annotation PA166213461 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F032,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx guideline: DPWG Annotation of DPWG Clinical Guideline for clozapine and CYP2D6,1,Homo sapiens,,2026-12-14
+F033,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166135213 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F034,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166135388 level 1A (Metabolism/PK),1,Homo sapiens,,2026-12-14
+F034,enzyme,CYP2C19,CYP2C19,substrate_of,ClinPGx,ClinPGx guideline: DPWG Annotation of DPWG Clinical Guideline for fluvoxamine and CYP2C19,1,Homo sapiens,,2026-12-14
+F035,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166135237 level 1A (Metabolism/PK),1,Homo sapiens,,2026-12-14
+F036,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166135764 level 3 (Metabolism/PK),2,Homo sapiens,,2026-12-14
+F037,enzyme,CYP1A2,CYP1A2,substrate_of,ClinPGx,ClinPGx clinical annotation PA166134692 level 3 (Dosage; Toxicity),2,Homo sapiens,,2026-12-14
+F037,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166135188 level 1A (Metabolism/PK),1,Homo sapiens,,2026-12-14
+F039,enzyme,CYP2C19,CYP2C19,substrate_of,ClinPGx,ClinPGx clinical annotation PA166135169 level 1A (Metabolism/PK),1,Homo sapiens,,2026-12-14
+F039,enzyme,CYP2D6,CYP2D6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166234961 level 3 (Dosage),2,Homo sapiens,,2026-12-14
+F039,enzyme,CYP2B6,CYP2B6,substrate_of,ClinPGx,ClinPGx clinical annotation PA166289101 level 1A (Metabolism/PK),1,Homo sapiens,,2026-12-14
+F030,enzyme,CYP2D6,CYP2D6,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=6 records)),1,Homo sapiens,6.8,2026-12-14
+F030,enzyme,CYP3A4,CYP3A4,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=3 records)),1,Homo sapiens,6.0,2026-12-14
+F030,enzyme,CYP1A2,CYP1A2,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=3 records)),1,Homo sapiens,6.0,2026-12-14
+F032,enzyme,CYP2D6,CYP2D6,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=2 records)),1,Homo sapiens,5.1,2026-12-14
+F033,enzyme,CYP2D6,CYP2D6,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=1 records)),1,Homo sapiens,6.16,2026-12-14
+F033,enzyme,CYP2C19,CYP2C19,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=2 records)),1,Homo sapiens,7.4,2026-12-14
+F034,enzyme,CYP2C9,CYP2C9,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=1 records)),1,Homo sapiens,5.07,2026-12-14
+F034,enzyme,CYP2C19,CYP2C19,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=2 records)),1,Homo sapiens,7.0,2026-12-14
+F034,enzyme,CYP1A2,CYP1A2,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=1 records)),1,Homo sapiens,6.8,2026-12-14
+F034,enzyme,CYP2D6,CYP2D6,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=1 records)),1,Homo sapiens,5.1,2026-12-14
+F035,enzyme,CYP3A4,CYP3A4,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=5 records)),1,Homo sapiens,5.5,2026-12-14
+F035,enzyme,CYP2D6,CYP2D6,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=5 records)),1,Homo sapiens,5.44,2026-12-14
+F035,enzyme,CYP2C19,CYP2C19,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=1 records)),1,Homo sapiens,5.54,2026-12-14
+F037,enzyme,CYP2D6,CYP2D6,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=8 records)),1,Homo sapiens,7.4,2026-12-14
+F038,enzyme,CYP2C19,CYP2C19,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=5 records)),1,Homo sapiens,6.5,2026-12-14
+F038,enzyme,CYP2D6,CYP2D6,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=5 records)),1,Homo sapiens,6.0,2026-12-14
+F038,enzyme,CYP3A4,CYP3A4,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=7 records)),1,Homo sapiens,5.7,2026-12-14
+F038,enzyme,CYP2C9,CYP2C9,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=5 records)),1,Homo sapiens,6.8,2026-12-14
+F038,enzyme,CYP1A2,CYP1A2,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=2 records)),1,Homo sapiens,6.0,2026-12-14
+F039,enzyme,CYP2D6,CYP2D6,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=2 records)),1,Homo sapiens,5.85,2026-12-14
+F039,enzyme,CYP3A4,CYP3A4,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=1 records)),1,Homo sapiens,6.1,2026-12-14
+F039,enzyme,CYP2C19,CYP2C19,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=2 records)),1,Homo sapiens,6.51,2026-12-14
+F048,enzyme,CYP3A4,CYP3A4,inhibits,ChEMBL,ChEMBL active on CYP panel isoform (measured bioactivity (n=4 records)),1,Homo sapiens,6.3,2026-12-14
+F010,enzyme,CYP2D6,CYP2D6,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 0.466 uM (n=3 assays))",1,Homo sapiens,0.4659,2026-12-14
+F015,enzyme,CYP2C19,CYP2C19,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 8.71 uM (n=6 assays))",1,Homo sapiens,8.709,2026-12-14
+F015,enzyme,CYP2D6,CYP2D6,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 0.000121 uM (n=1 assays))",1,Homo sapiens,0.0001,2026-12-14
+F018,enzyme,CYP2D6,CYP2D6,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 2.68 uM (n=1 assays))",1,Homo sapiens,2.6837,2026-12-14
+F019,enzyme,CYP2D6,CYP2D6,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 1.9 uM (n=1 assays))",1,Homo sapiens,1.9,2026-12-14
+F027,enzyme,CYP2D6,CYP2D6,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 7.03 uM (n=4 assays))",1,Homo sapiens,7.0286,2026-12-14
+F027,enzyme,CYP2C9,CYP2C9,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 7.69 uM (n=3 assays))",1,Homo sapiens,7.6876,2026-12-14
+F028,enzyme,CYP3A4,CYP3A4,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 7.76 uM (n=3 assays))",1,Homo sapiens,7.7619,2026-12-14
+F029,enzyme,CYP2D6,CYP2D6,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 3.09 uM (n=4 assays))",1,Homo sapiens,3.0901,2026-12-14
+F033,enzyme,CYP3A4,CYP3A4,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 3.89 uM (n=3 assays))",1,Homo sapiens,3.8902,2026-12-14
+F034,enzyme,CYP3A4,CYP3A4,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 3.47 uM (n=3 assays))",1,Homo sapiens,3.4671,2026-12-14
+F036,enzyme,CYP2D6,CYP2D6,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 2.75 uM (n=4 assays))",1,Homo sapiens,2.754,2026-12-14
+F041,enzyme,CYP2C19,CYP2C19,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 6.34 uM (n=8 assays))",1,Homo sapiens,6.3368,2026-12-14
+F041,enzyme,CYP2C9,CYP2C9,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 6.62 uM (n=6 assays))",1,Homo sapiens,6.6188,2026-12-14
+F041,enzyme,CYP3A4,CYP3A4,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 3.44 uM (n=5 assays))",1,Homo sapiens,3.4385,2026-12-14
+F042,enzyme,CYP2C19,CYP2C19,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 7.55 uM (n=7 assays))",1,Homo sapiens,7.5538,2026-12-14
+F042,enzyme,CYP2C9,CYP2C9,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 5.64 uM (n=7 assays))",1,Homo sapiens,5.6381,2026-12-14
+F042,enzyme,CYP2D6,CYP2D6,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 6.07 uM (n=2 assays))",1,Homo sapiens,6.069,2026-12-14
+F042,enzyme,CYP1A2,CYP1A2,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 2.15 uM (n=5 assays))",1,Homo sapiens,2.1512,2026-12-14
+F042,enzyme,CYP3A4,CYP3A4,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 2.01 uM (n=4 assays))",1,Homo sapiens,2.0116,2026-12-14
+F044,enzyme,CYP2C19,CYP2C19,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 0.134 uM (n=7 assays))",1,Homo sapiens,0.1341,2026-12-14
+F044,enzyme,CYP2C9,CYP2C9,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 1.86 uM (n=6 assays))",1,Homo sapiens,1.8559,2026-12-14
+F044,enzyme,CYP2D6,CYP2D6,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 0.000147 uM (n=3 assays))",1,Homo sapiens,0.0001,2026-12-14
+F045,enzyme,CYP2C19,CYP2C19,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 4.25 uM (n=4 assays))",1,Homo sapiens,4.2487,2026-12-14
+F045,enzyme,CYP2C9,CYP2C9,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 6.33 uM (n=3 assays))",1,Homo sapiens,6.3261,2026-12-14
+F045,enzyme,CYP3A4,CYP3A4,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 4.91 uM (n=1 assays))",1,Homo sapiens,4.9114,2026-12-14
+F046,enzyme,CYP2C19,CYP2C19,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 3.17 uM (n=6 assays))",1,Homo sapiens,3.1706,2026-12-14
+F046,enzyme,CYP2C9,CYP2C9,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 8.78 uM (n=6 assays))",1,Homo sapiens,8.7844,2026-12-14
+F046,enzyme,CYP1A2,CYP1A2,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 9.51 uM (n=4 assays))",1,Homo sapiens,9.5123,2026-12-14
+F047,enzyme,CYP2C9,CYP2C9,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 3.09 uM (n=7 assays))",1,Homo sapiens,3.0901,2026-12-14
+F047,enzyme,CYP2C19,CYP2C19,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 7.96 uM (n=4 assays))",1,Homo sapiens,7.9641,2026-12-14
+F048,enzyme,CYP2D6,CYP2D6,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 0.64 uM (n=9 assays))",1,Homo sapiens,0.6404,2026-12-14
+F048,enzyme,CYP2C9,CYP2C9,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 0.123 uM (n=10 assays))",1,Homo sapiens,0.123,2026-12-14
+F048,enzyme,CYP2C19,CYP2C19,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 0.286 uM (n=8 assays))",1,Homo sapiens,0.286,2026-12-14
+F048,enzyme,CYP1A2,CYP1A2,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 0.321 uM (n=11 assays))",1,Homo sapiens,0.3209,2026-12-14
+F049,enzyme,CYP2C19,CYP2C19,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 4.99 uM (n=3 assays))",1,Homo sapiens,4.9922,2026-12-14
+F049,enzyme,CYP2C9,CYP2C9,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 7.23 uM (n=4 assays))",1,Homo sapiens,7.2274,2026-12-14
+F049,enzyme,CYP3A4,CYP3A4,inhibits,PubChem BioAssay,"PubChem BioAssay active on CYP panel isoform (assay Active, min potency 2.84 uM (n=6 assays))",1,Homo sapiens,2.841,2026-12-14

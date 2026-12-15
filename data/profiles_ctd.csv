@@ -1,0 +1,733 @@
+﻿compound_id,entity_type,entity_id,entity_symbol,relation,source_db,evidence_type,evidence_tier,species,value,retrieval_date
+F001,gene,ACE,ACE,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: abundance, reaction; PMIDs 14738173",2,Homo sapiens,2,2026-12-14
+F001,gene,ATP9B,ATP9B,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18438686",2,Homo sapiens,1,2026-12-14
+F001,gene,BCHE,BCHE,ctd_curated_interaction,CTD,"CTD curated, 11 interaction(s); actions: chemical synthesis, degradation, hydrolysis, metabolic processing; PMIDs 16275916;17989928;18514178",2,Homo sapiens,11,2026-12-14
+F001,gene,BDNF,BDNF,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: response to substance; PMIDs 17194538",2,Homo sapiens,2,2026-12-14
+F001,gene,CACNA1D,CACNA1D,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 28194001",2,Homo sapiens,1,2026-12-14
+F001,gene,CAMK4,CAMK4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 19001277",2,Homo sapiens,1,2026-12-14
+F001,gene,CCSER1,CCSER1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18438686",2,Homo sapiens,1,2026-12-14
+F001,gene,CD81,CD81,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 15715673",2,Homo sapiens,1,2026-12-14
+F001,gene,CES1,CES1,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: binding, chemical synthesis, cotreatment, hydrolysis; PMIDs 12679808;12773168;25445008",2,Homo sapiens,6,2026-12-14
+F001,gene,CES2,CES2,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: chemical synthesis, hydrolysis, reaction; PMIDs 8930175;9169443",2,Homo sapiens,5,2026-12-14
+F001,gene,CHRNA5,CHRNA5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18519132",2,Homo sapiens,1,2026-12-14
+F001,gene,CKB,CKB,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, secretion; PMIDs 12359538",2,Homo sapiens,1,2026-12-14
+F001,gene,CKM,CKM,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, secretion; PMIDs 12359538",2,Homo sapiens,1,2026-12-14
+F001,gene,CNR1,CNR1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: response to substance; PMIDs 16314880;19052543;9106242",2,Homo sapiens,3,2026-12-14
+F001,gene,COL21A1,COL21A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18438686",2,Homo sapiens,1,2026-12-14
+F001,gene,DBH,DBH,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 10673769;12555232",2,Homo sapiens,1,2026-12-14
+F001,gene,DNAH8,DNAH8,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18438686",2,Homo sapiens,1,2026-12-14
+F001,gene,DRD1,DRD1,ctd_curated_interaction,CTD,"CTD curated, 9 interaction(s); actions: activity, binding, folding, localization; PMIDs 20956312",2,Homo sapiens,9,2026-12-14
+F001,gene,DRD2,DRD2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: binding, reaction, response to substance; PMIDs 15010698;17671965",2,Homo sapiens,2,2026-12-14
+F001,gene,DRD3,DRD3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 10523822",2,Homo sapiens,1,2026-12-14
+F001,gene,DRD4,DRD4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 17671965",2,Homo sapiens,1,2026-12-14
+F001,gene,ELANE,ELANE,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding, reaction; PMIDs 18438818",2,Homo sapiens,2,2026-12-14
+F001,gene,FOS,FOS,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: cotreatment, expression, reaction; PMIDs 12112414",2,Homo sapiens,2,2026-12-14
+F001,gene,FOSL2,FOSL2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 15814102",2,Homo sapiens,1,2026-12-14
+F001,gene,GABRA1,GABRA1,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, binding, reaction; PMIDs 23266428",2,Homo sapiens,5,2026-12-14
+F001,gene,GABRB2,GABRB2,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, binding, reaction; PMIDs 23266428",2,Homo sapiens,5,2026-12-14
+F001,gene,GABRG2,GABRG2,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, binding, reaction; PMIDs 23266428",2,Homo sapiens,5,2026-12-14
+F001,gene,GH1,GH1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction, secretion; PMIDs 10657535;9413023",2,Homo sapiens,2,2026-12-14
+F001,gene,GSTP1,GSTP1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 16272961",2,Homo sapiens,1,2026-12-14
+F001,gene,HOMER1,HOMER1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 16314758",2,Homo sapiens,1,2026-12-14
+F001,gene,ICE2,ICE2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18438686",2,Homo sapiens,1,2026-12-14
+F001,gene,JUN,JUN,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 15814102",2,Homo sapiens,1,2026-12-14
+F001,gene,KLHL5,KLHL5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18438686",2,Homo sapiens,1,2026-12-14
+F001,gene,LRRC7,LRRC7,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18438686",2,Homo sapiens,1,2026-12-14
+F001,gene,MANEA,MANEA,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18438686",2,Homo sapiens,1,2026-12-14
+F001,gene,MAPK1,MAPK1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, binding, phosphorylation, reaction; PMIDs 20956312",2,Homo sapiens,3,2026-12-14
+F001,gene,MAPK3,MAPK3,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, binding, phosphorylation, reaction; PMIDs 20956312",2,Homo sapiens,3,2026-12-14
+F001,gene,MECP2,MECP2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 20711185",2,Homo sapiens,2,2026-12-14
+F001,gene,MIR132,MIR132,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 20711185",2,Homo sapiens,1,2026-12-14
+F001,gene,MIR212,MIR212,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 20711185",2,Homo sapiens,1,2026-12-14
+F001,gene,MMP9,MMP9,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, expression; PMIDs 18000554",2,Homo sapiens,1,2026-12-14
+F001,gene,OPRM1,OPRM1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: binding, reaction, response to substance; PMIDs 12815747;15953495",2,Homo sapiens,2,2026-12-14
+F001,gene,PDYN,PDYN,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: response to substance; PMIDs 11992566;16184603;18923396",2,Homo sapiens,3,2026-12-14
+F001,gene,PRL,PRL,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 10349036;16418827",2,Homo sapiens,2,2026-12-14
+F001,gene,PRMT6,PRMT6,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction, response to substance; PMIDs 27506785",2,Homo sapiens,2,2026-12-14
+F001,gene,PRTN3,PRTN3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 18438818",2,Homo sapiens,1,2026-12-14
+F001,gene,SIGMAR1,SIGMAR1,ctd_curated_interaction,CTD,"CTD curated, 10 interaction(s); actions: activity, binding, folding, localization; PMIDs 20956312",2,Homo sapiens,10,2026-12-14
+F001,gene,SLC6A2,SLC6A2,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, import, reaction; PMIDs 11082428;28506818;41796714",2,Homo sapiens,3,2026-12-14
+F001,gene,SLC6A3,SLC6A3,ctd_curated_interaction,CTD,"CTD curated, 16 interaction(s); actions: activity, binding, cotreatment, expression; PMIDs 12064476;12112414;15764732",2,Homo sapiens,16,2026-12-14
+F001,gene,SLC6A4,SLC6A4,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, binding, import, reaction; PMIDs 16272152;18321529;28506818",2,Homo sapiens,6,2026-12-14
+F001,gene,SRCIN1,SRCIN1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 27506785",2,Homo sapiens,1,2026-12-14
+F001,gene,SYT13,SYT13,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18438686",2,Homo sapiens,1,2026-12-14
+F001,gene,TACR3,TACR3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18422838",2,Homo sapiens,1,2026-12-14
+F001,gene,TENM3,TENM3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18438686",2,Homo sapiens,1,2026-12-14
+F001,gene,TYK2,TYK2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18438686",2,Homo sapiens,1,2026-12-14
+F002,gene,CES2,CES2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: hydrolysis; PMIDs 25445008",2,Homo sapiens,1,2026-12-14
+F002,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 7 interaction(s); actions: activity, chemical synthesis, metabolic processing, response to substance; PMIDs 10911933;11823760;15286053",2,Homo sapiens,7,2026-12-14
+F002,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: chemical synthesis, metabolic processing; PMIDs 15286053;16595712",2,Homo sapiens,3,2026-12-14
+F002,gene,KCNH2,KCNH2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 19034038",2,Homo sapiens,1,2026-12-14
+F003,gene,CES1,CES1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 10381793",2,Homo sapiens,1,2026-12-14
+F003,gene,CES2,CES2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 10381793",2,Homo sapiens,1,2026-12-14
+F003,gene,SLC22A2,SLC22A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 21599003",2,Homo sapiens,1,2026-12-14
+F004,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: reaction, transport; PMIDs 29669042",2,Homo sapiens,2,2026-12-14
+F004,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 11811955",2,Homo sapiens,1,2026-12-14
+F004,gene,KCNH2,KCNH2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 28551711",2,Homo sapiens,1,2026-12-14
+F004,gene,OPRM1,OPRM1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 40324537",2,Homo sapiens,1,2026-12-14
+F004,gene,PLD2,PLD2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 23965172",2,Homo sapiens,1,2026-12-14
+F006,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 19840843",2,Homo sapiens,1,2026-12-14
+F006,gene,CYP19A1,CYP19A1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: metabolic processing, reaction; PMIDs 15242824",2,Homo sapiens,3,2026-12-14
+F006,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 16595712",2,Homo sapiens,1,2026-12-14
+F006,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: metabolic processing; PMIDs 15986265;16595712",2,Homo sapiens,2,2026-12-14
+F006,gene,IL4,IL4,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 23965172",2,Homo sapiens,2,2026-12-14
+F006,gene,INS,INS,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 2554359",2,Homo sapiens,1,2026-12-14
+F006,gene,KCNH2,KCNH2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 14527710",2,Homo sapiens,2,2026-12-14
+F006,gene,ORM2,ORM2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: binding, reaction; PMIDs 8946472",2,Homo sapiens,2,2026-12-14
+F006,gene,PLD2,PLD2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 23965172",2,Homo sapiens,1,2026-12-14
+F006,gene,TLR4,TLR4,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: binding, reaction; PMIDs 20178837",2,Homo sapiens,2,2026-12-14
+F007,gene,CES1,CES1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: binding, hydrolysis; PMIDs 10381793",2,Homo sapiens,2,2026-12-14
+F007,gene,CES2,CES2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 10381793",2,Homo sapiens,1,2026-12-14
+F009,gene,GH1,GH1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 9413023",2,Homo sapiens,1,2026-12-14
+F010,gene,HTR2B,HTR2B,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, binding, reaction; PMIDs 14659797;29458138",2,Homo sapiens,4,2026-12-14
+F010,gene,HTR6,HTR6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 21866910",2,Homo sapiens,1,2026-12-14
+F011,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 23273999",2,Homo sapiens,1,2026-12-14
+F011,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: chemical synthesis, metabolic processing, methylation; PMIDs 19576971",2,Homo sapiens,2,2026-12-14
+F011,gene,GABBR2,GABBR2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cotreatment, reaction; PMIDs 21729720",2,Homo sapiens,1,2026-12-14
+F011,gene,GABRA1,GABRA1,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, binding, cotreatment, reaction; PMIDs 21729720;23266428",2,Homo sapiens,6,2026-12-14
+F011,gene,GABRB2,GABRB2,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, binding, reaction; PMIDs 23266428",2,Homo sapiens,5,2026-12-14
+F011,gene,GABRG2,GABRG2,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, binding, cotreatment, reaction; PMIDs 21729720;23266428",2,Homo sapiens,6,2026-12-14
+F011,gene,MAOA,MAOA,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: amination, reaction; PMIDs 26721607",2,Homo sapiens,2,2026-12-14
+F011,gene,MAOB,MAOB,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: amination, reaction; PMIDs 26721607",2,Homo sapiens,1,2026-12-14
+F011,gene,PTGS1,PTGS1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: abundance, activity, response to substance; PMIDs 21163909",2,Homo sapiens,3,2026-12-14
+F011,gene,PTGS2,PTGS2,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: abundance, activity, response to substance; PMIDs 21163909",2,Homo sapiens,3,2026-12-14
+F012,gene,CAPN1,CAPN1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cotreatment, reaction; PMIDs 19490937",2,Homo sapiens,1,2026-12-14
+F012,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: binding, metabolic processing; PMIDs 12196913;15856409;16042670",2,Homo sapiens,2,2026-12-14
+F012,gene,CYP3A5,CYP3A5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: hydroxylation; PMIDs 15903124",2,Homo sapiens,1,2026-12-14
+F012,gene,PARP1,PARP1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cotreatment; PMIDs 19490937",2,Homo sapiens,1,2026-12-14
+F012,gene,PPIA,PPIA,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: hydroxylation; PMIDs 15806426",2,Homo sapiens,1,2026-12-14
+F012,gene,SLC22A2,SLC22A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 21599003",2,Homo sapiens,1,2026-12-14
+F014,gene,ADORA2A,ADORA2A,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: response to substance; PMIDs 16118787",2,Homo sapiens,2,2026-12-14
+F014,gene,ALPP,ALPP,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 16036225",2,Homo sapiens,1,2026-12-14
+F014,gene,CAT,CAT,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity; PMIDs 19799584;40436237",2,Homo sapiens,2,2026-12-14
+F014,gene,CSNK1E,CSNK1E,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: response to substance; PMIDs 16237383",2,Homo sapiens,2,2026-12-14
+F014,gene,CYP1A2,CYP1A2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: chemical synthesis, hydroxylation; PMIDs 15294457;29277574",2,Homo sapiens,2,2026-12-14
+F014,gene,CYP2B6,CYP2B6,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: chemical synthesis, hydroxylation; PMIDs 15294457;29277574",2,Homo sapiens,2,2026-12-14
+F014,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: hydroxylation, oxidation; PMIDs 29277574",2,Homo sapiens,2,2026-12-14
+F014,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: chemical synthesis, hydroxylation, oxidation; PMIDs 15294457;29277574",2,Homo sapiens,3,2026-12-14
+F014,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: chemical synthesis, expression, reaction; PMIDs 15294457;21402137",2,Homo sapiens,3,2026-12-14
+F014,gene,DRD2,DRD2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 19968402",2,Homo sapiens,1,2026-12-14
+F014,gene,F2,F2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 20118172",2,Homo sapiens,1,2026-12-14
+F014,gene,F3,F3,ctd_curated_interaction,CTD,"CTD curated, 7 interaction(s); actions: activity, expression, reaction; PMIDs 20118172",2,Homo sapiens,7,2026-12-14
+F014,gene,FAAH,FAAH,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 19890266",2,Homo sapiens,1,2026-12-14
+F014,gene,FOSB,FOSB,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding, reaction; PMIDs 15814102",2,Homo sapiens,2,2026-12-14
+F014,gene,FOSL2,FOSL2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding, reaction; PMIDs 15814102",2,Homo sapiens,2,2026-12-14
+F014,gene,GABBR2,GABBR2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cotreatment, reaction; PMIDs 21729720",2,Homo sapiens,1,2026-12-14
+F014,gene,GABRA1,GABRA1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cotreatment, reaction; PMIDs 21729720",2,Homo sapiens,1,2026-12-14
+F014,gene,GABRG2,GABRG2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cotreatment, reaction; PMIDs 21729720",2,Homo sapiens,1,2026-12-14
+F014,gene,JUN,JUN,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding, reaction; PMIDs 15814102",2,Homo sapiens,2,2026-12-14
+F014,gene,JUND,JUND,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding, reaction; PMIDs 15814102",2,Homo sapiens,2,2026-12-14
+F014,gene,MAOB,MAOB,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: reaction, response to substance; PMIDs 16983645",2,Homo sapiens,2,2026-12-14
+F014,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 21402137",2,Homo sapiens,2,2026-12-14
+F014,gene,SLC6A2,SLC6A2,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, binding, import, reaction; PMIDs 11082428;19727679;28506818",2,Homo sapiens,5,2026-12-14
+F014,gene,SLC6A3,SLC6A3,ctd_curated_interaction,CTD,"CTD curated, 9 interaction(s); actions: activity, export, expression, import; PMIDs 11731100;15602501;18614672",2,Homo sapiens,9,2026-12-14
+F014,gene,SLC6A4,SLC6A4,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: import, reaction; PMIDs 28506818",2,Homo sapiens,2,2026-12-14
+F014,gene,SOD1,SOD1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction, response to substance; PMIDs 11731100",2,Homo sapiens,2,2026-12-14
+F014,gene,TNF,TNF,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, expression, reaction; PMIDs 20118172",2,Homo sapiens,5,2026-12-14
+F015,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: chemical synthesis, metabolic processing; PMIDs 12835613;22527345",2,Homo sapiens,2,2026-12-14
+F015,gene,GABRA1,GABRA1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding, reaction; PMIDs 19244096",2,Homo sapiens,2,2026-12-14
+F015,gene,GABRB2,GABRB2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding, reaction; PMIDs 19244096",2,Homo sapiens,2,2026-12-14
+F015,gene,GABRG2,GABRG2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding, reaction; PMIDs 19244096",2,Homo sapiens,2,2026-12-14
+F016,gene,AKR1C1,AKR1C1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 11995921;12604236",2,Homo sapiens,1,2026-12-14
+F016,gene,AKR1C2,AKR1C2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 11995921;12604236",2,Homo sapiens,1,2026-12-14
+F016,gene,AKR1C3,AKR1C3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 11995921;12604236",2,Homo sapiens,1,2026-12-14
+F016,gene,AKR1C4,AKR1C4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 11995921;12604236",2,Homo sapiens,1,2026-12-14
+F016,gene,ALB,ALB,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 10506189;20956006",2,Homo sapiens,1,2026-12-14
+F016,gene,CXCL8,CXCL8,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 23266380",2,Homo sapiens,2,2026-12-14
+F016,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: metabolic processing; PMIDs 12464242;15286053;15801540",2,Homo sapiens,2,2026-12-14
+F016,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: expression, metabolic processing, oxidation, reaction; PMIDs 16048486;18846481;19299527",2,Homo sapiens,5,2026-12-14
+F016,gene,GABRA1,GABRA1,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, binding, reaction; PMIDs 15864560;26344803;29038840",2,Homo sapiens,5,2026-12-14
+F016,gene,GABRA2,GABRA2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding; PMIDs 29038840",2,Homo sapiens,2,2026-12-14
+F016,gene,GABRB1,GABRB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 29038840",2,Homo sapiens,1,2026-12-14
+F016,gene,GABRB2,GABRB2,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, binding, reaction; PMIDs 26344803;29038840",2,Homo sapiens,3,2026-12-14
+F016,gene,GABRB3,GABRB3,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding; PMIDs 29038840",2,Homo sapiens,2,2026-12-14
+F016,gene,GABRG2,GABRG2,ctd_curated_interaction,CTD,"CTD curated, 8 interaction(s); actions: activity, binding, reaction, response to substance; PMIDs 10797553;26344803;29038840",2,Homo sapiens,8,2026-12-14
+F016,gene,GABRR1,GABRR1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, reaction; PMIDs 24078264",2,Homo sapiens,1,2026-12-14
+F016,gene,NFKB1,NFKB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, localization, reaction; PMIDs 10700573",2,Homo sapiens,1,2026-12-14
+F016,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 21402137",2,Homo sapiens,2,2026-12-14
+F016,gene,RELA,RELA,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, localization, reaction; PMIDs 10700573",2,Homo sapiens,1,2026-12-14
+F016,gene,SLC22A2,SLC22A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 21599003",2,Homo sapiens,1,2026-12-14
+F016,gene,SLC22A6,SLC22A6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 21561794",2,Homo sapiens,1,2026-12-14
+F016,gene,SLC2A1,SLC2A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, transport; PMIDs 18455367",2,Homo sapiens,1,2026-12-14
+F017,gene,CYP1A2,CYP1A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 27320963",2,Homo sapiens,1,2026-12-14
+F017,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 27320963",2,Homo sapiens,1,2026-12-14
+F017,gene,FMO3,FMO3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 27320963",2,Homo sapiens,1,2026-12-14
+F017,gene,HTR2A,HTR2A,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, binding, response to substance; PMIDs 16314884",2,Homo sapiens,3,2026-12-14
+F018,gene,GDNF,GDNF,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, reaction, response to substance; PMIDs 19647008",2,Homo sapiens,1,2026-12-14
+F018,gene,SLC18A2,SLC18A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 7912402",2,Homo sapiens,1,2026-12-14
+F018,gene,SLC6A3,SLC6A3,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, reaction, response to substance, uptake; PMIDs 17250655;18206288",2,Homo sapiens,3,2026-12-14
+F018,gene,SLC6A4,SLC6A4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 16272152",2,Homo sapiens,1,2026-12-14
+F019,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 14690877",2,Homo sapiens,1,2026-12-14
+F019,gene,CASP3,CASP3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cotreatment; PMIDs 24101030",2,Homo sapiens,1,2026-12-14
+F019,gene,CAT,CAT,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: abundance, activity, reaction; PMIDs 11435997;40436237",2,Homo sapiens,4,2026-12-14
+F019,gene,CHRNA4,CHRNA4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cotreatment, reaction; PMIDs 20132834",2,Homo sapiens,1,2026-12-14
+F019,gene,CHRNA7,CHRNA7,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, reaction; PMIDs 20132834",2,Homo sapiens,3,2026-12-14
+F019,gene,CHRNB2,CHRNB2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cotreatment, reaction; PMIDs 20132834",2,Homo sapiens,1,2026-12-14
+F019,gene,CTSB,CTSB,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, expression; PMIDs 32186374",2,Homo sapiens,1,2026-12-14
+F019,gene,CTSD,CTSD,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, expression; PMIDs 32186374",2,Homo sapiens,1,2026-12-14
+F019,gene,CYP1A2,CYP1A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 24211539",2,Homo sapiens,1,2026-12-14
+F019,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, metabolic processing, reaction; PMIDs 12464242;16049126;24211539",2,Homo sapiens,3,2026-12-14
+F019,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 8 interaction(s); actions: activity, expression, reaction; PMIDs 21402137;24211539",2,Homo sapiens,8,2026-12-14
+F019,gene,DRD3,DRD3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 29458138",2,Homo sapiens,1,2026-12-14
+F019,gene,DRD4,DRD4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 29458138",2,Homo sapiens,1,2026-12-14
+F019,gene,F3,F3,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, expression, reaction; PMIDs 20118172",2,Homo sapiens,3,2026-12-14
+F019,gene,GABRA1,GABRA1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 23266428",2,Homo sapiens,1,2026-12-14
+F019,gene,GABRB2,GABRB2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 23266428",2,Homo sapiens,1,2026-12-14
+F019,gene,GABRG2,GABRG2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 23266428",2,Homo sapiens,1,2026-12-14
+F019,gene,H2AX,H2AX,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, response to substance; PMIDs 36138126",2,Homo sapiens,1,2026-12-14
+F019,gene,HTR2A,HTR2A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 29458138",2,Homo sapiens,1,2026-12-14
+F019,gene,HTR2B,HTR2B,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 29458138",2,Homo sapiens,1,2026-12-14
+F019,gene,HTR2C,HTR2C,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 29458138",2,Homo sapiens,1,2026-12-14
+F019,gene,MAOA,MAOA,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, amination, reaction; PMIDs 26721607",2,Homo sapiens,3,2026-12-14
+F019,gene,MAOB,MAOB,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: amination, reaction; PMIDs 26721607",2,Homo sapiens,2,2026-12-14
+F019,gene,NAT2,NAT2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, response to substance; PMIDs 36138126",2,Homo sapiens,2,2026-12-14
+F019,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 7 interaction(s); actions: expression, reaction; PMIDs 21402137",2,Homo sapiens,7,2026-12-14
+F019,gene,OXTR,OXTR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 29912955",2,Homo sapiens,1,2026-12-14
+F019,gene,SLC16A1,SLC16A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 19023563",2,Homo sapiens,1,2026-12-14
+F019,gene,SLC18A2,SLC18A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 29908239",2,Homo sapiens,1,2026-12-14
+F019,gene,SLC6A2,SLC6A2,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, import, reaction, response to substance; PMIDs 28506818;29198060;29908239",2,Homo sapiens,6,2026-12-14
+F019,gene,SLC6A3,SLC6A3,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: import, reaction, uptake; PMIDs 28506818;29908239;30776375",2,Homo sapiens,3,2026-12-14
+F019,gene,SLC6A4,SLC6A4,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, binding, import, reaction; PMIDs 16272152;20483717;28506818",2,Homo sapiens,6,2026-12-14
+F019,gene,SOD1,SOD1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 11435997",2,Homo sapiens,1,2026-12-14
+F019,gene,SQSTM1,SQSTM1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 32186374",2,Homo sapiens,2,2026-12-14
+F019,gene,TNF,TNF,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, expression, reaction; PMIDs 20118172",2,Homo sapiens,2,2026-12-14
+F021,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 18846481",2,Homo sapiens,1,2026-12-14
+F022,gene,UGT1A9,UGT1A9,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 12386133",2,Homo sapiens,1,2026-12-14
+F022,gene,UGT2B15,UGT2B15,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: metabolic processing; PMIDs 12386133",2,Homo sapiens,2,2026-12-14
+F022,gene,UGT2B7,UGT2B7,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: glucuronidation, metabolic processing; PMIDs 12386133;7773302",2,Homo sapiens,2,2026-12-14
+F023,gene,FOLH1,FOLH1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 15387974",2,Homo sapiens,1,2026-12-14
+F023,gene,GABRA1,GABRA1,ctd_curated_interaction,CTD,"CTD curated, 9 interaction(s); actions: activity, binding, cotreatment, reaction; PMIDs 10049148;9316872",2,Homo sapiens,9,2026-12-14
+F023,gene,GABRB1,GABRB1,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, binding, reaction; PMIDs 10049148",2,Homo sapiens,4,2026-12-14
+F023,gene,GABRB3,GABRB3,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, binding, cotreatment, reaction; PMIDs 9316872",2,Homo sapiens,5,2026-12-14
+F023,gene,GABRE,GABRE,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding, reaction; PMIDs 10049148",2,Homo sapiens,2,2026-12-14
+F023,gene,GABRG2,GABRG2,ctd_curated_interaction,CTD,"CTD curated, 7 interaction(s); actions: activity, binding, cotreatment, reaction; PMIDs 10049148;9316872",2,Homo sapiens,7,2026-12-14
+F023,gene,JUN,JUN,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, expression, reaction; PMIDs 15263067",2,Homo sapiens,1,2026-12-14
+F023,gene,KCNE1,KCNE1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 11862331",2,Homo sapiens,1,2026-12-14
+F023,gene,KCNH2,KCNH2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 11862331",2,Homo sapiens,1,2026-12-14
+F023,gene,KRAS,KRAS,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cotreatment, reaction; PMIDs 15263067",2,Homo sapiens,1,2026-12-14
+F023,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 15039302",2,Homo sapiens,1,2026-12-14
+F023,gene,RAC1,RAC1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, reaction; PMIDs 15263067",2,Homo sapiens,1,2026-12-14
+F023,gene,SLC2A1,SLC2A1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, reaction, uptake; PMIDs 10590023",2,Homo sapiens,3,2026-12-14
+F023,gene,TNF,TNF,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 17545946",2,Homo sapiens,1,2026-12-14
+F024,gene,CYP2B6,CYP2B6,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, metabolic processing, oxidation; PMIDs 16782764",2,Homo sapiens,4,2026-12-14
+F024,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, oxidation; PMIDs 16782764",2,Homo sapiens,2,2026-12-14
+F024,gene,CYP2C8,CYP2C8,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 16782764",2,Homo sapiens,1,2026-12-14
+F024,gene,CYP2C9,CYP2C9,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 16782764",2,Homo sapiens,1,2026-12-14
+F024,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 16782764",2,Homo sapiens,1,2026-12-14
+F024,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 16782764",2,Homo sapiens,1,2026-12-14
+F024,gene,CYP3A5,CYP3A5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 16782764",2,Homo sapiens,1,2026-12-14
+F025,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 18408562",2,Homo sapiens,1,2026-12-14
+F025,gene,AHR,AHR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, expression, reaction; PMIDs 28058446",2,Homo sapiens,1,2026-12-14
+F025,gene,CYP19A1,CYP19A1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 17959350",2,Homo sapiens,2,2026-12-14
+F025,gene,CYP1A2,CYP1A2,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, expression, reaction; PMIDs 15272053;19118567;19909766",2,Homo sapiens,4,2026-12-14
+F025,gene,CYP2A6,CYP2A6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 11038160;22310298",2,Homo sapiens,1,2026-12-14
+F025,gene,CYP2B10,CYP2B10,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, expression, reaction; PMIDs 15272053",2,Homo sapiens,2,2026-12-14
+F025,gene,CYP2B6,CYP2B6,ctd_curated_interaction,CTD,"CTD curated, 19 interaction(s); actions: activity, cotreatment, expression, reaction; PMIDs 10037683;12695351;14977870",2,Homo sapiens,19,2026-12-14
+F025,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, metabolic processing; PMIDs 16789993;19328226",2,Homo sapiens,3,2026-12-14
+F025,gene,CYP2C9,CYP2C9,ctd_curated_interaction,CTD,"CTD curated, 13 interaction(s); actions: activity, cotreatment, expression, metabolic processing; PMIDs 15802389;16608920;17304159",2,Homo sapiens,13,2026-12-14
+F025,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 19909766",2,Homo sapiens,1,2026-12-14
+F025,gene,CYP3A11,CYP3A11,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, expression, reaction; PMIDs 15272053",2,Homo sapiens,2,2026-12-14
+F025,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 11 interaction(s); actions: activity, expression, reaction; PMIDs 10219967;12065438;12695340",2,Homo sapiens,11,2026-12-14
+F025,gene,EGF,EGF,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: phosphorylation, reaction; PMIDs 25625231;30364229",2,Homo sapiens,2,2026-12-14
+F025,gene,EGFR,EGFR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, reaction; PMIDs 25625231;30364229",2,Homo sapiens,1,2026-12-14
+F025,gene,ELK1,ELK1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, reaction; PMIDs 25625231",2,Homo sapiens,1,2026-12-14
+F025,gene,G6PC1,G6PC1,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: cotreatment, expression, reaction; PMIDs 21768169",2,Homo sapiens,6,2026-12-14
+F025,gene,GSTA1,GSTA1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 16608920",2,Homo sapiens,1,2026-12-14
+F025,gene,HIF1A,HIF1A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, expression; PMIDs 23528251",2,Homo sapiens,1,2026-12-14
+F025,gene,MIR122,MIR122,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: localization, reaction; PMIDs 22815988",2,Homo sapiens,1,2026-12-14
+F025,gene,NFKB1,NFKB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, localization, reaction; PMIDs 10700573",2,Homo sapiens,1,2026-12-14
+F025,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 7 interaction(s); actions: activity, binding, cotreatment, expression; PMIDs 12065438;12695340;12695351",2,Homo sapiens,7,2026-12-14
+F025,gene,NR1I3,NR1I3,ctd_curated_interaction,CTD,"CTD curated, 32 interaction(s); actions: activity, cotreatment, expression, localization; PMIDs 10037683;12695351;15272053",2,Homo sapiens,32,2026-12-14
+F025,gene,NR3C1,NR3C1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cotreatment, expression, reaction; PMIDs 10219967;12695351",2,Homo sapiens,3,2026-12-14
+F025,gene,PCK1,PCK1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cotreatment, expression, reaction; PMIDs 21768169",2,Homo sapiens,3,2026-12-14
+F025,gene,RELA,RELA,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, localization, reaction; PMIDs 10700573",2,Homo sapiens,1,2026-12-14
+F025,gene,SCD1,SCD1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cotreatment, expression, reaction; PMIDs 21768169",2,Homo sapiens,3,2026-12-14
+F025,gene,SLC2A1,SLC2A1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, reaction, uptake; PMIDs 10590023",2,Homo sapiens,3,2026-12-14
+F025,gene,SREBF1,SREBF1,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: cotreatment, expression, reaction; PMIDs 21768169",2,Homo sapiens,6,2026-12-14
+F025,gene,UGT1A4,UGT1A4,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, glucuronidation; PMIDs 19845433",2,Homo sapiens,2,2026-12-14
+F026,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 14690877",2,Homo sapiens,1,2026-12-14
+F027,gene,HTR4,HTR4,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, phosphorylation, response to substance; PMIDs 38876450",2,Homo sapiens,3,2026-12-14
+F027,gene,MAOA,MAOA,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: metabolic processing, reaction; PMIDs 39751877",2,Homo sapiens,3,2026-12-14
+F027,gene,PLN,PLN,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, response to substance; PMIDs 38876450",2,Homo sapiens,1,2026-12-14
+F028,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 16449812",2,Homo sapiens,1,2026-12-14
+F028,gene,GABRA1,GABRA1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 8632757",2,Homo sapiens,1,2026-12-14
+F028,gene,GABRB3,GABRB3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 8632757",2,Homo sapiens,1,2026-12-14
+F028,gene,GABRG2,GABRG2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 8632757",2,Homo sapiens,1,2026-12-14
+F028,gene,SLC22A2,SLC22A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 21599003",2,Homo sapiens,1,2026-12-14
+F029,gene,C1R,C1R,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,CCL22,CCL22,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,CDH5,CDH5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,CES1,CES1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: hydrolysis, reaction; PMIDs 20097249",2,Homo sapiens,2,2026-12-14
+F029,gene,CXCL8,CXCL8,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,DRD2,DRD2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 17069544",2,Homo sapiens,1,2026-12-14
+F029,gene,EBI3,EBI3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,F2RL1,F2RL1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,HTR1A,HTR1A,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding; PMIDs 17069544;21823597",2,Homo sapiens,2,2026-12-14
+F029,gene,HTR2A,HTR2A,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, binding, reaction, response to substance; PMIDs 16314884;21823597",2,Homo sapiens,5,2026-12-14
+F029,gene,HTR2C,HTR2C,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 21823597",2,Homo sapiens,1,2026-12-14
+F029,gene,IFNB1,IFNB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,IL32,IL32,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,IL6,IL6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,IRAK2,IRAK2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,KCNH2,KCNH2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction, transport; PMIDs 21158687;28551711",2,Homo sapiens,2,2026-12-14
+F029,gene,NFKB2,NFKB2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,PRL,PRL,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction, secretion; PMIDs 17873694;19653986;19906340",2,Homo sapiens,2,2026-12-14
+F029,gene,SAA1,SAA1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,SLC6A4,SLC6A4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 21823597",2,Homo sapiens,1,2026-12-14
+F029,gene,THBS1,THBS1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,TNF,TNF,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,TNFRSF10C,TNFRSF10C,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,TNFRSF11B,TNFRSF11B,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F029,gene,VEGFA,VEGFA,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31476115",2,Homo sapiens,1,2026-12-14
+F030,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 16810505",2,Homo sapiens,1,2026-12-14
+F030,gene,ABCG2,ABCG2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, transport; PMIDs 18834354",2,Homo sapiens,1,2026-12-14
+F030,gene,ACHE,ACHE,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 4859365",2,Homo sapiens,2,2026-12-14
+F030,gene,ALPP,ALPP,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 16036225",2,Homo sapiens,2,2026-12-14
+F030,gene,BDNF,BDNF,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 18408624",2,Homo sapiens,1,2026-12-14
+F030,gene,CD274,CD274,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction, secretion; PMIDs 31150782",2,Homo sapiens,1,2026-12-14
+F030,gene,CYP1A1,CYP1A1,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, cotreatment, expression, reaction; PMIDs 18493746;26477383;29724254",2,Homo sapiens,4,2026-12-14
+F030,gene,CYP1A2,CYP1A2,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, cotreatment, metabolic processing, oxidation; PMIDs 18493746;19482014;20615392",2,Homo sapiens,5,2026-12-14
+F030,gene,CYP1B1,CYP1B1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, cotreatment, expression, reaction; PMIDs 26477383;29724254;33814510",2,Homo sapiens,3,2026-12-14
+F030,gene,CYP2A6,CYP2A6,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, response to substance; PMIDs 15135088;26477383",2,Homo sapiens,2,2026-12-14
+F030,gene,CYP2B6,CYP2B6,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, expression, reaction, response to substance; PMIDs 10037683;17041008;26477383",2,Homo sapiens,3,2026-12-14
+F030,gene,CYP2C18,CYP2C18,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 26477383",2,Homo sapiens,1,2026-12-14
+F030,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, cotreatment, response to substance; PMIDs 15135088;23397584;26477383",2,Homo sapiens,3,2026-12-14
+F030,gene,CYP2C8,CYP2C8,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 26477383",2,Homo sapiens,1,2026-12-14
+F030,gene,CYP2C9,CYP2C9,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, cotreatment, response to substance; PMIDs 15135088;23397584;26477383",2,Homo sapiens,3,2026-12-14
+F030,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, cotreatment, metabolic processing, response to substance; PMIDs 19482014;23397584;26477383",2,Homo sapiens,3,2026-12-14
+F030,gene,CYP2E1,CYP2E1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, response to substance; PMIDs 15135088;26477383",2,Homo sapiens,2,2026-12-14
+F030,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, cotreatment, expression, oxidation; PMIDs 15135088;17041008;20615392",2,Homo sapiens,5,2026-12-14
+F030,gene,CYP3A5,CYP3A5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 26477383",2,Homo sapiens,1,2026-12-14
+F030,gene,CYP3A7,CYP3A7,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 26477383",2,Homo sapiens,1,2026-12-14
+F030,gene,DAO,DAO,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 18615285",2,Homo sapiens,1,2026-12-14
+F030,gene,DRD1,DRD1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 23611293",2,Homo sapiens,1,2026-12-14
+F030,gene,DRD2,DRD2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, response to substance; PMIDs 15694263;23611293",2,Homo sapiens,2,2026-12-14
+F030,gene,FKBP5,FKBP5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 21034739",2,Homo sapiens,1,2026-12-14
+F030,gene,IFNB1,IFNB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 32796029",2,Homo sapiens,1,2026-12-14
+F030,gene,IL1A,IL1A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, response to substance; PMIDs 19362101",2,Homo sapiens,1,2026-12-14
+F030,gene,IL2,IL2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: phosphorylation, reaction; PMIDs 11014349",2,Homo sapiens,2,2026-12-14
+F030,gene,IL6,IL6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, response to substance; PMIDs 19362101",2,Homo sapiens,1,2026-12-14
+F030,gene,KCNH2,KCNH2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction, transport; PMIDs 15071359;21158687;24052561",2,Homo sapiens,2,2026-12-14
+F030,gene,MAPK1,MAPK1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, reaction; PMIDs 11014349",2,Homo sapiens,1,2026-12-14
+F030,gene,MAPK3,MAPK3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, reaction; PMIDs 11014349",2,Homo sapiens,1,2026-12-14
+F030,gene,MMP9,MMP9,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction, secretion; PMIDs 25200491",2,Homo sapiens,2,2026-12-14
+F030,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, expression; PMIDs 17041008",2,Homo sapiens,1,2026-12-14
+F030,gene,NR1I3,NR1I3,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, expression, reaction; PMIDs 10037683;17041008",2,Homo sapiens,2,2026-12-14
+F030,gene,ORM1,ORM1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: binding, reaction; PMIDs 8946472",2,Homo sapiens,2,2026-12-14
+F030,gene,ORM2,ORM2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: binding, reaction; PMIDs 8946472",2,Homo sapiens,2,2026-12-14
+F030,gene,SLC22A2,SLC22A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 21599003",2,Homo sapiens,1,2026-12-14
+F030,gene,SLC31A1,SLC31A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: localization, reaction; PMIDs 12501239",2,Homo sapiens,1,2026-12-14
+F030,gene,SREBF2,SREBF2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cleavage; PMIDs 17052361",2,Homo sapiens,1,2026-12-14
+F030,gene,STS,STS,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, reaction; PMIDs 16178010",2,Homo sapiens,1,2026-12-14
+F030,gene,TNF,TNF,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, cotreatment, expression, response to substance; PMIDs 19362101;8550079",2,Homo sapiens,2,2026-12-14
+F031,gene,AHR,AHR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 24316275",2,Homo sapiens,1,2026-12-14
+F031,gene,AKT1,AKT1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, reaction; PMIDs 30592962",2,Homo sapiens,1,2026-12-14
+F031,gene,CASP3,CASP3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cleavage; PMIDs 10487422",2,Homo sapiens,1,2026-12-14
+F031,gene,CYP19A1,CYP19A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 26162595",2,Homo sapiens,1,2026-12-14
+F031,gene,FCER1G,FCER1G,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 30592962",2,Homo sapiens,1,2026-12-14
+F031,gene,GRIA1,GRIA1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 19295509",2,Homo sapiens,1,2026-12-14
+F031,gene,GRIA3,GRIA3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 19295509",2,Homo sapiens,1,2026-12-14
+F031,gene,GRIK2,GRIK2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 19295509",2,Homo sapiens,1,2026-12-14
+F031,gene,GRIN3A,GRIN3A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 19295509",2,Homo sapiens,1,2026-12-14
+F031,gene,HTR2C,HTR2C,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 18083778",2,Homo sapiens,1,2026-12-14
+F031,gene,LAT,LAT,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, reaction; PMIDs 30592962",2,Homo sapiens,1,2026-12-14
+F031,gene,NR3C1,NR3C1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 24316275",2,Homo sapiens,1,2026-12-14
+F031,gene,PRKCD,PRKCD,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, reaction; PMIDs 30592962",2,Homo sapiens,1,2026-12-14
+F031,gene,PRL,PRL,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, secretion; PMIDs 17000009",2,Homo sapiens,1,2026-12-14
+F031,gene,SLC6A3,SLC6A3,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: reaction, response to substance, uptake; PMIDs 31009648",2,Homo sapiens,3,2026-12-14
+F031,gene,SLC6A4,SLC6A4,ctd_curated_interaction,CTD,"CTD curated, 9 interaction(s); actions: activity, binding, reaction, response to substance; PMIDs 14624186;16272152;17000009",2,Homo sapiens,9,2026-12-14
+F031,gene,SREBF1,SREBF1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cleavage; PMIDs 16324787",2,Homo sapiens,1,2026-12-14
+F031,gene,SREBF2,SREBF2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cleavage; PMIDs 16324787",2,Homo sapiens,1,2026-12-14
+F031,gene,SYK,SYK,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: binding, phosphorylation, reaction; PMIDs 30592962",2,Homo sapiens,3,2026-12-14
+F031,gene,TAAR1,TAAR1,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, reaction; PMIDs 17234900",2,Homo sapiens,5,2026-12-14
+F032,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: abundance, activity, response to substance; PMIDs 16810505;39761923",2,Homo sapiens,2,2026-12-14
+F032,gene,ABCB11,ABCB11,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 22646477",2,Homo sapiens,1,2026-12-14
+F032,gene,ABCB4,ABCB4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 39023798",2,Homo sapiens,1,2026-12-14
+F032,gene,ABCC3,ABCC3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 39023798",2,Homo sapiens,1,2026-12-14
+F032,gene,ABCC4,ABCC4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 39023798",2,Homo sapiens,1,2026-12-14
+F032,gene,ABCG2,ABCG2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, transport; PMIDs 18834354",2,Homo sapiens,1,2026-12-14
+F032,gene,AGT,AGT,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: reaction, secretion; PMIDs 11549694",2,Homo sapiens,2,2026-12-14
+F032,gene,ALB,ALB,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, binding, reaction, reduction; PMIDs 31400341",2,Homo sapiens,5,2026-12-14
+F032,gene,ALPP,ALPP,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 16036225",2,Homo sapiens,2,2026-12-14
+F032,gene,BAX,BAX,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 16160616",2,Homo sapiens,1,2026-12-14
+F032,gene,BIK,BIK,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 16160616",2,Homo sapiens,1,2026-12-14
+F032,gene,CASP1,CASP1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 34935985",2,Homo sapiens,1,2026-12-14
+F032,gene,CASP3,CASP3,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 22700542",2,Homo sapiens,2,2026-12-14
+F032,gene,CASP7,CASP7,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 22700542",2,Homo sapiens,2,2026-12-14
+F032,gene,CHRM1,CHRM1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: binding; PMIDs 11997696;16983399",2,Homo sapiens,2,2026-12-14
+F032,gene,CLOCK,CLOCK,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 15331141",2,Homo sapiens,1,2026-12-14
+F032,gene,COMT,COMT,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: response to substance; PMIDs 17123785",2,Homo sapiens,2,2026-12-14
+F032,gene,CSF3,CSF3,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: expression, reaction; PMIDs 16160616",2,Homo sapiens,3,2026-12-14
+F032,gene,CYP1A1,CYP1A1,ctd_curated_interaction,CTD,"CTD curated, 8 interaction(s); actions: abundance, activity, chemical synthesis, metabolic processing; PMIDs 18809730;33814510;40914282",2,Homo sapiens,8,2026-12-14
+F032,gene,CYP1A2,CYP1A2,ctd_curated_interaction,CTD,"CTD curated, 14 interaction(s); actions: abundance, activity, cotreatment, metabolic processing; PMIDs 11151749;11763009;12919186",2,Homo sapiens,14,2026-12-14
+F032,gene,CYP1B1,CYP1B1,ctd_curated_interaction,CTD,"CTD curated, 8 interaction(s); actions: abundance, activity, chemical synthesis, metabolic processing; PMIDs 18809730;33814510;40914282",2,Homo sapiens,8,2026-12-14
+F032,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 8 interaction(s); actions: abundance, chemical synthesis, cotreatment, metabolic processing; PMIDs 18809730;23397584;27320963",2,Homo sapiens,8,2026-12-14
+F032,gene,CYP2C8,CYP2C8,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 18809730;27320963",2,Homo sapiens,1,2026-12-14
+F032,gene,CYP2C9,CYP2C9,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, cotreatment, metabolic processing, response to substance; PMIDs 17961958;18809730;23397584",2,Homo sapiens,3,2026-12-14
+F032,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cotreatment, metabolic processing, response to substance; PMIDs 15286053;18809730;23397584",2,Homo sapiens,3,2026-12-14
+F032,gene,CYP2J2,CYP2J2,ctd_curated_interaction,CTD,"CTD curated, 7 interaction(s); actions: abundance, chemical synthesis, metabolic processing, reaction; PMIDs 18809730;40914282",2,Homo sapiens,7,2026-12-14
+F032,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, cotreatment, expression, metabolic processing; PMIDs 15286053;18809730;21402137",2,Homo sapiens,6,2026-12-14
+F032,gene,CYP3A5,CYP3A5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 18809730",2,Homo sapiens,1,2026-12-14
+F032,gene,DISC1,DISC1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: response to substance; PMIDs 20531374",2,Homo sapiens,2,2026-12-14
+F032,gene,DRD1,DRD1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: binding, response to substance; PMIDs 11997696;1352677;17092969",2,Homo sapiens,3,2026-12-14
+F032,gene,DRD2,DRD2,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: binding, response to substance; PMIDs 11997696;1352677;15830237",2,Homo sapiens,4,2026-12-14
+F032,gene,DRD3,DRD3,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: response to substance; PMIDs 20029384",2,Homo sapiens,2,2026-12-14
+F032,gene,DRD4,DRD4,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, binding, reaction, response to substance; PMIDs 11997696;16223700;31323226",2,Homo sapiens,3,2026-12-14
+F032,gene,DTNBP1,DTNBP1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: response to substance; PMIDs 19369910",2,Homo sapiens,2,2026-12-14
+F032,gene,FMO1,FMO1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 18809730",2,Homo sapiens,1,2026-12-14
+F032,gene,FMO3,FMO3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 18809730;27320963",2,Homo sapiens,1,2026-12-14
+F032,gene,GNB3,GNB3,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: response to substance; PMIDs 16139171;18855531",2,Homo sapiens,3,2026-12-14
+F032,gene,GSTA1,GSTA1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 20849150",2,Homo sapiens,1,2026-12-14
+F032,gene,GSTM1,GSTM1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 20849150",2,Homo sapiens,1,2026-12-14
+F032,gene,GSTP1,GSTP1,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, binding, metabolic processing; PMIDs 20849150;21639118;24185126",2,Homo sapiens,4,2026-12-14
+F032,gene,HMGCR,HMGCR,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: abundance, activity; PMIDs 16027736",2,Homo sapiens,3,2026-12-14
+F032,gene,HRH1,HRH1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 16983399",2,Homo sapiens,1,2026-12-14
+F032,gene,HTR1A,HTR1A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 15482641",2,Homo sapiens,1,2026-12-14
+F032,gene,HTR2A,HTR2A,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, binding, reaction, response to substance; PMIDs 11997696;16314884;16983399",2,Homo sapiens,6,2026-12-14
+F032,gene,HTR2C,HTR2C,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: binding, response to substance; PMIDs 12668355;15635667;16983399",2,Homo sapiens,5,2026-12-14
+F032,gene,HTR3A,HTR3A,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding, response to substance; PMIDs 19696922;20168265",2,Homo sapiens,2,2026-12-14
+F032,gene,HTR6,HTR6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 16983399",2,Homo sapiens,1,2026-12-14
+F032,gene,HTR7,HTR7,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: abundance, activity, binding, reaction; PMIDs 14578406;20827463",2,Homo sapiens,3,2026-12-14
+F032,gene,KCNH2,KCNH2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, transport; PMIDs 21158687",2,Homo sapiens,1,2026-12-14
+F032,gene,LEP,LEP,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 17502770",2,Homo sapiens,1,2026-12-14
+F032,gene,MPO,MPO,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: abundance, activity, metabolic processing, oxidation; PMIDs 35575633",2,Homo sapiens,4,2026-12-14
+F032,gene,MTHFR,MTHFR,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: response to substance; PMIDs 20547447",2,Homo sapiens,2,2026-12-14
+F032,gene,NFE2L2,NFE2L2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 21540358",2,Homo sapiens,1,2026-12-14
+F032,gene,NQO1,NQO1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, expression; PMIDs 40311769",2,Homo sapiens,1,2026-12-14
+F032,gene,NQO2,NQO2,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, expression, reaction, reduction; PMIDs 14617031;29281794;40311769",2,Homo sapiens,4,2026-12-14
+F032,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 21402137",2,Homo sapiens,2,2026-12-14
+F032,gene,OXT,OXT,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 20196918",2,Homo sapiens,1,2026-12-14
+F032,gene,SLC22A2,SLC22A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 21599003",2,Homo sapiens,1,2026-12-14
+F032,gene,SLC22A5,SLC22A5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 30465787",2,Homo sapiens,1,2026-12-14
+F032,gene,SLC6A3,SLC6A3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 20580759",2,Homo sapiens,1,2026-12-14
+F032,gene,SLC6A4,SLC6A4,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: response to substance, uptake; PMIDs 20452607",2,Homo sapiens,2,2026-12-14
+F032,gene,SLCO1B1,SLCO1B1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 39023798",2,Homo sapiens,1,2026-12-14
+F032,gene,SLCO1B3,SLCO1B3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 39023798",2,Homo sapiens,1,2026-12-14
+F032,gene,SNAP25,SNAP25,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 15823421",2,Homo sapiens,1,2026-12-14
+F032,gene,SREBF2,SREBF2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, cleavage, reaction; PMIDs 17052361",2,Homo sapiens,2,2026-12-14
+F032,gene,TNF,TNF,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 20521320",2,Homo sapiens,1,2026-12-14
+F032,gene,TP53,TP53,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 16160616",2,Homo sapiens,1,2026-12-14
+F032,gene,UGT1A4,UGT1A4,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: abundance, glucuronidation, response to substance; PMIDs 15708967;39761923",2,Homo sapiens,2,2026-12-14
+F033,gene,ABCC3,ABCC3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 39023798",2,Homo sapiens,1,2026-12-14
+F033,gene,ABCC4,ABCC4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 39023798",2,Homo sapiens,1,2026-12-14
+F033,gene,ANXA5,ANXA5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 16076491",2,Homo sapiens,1,2026-12-14
+F033,gene,AQP3,AQP3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 25766885",2,Homo sapiens,1,2026-12-14
+F033,gene,BCL2,BCL2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 16076491",2,Homo sapiens,1,2026-12-14
+F033,gene,BDNF,BDNF,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: response to substance; PMIDs 20016225",2,Homo sapiens,2,2026-12-14
+F033,gene,CASP3,CASP3,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 22700542",2,Homo sapiens,2,2026-12-14
+F033,gene,CASP7,CASP7,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 22700542",2,Homo sapiens,2,2026-12-14
+F033,gene,CCL5,CCL5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 17477857",2,Homo sapiens,1,2026-12-14
+F033,gene,CCNE1,CCNE1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, degradation; PMIDs 18371935",2,Homo sapiens,1,2026-12-14
+F033,gene,CDKN1A,CDKN1A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, degradation; PMIDs 18371935",2,Homo sapiens,1,2026-12-14
+F033,gene,CDKN1B,CDKN1B,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, degradation; PMIDs 18371935",2,Homo sapiens,1,2026-12-14
+F033,gene,CES1,CES1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: hydrolysis, reaction; PMIDs 20097249",2,Homo sapiens,2,2026-12-14
+F033,gene,CKS1B,CKS1B,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, binding, degradation; PMIDs 18371935",2,Homo sapiens,4,2026-12-14
+F033,gene,CYP19A1,CYP19A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 26162595",2,Homo sapiens,1,2026-12-14
+F033,gene,CYP1B1,CYP1B1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 33814510",2,Homo sapiens,1,2026-12-14
+F033,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 8 interaction(s); actions: activity, chemical synthesis, hydroxylation, metabolic processing; PMIDs 11453896;11752104;16236141",2,Homo sapiens,8,2026-12-14
+F033,gene,CYP2C8,CYP2C8,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 15304522",2,Homo sapiens,2,2026-12-14
+F033,gene,CYP2C9,CYP2C9,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 14726986",2,Homo sapiens,1,2026-12-14
+F033,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 8 interaction(s); actions: activity, metabolic processing, reaction, response to substance; PMIDs 10583026;10755579;12173784",2,Homo sapiens,8,2026-12-14
+F033,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, metabolic processing, oxidation, reaction; PMIDs 11752104;12584149;16595712",2,Homo sapiens,4,2026-12-14
+F033,gene,CYP3A5,CYP3A5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, oxidation, reaction; PMIDs 12584149",2,Homo sapiens,1,2026-12-14
+F033,gene,DRD3,DRD3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, response to substance; PMIDs 20021991",2,Homo sapiens,1,2026-12-14
+F033,gene,HBG2,HBG2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 19616568",2,Homo sapiens,1,2026-12-14
+F033,gene,HRH1,HRH1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, response to substance; PMIDs 20021991",2,Homo sapiens,1,2026-12-14
+F033,gene,HTR1A,HTR1A,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: expression, reaction, response to substance; PMIDs 15885359;16302021;16458487",2,Homo sapiens,5,2026-12-14
+F033,gene,HTR2C,HTR2C,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 18083778",2,Homo sapiens,1,2026-12-14
+F033,gene,IFNA1,IFNA1,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: expression, reaction; PMIDs 15885359",2,Homo sapiens,4,2026-12-14
+F033,gene,KCNA3,KCNA3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 17638537",2,Homo sapiens,1,2026-12-14
+F033,gene,KCND3,KCND3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 35550413",2,Homo sapiens,1,2026-12-14
+F033,gene,KCNH2,KCNH2,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, binding, reaction, response to substance; PMIDs 11805215;15272206;16967046",2,Homo sapiens,5,2026-12-14
+F033,gene,NR3C1,NR3C1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 15885359",2,Homo sapiens,2,2026-12-14
+F033,gene,PPARG,PPARG,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: localization, reaction; PMIDs 25766885",2,Homo sapiens,1,2026-12-14
+F033,gene,SLC22A2,SLC22A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 21599003",2,Homo sapiens,1,2026-12-14
+F033,gene,SLC6A2,SLC6A2,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, import, reaction; PMIDs 28506818;41796714",2,Homo sapiens,3,2026-12-14
+F033,gene,SLC6A3,SLC6A3,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, import, reaction, uptake; PMIDs 28506818;31009648;41796714",2,Homo sapiens,4,2026-12-14
+F033,gene,SLC6A4,SLC6A4,ctd_curated_interaction,CTD,"CTD curated, 9 interaction(s); actions: activity, binding, import, reaction; PMIDs 14573314;14604448;16272152",2,Homo sapiens,9,2026-12-14
+F033,gene,SLCO1B1,SLCO1B1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 39023798",2,Homo sapiens,1,2026-12-14
+F033,gene,SLCO1B3,SLCO1B3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 39023798",2,Homo sapiens,1,2026-12-14
+F033,gene,SMPD1,SMPD1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 23770692",2,Homo sapiens,1,2026-12-14
+F033,gene,TNF,TNF,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, expression, reaction; PMIDs 17477857",2,Homo sapiens,3,2026-12-14
+F033,gene,TPH2,TPH2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 16982082",2,Homo sapiens,1,2026-12-14
+F034,gene,ABCB11,ABCB11,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction, transport; PMIDs 24014644",2,Homo sapiens,2,2026-12-14
+F034,gene,ABCB4,ABCB4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 28437613",2,Homo sapiens,1,2026-12-14
+F034,gene,CASP3,CASP3,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 22700542",2,Homo sapiens,2,2026-12-14
+F034,gene,CASP7,CASP7,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 22700542",2,Homo sapiens,2,2026-12-14
+F034,gene,CYP19A1,CYP19A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 26162595",2,Homo sapiens,1,2026-12-14
+F034,gene,CYP1A2,CYP1A2,ctd_curated_interaction,CTD,"CTD curated, 13 interaction(s); actions: activity, binding, chemical synthesis, metabolic processing; PMIDs 11763009;15545309;15845683",2,Homo sapiens,13,2026-12-14
+F034,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, oxidation, reaction; PMIDs 12584149",2,Homo sapiens,1,2026-12-14
+F034,gene,CYP3A5,CYP3A5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, oxidation, reaction; PMIDs 12584149",2,Homo sapiens,1,2026-12-14
+F034,gene,HTR2A,HTR2A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 12607287",2,Homo sapiens,1,2026-12-14
+F034,gene,ICAM1,ICAM1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 27803785",2,Homo sapiens,1,2026-12-14
+F034,gene,KCNH2,KCNH2,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, binding, cotreatment, reaction; PMIDs 20071423;21158687;24052561",2,Homo sapiens,4,2026-12-14
+F034,gene,NOS2,NOS2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 27803785",2,Homo sapiens,1,2026-12-14
+F034,gene,PTGS2,PTGS2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 27803785",2,Homo sapiens,1,2026-12-14
+F034,gene,SCN5A,SCN5A,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, response to substance; PMIDs 19875396",2,Homo sapiens,2,2026-12-14
+F034,gene,VCAM1,VCAM1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 27803785",2,Homo sapiens,1,2026-12-14
+F035,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction, response to substance; PMIDs 15946544;16810505",2,Homo sapiens,2,2026-12-14
+F035,gene,ABCC1,ABCC1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, response to substance; PMIDs 15946544",2,Homo sapiens,1,2026-12-14
+F035,gene,ABCG2,ABCG2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, transport; PMIDs 18834354",2,Homo sapiens,1,2026-12-14
+F035,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 15538130",2,Homo sapiens,1,2026-12-14
+F035,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, oxidation, reaction; PMIDs 12584149",2,Homo sapiens,6,2026-12-14
+F035,gene,CYP3A5,CYP3A5,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, oxidation, reaction; PMIDs 12584149",2,Homo sapiens,6,2026-12-14
+F035,gene,DRD1,DRD1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding; PMIDs 16983399;23611293",2,Homo sapiens,2,2026-12-14
+F035,gene,DRD2,DRD2,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, binding, expression, reaction; PMIDs 11997696;14552778;20361897",2,Homo sapiens,6,2026-12-14
+F035,gene,DRD3,DRD3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 14552778",2,Homo sapiens,1,2026-12-14
+F035,gene,DRD4,DRD4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 23611293",2,Homo sapiens,1,2026-12-14
+F035,gene,DTNBP1,DTNBP1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: response to substance; PMIDs 19369910",2,Homo sapiens,2,2026-12-14
+F035,gene,GSTP1,GSTP1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, response to substance; PMIDs 15946544",2,Homo sapiens,1,2026-12-14
+F035,gene,HMGCR,HMGCR,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: abundance, activity; PMIDs 16027736",2,Homo sapiens,3,2026-12-14
+F035,gene,HTR2A,HTR2A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 7520908",2,Homo sapiens,1,2026-12-14
+F035,gene,KCNH2,KCNH2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction, transport; PMIDs 15671647;16278312;16494862",2,Homo sapiens,2,2026-12-14
+F035,gene,MCHR1,MCHR1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 16983399",2,Homo sapiens,1,2026-12-14
+F035,gene,SLC18A2,SLC18A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 7912402",2,Homo sapiens,1,2026-12-14
+F035,gene,SLC22A2,SLC22A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 23770354",2,Homo sapiens,1,2026-12-14
+F035,gene,SNAP25,SNAP25,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 15823421",2,Homo sapiens,1,2026-12-14
+F035,gene,SREBF2,SREBF2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cleavage; PMIDs 17052361",2,Homo sapiens,1,2026-12-14
+F036,gene,HTR2C,HTR2C,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding, expression, reaction; PMIDs 18083778",2,Homo sapiens,2,2026-12-14
+F036,gene,HTR7,HTR7,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: abundance, activity, binding, reaction; PMIDs 14578406;20827463",2,Homo sapiens,3,2026-12-14
+F036,gene,SLC22A2,SLC22A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 23770354",2,Homo sapiens,1,2026-12-14
+F036,gene,SLC22A6,SLC22A6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 21561794",2,Homo sapiens,1,2026-12-14
+F037,gene,APP,APP,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, secretion; PMIDs 15681799",2,Homo sapiens,1,2026-12-14
+F037,gene,AR,AR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 25752796",2,Homo sapiens,1,2026-12-14
+F037,gene,CASP3,CASP3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cleavage; PMIDs 17174998",2,Homo sapiens,1,2026-12-14
+F037,gene,CHL1,CHL1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 21332311",2,Homo sapiens,1,2026-12-14
+F037,gene,CYP19A1,CYP19A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 26162595",2,Homo sapiens,1,2026-12-14
+F037,gene,CYP2B6,CYP2B6,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, chemical synthesis, metabolic processing, reaction; PMIDs 21915887",2,Homo sapiens,3,2026-12-14
+F037,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 15 interaction(s); actions: abundance, activity, chemical synthesis, degradation; PMIDs 10470702;11673748;12173784",2,Homo sapiens,15,2026-12-14
+F037,gene,HTR2A,HTR2A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 17503984",2,Homo sapiens,1,2026-12-14
+F037,gene,IL10,IL10,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 32020710",2,Homo sapiens,2,2026-12-14
+F037,gene,IL17A,IL17A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 32020710",2,Homo sapiens,1,2026-12-14
+F037,gene,JAK2,JAK2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 32020710",2,Homo sapiens,1,2026-12-14
+F037,gene,SLC22A2,SLC22A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 21599003",2,Homo sapiens,1,2026-12-14
+F037,gene,SLC6A4,SLC6A4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 16272152",2,Homo sapiens,1,2026-12-14
+F037,gene,STAT3,STAT3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 32020710",2,Homo sapiens,1,2026-12-14
+F037,gene,TNF,TNF,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 32020710",2,Homo sapiens,1,2026-12-14
+F038,gene,CYP1A1,CYP1A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 33814510",2,Homo sapiens,1,2026-12-14
+F038,gene,CYP1B1,CYP1B1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 33814510",2,Homo sapiens,1,2026-12-14
+F038,gene,CYP2B6,CYP2B6,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, hydroxylation, reaction; PMIDs 25656918",2,Homo sapiens,2,2026-12-14
+F038,gene,CYP2C8,CYP2C8,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 15304522",2,Homo sapiens,2,2026-12-14
+F038,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 15304522",2,Homo sapiens,1,2026-12-14
+F038,gene,MAOB,MAOB,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: chemical synthesis, reaction; PMIDs 26686552",2,Homo sapiens,1,2026-12-14
+F038,gene,SLC22A2,SLC22A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 21599003",2,Homo sapiens,1,2026-12-14
+F039,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 23273999",2,Homo sapiens,1,2026-12-14
+F039,gene,ALB,ALB,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 26471709",2,Homo sapiens,1,2026-12-14
+F039,gene,CASP3,CASP3,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, cleavage, reaction; PMIDs 24194395;24865413",2,Homo sapiens,3,2026-12-14
+F039,gene,CASP4,CASP4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cleavage, reaction; PMIDs 24865413",2,Homo sapiens,1,2026-12-14
+F039,gene,CASP7,CASP7,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 24865413",2,Homo sapiens,2,2026-12-14
+F039,gene,CASP9,CASP9,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, cleavage; PMIDs 24194395",2,Homo sapiens,1,2026-12-14
+F039,gene,CYP19A1,CYP19A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 26162595",2,Homo sapiens,1,2026-12-14
+F039,gene,CYP2B6,CYP2B6,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, metabolic processing, methylation; PMIDs 15547048;26599973",2,Homo sapiens,3,2026-12-14
+F039,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: amination, metabolic processing, methylation; PMIDs 11452243;15547048",2,Homo sapiens,4,2026-12-14
+F039,gene,CYP2C9,CYP2C9,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: metabolic processing, methylation, reaction; PMIDs 15547048;16081671",2,Homo sapiens,2,2026-12-14
+F039,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing, methylation; PMIDs 15547048",2,Homo sapiens,1,2026-12-14
+F039,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: amination, metabolic processing, methylation, oxidation; PMIDs 15547048;19299527",2,Homo sapiens,3,2026-12-14
+F039,gene,DDIT3,DDIT3,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 24865413",2,Homo sapiens,2,2026-12-14
+F039,gene,EIF2AK3,EIF2AK3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, reaction; PMIDs 24865413",2,Homo sapiens,1,2026-12-14
+F039,gene,KCNH2,KCNH2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 28551711",2,Homo sapiens,1,2026-12-14
+F039,gene,MAOA,MAOA,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: amination, metabolic processing; PMIDs 15547048",2,Homo sapiens,1,2026-12-14
+F039,gene,MAOB,MAOB,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: amination, metabolic processing; PMIDs 15547048",2,Homo sapiens,1,2026-12-14
+F039,gene,MAP1LC3B,MAP1LC3B,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: lipidation, reaction; PMIDs 33124469",2,Homo sapiens,1,2026-12-14
+F039,gene,MAP4K4,MAP4K4,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cleavage, expression, phosphorylation, reaction; PMIDs 24865413",2,Homo sapiens,3,2026-12-14
+F039,gene,MAPK1,MAPK1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, reaction; PMIDs 24194395",2,Homo sapiens,1,2026-12-14
+F039,gene,MAPT,MAPT,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: cleavage, expression, reaction; PMIDs 33124469",2,Homo sapiens,2,2026-12-14
+F039,gene,SLC6A4,SLC6A4,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: binding, expression, reaction, response to substance; PMIDs 12955294;17042913;33124469",2,Homo sapiens,4,2026-12-14
+F039,gene,SQSTM1,SQSTM1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 33124469",2,Homo sapiens,1,2026-12-14
+F039,gene,UGT2B7,UGT2B7,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: glucuronidation, metabolic processing; PMIDs 15547048",2,Homo sapiens,1,2026-12-14
+F039,gene,VDAC1,VDAC1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 33124469",2,Homo sapiens,1,2026-12-14
+F040,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: reaction, transport; PMIDs 28597291",2,Homo sapiens,2,2026-12-14
+F040,gene,ABCG2,ABCG2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: reaction, transport; PMIDs 28597291",2,Homo sapiens,2,2026-12-14
+F040,gene,CA2,CA2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 17826101",2,Homo sapiens,1,2026-12-14
+F040,gene,CA3,CA3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 17826101",2,Homo sapiens,1,2026-12-14
+F040,gene,DRD2,DRD2,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, binding, reaction, transport; PMIDs 20361897;8032591",2,Homo sapiens,3,2026-12-14
+F040,gene,KCNH1,KCNH1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 17982510",2,Homo sapiens,1,2026-12-14
+F040,gene,PRL,PRL,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: abundance, reaction, secretion; PMIDs 2954994;7851873",2,Homo sapiens,2,2026-12-14
+F040,gene,SLC22A11,SLC22A11,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 28597291",2,Homo sapiens,1,2026-12-14
+F040,gene,SLC22A23,SLC22A23,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 28597291",2,Homo sapiens,1,2026-12-14
+F040,gene,SLC22A3,SLC22A3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: uptake; PMIDs 28597291",2,Homo sapiens,1,2026-12-14
+F040,gene,SLC6A3,SLC6A3,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: localization, reaction, uptake; PMIDs 20875051",2,Homo sapiens,2,2026-12-14
+F041,gene,ALPL,ALPL,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 29149346",2,Homo sapiens,1,2026-12-14
+F041,gene,BRCA1,BRCA1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F041,gene,CAT,CAT,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, reaction; PMIDs 19833193;32061760",2,Homo sapiens,3,2026-12-14
+F041,gene,CES2,CES2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 19249324",2,Homo sapiens,1,2026-12-14
+F041,gene,CGA,CGA,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, secretion; PMIDs 24938463",2,Homo sapiens,1,2026-12-14
+F041,gene,CYP11A1,CYP11A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 34896276",2,Homo sapiens,1,2026-12-14
+F041,gene,CYP11B1,CYP11B1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 34896276",2,Homo sapiens,1,2026-12-14
+F041,gene,CYP17A1,CYP17A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 34896276",2,Homo sapiens,1,2026-12-14
+F041,gene,CYP21A2,CYP21A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 34896276",2,Homo sapiens,1,2026-12-14
+F041,gene,ERBB2,ERBB2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F041,gene,ESR1,ESR1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding; PMIDs 32278787;33049310",2,Homo sapiens,2,2026-12-14
+F041,gene,ESR2,ESR2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F041,gene,FGFR2,FGFR2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F041,gene,HLA-G,HLA-G,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 24938463",2,Homo sapiens,1,2026-12-14
+F041,gene,HSD3B2,HSD3B2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 34896276",2,Homo sapiens,1,2026-12-14
+F041,gene,NQO1,NQO1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F041,gene,NR1H4,NR1H4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, reaction; PMIDs 25257666",2,Homo sapiens,1,2026-12-14
+F041,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, binding; PMIDs 19249324;29554630;33049310",2,Homo sapiens,3,2026-12-14
+F041,gene,NR3C1,NR3C1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, reaction; PMIDs 26647222",2,Homo sapiens,1,2026-12-14
+F041,gene,NR3C2,NR3C2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, localization, reaction; PMIDs 29149346",2,Homo sapiens,2,2026-12-14
+F041,gene,PGR,PGR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 24938463",2,Homo sapiens,1,2026-12-14
+F041,gene,PPARD,PPARD,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F041,gene,PPARG,PPARG,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F041,gene,RORA,RORA,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F041,gene,RORC,RORC,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F041,gene,SHBG,SHBG,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F041,gene,SRC,SRC,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F041,gene,STAR,STAR,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 34896276",2,Homo sapiens,2,2026-12-14
+F042,gene,AHR,AHR,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, cotreatment, reaction; PMIDs 25684042",2,Homo sapiens,2,2026-12-14
+F042,gene,AKR1C3,AKR1C3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 42242413",2,Homo sapiens,1,2026-12-14
+F042,gene,ALPL,ALPL,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 29149346",2,Homo sapiens,1,2026-12-14
+F042,gene,AR,AR,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, binding, cotreatment, reaction; PMIDs 17980950;18324785;20410157",2,Homo sapiens,6,2026-12-14
+F042,gene,BAX,BAX,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: expression, localization, reaction; PMIDs 29945211;37674036",2,Homo sapiens,3,2026-12-14
+F042,gene,BCL2,BCL2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 37674036",2,Homo sapiens,2,2026-12-14
+F042,gene,CASP3,CASP3,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: activity, cleavage, expression, reaction; PMIDs 11341974;29945211;37674036",2,Homo sapiens,6,2026-12-14
+F042,gene,CASP9,CASP9,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: expression, reaction; PMIDs 29945211;37674036",2,Homo sapiens,3,2026-12-14
+F042,gene,CAT,CAT,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding; PMIDs 28584332;32278787",2,Homo sapiens,2,2026-12-14
+F042,gene,CCND1,CCND1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 26877835",2,Homo sapiens,1,2026-12-14
+F042,gene,CEBPE,CEBPE,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 29945211",2,Homo sapiens,2,2026-12-14
+F042,gene,CES1,CES1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: hydrolysis; PMIDs 16359636",2,Homo sapiens,1,2026-12-14
+F042,gene,CES2,CES2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: hydrolysis; PMIDs 16359636",2,Homo sapiens,1,2026-12-14
+F042,gene,CSF2,CSF2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, reaction; PMIDs 37871686",2,Homo sapiens,1,2026-12-14
+F042,gene,CSF3R,CSF3R,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 29945211",2,Homo sapiens,2,2026-12-14
+F042,gene,CYCS,CYCS,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: localization, reaction; PMIDs 37674036",2,Homo sapiens,2,2026-12-14
+F042,gene,CYP19A1,CYP19A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 16996190",2,Homo sapiens,1,2026-12-14
+F042,gene,CYP2B6,CYP2B6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 22310298",2,Homo sapiens,1,2026-12-14
+F042,gene,CYP2C9,CYP2C9,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 18420780",2,Homo sapiens,1,2026-12-14
+F042,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 18420780",2,Homo sapiens,1,2026-12-14
+F042,gene,CYP2E1,CYP2E1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, hydroxylation, reaction; PMIDs 22634058",2,Homo sapiens,2,2026-12-14
+F042,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity; PMIDs 18420780;22310298;22634058",2,Homo sapiens,2,2026-12-14
+F042,gene,ESR1,ESR1,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, binding; PMIDs 15064155;16395479;20574910",2,Homo sapiens,4,2026-12-14
+F042,gene,ESR2,ESR2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F042,gene,HES1,HES1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 38582279",2,Homo sapiens,1,2026-12-14
+F042,gene,HEY2,HEY2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 38582279",2,Homo sapiens,1,2026-12-14
+F042,gene,ITGAM,ITGAM,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 29945211",2,Homo sapiens,2,2026-12-14
+F042,gene,LRRK2,LRRK2,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: binding, expression, localization, reaction; PMIDs 37674036",2,Homo sapiens,5,2026-12-14
+F042,gene,NFE2L2,NFE2L2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: localization, reaction; PMIDs 37674036",2,Homo sapiens,1,2026-12-14
+F042,gene,NOTCH2,NOTCH2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 38582279",2,Homo sapiens,1,2026-12-14
+F042,gene,NR1H4,NR1H4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, reaction; PMIDs 25257666",2,Homo sapiens,1,2026-12-14
+F042,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, binding; PMIDs 15548381;16054614;21115097",2,Homo sapiens,2,2026-12-14
+F042,gene,NR3C1,NR3C1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, reaction; PMIDs 26647222",2,Homo sapiens,1,2026-12-14
+F042,gene,NR3C2,NR3C2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, localization, reaction; PMIDs 29149346",2,Homo sapiens,2,2026-12-14
+F042,gene,PARK7,PARK7,ctd_curated_interaction,CTD,"CTD curated, 8 interaction(s); actions: expression, localization, reaction; PMIDs 37674036",2,Homo sapiens,8,2026-12-14
+F042,gene,PARP1,PARP1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: degradation, reaction; PMIDs 11341974",2,Homo sapiens,1,2026-12-14
+F042,gene,PGR,PGR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F042,gene,PPARG,PPARG,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F042,gene,PPP3CA,PPP3CA,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, response to substance; PMIDs 10898953",2,Homo sapiens,1,2026-12-14
+F042,gene,PRDX2,PRDX2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 37674036",2,Homo sapiens,1,2026-12-14
+F042,gene,PRDX3,PRDX3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 37674036",2,Homo sapiens,1,2026-12-14
+F042,gene,SHBG,SHBG,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F042,gene,SLC5A5,SLC5A5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 27979590",2,Homo sapiens,1,2026-12-14
+F042,gene,SNCA,SNCA,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: binding, expression, reaction; PMIDs 37674036",2,Homo sapiens,5,2026-12-14
+F042,gene,SOD1,SOD1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 37871686",2,Homo sapiens,2,2026-12-14
+F042,gene,SPI1,SPI1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, reaction; PMIDs 29945211",2,Homo sapiens,2,2026-12-14
+F042,gene,TP53,TP53,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 29945211",2,Homo sapiens,1,2026-12-14
+F042,gene,TXN2,TXN2,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: expression, reaction; PMIDs 37674036",2,Homo sapiens,3,2026-12-14
+F044,gene,ABCB1,ABCB1,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,6,2026-12-14
+F044,gene,ABCC1,ABCC1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,3,2026-12-14
+F044,gene,ABCC2,ABCC2,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,3,2026-12-14
+F044,gene,ABCG2,ABCG2,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,6,2026-12-14
+F044,gene,ACHE,ACHE,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, cotreatment; PMIDs 12191869",2,Homo sapiens,2,2026-12-14
+F044,gene,AK1,AK1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 19326768",2,Homo sapiens,1,2026-12-14
+F044,gene,ALB,ALB,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: reaction, uptake; PMIDs 27016408",2,Homo sapiens,2,2026-12-14
+F044,gene,ALDH1A1,ALDH1A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 40976440",2,Homo sapiens,1,2026-12-14
+F044,gene,ALDH1A2,ALDH1A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 40976440",2,Homo sapiens,1,2026-12-14
+F044,gene,AR,AR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 20410157",2,Homo sapiens,1,2026-12-14
+F044,gene,BAX,BAX,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,6,2026-12-14
+F044,gene,BBC3,BBC3,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,3,2026-12-14
+F044,gene,BCL2,BCL2,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,4,2026-12-14
+F044,gene,BIRC2,BIRC2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,1,2026-12-14
+F044,gene,CAPN1,CAPN1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 21555338",2,Homo sapiens,1,2026-12-14
+F044,gene,CASP3,CASP3,ctd_curated_interaction,CTD,"CTD curated, 7 interaction(s); actions: activity, cleavage, cotreatment, expression; PMIDs 21555338;27553674;32800223",2,Homo sapiens,7,2026-12-14
+F044,gene,CASP8,CASP8,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,2,2026-12-14
+F044,gene,CASP9,CASP9,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction; PMIDs 21555338;27553674",2,Homo sapiens,2,2026-12-14
+F044,gene,CES1,CES1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, hydrolysis, metabolic processing, reaction; PMIDs 18983829;19249324",2,Homo sapiens,3,2026-12-14
+F044,gene,CYCS,CYCS,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,2,2026-12-14
+F044,gene,CYP2B6,CYP2B6,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, hydroxylation, reaction; PMIDs 22310298;22634058",2,Homo sapiens,3,2026-12-14
+F044,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 20183062",2,Homo sapiens,1,2026-12-14
+F044,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 4 interaction(s); actions: activity, chemical synthesis, metabolic processing, reaction; PMIDs 16790556;22310298",2,Homo sapiens,4,2026-12-14
+F044,gene,EIF2S1,EIF2S1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, response to substance; PMIDs 21555338",2,Homo sapiens,1,2026-12-14
+F044,gene,GSTM1,GSTM1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,3,2026-12-14
+F044,gene,MAPK1,MAPK1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, reaction; PMIDs 22634059",2,Homo sapiens,1,2026-12-14
+F044,gene,MAPK3,MAPK3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: phosphorylation, reaction; PMIDs 22634059",2,Homo sapiens,1,2026-12-14
+F044,gene,MVP,MVP,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,3,2026-12-14
+F044,gene,NANOG,NANOG,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, expression, reaction; PMIDs 32949729",2,Homo sapiens,1,2026-12-14
+F044,gene,NR1H4,NR1H4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, reaction; PMIDs 25257666",2,Homo sapiens,1,2026-12-14
+F044,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, binding, reaction; PMIDs 19249324;21115097",2,Homo sapiens,3,2026-12-14
+F044,gene,OTX2,OTX2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, expression, reaction; PMIDs 32949729",2,Homo sapiens,1,2026-12-14
+F044,gene,PAX6,PAX6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, expression, reaction; PMIDs 32949729",2,Homo sapiens,1,2026-12-14
+F044,gene,PINK1,PINK1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: expression, localization, reaction; PMIDs 27553674",2,Homo sapiens,2,2026-12-14
+F044,gene,PMAIP1,PMAIP1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,1,2026-12-14
+F044,gene,SCN10A,SCN10A,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, reaction; PMIDs 16325806",2,Homo sapiens,5,2026-12-14
+F044,gene,SCN2A,SCN2A,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: expression, reaction; PMIDs 25358543",2,Homo sapiens,3,2026-12-14
+F044,gene,SCN3A,SCN3A,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: expression, reaction; PMIDs 25358543",2,Homo sapiens,3,2026-12-14
+F044,gene,SCN8A,SCN8A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 32387285",2,Homo sapiens,1,2026-12-14
+F044,gene,SHC1,SHC1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 28987327",2,Homo sapiens,1,2026-12-14
+F044,gene,SLC5A5,SLC5A5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: reaction, uptake; PMIDs 27979590",2,Homo sapiens,1,2026-12-14
+F044,gene,SLC6A3,SLC6A3,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction, uptake; PMIDs 16005927",2,Homo sapiens,2,2026-12-14
+F044,gene,TNF,TNF,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,1,2026-12-14
+F044,gene,TNFRSF10A,TNFRSF10A,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,2,2026-12-14
+F044,gene,TNFRSF10B,TNFRSF10B,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,3,2026-12-14
+F044,gene,TNFSF11,TNFSF11,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: phosphorylation, reaction, response to substance; PMIDs 22634059",2,Homo sapiens,3,2026-12-14
+F044,gene,TP53,TP53,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,3,2026-12-14
+F044,gene,XIAP,XIAP,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, expression, response to substance; PMIDs 32800223",2,Homo sapiens,1,2026-12-14
+F045,gene,AR,AR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, reaction; PMIDs 15064155",2,Homo sapiens,1,2026-12-14
+F045,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 21115097",2,Homo sapiens,1,2026-12-14
+F045,gene,NR1I3,NR1I3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 28927721",2,Homo sapiens,1,2026-12-14
+F046,gene,ABCG2,ABCG2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 23169446",2,Homo sapiens,1,2026-12-14
+F046,gene,AK1,AK1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 19326768",2,Homo sapiens,1,2026-12-14
+F046,gene,ALDH1A1,ALDH1A1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 40976440",2,Homo sapiens,1,2026-12-14
+F046,gene,ALDH1A2,ALDH1A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 40976440",2,Homo sapiens,1,2026-12-14
+F046,gene,ALPL,ALPL,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, expression, reaction; PMIDs 16326432;29149346",2,Homo sapiens,2,2026-12-14
+F046,gene,AR,AR,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, reaction; PMIDs 16621434;17980950;20410157",2,Homo sapiens,3,2026-12-14
+F046,gene,CABP5,CABP5,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 25622337",2,Homo sapiens,1,2026-12-14
+F046,gene,CAT,CAT,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F046,gene,CES1,CES1,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: hydrolysis; PMIDs 16359636;16387282;18983829",2,Homo sapiens,2,2026-12-14
+F046,gene,CES2,CES2,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: hydrolysis, metabolic processing; PMIDs 16359636;16387282;18983829",2,Homo sapiens,3,2026-12-14
+F046,gene,CPT1A,CPT1A,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 30738135",2,Homo sapiens,1,2026-12-14
+F046,gene,CYP2B6,CYP2B6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 21924250",2,Homo sapiens,1,2026-12-14
+F046,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: metabolic processing; PMIDs 24548679",2,Homo sapiens,1,2026-12-14
+F046,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, chemical synthesis, expression, metabolic processing; PMIDs 16790556;21924250;24548679",2,Homo sapiens,5,2026-12-14
+F046,gene,DDIT3,DDIT3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 30738135",2,Homo sapiens,1,2026-12-14
+F046,gene,ERBB2,ERBB2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 11222871",2,Homo sapiens,1,2026-12-14
+F046,gene,ESR1,ESR1,ctd_curated_interaction,CTD,"CTD curated, 5 interaction(s); actions: activity, binding; PMIDs 15064155;16395479;20574910",2,Homo sapiens,5,2026-12-14
+F046,gene,ESR2,ESR2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F046,gene,FAS,FAS,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 30738135",2,Homo sapiens,1,2026-12-14
+F046,gene,INS,INS,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: cotreatment, phosphorylation, reaction; PMIDs 28866332",2,Homo sapiens,2,2026-12-14
+F046,gene,KLF10,KLF10,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 25622337",2,Homo sapiens,1,2026-12-14
+F046,gene,MAPK1,MAPK1,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: cotreatment, phosphorylation, reaction; PMIDs 28866332;30205134",2,Homo sapiens,6,2026-12-14
+F046,gene,MAPK3,MAPK3,ctd_curated_interaction,CTD,"CTD curated, 6 interaction(s); actions: cotreatment, phosphorylation, reaction; PMIDs 28866332;30205134",2,Homo sapiens,6,2026-12-14
+F046,gene,MED1,MED1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 31312845",2,Homo sapiens,1,2026-12-14
+F046,gene,NANOG,NANOG,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, expression, reaction; PMIDs 32949729",2,Homo sapiens,1,2026-12-14
+F046,gene,NCOA1,NCOA1,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: binding, reaction; PMIDs 21924250;31312845",2,Homo sapiens,3,2026-12-14
+F046,gene,NCOA3,NCOA3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding, reaction; PMIDs 31312845",2,Homo sapiens,1,2026-12-14
+F046,gene,NR1H4,NR1H4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 30738135",2,Homo sapiens,1,2026-12-14
+F046,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 3 interaction(s); actions: activity, binding, expression; PMIDs 16565514;19249324;21115097",2,Homo sapiens,3,2026-12-14
+F046,gene,NR1I3,NR1I3,ctd_curated_interaction,CTD,"CTD curated, 9 interaction(s); actions: activity, binding, reaction; PMIDs 21924250;26187274;28927721",2,Homo sapiens,9,2026-12-14
+F046,gene,NR3C2,NR3C2,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, localization, reaction; PMIDs 29149346",2,Homo sapiens,2,2026-12-14
+F046,gene,NR4A2,NR4A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 31175960",2,Homo sapiens,1,2026-12-14
+F046,gene,PGR,PGR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 16326432",2,Homo sapiens,1,2026-12-14
+F046,gene,PPARA,PPARA,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 30738135",2,Homo sapiens,1,2026-12-14
+F046,gene,PPARG,PPARG,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F046,gene,PREX1,PREX1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: response to substance; PMIDs 25622337",2,Homo sapiens,1,2026-12-14
+F046,gene,SLC6A3,SLC6A3,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: activity, reaction, uptake; PMIDs 16005927",2,Homo sapiens,2,2026-12-14
+F046,gene,THRB,THRB,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F047,gene,ESR1,ESR1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F047,gene,NR1H4,NR1H4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, reaction; PMIDs 25257666",2,Homo sapiens,1,2026-12-14
+F047,gene,NR1I3,NR1I3,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, localization; PMIDs 30247703",2,Homo sapiens,1,2026-12-14
+F047,gene,TFF1,TFF1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 10064545",2,Homo sapiens,1,2026-12-14
+F047,gene,VDR,VDR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: binding; PMIDs 32278787",2,Homo sapiens,1,2026-12-14
+F048,gene,CYP1A2,CYP1A2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, degradation; PMIDs 41062045",2,Homo sapiens,1,2026-12-14
+F048,gene,CYP2C19,CYP2C19,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, degradation; PMIDs 41062045",2,Homo sapiens,1,2026-12-14
+F048,gene,CYP2C9,CYP2C9,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, degradation; PMIDs 41062045",2,Homo sapiens,1,2026-12-14
+F048,gene,CYP2D6,CYP2D6,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, degradation; PMIDs 41062045",2,Homo sapiens,1,2026-12-14
+F048,gene,CYP3A4,CYP3A4,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: cotreatment, degradation; PMIDs 41062045",2,Homo sapiens,1,2026-12-14
+F048,gene,GLI1,GLI1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31642701",2,Homo sapiens,1,2026-12-14
+F048,gene,LTA4H,LTA4H,ctd_curated_interaction,CTD,"CTD curated, 2 interaction(s); actions: chemical synthesis, hydrolysis, reaction; PMIDs 2827578",2,Homo sapiens,2,2026-12-14
+F048,gene,SHH,SHH,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: expression, reaction; PMIDs 31642701",2,Homo sapiens,1,2026-12-14
+F049,gene,AR,AR,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding, cotreatment, reaction; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F049,gene,ESR1,ESR1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F049,gene,ESR2,ESR2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F049,gene,NR1I2,NR1I2,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F049,gene,PPARG,PPARG,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity, binding; PMIDs 33049310",2,Homo sapiens,1,2026-12-14
+F049,gene,XBP1,XBP1,ctd_curated_interaction,CTD,"CTD curated, 1 interaction(s); actions: activity; PMIDs 20143881",2,Homo sapiens,1,2026-12-14

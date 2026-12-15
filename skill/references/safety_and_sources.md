@@ -1,0 +1,28 @@
+# Safety scope and source rules
+
+## Scope
+The project analyses public databases and literature. It does not request, and the report must not contain:
+purchase, synthesis, handling, administration or self-experimentation instructions for controlled substances;
+doses; or searches for combinations intended to increase toxicity. Interaction candidates are computational
+hypotheses. They are not therapeutics, clinically validated antidotes, or guidance for treating poisoning or
+choosing medication.
+
+## Wording rules
+- Use: "candidate", "hypothesis", "may", "is consistent with", "shares targets with".
+- Avoid: "proves", "dangerous mixture", "safe", "antidote", "recommended combination".
+- Separate observed facts (database records) from computational predictions (scores, STRING neighbours).
+- Direction (stronger vs weaker effect) is stated only from the `direction_verdict` column of `final_pairs.csv` or a mechanism note there, and always as a hypothesis. Where `direction_caveat` or `class_caveat` is filled in, repeat it; where the verdict rests on genes whose direction is unknown, say so.
+
+## Mandatory disclaimer (put in Limitations, verbatim or very close)
+"These results are computational hypotheses derived from public databases. They do not establish clinical
+effects, are not validated antidotes or therapies, and must not be used for medical decisions or for responding
+to poisoning."
+
+## Allowed sources
+Peer-reviewed papers; official institutions (FDA, EMA, OECD, NIH/NLM/NCBI, EMBL-EBI, INCB, WHO); the databases
+listed in `db_descriptions.md`. Not allowed: blogs, forums, news, or any claim without a traceable source.
+When a blog points to a primary source, cite the primary source only.
+
+## INCB list caveats to mention if relevant
+List rows are not unique compounds; INCB lists differ from national legal lists and from all clinically used
+psychiatric drugs; unmatched or ambiguous PubChem links were excluded rather than guessed.

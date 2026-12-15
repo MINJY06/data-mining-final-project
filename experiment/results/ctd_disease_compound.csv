@@ -1,0 +1,661 @@
+variant,disease,compound_id,name,n_targets,n_in_disease,genes,expected,p,q
+profiles_only,Opioid-Related Disorders,F001,cocaine,5,0,,0.07,1.0,1.0
+profiles_only,Opioid-Related Disorders,F002,codeine,6,1,OPRM1,0.08,0.07826549422697657,0.26088498075658856
+profiles_only,Opioid-Related Disorders,F003,dextropropoxyphene,6,1,OPRM1,0.08,0.07826549422697657,0.26088498075658856
+profiles_only,Opioid-Related Disorders,F004,fentanyl,17,1,OPRM1,0.23,0.209718073155482,0.4683024934539889
+profiles_only,Opioid-Related Disorders,F005,levorphanol,13,2,GRIN2A;OPRM1,0.17,0.009992630506199226,0.09920621268265774
+profiles_only,Opioid-Related Disorders,F006,methadone,7,1,OPRM1,0.09,0.09084890044913392,0.2862362616890521
+profiles_only,Opioid-Related Disorders,F007,pethidine,6,1,OPRM1,0.08,0.07826549422697657,0.26088498075658856
+profiles_only,Opioid-Related Disorders,F008,2c-b,17,1,DRD2,0.23,0.209718073155482,0.4683024934539889
+profiles_only,Opioid-Related Disorders,F009,GHB,2,0,,0.03,1.0,1.0
+profiles_only,Opioid-Related Disorders,F010,LSD (lysergide),28,1,DRD2,0.37,0.32658231680700317,0.6312095198790818
+profiles_only,Opioid-Related Disorders,F011,MDA (tenamfetamine),11,0,,0.15,1.0,1.0
+profiles_only,Opioid-Related Disorders,F012,alprazolam,15,1,GABRA2,0.2,0.1869362644092729,0.4573972427035401
+profiles_only,Opioid-Related Disorders,F013,amineptine,4,0,,0.05,1.0,1.0
+profiles_only,Opioid-Related Disorders,F014,amphetamine,8,0,,0.11,1.0,1.0
+profiles_only,Opioid-Related Disorders,F015,carisoprodol,8,0,,0.11,1.0,1.0
+profiles_only,Opioid-Related Disorders,F016,diazepam,25,1,GABRA2,0.33,0.2960921767458096,0.5870793159615191
+profiles_only,Opioid-Related Disorders,F017,dmt,18,0,,0.24,1.0,1.0
+profiles_only,Opioid-Related Disorders,F018,mazindol,7,0,,0.09,1.0,1.0
+profiles_only,Opioid-Related Disorders,F019,mdma,15,0,,0.2,1.0,1.0
+profiles_only,Opioid-Related Disorders,F020,mescaline,8,0,,0.11,1.0,1.0
+profiles_only,Opioid-Related Disorders,F021,nordazepam,3,0,,0.04,1.0,1.0
+profiles_only,Opioid-Related Disorders,F022,oxazepam,4,0,,0.05,1.0,1.0
+profiles_only,Opioid-Related Disorders,F024,phencyclidine,12,1,GRIN2A,0.16,0.15184443270232592,0.40809633294402925
+profiles_only,Opioid-Related Disorders,F025,phenobarbital,2,0,,0.03,1.0,1.0
+profiles_only,Opioid-Related Disorders,F027,psilocin,23,0,,0.31,1.0,1.0
+profiles_only,Opioid-Related Disorders,F028,zolpidem,13,1,GABRA2,0.17,0.1636654162186698,0.4129944584784765
+profiles_only,Opioid-Related Disorders,F029,aripiprazole,64,2,DRD2;OPRM1,0.86,0.20177771213662665,0.4683024934539889
+profiles_only,Opioid-Related Disorders,F030,chlorpromazine,98,3,DRD2;GRIN2A;OPRM1,1.31,0.10473530987099706,0.3128457307834977
+profiles_only,Opioid-Related Disorders,F031,citalopram,22,0,,0.29,1.0,1.0
+profiles_only,Opioid-Related Disorders,F032,clozapine,66,1,DRD2,0.88,0.6333530226147674,0.9759162707362171
+profiles_only,Opioid-Related Disorders,F033,fluoxetine,44,1,DRD2,0.59,0.4728194895980132,0.773147048732492
+profiles_only,Opioid-Related Disorders,F034,fluvoxamine,17,0,,0.23,1.0,1.0
+profiles_only,Opioid-Related Disorders,F035,haloperidol,76,2,DRD2;OPRM1,1.02,0.26811004707123764,0.5457107152777404
+profiles_only,Opioid-Related Disorders,F036,mianserin,38,1,DRD2,0.51,0.4211077804599835,0.749207038865367
+profiles_only,Opioid-Related Disorders,F037,paroxetine,40,1,OPRM1,0.54,0.43874923507255,0.7557185902900723
+profiles_only,Opioid-Related Disorders,F038,phenelzine,19,0,,0.25,1.0,1.0
+profiles_only,Opioid-Related Disorders,F039,sertraline,39,1,OPRM1,0.52,0.42997969187055846,0.749207038865367
+profiles_only,Opioid-Related Disorders,F040,sulpiride,16,1,DRD2,0.21,0.1983878663190014,0.4683024934539889
+profiles_only,Opioid-Related Disorders,F041,bifenthrin,18,0,,0.24,1.0,1.0
+profiles_only,Opioid-Related Disorders,F042,cypermethrin,25,0,,0.33,1.0,1.0
+profiles_only,Opioid-Related Disorders,F044,deltamethrin,25,0,,0.33,1.0,1.0
+profiles_only,Opioid-Related Disorders,F045,etofenprox,14,0,,0.19,1.0,1.0
+profiles_only,Opioid-Related Disorders,F046,permethrin,18,0,,0.24,1.0,1.0
+profiles_only,Opioid-Related Disorders,F047,phenothrin,11,0,,0.15,1.0,1.0
+profiles_only,Opioid-Related Disorders,F048,piperonyl butoxide,29,0,,0.39,1.0,1.0
+profiles_only,Opioid-Related Disorders,F049,prallethrin,19,0,,0.25,1.0,1.0
+profiles_only,Substance-Related Disorders,F001,cocaine,5,3,SIGMAR1;SLC6A3;SLC6A4,0.92,0.04489190269855277,0.20245367883661053
+profiles_only,Substance-Related Disorders,F002,codeine,6,3,OPRK1;OPRM1;PDE4D,1.1,0.07813785869088054,0.26088498075658856
+profiles_only,Substance-Related Disorders,F003,dextropropoxyphene,6,4,HRH2;HTR2A;OPRK1;OPRM1,1.1,0.011645946706225038,0.09920621268265774
+profiles_only,Substance-Related Disorders,F004,fentanyl,17,7,ABCB1;DRD4;GHSR;OPRD1;OPRK1;OPRM1;SIGMAR1,3.13,0.021145405646810573,0.13895552282189805
+profiles_only,Substance-Related Disorders,F005,levorphanol,13,6,GRIN1;GRIN2A;OPRD1;OPRK1;OPRM1;SLC6A4,2.39,0.0179019147613697,0.12477092106409186
+profiles_only,Substance-Related Disorders,F006,methadone,7,6,ABCB1;CYP2B6;DRD3;OPRD1;OPRK1;OPRM1,1.29,0.00018423622440897253,0.014124777204687895
+profiles_only,Substance-Related Disorders,F007,pethidine,6,4,OPRD1;OPRK1;OPRM1;SLC6A4,1.1,0.011645946706225038,0.09920621268265774
+profiles_only,Substance-Related Disorders,F008,2c-b,17,6,DRD2;HTR1A;HTR1B;HTR2A;HTR2C;HTR6,3.13,0.07000844831908189,0.2555863986252196
+profiles_only,Substance-Related Disorders,F009,GHB,2,1,CAMK2A,0.37,0.3345603914614711,0.6359412399680856
+profiles_only,Substance-Related Disorders,F010,LSD (lysergide),28,12,CYP2D6;DRD1;DRD2;DRD3;DRD4;ESR1;HRH1;HTR1A;HTR1B;HTR2A;HTR2C;HTR6,5.15,0.001388348003788477,0.0456171486959071
+profiles_only,Substance-Related Disorders,F011,MDA (tenamfetamine),11,5,HTR1A;HTR2A;HTR2C;SLC6A3;SLC6A4,2.02,0.03354263436688012,0.1794140907995913
+profiles_only,Substance-Related Disorders,F012,alprazolam,15,6,CNR1;ESR1;GABRA2;GABRG2;NR3C1;OPRK1,2.76,0.038423429125665154,0.18411226456047888
+profiles_only,Substance-Related Disorders,F013,amineptine,4,2,HTR2C;SLC6A3,0.74,0.15554448075603605,0.41120954682630223
+profiles_only,Substance-Related Disorders,F014,amphetamine,8,1,CYP2A6,1.47,0.8075102877665427,1.0
+profiles_only,Substance-Related Disorders,F015,carisoprodol,8,2,ABCB1;CYP2D6,1.47,0.45014542117278217,0.7557185902900723
+profiles_only,Substance-Related Disorders,F016,diazepam,25,4,ESR1;GABRA2;GABRG2;OPRK1,4.6,0.71156225241479,1.0
+profiles_only,Substance-Related Disorders,F017,dmt,18,7,DRD1;HTR1A;HTR2A;HTR2C;HTR6;SIGMAR1;SLC6A4,3.31,0.02963579249412013,0.17040580684119075
+profiles_only,Substance-Related Disorders,F018,mazindol,7,5,CYP2D6;HRH1;SIGMAR1;SLC6A3;SLC6A4,1.29,0.0027954874318169725,0.053580175776491976
+profiles_only,Substance-Related Disorders,F019,mdma,15,6,CHRM5;CYP2D6;HTR2A;HTR2C;SLC6A3;SLC6A4,2.76,0.038423429125665154,0.18411226456047888
+profiles_only,Substance-Related Disorders,F020,mescaline,8,3,HTR1A;HTR2A;HTR2C,1.47,0.16635567417185468,0.4129944584784765
+profiles_only,Substance-Related Disorders,F021,nordazepam,3,2,CNR1;OPRK1,0.55,0.0881012771879419,0.28539850356657237
+profiles_only,Substance-Related Disorders,F022,oxazepam,4,1,ESR1,0.74,0.5585384378789691,0.8798893199463211
+profiles_only,Substance-Related Disorders,F024,phencyclidine,12,6,CYP2B6;GRIN1;GRIN2A;SIGMAR1;SLC6A3;SLC6A4,2.21,0.011241565745538435,0.09920621268265774
+profiles_only,Substance-Related Disorders,F025,phenobarbital,2,1,DRD3,0.37,0.3345603914614711,0.6359412399680856
+profiles_only,Substance-Related Disorders,F027,psilocin,23,10,ADORA2A;CYP2D6;DRD1;DRD3;HTR1A;HTR1B;HTR2A;HTR2C;HTR6;SLC6A4,4.23,0.003334468310832623,0.058994439345500256
+profiles_only,Substance-Related Disorders,F028,zolpidem,13,2,GABRA2;GABRG2,2.39,0.7265701452264167,1.0
+profiles_only,Substance-Related Disorders,F029,aripiprazole,64,19,ABCB1;CHRM2;CYP2D6;DRD1;DRD2;DRD3;DRD4;HRH1;HRH2;HTR1A;HTR1B;HTR2A;HTR2C;HTR3A;HTR6;OPRM1;SLC6A3;SLC6A4;TACR1,11.77,0.008986280989265029,0.09920621268265774
+profiles_only,Substance-Related Disorders,F030,chlorpromazine,98,26,ABCB1;CALM1;CALM2;CHRM2;CHRM5;CYP2D6;DRD1;DRD2;DRD3;DRD4;FOS;GRIN1;GRIN2A;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR6;OPRD1;OPRK1;OPRM1;SIGMAR1;SLC6A3;SLC6A4;SMAD3,18.03,0.00971184968587056,0.09920621268265774
+profiles_only,Substance-Related Disorders,F031,citalopram,22,10,CHRM2;COMT;DRD1;DRD3;HRH1;HRH2;HTR2A;HTR2C;SIGMAR1;SLC6A4,4.05,0.00220202066229076,0.04945562923049896
+profiles_only,Substance-Related Disorders,F032,clozapine,66,21,CHRM2;CHRM5;CYP2D6;DRD1;DRD2;DRD3;DRD4;HRH1;HRH2;HTR1A;HTR1B;HTR2A;HTR2C;HTR3A;HTR6;NR3C1;OPRD1;OPRK1;SIGMAR1;SLC6A4;SMAD3,12.14,0.0019440301882463445,0.04945562923049896
+profiles_only,Substance-Related Disorders,F033,fluoxetine,44,19,ACHE;CCKBR;CHRM5;CNR1;CYP2D6;DRD1;DRD2;FOS;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR6;OPRK1;SIGMAR1;SLC6A3;SLC6A4;SMAD3,8.09,2.671775724778935e-05,0.005487704359739602
+profiles_only,Substance-Related Disorders,F034,fluvoxamine,17,4,CYP2D6;SIGMAR1;SLC6A3;SLC6A4,3.13,0.3830554640420274,0.7048220538373304
+profiles_only,Substance-Related Disorders,F035,haloperidol,76,23,ABCB1;BCHE;CHRM2;CHRM5;CXCL8;CYP2D6;DRD1;DRD2;DRD3;DRD4;ESR1;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR6;NR3C1;OPRM1;SIGMAR1;SLC6A3;SLC6A4;TACR1,13.98,0.0023652692240673416,0.04945562923049896
+profiles_only,Substance-Related Disorders,F036,mianserin,38,17,CHRM2;CHRM5;CNR1;CYP2D6;DRD1;DRD2;DRD3;DRD4;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR3A;HTR6;OPRK1;SLC6A4,6.99,4.7719168345561756e-05,0.005487704359739602
+profiles_only,Substance-Related Disorders,F037,paroxetine,40,15,CHRM2;CHRM5;CNR1;CYP2D6;HRH2;HTR2A;HTR6;MPO;OPRD1;OPRK1;OPRM1;SIGMAR1;SLC6A3;SLC6A4;TACR1,7.36,0.0016827115129891337,0.0483779559984376
+profiles_only,Substance-Related Disorders,F038,phenelzine,19,4,CYP2D6;HTR1A;SLC6A3;SLC6A4,3.49,0.4754666600607281,0.773147048732492
+profiles_only,Substance-Related Disorders,F039,sertraline,39,12,ABCB1;CHRM2;CHRM5;CYP2D6;DRD1;HTR2A;HTR2C;OPRK1;OPRM1;SIGMAR1;SLC6A3;SLC6A4,7.17,0.03227482621322629,0.17674309592957255
+profiles_only,Substance-Related Disorders,F040,sulpiride,16,3,DRD2;DRD3;DRD4,2.94,0.5912649897185152,0.9251084873146835
+profiles_only,Substance-Related Disorders,F041,bifenthrin,18,2,CXCL8;CYP2B6,3.31,0.877589158308539,1.0
+profiles_only,Substance-Related Disorders,F042,cypermethrin,25,8,CYP2B6;CYP2D6;ESR1;MMP2;PPARA;PPARD;SLC6A3;TNF,4.6,0.06480939954191191,0.2471629575821457
+profiles_only,Substance-Related Disorders,F044,deltamethrin,25,4,COL3A1;CYP2D6;SLC6A3;TGFB1,4.6,0.71156225241479,1.0
+profiles_only,Substance-Related Disorders,F045,etofenprox,14,4,ABCB1;CYP2B6;PLAT;TNF,2.58,0.24443612545420607,0.5157826500409852
+profiles_only,Substance-Related Disorders,F046,permethrin,18,4,COL3A1;CYP2B6;ESR1;IL6,3.31,0.42967583402632714,0.749207038865367
+profiles_only,Substance-Related Disorders,F047,phenothrin,11,2,COL3A1;PLAT,2.02,0.6327510864431833,0.9759162707362171
+profiles_only,Substance-Related Disorders,F048,piperonyl butoxide,29,4,ABCB1;CYP2B6;CYP2D6;NR3C1,5.33,0.8209957910805736,1.0
+profiles_only,Substance-Related Disorders,F049,prallethrin,19,2,CYP2B6;SMAD1,3.49,0.8967251925939602,1.0
+profiles_only,Major Depressive Disorder,F001,cocaine,5,1,SLC6A4,0.07,0.06555191483700386,0.2471629575821457
+profiles_only,Major Depressive Disorder,F002,codeine,6,0,,0.08,1.0,1.0
+profiles_only,Major Depressive Disorder,F003,dextropropoxyphene,6,1,HTR2A,0.08,0.07826549422697657,0.26088498075658856
+profiles_only,Major Depressive Disorder,F004,fentanyl,17,0,,0.23,1.0,1.0
+profiles_only,Major Depressive Disorder,F005,levorphanol,13,1,SLC6A4,0.17,0.1636654162186698,0.4129944584784765
+profiles_only,Major Depressive Disorder,F006,methadone,7,0,,0.09,1.0,1.0
+profiles_only,Major Depressive Disorder,F007,pethidine,6,1,SLC6A4,0.08,0.07826549422697657,0.26088498075658856
+profiles_only,Major Depressive Disorder,F008,2c-b,17,1,HTR2A,0.23,0.209718073155482,0.4683024934539889
+profiles_only,Major Depressive Disorder,F009,GHB,2,0,,0.03,1.0,1.0
+profiles_only,Major Depressive Disorder,F010,LSD (lysergide),28,1,HTR2A,0.37,0.32658231680700317,0.6312095198790818
+profiles_only,Major Depressive Disorder,F011,MDA (tenamfetamine),11,2,HTR2A;SLC6A4,0.15,0.007110991937370695,0.09920621268265774
+profiles_only,Major Depressive Disorder,F012,alprazolam,15,0,,0.2,1.0,1.0
+profiles_only,Major Depressive Disorder,F013,amineptine,4,0,,0.05,1.0,1.0
+profiles_only,Major Depressive Disorder,F014,amphetamine,8,0,,0.11,1.0,1.0
+profiles_only,Major Depressive Disorder,F015,carisoprodol,8,0,,0.11,1.0,1.0
+profiles_only,Major Depressive Disorder,F016,diazepam,25,0,,0.33,1.0,1.0
+profiles_only,Major Depressive Disorder,F017,dmt,18,2,HTR2A;SLC6A4,0.24,0.019153636895101737,0.12956872017274704
+profiles_only,Major Depressive Disorder,F018,mazindol,7,1,SLC6A4,0.09,0.09084890044913392,0.2862362616890521
+profiles_only,Major Depressive Disorder,F019,mdma,15,2,HTR2A;SLC6A4,0.2,0.01332834933651975,0.10398962552760811
+profiles_only,Major Depressive Disorder,F020,mescaline,8,1,HTR2A,0.11,0.10330302510051566,0.3128457307834977
+profiles_only,Major Depressive Disorder,F021,nordazepam,3,0,,0.04,1.0,1.0
+profiles_only,Major Depressive Disorder,F022,oxazepam,4,0,,0.05,1.0,1.0
+profiles_only,Major Depressive Disorder,F024,phencyclidine,12,1,SLC6A4,0.16,0.15184443270232592,0.40809633294402925
+profiles_only,Major Depressive Disorder,F025,phenobarbital,2,0,,0.03,1.0,1.0
+profiles_only,Major Depressive Disorder,F027,psilocin,23,2,HTR2A;SLC6A4,0.31,0.0309424034256249,0.1735793362900909
+profiles_only,Major Depressive Disorder,F028,zolpidem,13,0,,0.17,1.0,1.0
+profiles_only,Major Depressive Disorder,F029,aripiprazole,64,2,HTR2A;SLC6A4,0.86,0.20177771213662665,0.4683024934539889
+profiles_only,Major Depressive Disorder,F030,chlorpromazine,98,3,CACNA1C;HTR2A;SLC6A4,1.31,0.10473530987099706,0.3128457307834977
+profiles_only,Major Depressive Disorder,F031,citalopram,22,2,HTR2A;SLC6A4,0.29,0.02838434717629349,0.17040580684119075
+profiles_only,Major Depressive Disorder,F032,clozapine,66,3,CACNA1C;HTR2A;SLC6A4,0.88,0.034875844621978264,0.1823055514330682
+profiles_only,Major Depressive Disorder,F033,fluoxetine,44,3,CACNA1C;HTR2A;SLC6A4,0.59,0.010763417679087362,0.09920621268265774
+profiles_only,Major Depressive Disorder,F034,fluvoxamine,17,1,SLC6A4,0.23,0.209718073155482,0.4683024934539889
+profiles_only,Major Depressive Disorder,F035,haloperidol,76,3,CACNA1C;HTR2A;SLC6A4,1.02,0.05196348572479301,0.21730184939458894
+profiles_only,Major Depressive Disorder,F036,mianserin,38,2,HTR2A;SLC6A4,0.51,0.08005499995578783,0.2630378569975886
+profiles_only,Major Depressive Disorder,F037,paroxetine,40,4,CACNA1C;HTR2A;MPO;SLC6A4,0.54,0.00028001049302479126,0.016100603348925498
+profiles_only,Major Depressive Disorder,F038,phenelzine,19,1,SLC6A4,0.25,0.2320177423766569,0.49872972660402887
+profiles_only,Major Depressive Disorder,F039,sertraline,39,3,CACNA1C;HTR2A;SLC6A4,0.52,0.007532282262366886,0.09920621268265774
+profiles_only,Major Depressive Disorder,F040,sulpiride,16,0,,0.21,1.0,1.0
+profiles_only,Major Depressive Disorder,F041,bifenthrin,18,0,,0.24,1.0,1.0
+profiles_only,Major Depressive Disorder,F042,cypermethrin,25,0,,0.33,1.0,1.0
+profiles_only,Major Depressive Disorder,F044,deltamethrin,25,0,,0.33,1.0,1.0
+profiles_only,Major Depressive Disorder,F045,etofenprox,14,0,,0.19,1.0,1.0
+profiles_only,Major Depressive Disorder,F046,permethrin,18,0,,0.24,1.0,1.0
+profiles_only,Major Depressive Disorder,F047,phenothrin,11,0,,0.15,1.0,1.0
+profiles_only,Major Depressive Disorder,F048,piperonyl butoxide,29,0,,0.39,1.0,1.0
+profiles_only,Major Depressive Disorder,F049,prallethrin,19,0,,0.25,1.0,1.0
+profiles_only,Schizophrenia,F001,cocaine,5,2,SLC6A3;SLC6A4,0.43,0.06183360387017289,0.24471966132669065
+profiles_only,Schizophrenia,F002,codeine,6,0,,0.52,1.0,1.0
+profiles_only,Schizophrenia,F003,dextropropoxyphene,6,1,HTR2A,0.52,0.4234370634938409,0.749207038865367
+profiles_only,Schizophrenia,F004,fentanyl,17,2,DRD4;MAOB,1.48,0.4462323187563271,0.7557185902900723
+profiles_only,Schizophrenia,F005,levorphanol,13,3,GRIN2B;GRIN2D;SLC6A4,1.13,0.0929351884316153,0.28885261269285833
+profiles_only,Schizophrenia,F006,methadone,7,1,DRD3,0.61,0.474599644890292,0.773147048732492
+profiles_only,Schizophrenia,F007,pethidine,6,1,SLC6A4,0.52,0.4234370634938409,0.749207038865367
+profiles_only,Schizophrenia,F008,2c-b,17,4,DRD2;HTR2A;HTR6;HTR7,1.48,0.04902025022973822,0.21201683129352725
+profiles_only,Schizophrenia,F009,GHB,2,0,,0.17,1.0,1.0
+profiles_only,Schizophrenia,F010,LSD (lysergide),28,8,DRD1;DRD2;DRD3;DRD4;HRH1;HTR2A;HTR6;HTR7,2.43,0.001059150323246565,0.040600762391118324
+profiles_only,Schizophrenia,F011,MDA (tenamfetamine),11,4,HTR2A;HTR7;SLC6A3;SLC6A4,0.96,0.009826434291591624,0.09920621268265774
+profiles_only,Schizophrenia,F012,alprazolam,15,3,CNR1;GABRB2;NR3C1,1.3,0.13145483139929093,0.3719740751116165
+profiles_only,Schizophrenia,F013,amineptine,4,1,SLC6A3,0.35,0.30636820336265913,0.602262280114629
+profiles_only,Schizophrenia,F014,amphetamine,8,0,,0.7,1.0,1.0
+profiles_only,Schizophrenia,F015,carisoprodol,8,0,,0.7,1.0,1.0
+profiles_only,Schizophrenia,F016,diazepam,25,3,GABRA6;GABRB2;GABRD,2.17,0.37324342227022705,0.6923063477592921
+profiles_only,Schizophrenia,F017,dmt,18,5,DRD1;HTR2A;HTR6;HTR7;SLC6A4,1.57,0.01311886189942845,0.10398962552760811
+profiles_only,Schizophrenia,F018,mazindol,7,3,HRH1;SLC6A3;SLC6A4,0.61,0.016236369021341183,0.11669890234088975
+profiles_only,Schizophrenia,F019,mdma,15,3,HTR2A;SLC6A3;SLC6A4,1.3,0.13145483139929093,0.3719740751116165
+profiles_only,Schizophrenia,F020,mescaline,8,1,HTR2A,0.7,0.5213818682904712,0.8270195152193681
+profiles_only,Schizophrenia,F021,nordazepam,3,1,CNR1,0.26,0.23957403035313743,0.5102039535298297
+profiles_only,Schizophrenia,F022,oxazepam,4,0,,0.35,1.0,1.0
+profiles_only,Schizophrenia,F024,phencyclidine,12,4,GRIN2B;GRIN2D;SLC6A3;SLC6A4,1.04,0.013860511522389804,0.10398962552760811
+profiles_only,Schizophrenia,F025,phenobarbital,2,1,DRD3,0.17,0.16661803326524657,0.4129944584784765
+profiles_only,Schizophrenia,F027,psilocin,23,6,DRD1;DRD3;HTR2A;HTR6;HTR7;SLC6A4,2.0,0.008722108593808463,0.09920621268265774
+profiles_only,Schizophrenia,F028,zolpidem,13,1,GABRB2,1.13,0.701273822977156,1.0
+profiles_only,Schizophrenia,F029,aripiprazole,64,10,DRD1;DRD2;DRD3;DRD4;HRH1;HTR2A;HTR6;HTR7;SLC6A3;SLC6A4,5.57,0.02949497784818495,0.17040580684119075
+profiles_only,Schizophrenia,F030,chlorpromazine,98,13,DRD1;DRD2;DRD3;DRD4;GRIN2B;GRIN2D;HRH1;HTR2A;HTR6;HTR7;SLC6A3;SLC6A4;TP53,8.52,0.043658612839655934,0.20082961906241728
+profiles_only,Schizophrenia,F031,citalopram,22,6,COMT;DRD1;DRD3;HRH1;HTR2A;SLC6A4,1.91,0.006857650755438501,0.09920621268265774
+profiles_only,Schizophrenia,F032,clozapine,66,10,DRD1;DRD2;DRD3;DRD4;HRH1;HTR2A;HTR6;HTR7;NR3C1;SLC6A4,5.74,0.03643882745267625,0.18411226456047888
+profiles_only,Schizophrenia,F033,fluoxetine,44,8,CNR1;DRD1;DRD2;HRH1;HTR2A;HTR6;SLC6A3;SLC6A4,3.83,0.02303811741063358,0.14718797234571454
+profiles_only,Schizophrenia,F034,fluvoxamine,17,2,SLC6A3;SLC6A4,1.48,0.4462323187563271,0.7557185902900723
+profiles_only,Schizophrenia,F035,haloperidol,76,13,DRD1;DRD2;DRD3;DRD4;GRIN2B;HRH1;HTR2A;HTR6;HTR7;IL1B;NR3C1;SLC6A3;SLC6A4,6.61,0.004165789143702236,0.06843796450367959
+profiles_only,Schizophrenia,F036,mianserin,38,10,CNR1;DRD1;DRD2;DRD3;DRD4;HRH1;HTR2A;HTR6;HTR7;SLC6A4,3.3,0.0004136699961940782,0.019028819824927597
+profiles_only,Schizophrenia,F037,paroxetine,40,6,CNR1;HTR2A;HTR6;MTOR;SLC6A3;SLC6A4,3.48,0.11484497508712839,0.33435878822834847
+profiles_only,Schizophrenia,F038,phenelzine,19,3,MAOB;SLC6A3;SLC6A4,1.65,0.22175059751673548,0.4857394040842778
+profiles_only,Schizophrenia,F039,sertraline,39,4,DRD1;HTR2A;SLC6A3;SLC6A4,3.39,0.44835827198729394,0.7557185902900723
+profiles_only,Schizophrenia,F040,sulpiride,16,3,DRD2;DRD3;DRD4,1.39,0.15259254188341964,0.40809633294402925
+profiles_only,Schizophrenia,F041,bifenthrin,18,0,,1.57,1.0,1.0
+profiles_only,Schizophrenia,F042,cypermethrin,25,4,CCL2;HTR7;SLC6A3;TNF,2.17,0.15979796874003083,0.4129944584784765
+profiles_only,Schizophrenia,F044,deltamethrin,25,3,CCL2;COL3A1;SLC6A3,2.17,0.37324342227022705,0.6923063477592921
+profiles_only,Schizophrenia,F045,etofenprox,14,1,TNF,1.22,0.7284307481610508,1.0
+profiles_only,Schizophrenia,F046,permethrin,18,2,COL3A1;IL6,1.57,0.4772753126875895,0.773147048732492
+profiles_only,Schizophrenia,F047,phenothrin,11,1,COL3A1,0.96,0.6389179771284814,0.9759162707362171
+profiles_only,Schizophrenia,F048,piperonyl butoxide,29,1,NR3C1,2.52,0.937763383772125,1.0
+profiles_only,Schizophrenia,F049,prallethrin,19,0,,1.65,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F001,cocaine,5,1,SLC6A3,0.28,0.2552597435160135,0.5241941161489563
+profiles_only,Neurotoxicity Syndromes,F002,codeine,6,0,,0.34,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F003,dextropropoxyphene,6,0,,0.34,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F004,fentanyl,17,2,ABCB1;ADRA1B,0.97,0.25035408743132836,0.5187517126955453
+profiles_only,Neurotoxicity Syndromes,F005,levorphanol,13,0,,0.74,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F006,methadone,7,2,ABCB1;DRD3,0.4,0.05405313130417938,0.21810912631510979
+profiles_only,Neurotoxicity Syndromes,F007,pethidine,6,0,,0.34,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F008,2c-b,17,1,DRD2,0.97,0.6407102473094295,0.9759162707362171
+profiles_only,Neurotoxicity Syndromes,F009,GHB,2,0,,0.11,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F010,LSD (lysergide),28,5,ADRA1B;CYP2D6;DRD1;DRD2;DRD3,1.59,0.014015993005895008,0.10398962552760811
+profiles_only,Neurotoxicity Syndromes,F011,MDA (tenamfetamine),11,1,SLC6A3,0.63,0.48069577377715805,0.773147048732492
+profiles_only,Neurotoxicity Syndromes,F012,alprazolam,15,0,,0.85,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F013,amineptine,4,1,SLC6A3,0.23,0.209718073155482,0.4683024934539889
+profiles_only,Neurotoxicity Syndromes,F014,amphetamine,8,0,,0.45,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F015,carisoprodol,8,2,ABCB1;CYP2D6,0.45,0.06966855386354162,0.2555863986252196
+profiles_only,Neurotoxicity Syndromes,F016,diazepam,25,0,,1.42,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F017,dmt,18,2,ADRA1B;DRD1,1.02,0.2725019546584545,0.5497846453635485
+profiles_only,Neurotoxicity Syndromes,F018,mazindol,7,2,CYP2D6;SLC6A3,0.4,0.05405313130417938,0.21810912631510979
+profiles_only,Neurotoxicity Syndromes,F019,mdma,15,2,CYP2D6;SLC6A3,0.85,0.20654262113768307,0.4683024934539889
+profiles_only,Neurotoxicity Syndromes,F020,mescaline,8,0,,0.45,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F021,nordazepam,3,0,,0.17,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F022,oxazepam,4,0,,0.23,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F024,phencyclidine,12,1,SLC6A3,0.68,0.5113491482417009,0.81673822288605
+profiles_only,Neurotoxicity Syndromes,F025,phenobarbital,2,1,DRD3,0.11,0.11065969338510918,0.3263042240842963
+profiles_only,Neurotoxicity Syndromes,F027,psilocin,23,3,CYP2D6;DRD1;DRD3,1.31,0.1326168441702285,0.3719740751116165
+profiles_only,Neurotoxicity Syndromes,F028,zolpidem,13,0,,0.74,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F029,aripiprazole,64,7,ABCB1;ADRA1B;CYP2D6;DRD1;DRD2;DRD3;SLC6A3,3.64,0.04733531764163231,0.20936775110721986
+profiles_only,Neurotoxicity Syndromes,F030,chlorpromazine,98,9,ABCB1;CYP2D6;DRD1;DRD2;DRD3;FOS;JUN;SLC6A3;TP53,5.57,0.0627759131229337,0.24471966132669065
+profiles_only,Neurotoxicity Syndromes,F031,citalopram,22,2,DRD1;DRD3,1.25,0.3609086521647001,0.6804015573596806
+profiles_only,Neurotoxicity Syndromes,F032,clozapine,66,6,ADRA1B;CYP2D6;DRD1;DRD2;DRD3;IFNG,3.75,0.14649701962683065,0.40595559655627766
+profiles_only,Neurotoxicity Syndromes,F033,fluoxetine,44,6,CYP2D6;DRD1;DRD2;FOS;JUN;SLC6A3,2.5,0.02531874564792569,0.15738679727088942
+profiles_only,Neurotoxicity Syndromes,F034,fluvoxamine,17,2,CYP2D6;SLC6A3,0.97,0.25035408743132836,0.5187517126955453
+profiles_only,Neurotoxicity Syndromes,F035,haloperidol,76,9,ABCB1;ADRA1B;BCHE;CYP2D6;DRD1;DRD2;DRD3;IL1B;SLC6A3,4.32,0.011501696183174119,0.09920621268265774
+profiles_only,Neurotoxicity Syndromes,F036,mianserin,38,5,ADRA1B;CYP2D6;DRD1;DRD2;DRD3,2.16,0.04977786473848031,0.21201683129352725
+profiles_only,Neurotoxicity Syndromes,F037,paroxetine,40,3,CYP2D6;MTOR;SLC6A3,2.27,0.4032848238768775,0.73615483723557
+profiles_only,Neurotoxicity Syndromes,F038,phenelzine,19,2,CYP2D6;SLC6A3,1.08,0.2947008217891812,0.5870793159615191
+profiles_only,Neurotoxicity Syndromes,F039,sertraline,39,4,ABCB1;CYP2D6;DRD1;SLC6A3,2.22,0.1669934114717318,0.4129944584784765
+profiles_only,Neurotoxicity Syndromes,F040,sulpiride,16,2,DRD2;DRD3,0.91,0.22833796561401312,0.495450302747387
+profiles_only,Neurotoxicity Syndromes,F041,bifenthrin,18,0,,1.02,1.0,1.0
+profiles_only,Neurotoxicity Syndromes,F042,cypermethrin,25,4,CYP2D6;NFE2L2;SLC6A3;TNF,1.42,0.04302960436633741,0.20082961906241728
+profiles_only,Neurotoxicity Syndromes,F044,deltamethrin,25,2,CYP2D6;SLC6A3,1.42,0.42535187918896616,0.749207038865367
+profiles_only,Neurotoxicity Syndromes,F045,etofenprox,14,3,ABCB1;PLAT;TNF,0.8,0.037712275774042875,0.18411226456047888
+profiles_only,Neurotoxicity Syndromes,F046,permethrin,18,1,NFE2L2,1.02,0.6623695586418397,1.0
+profiles_only,Neurotoxicity Syndromes,F047,phenothrin,11,1,PLAT,0.63,0.48069577377715805,0.773147048732492
+profiles_only,Neurotoxicity Syndromes,F048,piperonyl butoxide,29,3,ABCB1;CYP2D6;NFE2L2,1.65,0.2205838499368601,0.4857394040842778
+profiles_only,Neurotoxicity Syndromes,F049,prallethrin,19,0,,1.08,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F001,cocaine,5,0,,0.08,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F002,codeine,6,1,OPRM1,0.09,0.09171670770261003,0.25626727152199863
+nonpesticide_universe,Opioid-Related Disorders,F003,dextropropoxyphene,6,1,OPRM1,0.09,0.09171670770261003,0.25626727152199863
+nonpesticide_universe,Opioid-Related Disorders,F004,fentanyl,17,1,OPRM1,0.27,0.24331422691968863,0.4532323834778514
+nonpesticide_universe,Opioid-Related Disorders,F005,levorphanol,13,2,GRIN2A;OPRM1,0.2,0.013730318023586579,0.08995725601660173
+nonpesticide_universe,Opioid-Related Disorders,F006,methadone,7,1,OPRM1,0.11,0.10636643822353568,0.28388595054659305
+nonpesticide_universe,Opioid-Related Disorders,F007,pethidine,6,1,OPRM1,0.09,0.09171670770261003,0.25626727152199863
+nonpesticide_universe,Opioid-Related Disorders,F008,2c-b,17,1,DRD2,0.27,0.24331422691968863,0.4532323834778514
+nonpesticide_universe,Opioid-Related Disorders,F009,GHB,2,0,,0.03,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F010,LSD (lysergide),28,1,DRD2,0.44,0.3750930732889921,0.6039634230924449
+nonpesticide_universe,Opioid-Related Disorders,F011,MDA (tenamfetamine),11,0,,0.17,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F012,alprazolam,15,1,GABRA2,0.24,0.21727950273951144,0.4430004424231706
+nonpesticide_universe,Opioid-Related Disorders,F013,amineptine,4,0,,0.06,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F014,amphetamine,8,0,,0.13,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F015,carisoprodol,8,0,,0.13,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F016,diazepam,25,1,GABRA2,0.39,0.3410140949678109,0.5776138818571253
+nonpesticide_universe,Opioid-Related Disorders,F017,dmt,18,0,,0.28,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F018,mazindol,7,0,,0.11,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F019,mdma,15,0,,0.24,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F020,mescaline,8,0,,0.13,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F021,nordazepam,3,0,,0.05,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F022,oxazepam,4,0,,0.06,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F024,phencyclidine,12,1,GRIN2A,0.19,0.17697495504037222,0.3864970282490888
+nonpesticide_universe,Opioid-Related Disorders,F025,phenobarbital,2,0,,0.03,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F027,psilocin,23,0,,0.36,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F028,zolpidem,13,1,GABRA2,0.2,0.19057867479177104,0.40685335067906175
+nonpesticide_universe,Opioid-Related Disorders,F029,aripiprazole,64,2,DRD2;OPRM1,1.01,0.26421914966879234,0.47360036261387306
+nonpesticide_universe,Opioid-Related Disorders,F030,chlorpromazine,98,3,DRD2;GRIN2A;OPRM1,1.54,0.16142449384353386,0.36512683131275514
+nonpesticide_universe,Opioid-Related Disorders,F031,citalopram,22,0,,0.35,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F032,clozapine,66,1,DRD2,1.04,0.7023844434134805,0.9532360303468664
+nonpesticide_universe,Opioid-Related Disorders,F033,fluoxetine,44,1,DRD2,0.69,0.5350879944787778,0.7587068578430431
+nonpesticide_universe,Opioid-Related Disorders,F034,fluvoxamine,17,0,,0.27,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F035,haloperidol,76,2,DRD2;OPRM1,1.2,0.3465491159698923,0.5776138818571253
+nonpesticide_universe,Opioid-Related Disorders,F036,mianserin,38,1,DRD2,0.6,0.4792166537502891,0.7058229783918987
+nonpesticide_universe,Opioid-Related Disorders,F037,paroxetine,40,1,OPRM1,0.63,0.49837035649349554,0.7217396896319695
+nonpesticide_universe,Opioid-Related Disorders,F038,phenelzine,19,0,,0.3,1.0,1.0
+nonpesticide_universe,Opioid-Related Disorders,F039,sertraline,39,1,OPRM1,0.61,0.4888607897919504,0.7144888466190044
+nonpesticide_universe,Opioid-Related Disorders,F040,sulpiride,16,1,DRD2,0.25,0.23037942737985428,0.4532323834778514
+nonpesticide_universe,Substance-Related Disorders,F001,cocaine,5,3,SIGMAR1;SLC6A3;SLC6A4,0.91,0.04276132814075531,0.15930690875967665
+nonpesticide_universe,Substance-Related Disorders,F002,codeine,6,3,OPRK1;OPRM1;PDE4D,1.09,0.07468817777799859,0.24052125047152087
+nonpesticide_universe,Substance-Related Disorders,F003,dextropropoxyphene,6,4,HRH2;HTR2A;OPRK1;OPRM1,1.09,0.010834478503512072,0.08565445323912373
+nonpesticide_universe,Substance-Related Disorders,F004,fentanyl,17,7,ABCB1;DRD4;GHSR;OPRD1;OPRK1;OPRM1;SIGMAR1,3.08,0.01880713205646143,0.10509867913904916
+nonpesticide_universe,Substance-Related Disorders,F005,levorphanol,13,6,GRIN1;GRIN2A;OPRD1;OPRK1;OPRM1;SLC6A4,2.35,0.016149323983087143,0.09897972763827603
+nonpesticide_universe,Substance-Related Disorders,F006,methadone,7,6,ABCB1;CYP2B6;DRD3;OPRD1;OPRK1;OPRM1,1.27,0.00016078172414588963,0.010182842529239677
+nonpesticide_universe,Substance-Related Disorders,F007,pethidine,6,4,OPRD1;OPRK1;OPRM1;SLC6A4,1.09,0.010834478503512072,0.08565445323912373
+nonpesticide_universe,Substance-Related Disorders,F008,2c-b,17,6,DRD2;HTR1A;HTR1B;HTR2A;HTR2C;HTR6,3.08,0.06440549931245317,0.21419205361487584
+nonpesticide_universe,Substance-Related Disorders,F009,GHB,2,1,CAMK2A,0.36,0.32999284180386546,0.5648526120967067
+nonpesticide_universe,Substance-Related Disorders,F010,LSD (lysergide),28,12,CYP2D6;DRD1;DRD2;DRD3;DRD4;ESR1;HRH1;HTR1A;HTR1B;HTR2A;HTR2C;HTR6,5.07,0.0010537013164759771,0.023940162087379303
+nonpesticide_universe,Substance-Related Disorders,F011,MDA (tenamfetamine),11,5,HTR1A;HTR2A;HTR2C;SLC6A3;SLC6A4,1.99,0.03095718605301879,0.14196132405562772
+nonpesticide_universe,Substance-Related Disorders,F012,alprazolam,15,6,CNR1;ESR1;GABRA2;GABRG2;NR3C1;OPRK1,2.72,0.03501243414498791,0.14658531009122833
+nonpesticide_universe,Substance-Related Disorders,F013,amineptine,4,2,HTR2C;SLC6A3,0.72,0.1511674948635767,0.3545904200503651
+nonpesticide_universe,Substance-Related Disorders,F014,amphetamine,8,1,CYP2A6,1.45,0.8027523198459876,1.0
+nonpesticide_universe,Substance-Related Disorders,F015,carisoprodol,8,2,ABCB1;CYP2D6,1.45,0.4416222387679949,0.6778156205660008
+nonpesticide_universe,Substance-Related Disorders,F016,diazepam,25,4,ESR1;GABRA2;GABRG2;OPRK1,4.53,0.7006146481966449,0.9532360303468664
+nonpesticide_universe,Substance-Related Disorders,F017,dmt,18,7,DRD1;HTR1A;HTR2A;HTR2C;HTR6;SIGMAR1;SLC6A4,3.26,0.026503059019498006,0.1270525192847751
+nonpesticide_universe,Substance-Related Disorders,F018,mazindol,7,5,CYP2D6;HRH1;SIGMAR1;SLC6A3;SLC6A4,1.27,0.002530922851890345,0.03834596209677446
+nonpesticide_universe,Substance-Related Disorders,F019,mdma,15,6,CHRM5;CYP2D6;HTR2A;HTR2C;SLC6A3;SLC6A4,2.72,0.03501243414498791,0.14658531009122833
+nonpesticide_universe,Substance-Related Disorders,F020,mescaline,8,3,HTR1A;HTR2A;HTR2C,1.45,0.16004804188787664,0.36512683131275514
+nonpesticide_universe,Substance-Related Disorders,F021,nordazepam,3,2,CNR1;OPRK1,0.54,0.08538705389099091,0.25626727152199863
+nonpesticide_universe,Substance-Related Disorders,F022,oxazepam,4,1,ESR1,0.72,0.5526718160592113,0.7778344077870382
+nonpesticide_universe,Substance-Related Disorders,F024,phencyclidine,12,6,CYP2B6;GRIN1;GRIN2A;SIGMAR1;SLC6A3;SLC6A4,2.17,0.01008820240371411,0.08565445323912373
+nonpesticide_universe,Substance-Related Disorders,F025,phenobarbital,2,1,DRD3,0.36,0.32999284180386546,0.5648526120967067
+nonpesticide_universe,Substance-Related Disorders,F027,psilocin,23,10,ADORA2A;CYP2D6;DRD1;DRD3;HTR1A;HTR1B;HTR2A;HTR2C;HTR6;SLC6A4,4.17,0.002709651677123935,0.03834596209677446
+nonpesticide_universe,Substance-Related Disorders,F028,zolpidem,13,2,GABRA2;GABRG2,2.35,0.7188524924791881,0.9686664792272748
+nonpesticide_universe,Substance-Related Disorders,F029,aripiprazole,64,19,ABCB1;CHRM2;CYP2D6;DRD1;DRD2;DRD3;DRD4;HRH1;HRH2;HTR1A;HTR1B;HTR2A;HTR2C;HTR3A;HTR6;OPRM1;SLC6A3;SLC6A4;TACR1,11.59,0.0060171638899962744,0.0697534053904312
+nonpesticide_universe,Substance-Related Disorders,F030,chlorpromazine,98,26,ABCB1;CALM1;CALM2;CHRM2;CHRM5;CYP2D6;DRD1;DRD2;DRD3;DRD4;FOS;GRIN1;GRIN2A;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR6;OPRD1;OPRK1;OPRM1;SIGMAR1;SLC6A3;SLC6A4;SMAD3,17.75,0.005121324682233067,0.06487011264161885
+nonpesticide_universe,Substance-Related Disorders,F031,citalopram,22,10,CHRM2;COMT;DRD1;DRD3;HRH1;HRH2;HTR2A;HTR2C;SIGMAR1;SLC6A4,3.98,0.0017761040560621431,0.03067816096834611
+nonpesticide_universe,Substance-Related Disorders,F032,clozapine,66,21,CHRM2;CHRM5;CYP2D6;DRD1;DRD2;DRD3;DRD4;HRH1;HRH2;HTR1A;HTR1B;HTR2A;HTR2C;HTR3A;HTR6;NR3C1;OPRD1;OPRK1;SIGMAR1;SLC6A4;SMAD3,11.95,0.0011118773392776908,0.023940162087379303
+nonpesticide_universe,Substance-Related Disorders,F033,fluoxetine,44,19,ACHE;CCKBR;CHRM5;CNR1;CYP2D6;DRD1;DRD2;FOS;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR6;OPRK1;SIGMAR1;SLC6A3;SLC6A4;SMAD3,7.97,1.3898257908445188e-05,0.002640669002604586
+nonpesticide_universe,Substance-Related Disorders,F034,fluvoxamine,17,4,CYP2D6;SIGMAR1;SLC6A3;SLC6A4,3.08,0.3705761497464463,0.6039634230924449
+nonpesticide_universe,Substance-Related Disorders,F035,haloperidol,76,23,ABCB1;BCHE;CHRM2;CHRM5;CXCL8;CYP2D6;DRD1;DRD2;DRD3;DRD4;ESR1;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR6;NR3C1;OPRM1;SIGMAR1;SLC6A3;SLC6A4;TACR1,13.76,0.0012600085309147002,0.023940162087379303
+nonpesticide_universe,Substance-Related Disorders,F036,mianserin,38,17,CHRM2;CHRM5;CNR1;CYP2D6;DRD1;DRD2;DRD3;DRD4;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR3A;HTR6;OPRK1;SLC6A4,6.88,2.784352282618003e-05,0.002645134668487103
+nonpesticide_universe,Substance-Related Disorders,F037,paroxetine,40,15,CHRM2;CHRM5;CNR1;CYP2D6;HRH2;HTR2A;HTR6;MPO;OPRD1;OPRK1;OPRM1;SIGMAR1;SLC6A3;SLC6A4;TACR1,7.24,0.0011773767971902428,0.023940162087379303
+nonpesticide_universe,Substance-Related Disorders,F038,phenelzine,19,4,CYP2D6;HTR1A;SLC6A3;SLC6A4,3.44,0.4623943804685289,0.6972613673731785
+nonpesticide_universe,Substance-Related Disorders,F039,sertraline,39,12,ABCB1;CHRM2;CHRM5;CYP2D6;DRD1;HTR2A;HTR2C;OPRK1;OPRM1;SIGMAR1;SLC6A3;SLC6A4,7.06,0.026747898796794754,0.1270525192847751
+nonpesticide_universe,Substance-Related Disorders,F040,sulpiride,16,3,DRD2;DRD3;DRD4,2.9,0.5803794544276804,0.8108242378033769
+nonpesticide_universe,Major Depressive Disorder,F001,cocaine,5,1,SLC6A4,0.08,0.07688759272632611,0.24347737696669935
+nonpesticide_universe,Major Depressive Disorder,F002,codeine,6,0,,0.09,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F003,dextropropoxyphene,6,1,HTR2A,0.09,0.09171670770261003,0.25626727152199863
+nonpesticide_universe,Major Depressive Disorder,F004,fentanyl,17,0,,0.27,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F005,levorphanol,13,1,SLC6A4,0.2,0.19057867479177104,0.40685335067906175
+nonpesticide_universe,Major Depressive Disorder,F006,methadone,7,0,,0.11,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F007,pethidine,6,1,SLC6A4,0.09,0.09171670770261003,0.25626727152199863
+nonpesticide_universe,Major Depressive Disorder,F008,2c-b,17,1,HTR2A,0.27,0.24331422691968863,0.4532323834778514
+nonpesticide_universe,Major Depressive Disorder,F009,GHB,2,0,,0.03,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F010,LSD (lysergide),28,1,HTR2A,0.44,0.3750930732889921,0.6039634230924449
+nonpesticide_universe,Major Depressive Disorder,F011,MDA (tenamfetamine),11,2,HTR2A;SLC6A4,0.17,0.009787231472213557,0.08565445323912373
+nonpesticide_universe,Major Depressive Disorder,F012,alprazolam,15,0,,0.24,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F013,amineptine,4,0,,0.06,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F014,amphetamine,8,0,,0.13,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F015,carisoprodol,8,0,,0.13,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F016,diazepam,25,0,,0.39,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F017,dmt,18,2,HTR2A;SLC6A4,0.28,0.026206072618164752,0.1270525192847751
+nonpesticide_universe,Major Depressive Disorder,F018,mazindol,7,1,SLC6A4,0.11,0.10636643822353568,0.28388595054659305
+nonpesticide_universe,Major Depressive Disorder,F019,mdma,15,2,HTR2A;SLC6A4,0.24,0.01828276614786174,0.10509867913904916
+nonpesticide_universe,Major Depressive Disorder,F020,mescaline,8,1,HTR2A,0.13,0.12083823679481447,0.30865678796047225
+nonpesticide_universe,Major Depressive Disorder,F021,nordazepam,3,0,,0.05,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F022,oxazepam,4,0,,0.06,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F024,phencyclidine,12,1,SLC6A4,0.19,0.17697495504037222,0.3864970282490888
+nonpesticide_universe,Major Depressive Disorder,F025,phenobarbital,2,0,,0.03,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F027,psilocin,23,2,HTR2A;SLC6A4,0.36,0.04215160355951522,0.15930690875967665
+nonpesticide_universe,Major Depressive Disorder,F028,zolpidem,13,0,,0.2,1.0,1.0
+nonpesticide_universe,Major Depressive Disorder,F029,aripiprazole,64,2,HTR2A;SLC6A4,1.01,0.26421914966879234,0.47360036261387306
+nonpesticide_universe,Major Depressive Disorder,F030,chlorpromazine,98,3,CACNA1C;HTR2A;SLC6A4,1.54,0.16142449384353386,0.36512683131275514
+nonpesticide_universe,Major Depressive Disorder,F031,citalopram,22,2,HTR2A;SLC6A4,0.35,0.03870083968587592,0.15645020298545587
+nonpesticide_universe,Major Depressive Disorder,F032,clozapine,66,3,CACNA1C;HTR2A;SLC6A4,1.04,0.05505114736112688,0.19017669088389286
+nonpesticide_universe,Major Depressive Disorder,F033,fluoxetine,44,3,CACNA1C;HTR2A;SLC6A4,0.69,0.01722335807972037,0.1022636885983397
+nonpesticide_universe,Major Depressive Disorder,F034,fluvoxamine,17,1,SLC6A4,0.27,0.24331422691968863,0.4532323834778514
+nonpesticide_universe,Major Depressive Disorder,F035,haloperidol,76,3,CACNA1C;HTR2A;SLC6A4,1.2,0.08146062391934089,0.2537298122077831
+nonpesticide_universe,Major Depressive Disorder,F036,mianserin,38,2,HTR2A;SLC6A4,0.6,0.10757783389134053,0.28388595054659305
+nonpesticide_universe,Major Depressive Disorder,F037,paroxetine,40,4,CACNA1C;HTR2A;MPO;SLC6A4,0.63,0.0005396117762809843,0.020505247498677406
+nonpesticide_universe,Major Depressive Disorder,F038,phenelzine,19,1,SLC6A4,0.3,0.26869401863639225,0.477120220008547
+nonpesticide_universe,Major Depressive Disorder,F039,sertraline,39,3,CACNA1C;HTR2A;SLC6A4,0.61,0.01208730378869405,0.08691007954900061
+nonpesticide_universe,Major Depressive Disorder,F040,sulpiride,16,0,,0.25,1.0,1.0
+nonpesticide_universe,Schizophrenia,F001,cocaine,5,2,SLC6A3;SLC6A4,0.43,0.06111700180903683,0.2073612561378035
+nonpesticide_universe,Schizophrenia,F002,codeine,6,0,,0.52,1.0,1.0
+nonpesticide_universe,Schizophrenia,F003,dextropropoxyphene,6,1,HTR2A,0.52,0.422627451173077,0.663629882007311
+nonpesticide_universe,Schizophrenia,F004,fentanyl,17,2,DRD4;MAOB,1.47,0.4448430012070458,0.6778156205660008
+nonpesticide_universe,Schizophrenia,F005,levorphanol,13,3,GRIN2B;GRIN2D;SLC6A4,1.13,0.09124203708730146,0.25626727152199863
+nonpesticide_universe,Schizophrenia,F006,methadone,7,1,DRD3,0.61,0.4738459837303041,0.7033651320996702
+nonpesticide_universe,Schizophrenia,F007,pethidine,6,1,SLC6A4,0.52,0.422627451173077,0.663629882007311
+nonpesticide_universe,Schizophrenia,F008,2c-b,17,4,DRD2;HTR2A;HTR6;HTR7,1.47,0.04741763407640178,0.17325673989454496
+nonpesticide_universe,Schizophrenia,F009,GHB,2,0,,0.17,1.0,1.0
+nonpesticide_universe,Schizophrenia,F010,LSD (lysergide),28,8,DRD1;DRD2;DRD3;DRD4;HRH1;HTR2A;HTR6;HTR7,2.43,0.0008878665989825737,0.023940162087379303
+nonpesticide_universe,Schizophrenia,F011,MDA (tenamfetamine),11,4,HTR2A;HTR7;SLC6A3;SLC6A4,0.95,0.009401430431553441,0.08565445323912373
+nonpesticide_universe,Schizophrenia,F012,alprazolam,15,3,CNR1;GABRB2;NR3C1,1.3,0.1293673937302014,0.3151257026761316
+nonpesticide_universe,Schizophrenia,F013,amineptine,4,1,SLC6A3,0.35,0.30555991258064846,0.5326273705534239
+nonpesticide_universe,Schizophrenia,F014,amphetamine,8,0,,0.69,1.0,1.0
+nonpesticide_universe,Schizophrenia,F015,carisoprodol,8,0,,0.69,1.0,1.0
+nonpesticide_universe,Schizophrenia,F016,diazepam,25,3,GABRA6;GABRB2;GABRD,2.17,0.37085922346131367,0.6039634230924449
+nonpesticide_universe,Schizophrenia,F017,dmt,18,5,DRD1;HTR2A;HTR6;HTR7;SLC6A4,1.56,0.012350379725384298,0.08691007954900061
+nonpesticide_universe,Schizophrenia,F018,mazindol,7,3,HRH1;SLC6A3;SLC6A4,0.61,0.01581241064144555,0.09897972763827603
+nonpesticide_universe,Schizophrenia,F019,mdma,15,3,HTR2A;SLC6A3;SLC6A4,1.3,0.1293673937302014,0.3151257026761316
+nonpesticide_universe,Schizophrenia,F020,mescaline,8,1,HTR2A,0.69,0.5207099042077669,0.7438712917253812
+nonpesticide_universe,Schizophrenia,F021,nordazepam,3,1,CNR1,0.26,0.23884514435695536,0.4532323834778514
+nonpesticide_universe,Schizophrenia,F022,oxazepam,4,0,,0.35,1.0,1.0
+nonpesticide_universe,Schizophrenia,F024,phencyclidine,12,4,GRIN2B;GRIN2D;SLC6A3;SLC6A4,1.04,0.013286606273831499,0.08995725601660173
+nonpesticide_universe,Schizophrenia,F025,phenobarbital,2,1,DRD3,0.17,0.16603902773022935,0.37114606198521854
+nonpesticide_universe,Schizophrenia,F027,psilocin,23,6,DRD1;DRD3;HTR2A;HTR6;HTR7;SLC6A4,1.99,0.008005999946469484,0.08005999946469484
+nonpesticide_universe,Schizophrenia,F028,zolpidem,13,1,GABRB2,1.13,0.7011821011699056,0.9532360303468664
+nonpesticide_universe,Schizophrenia,F029,aripiprazole,64,10,DRD1;DRD2;DRD3;DRD4;HRH1;HTR2A;HTR6;HTR7;SLC6A3;SLC6A4,5.54,0.025173562268282487,0.1270525192847751
+nonpesticide_universe,Schizophrenia,F030,chlorpromazine,98,13,DRD1;DRD2;DRD3;DRD4;GRIN2B;GRIN2D;HRH1;HTR2A;HTR6;HTR7;SLC6A3;SLC6A4;TP53,8.49,0.034470800088125676,0.14658531009122833
+nonpesticide_universe,Schizophrenia,F031,citalopram,22,6,COMT;DRD1;DRD3;HRH1;HTR2A;SLC6A4,1.91,0.00627660807209217,0.0697534053904312
+nonpesticide_universe,Schizophrenia,F032,clozapine,66,10,DRD1;DRD2;DRD3;DRD4;HRH1;HTR2A;HTR6;HTR7;NR3C1;SLC6A4,5.72,0.03138092426492824,0.14196132405562772
+nonpesticide_universe,Schizophrenia,F033,fluoxetine,44,8,CNR1;DRD1;DRD2;HRH1;HTR2A;HTR6;SLC6A3;SLC6A4,3.81,0.020542150769132853,0.10841690683709006
+nonpesticide_universe,Schizophrenia,F034,fluvoxamine,17,2,SLC6A3;SLC6A4,1.47,0.4448430012070458,0.6778156205660008
+nonpesticide_universe,Schizophrenia,F035,haloperidol,76,13,DRD1;DRD2;DRD3;DRD4;GRIN2B;HRH1;HTR2A;HTR6;HTR7;IL1B;NR3C1;SLC6A3;SLC6A4,6.58,0.002825491943972855,0.03834596209677446
+nonpesticide_universe,Schizophrenia,F036,mianserin,38,10,CNR1;DRD1;DRD2;DRD3;DRD4;HRH1;HTR2A;HTR6;HTR7;SLC6A4,3.29,0.0003100055895620242,0.014725265504196151
+nonpesticide_universe,Schizophrenia,F037,paroxetine,40,6,CNR1;HTR2A;HTR6;MTOR;SLC6A3;SLC6A4,3.46,0.11000597114159985,0.2863169111904654
+nonpesticide_universe,Schizophrenia,F038,phenelzine,19,3,MAOB;SLC6A3;SLC6A4,1.65,0.21916863993567387,0.4430004424231706
+nonpesticide_universe,Schizophrenia,F039,sertraline,39,4,DRD1;HTR2A;SLC6A3;SLC6A4,3.38,0.44593132931973734,0.6778156205660008
+nonpesticide_universe,Schizophrenia,F040,sulpiride,16,3,DRD2;DRD3;DRD4,1.39,0.15033948275988343,0.3545904200503651
+nonpesticide_universe,Neurotoxicity Syndromes,F001,cocaine,5,1,SLC6A3,0.28,0.24858832262993097,0.45856098349210567
+nonpesticide_universe,Neurotoxicity Syndromes,F002,codeine,6,0,,0.33,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F003,dextropropoxyphene,6,0,,0.33,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F004,fentanyl,17,2,ABCB1;ADRA1B,0.94,0.23860377375210393,0.4532323834778514
+nonpesticide_universe,Neurotoxicity Syndromes,F005,levorphanol,13,0,,0.72,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F006,methadone,7,2,ABCB1;DRD3,0.39,0.050635783967923474,0.17816294359084187
+nonpesticide_universe,Neurotoxicity Syndromes,F007,pethidine,6,0,,0.33,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F008,2c-b,17,1,DRD2,0.94,0.6308381933343534,0.8748850856461836
+nonpesticide_universe,Neurotoxicity Syndromes,F009,GHB,2,0,,0.11,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F010,LSD (lysergide),28,5,ADRA1B;CYP2D6;DRD1;DRD2;DRD3,1.54,0.011270322794621543,0.08565445323912373
+nonpesticide_universe,Neurotoxicity Syndromes,F011,MDA (tenamfetamine),11,1,SLC6A3,0.61,0.470938227640429,0.7033651320996702
+nonpesticide_universe,Neurotoxicity Syndromes,F012,alprazolam,15,0,,0.83,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F013,amineptine,4,1,SLC6A3,0.22,0.20401305363340141,0.42596132077303595
+nonpesticide_universe,Neurotoxicity Syndromes,F014,amphetamine,8,0,,0.44,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F015,carisoprodol,8,2,ABCB1;CYP2D6,0.44,0.06538494268243578,0.21419205361487584
+nonpesticide_universe,Neurotoxicity Syndromes,F016,diazepam,25,0,,1.38,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F017,dmt,18,2,ADRA1B;DRD1,0.99,0.2601187419148434,0.47360036261387306
+nonpesticide_universe,Neurotoxicity Syndromes,F018,mazindol,7,2,CYP2D6;SLC6A3,0.39,0.050635783967923474,0.17816294359084187
+nonpesticide_universe,Neurotoxicity Syndromes,F019,mdma,15,2,CYP2D6;SLC6A3,0.83,0.19621641183581665,0.41423464720894626
+nonpesticide_universe,Neurotoxicity Syndromes,F020,mescaline,8,0,,0.44,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F021,nordazepam,3,0,,0.17,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F022,oxazepam,4,0,,0.22,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F024,phencyclidine,12,1,SLC6A3,0.66,0.5014191527969473,0.7217396896319695
+nonpesticide_universe,Neurotoxicity Syndromes,F025,phenobarbital,2,1,DRD3,0.11,0.10740406461050077,0.28388595054659305
+nonpesticide_universe,Neurotoxicity Syndromes,F027,psilocin,23,3,CYP2D6;DRD1;DRD3,1.27,0.12187770630316441,0.30865678796047225
+nonpesticide_universe,Neurotoxicity Syndromes,F028,zolpidem,13,0,,0.72,1.0,1.0
+nonpesticide_universe,Neurotoxicity Syndromes,F029,aripiprazole,64,7,ABCB1;ADRA1B;CYP2D6;DRD1;DRD2;DRD3;SLC6A3,3.53,0.03548907507471844,0.14658531009122833
+nonpesticide_universe,Neurotoxicity Syndromes,F030,chlorpromazine,98,9,ABCB1;CYP2D6;DRD1;DRD2;DRD3;FOS;JUN;SLC6A3;TP53,5.4,0.04178606045502869,0.15930690875967665
+nonpesticide_universe,Neurotoxicity Syndromes,F031,citalopram,22,2,DRD1;DRD3,1.21,0.34656832911427515,0.5776138818571253
+nonpesticide_universe,Neurotoxicity Syndromes,F032,clozapine,66,6,ADRA1B;CYP2D6;DRD1;DRD2;DRD3;IFNG,3.64,0.12346271518418889,0.30865678796047225
+nonpesticide_universe,Neurotoxicity Syndromes,F033,fluoxetine,44,6,CYP2D6;DRD1;DRD2;FOS;JUN;SLC6A3,2.43,0.01955306285385778,0.10614519834951366
+nonpesticide_universe,Neurotoxicity Syndromes,F034,fluvoxamine,17,2,CYP2D6;SLC6A3,0.94,0.23860377375210393,0.4532323834778514
+nonpesticide_universe,Neurotoxicity Syndromes,F035,haloperidol,76,9,ABCB1;ADRA1B;BCHE;CYP2D6;DRD1;DRD2;DRD3;IL1B;SLC6A3,4.19,0.006608217352777694,0.0697534053904312
+nonpesticide_universe,Neurotoxicity Syndromes,F036,mianserin,38,5,ADRA1B;CYP2D6;DRD1;DRD2;DRD3,2.09,0.04148336584375212,0.15930690875967665
+nonpesticide_universe,Neurotoxicity Syndromes,F037,paroxetine,40,3,CYP2D6;MTOR;SLC6A3,2.2,0.38321054762785417,0.6118487735234647
+nonpesticide_universe,Neurotoxicity Syndromes,F038,phenelzine,19,2,CYP2D6;SLC6A3,1.05,0.28174096315915187,0.4956553981503598
+nonpesticide_universe,Neurotoxicity Syndromes,F039,sertraline,39,4,ABCB1;CYP2D6;DRD1;SLC6A3,2.15,0.15042061210609142,0.3545904200503651
+nonpesticide_universe,Neurotoxicity Syndromes,F040,sulpiride,16,2,DRD2;DRD3,0.88,0.21727442492253332,0.4430004424231706
+profiles_plus_ctd,Opioid-Related Disorders,F001,cocaine,56,5,BDNF;CES1;DRD2;MMP9;OPRM1,0.91,0.0008307704705627178,0.022236057911386546
+profiles_plus_ctd,Opioid-Related Disorders,F002,codeine,10,1,OPRM1,0.16,0.15274561204197462,0.39418222462445063
+profiles_plus_ctd,Opioid-Related Disorders,F003,dextropropoxyphene,9,2,CES1;OPRM1,0.15,0.008028192378788178,0.06644021278997113
+profiles_plus_ctd,Opioid-Related Disorders,F004,fentanyl,19,1,OPRM1,0.31,0.2720981061555914,0.5487692897255624
+profiles_plus_ctd,Opioid-Related Disorders,F005,levorphanol,13,2,GRIN2A;OPRM1,0.21,0.016810204288249083,0.10419226623293314
+profiles_plus_ctd,Opioid-Related Disorders,F006,methadone,15,1,OPRM1,0.24,0.2210360155305372,0.5009251682368291
+profiles_plus_ctd,Opioid-Related Disorders,F007,pethidine,8,2,CES1;OPRM1,0.13,0.006297673621550165,0.05597932108044591
+profiles_plus_ctd,Opioid-Related Disorders,F008,2c-b,17,1,DRD2,0.28,0.24695168548828877,0.5284613117257365
+profiles_plus_ctd,Opioid-Related Disorders,F009,GHB,3,0,,0.05,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F010,LSD (lysergide),28,1,DRD2,0.46,0.3762647795006424,0.6789740381966479
+profiles_plus_ctd,Opioid-Related Disorders,F011,MDA (tenamfetamine),21,0,,0.34,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F012,alprazolam,21,1,GABRA2,0.34,0.2964953313918668,0.5785274758865694
+profiles_plus_ctd,Opioid-Related Disorders,F013,amineptine,4,0,,0.07,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F014,amphetamine,34,1,DRD2,0.55,0.4381283563745405,0.7457503938290051
+profiles_plus_ctd,Opioid-Related Disorders,F015,carisoprodol,11,0,,0.18,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F016,diazepam,37,1,GABRA2,0.6,0.46696397171999915,0.7892348817802802
+profiles_plus_ctd,Opioid-Related Disorders,F017,dmt,21,0,,0.34,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F018,mazindol,9,0,,0.15,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F019,mdma,42,0,,0.68,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F020,mescaline,8,0,,0.13,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F021,nordazepam,4,0,,0.07,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F022,oxazepam,7,0,,0.11,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F023,pentobarbital,14,0,,0.23,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F024,phencyclidine,18,1,GRIN2A,0.29,0.2596197879754017,0.5418152096877948
+profiles_plus_ctd,Opioid-Related Disorders,F025,phenobarbital,30,0,,0.49,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F026,pma,1,0,,0.02,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F027,psilocin,26,0,,0.42,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F028,zolpidem,14,1,GABRA2,0.23,0.20778332014258788,0.49374254291308006
+profiles_plus_ctd,Opioid-Related Disorders,F029,aripiprazole,83,3,CES1;DRD2;OPRM1,1.35,0.14006051077603568,0.37316109301353495
+profiles_plus_ctd,Opioid-Related Disorders,F030,chlorpromazine,132,5,BDNF;DRD2;GRIN2A;MMP9;OPRM1,2.15,0.039638058479402265,0.16123955991621258
+profiles_plus_ctd,Opioid-Related Disorders,F031,citalopram,40,1,GRIA1,0.65,0.4944765776014555,0.8040484926748765
+profiles_plus_ctd,Opioid-Related Disorders,F032,clozapine,118,2,DRD2;LEP,1.92,0.6061259888714212,0.9125097929484373
+profiles_plus_ctd,Opioid-Related Disorders,F033,fluoxetine,76,3,BDNF;CES1;DRD2,1.24,0.1139467446483688,0.3294845628386568
+profiles_plus_ctd,Opioid-Related Disorders,F034,fluvoxamine,29,0,,0.47,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F035,haloperidol,87,2,DRD2;OPRM1,1.42,0.42750609709895465,0.7457503938290051
+profiles_plus_ctd,Opioid-Related Disorders,F036,mianserin,40,1,DRD2,0.65,0.4944765776014555,0.8040484926748765
+profiles_plus_ctd,Opioid-Related Disorders,F037,paroxetine,51,1,OPRM1,0.83,0.584880522624711,0.8892353663680007
+profiles_plus_ctd,Opioid-Related Disorders,F038,phenelzine,23,0,,0.38,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F039,sertraline,58,1,OPRM1,0.95,0.6346334244697841,0.9141915324448706
+profiles_plus_ctd,Opioid-Related Disorders,F040,sulpiride,25,1,DRD2,0.41,0.34312017051585303,0.6352854139998388
+profiles_plus_ctd,Opioid-Related Disorders,F041,bifenthrin,45,0,,0.73,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F042,cypermethrin,64,1,CES1,1.04,0.6729824989867832,0.9445368406832044
+profiles_plus_ctd,Opioid-Related Disorders,F044,deltamethrin,69,1,CES1,1.12,0.702161254384718,0.9714281530233666
+profiles_plus_ctd,Opioid-Related Disorders,F045,etofenprox,15,0,,0.24,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F046,permethrin,51,1,CES1,0.83,0.584880522624711,0.8892353663680007
+profiles_plus_ctd,Opioid-Related Disorders,F047,phenothrin,15,0,,0.24,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F048,piperonyl butoxide,31,0,,0.51,1.0,1.0
+profiles_plus_ctd,Opioid-Related Disorders,F049,prallethrin,24,0,,0.39,1.0,1.0
+profiles_plus_ctd,Substance-Related Disorders,F001,cocaine,56,41,ACE;ATP9B;BCHE;BDNF;CAMK4;CCSER1;CES1;CES2;CHRNA5;CNR1;COL21A1;DNAH8;DRD1;DRD2;DRD3;DRD4;FOS;GABRG2;GSTP1;HOMER1;ICE2;KLHL5;LRRC7;MANEA;MAPK1;MAPK3;MECP2;MIR212;MMP9;OPRM1;PDYN;PRL;PRMT6;SIGMAR1;SLC6A3;SLC6A4;SRCIN1;SYT13;TACR3;TENM3;TYK2,11.57,1.644665704088362e-19,3.9471976898120686e-17
+profiles_plus_ctd,Substance-Related Disorders,F002,codeine,10,5,CES2;CYP2D6;OPRK1;OPRM1;PDE4D,2.07,0.03589492986213988,0.15113654678795738
+profiles_plus_ctd,Substance-Related Disorders,F003,dextropropoxyphene,9,6,CES1;CES2;HRH2;HTR2A;OPRK1;OPRM1,1.86,0.003361345471103581,0.03771636588390086
+profiles_plus_ctd,Substance-Related Disorders,F004,fentanyl,19,7,ABCB1;DRD4;GHSR;OPRD1;OPRK1;OPRM1;SIGMAR1,3.92,0.07464048823497046,0.24539338597798507
+profiles_plus_ctd,Substance-Related Disorders,F005,levorphanol,13,6,GRIN1;GRIN2A;OPRD1;OPRK1;OPRM1;SLC6A4,2.68,0.03303053703368311,0.1469772036186947
+profiles_plus_ctd,Substance-Related Disorders,F006,methadone,15,7,ABCB1;CYP2B6;CYP2D6;DRD3;OPRD1;OPRK1;OPRM1,3.1,0.019883941416496676,0.1109801381385861
+profiles_plus_ctd,Substance-Related Disorders,F007,pethidine,8,6,CES1;CES2;OPRD1;OPRK1;OPRM1;SLC6A4,1.65,0.0013476587643556429,0.024879854111181095
+profiles_plus_ctd,Substance-Related Disorders,F008,2c-b,17,6,DRD2;HTR1A;HTR1B;HTR2A;HTR2C;HTR6,3.51,0.1160745121060034,0.3300050508274809
+profiles_plus_ctd,Substance-Related Disorders,F009,GHB,3,1,CAMK2A,0.62,0.501128526645768,0.8071868885569418
+profiles_plus_ctd,Substance-Related Disorders,F010,LSD (lysergide),28,12,CYP2D6;DRD1;DRD2;DRD3;DRD4;ESR1;HRH1;HTR1A;HTR1B;HTR2A;HTR2C;HTR6,5.78,0.005259670136761763,0.05049283331291292
+profiles_plus_ctd,Substance-Related Disorders,F011,MDA (tenamfetamine),21,9,ABCB1;CYP2D6;GABBR2;GABRG2;HTR1A;HTR2A;HTR2C;SLC6A3;SLC6A4,4.34,0.01581385773407098,0.10257637449127124
+profiles_plus_ctd,Substance-Related Disorders,F012,alprazolam,21,6,CNR1;ESR1;GABRA2;GABRG2;NR3C1;OPRK1,4.34,0.2519849886278442,0.5304947129007246
+profiles_plus_ctd,Substance-Related Disorders,F013,amineptine,4,2,HTR2C;SLC6A3,0.83,0.1903561334087055,0.47098424760916824
+profiles_plus_ctd,Substance-Related Disorders,F014,amphetamine,34,15,ADORA2A;CAT;CYP2A6;CYP2B6;CYP2D6;DRD2;FAAH;FOSB;GABBR2;GABRG2;JUND;SLC6A3;SLC6A4;SOD1;TNF,7.02,0.0012037763337404068,0.024075526674808136
+profiles_plus_ctd,Substance-Related Disorders,F015,carisoprodol,11,3,ABCB1;CYP2D6;GABRG2,2.27,0.40444702502150653,0.7137300441555997
+profiles_plus_ctd,Substance-Related Disorders,F016,diazepam,37,6,CXCL8;ESR1;GABRA2;GABRG2;OPRK1;RELA,7.64,0.8142223096717729,1.0
+profiles_plus_ctd,Substance-Related Disorders,F017,dmt,21,7,DRD1;HTR1A;HTR2A;HTR2C;HTR6;SIGMAR1;SLC6A4,4.34,0.11977288363730587,0.33424990782503966
+profiles_plus_ctd,Substance-Related Disorders,F018,mazindol,9,6,CYP2D6;GDNF;HRH1;SIGMAR1;SLC6A3;SLC6A4,1.86,0.003361345471103581,0.03771636588390086
+profiles_plus_ctd,Substance-Related Disorders,F019,mdma,42,16,ABCB1;CAT;CHRM5;CHRNA4;CHRNA7;CHRNB2;CYP2D6;DRD3;DRD4;GABRG2;HTR2A;HTR2C;SLC6A3;SLC6A4;SOD1;TNF,8.67,0.005244128620695469,0.05049283331291292
+profiles_plus_ctd,Substance-Related Disorders,F020,mescaline,8,3,HTR1A;HTR2A;HTR2C,1.65,0.21646802622873434,0.5009251682368291
+profiles_plus_ctd,Substance-Related Disorders,F021,nordazepam,4,2,CNR1;OPRK1,0.83,0.1903561334087055,0.47098424760916824
+profiles_plus_ctd,Substance-Related Disorders,F022,oxazepam,7,1,ESR1,1.45,0.8039321311456746,1.0
+profiles_plus_ctd,Substance-Related Disorders,F023,pentobarbital,14,2,GABRG2;TNF,2.89,0.8214817196404075,1.0
+profiles_plus_ctd,Substance-Related Disorders,F024,phencyclidine,18,7,CYP2B6;CYP2D6;GRIN1;GRIN2A;SIGMAR1;SLC6A3;SLC6A4,3.72,0.056596639129843265,0.20897220601788283
+profiles_plus_ctd,Substance-Related Disorders,F025,phenobarbital,30,8,ABCB1;AHR;CYP2A6;CYP2B6;CYP2D6;DRD3;NR3C1;RELA,6.2,0.2642965831564633,0.5421468372440272
+profiles_plus_ctd,Substance-Related Disorders,F026,pma,1,1,ABCB1,0.21,0.20652173913043478,0.49374254291308006
+profiles_plus_ctd,Substance-Related Disorders,F027,psilocin,26,10,ADORA2A;CYP2D6;DRD1;DRD3;HTR1A;HTR1B;HTR2A;HTR2C;HTR6;SLC6A4,5.37,0.025526326842645653,0.12963592082548314
+profiles_plus_ctd,Substance-Related Disorders,F028,zolpidem,14,2,GABRA2;GABRG2,2.89,0.8214817196404075,1.0
+profiles_plus_ctd,Substance-Related Disorders,F029,aripiprazole,83,24,ABCB1;CES1;CHRM2;CXCL8;CYP2D6;DRD1;DRD2;DRD3;DRD4;HRH1;HRH2;HTR1A;HTR1B;HTR2A;HTR2C;HTR3A;HTR6;IL6;OPRM1;PRL;SLC6A3;SLC6A4;TACR1;TNF,17.14,0.03368227582928421,0.1469772036186947
+profiles_plus_ctd,Substance-Related Disorders,F030,chlorpromazine,132,38,ABCB1;ACHE;BDNF;CALM1;CALM2;CD274;CHRM2;CHRM5;CYP2A6;CYP2B6;CYP2D6;CYP2E1;DRD1;DRD2;DRD3;DRD4;FOS;GRIN1;GRIN2A;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR6;IL6;MAPK1;MAPK3;MMP9;OPRD1;OPRK1;OPRM1;SIGMAR1;SLC6A3;SLC6A4;SMAD3;STS;TNF,27.26,0.006770158222666869,0.05802992762285888
+profiles_plus_ctd,Substance-Related Disorders,F031,citalopram,40,17,AHR;AKT1;CHRM2;COMT;DRD1;DRD3;GRIA1;GRIK2;HRH1;HRH2;HTR2A;HTR2C;NR3C1;PRL;SIGMAR1;SLC6A3;SLC6A4,8.26,0.0009265024129744394,0.022236057911386546
+profiles_plus_ctd,Substance-Related Disorders,F032,clozapine,118,31,ABCB1;ABCC4;AGT;CHRM2;CHRM5;COMT;CYP2D6;DRD1;DRD2;DRD3;DRD4;GSTM1;GSTP1;HRH1;HRH2;HTR1A;HTR1B;HTR2A;HTR2C;HTR3A;HTR6;LEP;MPO;NR3C1;OPRD1;OPRK1;SIGMAR1;SLC6A3;SLC6A4;SMAD3;TNF,24.37,0.06007019977205035,0.21517683500435947
+profiles_plus_ctd,Substance-Related Disorders,F033,fluoxetine,76,27,ABCC4;ACHE;BCL2;BDNF;CCKBR;CCL5;CES1;CHRM5;CNR1;CYP2D6;DRD1;DRD2;DRD3;FOS;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR6;NR3C1;OPRK1;SIGMAR1;SLC6A3;SLC6A4;SMAD3;TNF,15.7,0.0008434481659835392,0.022236057911386546
+profiles_plus_ctd,Substance-Related Disorders,F034,fluvoxamine,29,6,CYP2D6;HTR2A;NOS2;SIGMAR1;SLC6A3;SLC6A4,5.99,0.5750746989829296,0.8892353663680007
+profiles_plus_ctd,Substance-Related Disorders,F035,haloperidol,87,24,ABCB1;BCHE;CHRM2;CHRM5;CXCL8;CYP2D6;DRD1;DRD2;DRD3;DRD4;ESR1;GSTP1;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR6;NR3C1;OPRM1;SIGMAR1;SLC6A3;SLC6A4;TACR1,17.97,0.05803847481303021,0.21104899932010984
+profiles_plus_ctd,Substance-Related Disorders,F036,mianserin,40,17,CHRM2;CHRM5;CNR1;CYP2D6;DRD1;DRD2;DRD3;DRD4;HRH1;HRH2;HTR1A;HTR2A;HTR2C;HTR3A;HTR6;OPRK1;SLC6A4,8.26,0.0009265024129744394,0.022236057911386546
+profiles_plus_ctd,Substance-Related Disorders,F037,paroxetine,51,17,CHRM2;CHRM5;CNR1;CYP2B6;CYP2D6;HRH2;HTR2A;HTR6;MPO;OPRD1;OPRK1;OPRM1;SIGMAR1;SLC6A3;SLC6A4;TACR1;TNF,10.53,0.018535128999210202,0.10840675563993703
+profiles_plus_ctd,Substance-Related Disorders,F038,phenelzine,23,5,CYP2B6;CYP2D6;HTR1A;SLC6A3;SLC6A4,4.75,0.5330261726330684,0.8471939167677908
+profiles_plus_ctd,Substance-Related Disorders,F039,sertraline,58,14,ABCB1;CHRM2;CHRM5;CYP2B6;CYP2D6;DRD1;HTR2A;HTR2C;MAPK1;OPRK1;OPRM1;SIGMAR1;SLC6A3;SLC6A4,11.98,0.29436428291565053,0.5785274758865694
+profiles_plus_ctd,Substance-Related Disorders,F040,sulpiride,25,7,ABCB1;DRD2;DRD3;DRD4;PRL;SLC22A3;SLC6A3,5.16,0.24188318574809503,0.5277451325412982
+profiles_plus_ctd,Substance-Related Disorders,F041,bifenthrin,45,9,CAT;CES2;CXCL8;CYP2B6;ESR1;ESR2;NR3C1;PPARD;SHBG,9.29,0.6083398619656248,0.9125097929484373
+profiles_plus_ctd,Substance-Related Disorders,F042,cypermethrin,64,19,AHR;BCL2;CAT;CES1;CES2;CYP2B6;CYP2D6;CYP2E1;ESR1;ESR2;MMP2;NR3C1;PPARA;PPARD;SHBG;SLC6A3;SNCA;SOD1;TNF,13.22,0.04505321495253857,0.17725855063293863
+profiles_plus_ctd,Substance-Related Disorders,F044,deltamethrin,69,14,ABCB1;ACHE;BCL2;CES1;COL3A1;CYP2B6;CYP2D6;GSTM1;MAPK1;MAPK3;PMAIP1;SLC6A3;TGFB1;TNF,14.25,0.5854132828589338,0.8892353663680007
+profiles_plus_ctd,Substance-Related Disorders,F045,etofenprox,15,4,ABCB1;CYP2B6;PLAT;TNF,3.1,0.37600387628369614,0.6789740381966479
+profiles_plus_ctd,Substance-Related Disorders,F046,permethrin,51,12,CAT;CES1;CES2;COL3A1;CYP2B6;ESR1;ESR2;IL6;MAPK1;MAPK3;PPARA;SLC6A3,10.53,0.35334656692096966,0.6473524890155169
+profiles_plus_ctd,Substance-Related Disorders,F047,phenothrin,15,3,COL3A1;ESR1;PLAT,3.1,0.6290136047621528,0.9141915324448706
+profiles_plus_ctd,Substance-Related Disorders,F048,piperonyl butoxide,31,4,ABCB1;CYP2B6;CYP2D6;NR3C1,6.4,0.9142145638527658,1.0
+profiles_plus_ctd,Substance-Related Disorders,F049,prallethrin,24,4,CYP2B6;ESR1;ESR2;SMAD1,4.96,0.7668052803375175,1.0
+profiles_plus_ctd,Major Depressive Disorder,F001,cocaine,56,1,SLC6A4,0.81,0.5774972526293395,0.8892353663680007
+profiles_plus_ctd,Major Depressive Disorder,F002,codeine,10,0,,0.14,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F003,dextropropoxyphene,9,1,HTR2A,0.13,0.123972949113735,0.33810804303745906
+profiles_plus_ctd,Major Depressive Disorder,F004,fentanyl,19,0,,0.28,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F005,levorphanol,13,1,SLC6A4,0.19,0.17460609742717206,0.4411101408686452
+profiles_plus_ctd,Major Depressive Disorder,F006,methadone,15,0,,0.22,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F007,pethidine,8,1,SLC6A4,0.12,0.11089791850349226,0.32457927366875783
+profiles_plus_ctd,Major Depressive Disorder,F008,2c-b,17,1,HTR2A,0.25,0.22265980437500782,0.5009251682368291
+profiles_plus_ctd,Major Depressive Disorder,F009,GHB,3,0,,0.04,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F010,LSD (lysergide),28,1,HTR2A,0.41,0.34241868226424327,0.6352854139998388
+profiles_plus_ctd,Major Depressive Disorder,F011,MDA (tenamfetamine),21,2,HTR2A;SLC6A4,0.3,0.03363987313285603,0.1469772036186947
+profiles_plus_ctd,Major Depressive Disorder,F012,alprazolam,21,0,,0.3,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F013,amineptine,4,0,,0.06,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F014,amphetamine,34,2,CAT;SLC6A4,0.49,0.08165323531118622,0.26482130371195534
+profiles_plus_ctd,Major Depressive Disorder,F015,carisoprodol,11,0,,0.16,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F016,diazepam,37,0,,0.54,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F017,dmt,21,2,HTR2A;SLC6A4,0.3,0.03363987313285603,0.1469772036186947
+profiles_plus_ctd,Major Depressive Disorder,F018,mazindol,9,1,SLC6A4,0.13,0.123972949113735,0.33810804303745906
+profiles_plus_ctd,Major Depressive Disorder,F019,mdma,42,3,CAT;HTR2A;SLC6A4,0.61,0.01755991116708218,0.10535946700249307
+profiles_plus_ctd,Major Depressive Disorder,F020,mescaline,8,1,HTR2A,0.12,0.11089791850349226,0.32457927366875783
+profiles_plus_ctd,Major Depressive Disorder,F021,nordazepam,4,0,,0.06,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F022,oxazepam,7,0,,0.1,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F023,pentobarbital,14,0,,0.2,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F024,phencyclidine,18,1,SLC6A4,0.26,0.23428358300117588,0.5158537607365341
+profiles_plus_ctd,Major Depressive Disorder,F025,phenobarbital,30,0,,0.43,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F026,pma,1,0,,0.01,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F027,psilocin,26,2,HTR2A;SLC6A4,0.38,0.05018010111758384,0.19116228997174797
+profiles_plus_ctd,Major Depressive Disorder,F028,zolpidem,14,0,,0.2,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F029,aripiprazole,83,2,HTR2A;SLC6A4,1.2,0.34411293258324605,0.6352854139998388
+profiles_plus_ctd,Major Depressive Disorder,F030,chlorpromazine,132,5,CACNA1C;FKBP5;HTR2A;IL2;SLC6A4,1.91,0.02175341409105045,0.11865498595118426
+profiles_plus_ctd,Major Depressive Disorder,F031,citalopram,40,2,HTR2A;SLC6A4,0.58,0.10860084876447167,0.32457927366875783
+profiles_plus_ctd,Major Depressive Disorder,F032,clozapine,118,4,CACNA1C;HTR2A;MPO;SLC6A4,1.71,0.0683572462523717,0.2278574875079057
+profiles_plus_ctd,Major Depressive Disorder,F033,fluoxetine,76,4,CACNA1C;HTR2A;SLC6A4;TPH2,1.1,0.015088902777998488,0.10065054810917254
+profiles_plus_ctd,Major Depressive Disorder,F034,fluvoxamine,29,2,HTR2A;SLC6A4,0.42,0.06131521819399604,0.21640665244939777
+profiles_plus_ctd,Major Depressive Disorder,F035,haloperidol,87,3,CACNA1C;HTR2A;SLC6A4,1.26,0.1168767888347328,0.3300050508274809
+profiles_plus_ctd,Major Depressive Disorder,F036,mianserin,40,2,HTR2A;SLC6A4,0.58,0.10860084876447167,0.32457927366875783
+profiles_plus_ctd,Major Depressive Disorder,F037,paroxetine,51,4,CACNA1C;HTR2A;MPO;SLC6A4,0.74,0.0034425563113309756,0.03771636588390086
+profiles_plus_ctd,Major Depressive Disorder,F038,phenelzine,23,1,SLC6A4,0.33,0.2901509656564177,0.5785274758865694
+profiles_plus_ctd,Major Depressive Disorder,F039,sertraline,58,3,CACNA1C;HTR2A;SLC6A4,0.84,0.042079303761964545,0.16831721504785818
+profiles_plus_ctd,Major Depressive Disorder,F040,sulpiride,25,0,,0.36,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F041,bifenthrin,45,1,CAT,0.65,0.49582990381617387,0.8040484926748765
+profiles_plus_ctd,Major Depressive Disorder,F042,cypermethrin,64,1,CAT,0.93,0.6293801655183542,0.9141915324448706
+profiles_plus_ctd,Major Depressive Disorder,F044,deltamethrin,69,0,,1.0,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F045,etofenprox,15,0,,0.22,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F046,permethrin,51,1,CAT,0.74,0.5419371284134745,0.8556902027581177
+profiles_plus_ctd,Major Depressive Disorder,F047,phenothrin,15,0,,0.22,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F048,piperonyl butoxide,31,0,,0.45,1.0,1.0
+profiles_plus_ctd,Major Depressive Disorder,F049,prallethrin,24,0,,0.35,1.0,1.0
+profiles_plus_ctd,Schizophrenia,F001,cocaine,56,9,BDNF;CNR1;DRD1;DRD2;DRD3;DRD4;GABRB2;SLC6A3;SLC6A4,3.86,0.009356579546174417,0.07485263636939533
+profiles_plus_ctd,Schizophrenia,F002,codeine,10,0,,0.69,1.0,1.0
+profiles_plus_ctd,Schizophrenia,F003,dextropropoxyphene,9,1,HTR2A,0.62,0.47627916444722246,0.7958805465153534
+profiles_plus_ctd,Schizophrenia,F004,fentanyl,19,2,DRD4;MAOB,1.31,0.3813579046756107,0.6830290830010938
+profiles_plus_ctd,Schizophrenia,F005,levorphanol,13,3,GRIN2B;GRIN2D;SLC6A4,0.89,0.053265389570494565,0.19974521088935462
+profiles_plus_ctd,Schizophrenia,F006,methadone,15,1,DRD3,1.03,0.6618261536489056,0.9343428051513962
+profiles_plus_ctd,Schizophrenia,F007,pethidine,8,1,SLC6A4,0.55,0.4369483507100573,0.7457503938290051
+profiles_plus_ctd,Schizophrenia,F008,2c-b,17,4,DRD2;HTR2A;HTR6;HTR7,1.17,0.02376403766827601,0.12398628348665744
+profiles_plus_ctd,Schizophrenia,F009,GHB,3,0,,0.21,1.0,1.0
+profiles_plus_ctd,Schizophrenia,F010,LSD (lysergide),28,8,DRD1;DRD2;DRD3;DRD4;HRH1;HTR2A;HTR6;HTR7,1.93,0.0002712105105321669,0.016272630631930015
+profiles_plus_ctd,Schizophrenia,F011,MDA (tenamfetamine),21,6,GABRB2;HTR2A;HTR7;MAOB;SLC6A3;SLC6A4,1.45,0.0018042463024648182,0.028893795718194445
+profiles_plus_ctd,Schizophrenia,F012,alprazolam,21,3,CNR1;GABRB2;NR3C1,1.45,0.16947307074947993,0.4326972019135658
+profiles_plus_ctd,Schizophrenia,F013,amineptine,4,1,SLC6A3,0.28,0.24881720093753423,0.5284613117257365
+profiles_plus_ctd,Schizophrenia,F014,amphetamine,34,6,DRD2;F2;MAOB;SLC6A3;SLC6A4;TNF,2.34,0.022780184283683603,0.12149431617964587
+profiles_plus_ctd,Schizophrenia,F015,carisoprodol,11,1,GABRB2,0.76,0.5470787987166656,0.8581628215163383
+profiles_plus_ctd,Schizophrenia,F016,diazepam,37,3,GABRA6;GABRB2;GABRD,2.55,0.47752832790921207,0.7958805465153534
+profiles_plus_ctd,Schizophrenia,F017,dmt,21,5,DRD1;HTR2A;HTR6;HTR7;SLC6A4,1.45,0.010674692409101513,0.08264277994143107
+profiles_plus_ctd,Schizophrenia,F018,mazindol,9,3,HRH1;SLC6A3;SLC6A4,0.62,0.01897118223698898,0.10840675563993703
+profiles_plus_ctd,Schizophrenia,F019,mdma,42,9,DRD3;DRD4;GABRB2;HTR2A;MAOB;OXTR;SLC6A3;SLC6A4;TNF,2.89,0.0011306299195428234,0.024075526674808136
+profiles_plus_ctd,Schizophrenia,F020,mescaline,8,1,HTR2A,0.55,0.4369483507100573,0.7457503938290051
+profiles_plus_ctd,Schizophrenia,F021,nordazepam,4,1,CNR1,0.28,0.24881720093753423,0.5284613117257365
+profiles_plus_ctd,Schizophrenia,F022,oxazepam,7,0,,0.48,1.0,1.0
+profiles_plus_ctd,Schizophrenia,F023,pentobarbital,14,1,TNF,0.96,0.6361249413262224,0.9141915324448706
+profiles_plus_ctd,Schizophrenia,F024,phencyclidine,18,4,GRIN2B;GRIN2D;SLC6A3;SLC6A4,1.24,0.02905508850042531,0.14231063755310355
+profiles_plus_ctd,Schizophrenia,F025,phenobarbital,30,2,DRD3;NR3C1,2.07,0.6288449191739265,0.9141915324448706
+profiles_plus_ctd,Schizophrenia,F026,pma,1,0,,0.07,1.0,1.0
+profiles_plus_ctd,Schizophrenia,F027,psilocin,26,6,DRD1;DRD3;HTR2A;HTR6;HTR7;SLC6A4,1.79,0.005906604621041146,0.054522504194225954
+profiles_plus_ctd,Schizophrenia,F028,zolpidem,14,1,GABRB2,0.96,0.6361249413262224,0.9141915324448706
+profiles_plus_ctd,Schizophrenia,F029,aripiprazole,83,13,DRD1;DRD2;DRD3;DRD4;HRH1;HTR2A;HTR6;HTR7;IL6;SLC6A3;SLC6A4;THBS1;TNF,5.71,0.0018058622323871528,0.028893795718194445
+profiles_plus_ctd,Schizophrenia,F030,chlorpromazine,132,17,BDNF;DAO;DRD1;DRD2;DRD3;DRD4;GRIN2B;GRIN2D;HRH1;HTR2A;HTR6;HTR7;IL6;SLC6A3;SLC6A4;TNF;TP53,9.09,0.0028109885901793376,0.037479847869057836
+profiles_plus_ctd,Schizophrenia,F031,citalopram,40,10,AKT1;COMT;DRD1;DRD3;GRIK2;HRH1;HTR2A;NR3C1;SLC6A3;SLC6A4,2.75,0.0001381537581406627,0.011052300651253016
+profiles_plus_ctd,Schizophrenia,F032,clozapine,118,17,COMT;DISC1;DRD1;DRD2;DRD3;DRD4;DTNBP1;HRH1;HTR2A;HTR6;HTR7;MTHFR;NR3C1;SLC6A3;SLC6A4;TNF;TP53,8.12,0.0006927132667185337,0.022236057911386546
+profiles_plus_ctd,Schizophrenia,F033,fluoxetine,76,12,BDNF;CNR1;DRD1;DRD2;DRD3;HRH1;HTR2A;HTR6;NR3C1;SLC6A3;SLC6A4;TNF,5.23,0.0026952449828853485,0.037479847869057836
+profiles_plus_ctd,Schizophrenia,F034,fluvoxamine,29,3,HTR2A;SLC6A3;SLC6A4,2.0,0.3215781770614296,0.6125298610693897
+profiles_plus_ctd,Schizophrenia,F035,haloperidol,87,14,DRD1;DRD2;DRD3;DRD4;DTNBP1;GRIN2B;HRH1;HTR2A;HTR6;HTR7;IL1B;NR3C1;SLC6A3;SLC6A4,5.99,0.0008232613941110671,0.022236057911386546
+profiles_plus_ctd,Schizophrenia,F036,mianserin,40,10,CNR1;DRD1;DRD2;DRD3;DRD4;HRH1;HTR2A;HTR6;HTR7;SLC6A4,2.75,0.0001381537581406627,0.011052300651253016
+profiles_plus_ctd,Schizophrenia,F037,paroxetine,51,8,CHL1;CNR1;HTR2A;HTR6;MTOR;SLC6A3;SLC6A4;TNF,3.51,0.016931243262851635,0.10419226623293314
+profiles_plus_ctd,Schizophrenia,F038,phenelzine,23,3,MAOB;SLC6A3;SLC6A4,1.58,0.20552912182925528,0.49374254291308006
+profiles_plus_ctd,Schizophrenia,F039,sertraline,58,6,CASP4;DRD1;HTR2A;MAOB;SLC6A3;SLC6A4,3.99,0.19812100246369216,0.48519429174781753
+profiles_plus_ctd,Schizophrenia,F040,sulpiride,25,4,DRD2;DRD3;DRD4;SLC6A3,1.72,0.08462715048143465,0.2708068815405909
+profiles_plus_ctd,Schizophrenia,F041,bifenthrin,45,1,NR3C1,3.1,0.9649189124847627,1.0
+profiles_plus_ctd,Schizophrenia,F042,cypermethrin,64,6,CCL2;HTR7;NR3C1;SLC6A3;TNF;TP53,4.41,0.26983496958590547,0.5487692897255624
+profiles_plus_ctd,Schizophrenia,F044,deltamethrin,69,5,CCL2;COL3A1;SLC6A3;TNF;TP53,4.75,0.5282190051683731,0.8451504082693969
+profiles_plus_ctd,Schizophrenia,F045,etofenprox,15,1,TNF,1.03,0.6618261536489056,0.9343428051513962
+profiles_plus_ctd,Schizophrenia,F046,permethrin,51,3,COL3A1;IL6;SLC6A3,3.51,0.7042854109419407,0.9714281530233666
+profiles_plus_ctd,Schizophrenia,F047,phenothrin,15,1,COL3A1,1.03,0.6618261536489056,0.9343428051513962
+profiles_plus_ctd,Schizophrenia,F048,piperonyl butoxide,31,1,NR3C1,2.13,0.8972886016232096,1.0
+profiles_plus_ctd,Schizophrenia,F049,prallethrin,24,0,,1.65,1.0,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F001,cocaine,56,9,BCHE;DRD1;DRD2;DRD3;FOS;HOMER1;JUN;PDYN;SLC6A3,3.55,0.005189898145112185,0.05049283331291292
+profiles_plus_ctd,Neurotoxicity Syndromes,F002,codeine,10,1,CYP2D6,0.63,0.48347776674871357,0.8002390622047673
+profiles_plus_ctd,Neurotoxicity Syndromes,F003,dextropropoxyphene,9,0,,0.57,1.0,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F004,fentanyl,19,2,ABCB1;ADRA1B,1.2,0.3423325364197429,0.6352854139998388
+profiles_plus_ctd,Neurotoxicity Syndromes,F005,levorphanol,13,0,,0.82,1.0,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F006,methadone,15,4,ABCB1;CYP2D6;DRD3;INS,0.95,0.011238717805435379,0.08429038354076535
+profiles_plus_ctd,Neurotoxicity Syndromes,F007,pethidine,8,0,,0.51,1.0,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F008,2c-b,17,1,DRD2,1.08,0.6771666363054234,0.9448836785657071
+profiles_plus_ctd,Neurotoxicity Syndromes,F009,GHB,3,0,,0.19,1.0,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F010,LSD (lysergide),28,5,ADRA1B;CYP2D6;DRD1;DRD2;DRD3,1.78,0.02592718416509663,0.12963592082548314
+profiles_plus_ctd,Neurotoxicity Syndromes,F011,MDA (tenamfetamine),21,3,ABCB1;CYP2D6;SLC6A3,1.33,0.141490247767632,0.37316109301353495
+profiles_plus_ctd,Neurotoxicity Syndromes,F012,alprazolam,21,1,CYP3A5,1.33,0.7539061207361931,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F013,amineptine,4,1,SLC6A3,0.25,0.23107340491387898,0.5134964553641755
+profiles_plus_ctd,Neurotoxicity Syndromes,F014,amphetamine,34,7,CAT;CYP2D6;DRD2;FOSB;JUN;SLC6A3;TNF,2.16,0.0034573335393575785,0.03771636588390086
+profiles_plus_ctd,Neurotoxicity Syndromes,F015,carisoprodol,11,2,ABCB1;CYP2D6,0.7,0.14993019915101946,0.39112225865483335
+profiles_plus_ctd,Neurotoxicity Syndromes,F016,diazepam,37,0,,2.35,1.0,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F017,dmt,21,2,ADRA1B;DRD1,1.33,0.3899644683038024,0.6932701658734264
+profiles_plus_ctd,Neurotoxicity Syndromes,F018,mazindol,9,3,CYP2D6;GDNF;SLC6A3,0.57,0.01509758221637588,0.10065054810917254
+profiles_plus_ctd,Neurotoxicity Syndromes,F019,mdma,42,7,ABCB1;CASP3;CAT;CYP2D6;DRD3;SLC6A3;TNF,2.66,0.01189943354285605,0.0865413348571349
+profiles_plus_ctd,Neurotoxicity Syndromes,F020,mescaline,8,0,,0.51,1.0,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F021,nordazepam,4,0,,0.25,1.0,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F022,oxazepam,7,0,,0.44,1.0,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F023,pentobarbital,14,2,JUN;TNF,0.89,0.22062551809626138,0.5009251682368291
+profiles_plus_ctd,Neurotoxicity Syndromes,F024,phencyclidine,18,3,CYP2D6;CYP3A5;SLC6A3,1.14,0.09883439582038808,0.30535635012160206
+profiles_plus_ctd,Neurotoxicity Syndromes,F025,phenobarbital,30,3,ABCB1;CYP2D6;DRD3,1.9,0.2945476706371008,0.5785274758865694
+profiles_plus_ctd,Neurotoxicity Syndromes,F026,pma,1,1,ABCB1,0.06,0.06340579710144927,0.21739130434782605
+profiles_plus_ctd,Neurotoxicity Syndromes,F027,psilocin,26,3,CYP2D6;DRD1;DRD3,1.65,0.22332913750558633,0.5009251682368291
+profiles_plus_ctd,Neurotoxicity Syndromes,F028,zolpidem,14,0,,0.89,1.0,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F029,aripiprazole,83,8,ABCB1;ADRA1B;CYP2D6;DRD1;DRD2;DRD3;SLC6A3;TNF,5.26,0.13809890084963425,0.3724015303810362
+profiles_plus_ctd,Neurotoxicity Syndromes,F030,chlorpromazine,132,13,ABCB1;CYP2D6;CYP3A5;DRD1;DRD2;DRD3;FOS;IL1A;JUN;SLC31A1;SLC6A3;TNF;TP53,8.37,0.04975325373698621,0.19116228997174797
+profiles_plus_ctd,Neurotoxicity Syndromes,F031,citalopram,40,6,CASP3;DRD1;DRD3;LAT;PRKCD;SLC6A3,2.54,0.033026657235429975,0.1469772036186947
+profiles_plus_ctd,Neurotoxicity Syndromes,F032,clozapine,118,15,ABCB1;ADRA1B;CASP3;CYP2D6;CYP3A5;DRD1;DRD2;DRD3;IFNG;MTHFR;NFE2L2;NQO1;SLC6A3;TNF;TP53,7.48,0.002548370748966235,0.037479847869057836
+profiles_plus_ctd,Neurotoxicity Syndromes,F033,fluoxetine,76,10,CASP3;CYP2D6;CYP3A5;DRD1;DRD2;DRD3;FOS;JUN;SLC6A3;TNF,4.82,0.013767531355297905,0.09718257427269109
+profiles_plus_ctd,Neurotoxicity Syndromes,F034,fluvoxamine,29,5,CASP3;CYP2D6;CYP3A5;NOS2;SLC6A3,1.84,0.029898772125187444,0.14351410620089972
+profiles_plus_ctd,Neurotoxicity Syndromes,F035,haloperidol,87,10,ABCB1;ADRA1B;BCHE;CYP2D6;CYP3A5;DRD1;DRD2;DRD3;IL1B;SLC6A3,5.52,0.03451166104984294,0.14790711878504118
+profiles_plus_ctd,Neurotoxicity Syndromes,F036,mianserin,40,5,ADRA1B;CYP2D6;DRD1;DRD2;DRD3,2.54,0.09924081378952067,0.30535635012160206
+profiles_plus_ctd,Neurotoxicity Syndromes,F037,paroxetine,51,6,CASP3;CYP2D6;IL17A;MTOR;SLC6A3;TNF,3.23,0.09226120181263402,0.2913511636188443
+profiles_plus_ctd,Neurotoxicity Syndromes,F038,phenelzine,23,2,CYP2D6;SLC6A3,1.46,0.43616056088795524,0.7457503938290051
+profiles_plus_ctd,Neurotoxicity Syndromes,F039,sertraline,58,5,ABCB1;CASP3;CYP2D6;DRD1;SLC6A3,3.68,0.30174687093905767,0.584026201817531
+profiles_plus_ctd,Neurotoxicity Syndromes,F040,sulpiride,25,4,ABCB1;DRD2;DRD3;SLC6A3,1.59,0.06589342420016268,0.22273833532449358
+profiles_plus_ctd,Neurotoxicity Syndromes,F041,bifenthrin,45,2,CAT;NQO1,2.85,0.8002767752128301,1.0
+profiles_plus_ctd,Neurotoxicity Syndromes,F042,cypermethrin,64,8,CASP3;CAT;CYP2D6;NFE2L2;SLC6A3;SNCA;TNF;TP53,4.06,0.03827275820886238,0.1583700339677064
+profiles_plus_ctd,Neurotoxicity Syndromes,F044,deltamethrin,69,6,ABCB1;CASP3;CYP2D6;SLC6A3;TNF;TP53,4.38,0.26388927829414727,0.5421468372440272
+profiles_plus_ctd,Neurotoxicity Syndromes,F045,etofenprox,15,3,ABCB1;PLAT;TNF,0.95,0.0628041238472059,0.21739130434782605
+profiles_plus_ctd,Neurotoxicity Syndromes,F046,permethrin,51,5,CAT;INS;NFE2L2;NR4A2;SLC6A3,3.23,0.21310276843868164,0.5009251682368291
+profiles_plus_ctd,Neurotoxicity Syndromes,F047,phenothrin,15,1,PLAT,0.95,0.6305326687702786,0.9141915324448706
+profiles_plus_ctd,Neurotoxicity Syndromes,F048,piperonyl butoxide,31,3,ABCB1;CYP2D6;NFE2L2,1.97,0.3127294030644166,0.6004404538836798
+profiles_plus_ctd,Neurotoxicity Syndromes,F049,prallethrin,24,0,,1.52,1.0,1.0

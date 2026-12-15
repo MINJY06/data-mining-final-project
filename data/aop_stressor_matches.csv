@@ -1,0 +1,12 @@
+compound_id,compound,matched_on,stressor_id,stressor_name,casrn,dtxid
+F025,phenobarbital,phenobarbital,133,Phenobarbital,50-06-6,DTXSID5021122
+F030,chlorpromazine,chlorpromazine,117,Chlorpromazine,50-53-3,DTXSID0022808
+F033,fluoxetine,fluoxetine,202,Fluoxetine,,
+F034,fluvoxamine,fluvoxamine,203,Fluvoxamine,54739-18-3,DTXSID2044002
+F035,haloperidol,haloperidol,178,Haloperidol,52-86-8,DTXSID4034150
+F039,sertraline,sertraline,233,sertraline,79617-96-2,DTXSID6023577
+F041,bifenthrin,bifenthrin,107,Bifenthrin,82657-04-3,DTXSID9020160
+F042,cypermethrin,cypermethrin,103,Cypermethrin,52315-07-8,DTXSID1023998
+F044,deltamethrin,deltamethrin,762,Deltamethrin,,
+F046,permethrin,permethrin,104,Permethrin,52645-53-1,DTXSID8022292
+F048,piperonyl butoxide,piperonyl butoxide,765,Piperonyl butoxide,51-03-6,DTXSID1021166

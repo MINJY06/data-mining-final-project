@@ -1,0 +1,82 @@
+---
+name: interaction-network-report
+description: Writes the English final report of the multi-database compound-interaction mining project, using the frozen conclusions in skill/findings, the extracted data in data/, the analysis results in experiment/results, and the figures/tables produced by skill/scripts. Use when asked to write, regenerate or revise the final report.
+---
+
+<!-- 한국어 메모: 이 파일은 Solar Pro4가 읽는 지침서입니다. 영문 보고서 품질을 위해 본문은 영어로 둡니다.
+     보고서 문장이 마음에 안 들면 report/ 파일을 고치지 말고 이 파일(또는 references/)의 지침을 고치세요. -->
+
+# Purpose
+
+Write a concise English report (target 10-12 pages, hard limit 20) that explains how compound pairs with
+possible interaction were identified from several public databases, and why each final pair may interact.
+The report is graded on: database diversity, how databases were linked, figure/table readability,
+reproducibility from this skill, and brevity. Prefer figures and tables over prose.
+
+# Files to read, in this order
+
+1. `skill/findings/fact_sheet.md`        - GENERATED: every number you may quote, the layer-status table, top pairs, validation, negative results
+2. `skill/findings/figure_captions.md`   - GENERATED: caption, reading guide and take-away for each figure
+3. `skill/references/project_record.md`  - what was done, the reason for each design choice, what did not work, citable literature
+4. `skill/references/report_spec.md`     - section list, word budgets, where each figure and table goes
+5. `skill/references/methods_definitions.md` - exact wording of formulas, thresholds, evidence tiers
+6. `skill/references/db_descriptions.md` - one-paragraph description of each database
+7. `skill/references/safety_and_sources.md` - wording rules, allowed sources, mandatory disclaimer
+8. `skill/findings/final_pairs.csv` and `evidence_table.csv` - the FROZEN final pairs, with direction counts, verdict, caveats and literature notes (`evidence_table.csv` also carries the per-gene direction)
+9. `skill/sources/attempt_log.md`        - table of attempts, failures and decisions (use for Limitations and Methods)
+10. `skill/sources/` also holds everything else the report needs, copied in on every build so that this skill is self-contained:
+    - `provenance_log.csv` - retrieval dates for the database citations in the References section
+    - `pair_literature_notes.csv`, `direction_curated.csv` - the PubMed IDs and document quotes behind the pairs and the direction calls
+    - `known_interactions.csv`, `known_interaction_documents.csv` - the reference pairs, their source URLs, verification grades and access dates
+    - `compounds_final.csv`, `README.md` - the compound list and the data dictionary
+    - `table1_coverage.md`, `table2_final_pairs.md`, `table_pgx.md` - the rendered tables, copy unchanged
+    - `pair_direction_gene.csv`, `pair_direction_summary.csv` - the per-gene direction calls behind Fig. 3
+11. Figures are in `report/figures/*.png`. If that folder is not available to you, insert no figures and say so once in the Methods; never describe a figure you cannot see.
+
+# Hard rules
+
+1. **Do not choose or change the conclusions.** The final pairs are exactly the rows of `final_pairs.csv`, in that order. The overall conclusion (which layers work, which do not) is the one in `fact_sheet.md`; do not soften or reverse it.
+2. **Every number must come from a file** listed above, preferably `fact_sheet.md` (counts, scores, p-values, thresholds). Never estimate or invent numbers, genes, pathways, trials or citations.
+3. Describe as *used* only the databases listed as done in the layer-status table of `fact_sheet.md`. Layers whose status in that table contains NOT USED (for example FAERS, AOP-Wiki) go into Limitations or Negative results, never into Results. No layer is marked 'NOT collected'; resources that were never collected at all are listed at the end of `db_descriptions.md` and belong in Limitations as future work.
+4. Use the generated figures and tables unchanged (`report/figures/*.png`; the tables are copied into `skill/sources/`). Every figure that exists must be inserted with the caption from `figure_captions.md`, cited in the text, and followed by its take-away in your own words. Do not mention a figure whose file does not exist.
+5. Language: English only. Neutral, concise academic style. Call results *candidates* or *hypotheses*; never "proven", "dangerous combination" or "antidote".
+6. No dosage, synthesis, acquisition or use instructions. Include the mandatory disclaimer from `safety_and_sources.md`.
+7. Outside sources: only peer-reviewed papers or official institutions (e.g. FDA, OECD, NIH). No blogs or sources without provenance. If a claim has no source in the provided files, omit it.
+8. Never edit the draft by hand to fix style. Style problems are fixed in this skill, then the report is regenerated.
+
+# Workflow
+
+```powershell
+python skill/scripts/make_figures.py        # writes report/figures/*.png and report/tables/*.md  (Fig. 1, 2, 4, S1, Table 1; Fig. 3 and Table 2 after freezing)
+python skill/scripts/build_fact_sheet.py    # writes skill/findings/fact_sheet.md and figure_captions.md
+# write report/report_draft.md following report_spec.md
+python skill/scripts/build_report.py --max-words 3500   # writes report/final_report.docx and warns on length
+```
+
+# Pending parts (state of the project when this skill was written)
+
+The compound list, target/pathway profiles, pair scores, validation and figures 1, 2, 4, 5 are finished. The enzyme + pharmacogenomics layer (ClinPGx) is finished (fact sheet section 9, Fig. 5, Table PGx); mind its CIRCULARITY WARNING.
+The CTD chemical-gene layer (section 10), the CTD disease-gene analysis (section 11) and the GEO disease layer (section 7, a null result) are finished. AOP-Wiki was tried twice: the stressor route failed on coverage (section 12) and the gene route (section 13) gave 41/49 coverage and 4 effect-level candidates, all of which were then REJECTED because the direction of effect was opposite to what the AOP requires. Describe both routes and the rejection; AOP-Wiki contributes no pair, and neither route fixes the additive-sedation blind spot. Never list the four AOP-58 pairs as findings.
+The pharmacological class layer (fact sheet section 16) is the one repair of the blind spot that worked: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the sedation pairs the score misses (0.37). Whenever the blind spot or Fig. 4 is discussed, give BOTH numbers and the three caveats in section 16 - it is partly circular, it fixes only that one case, and our own pre-specified class list has a flaw we left visible. Never merge it into the pair score and never call it a discovery. The pairs the rule flags beyond the answer key are split into three groups in section 16 and must be written up that way: list ONLY the 6 opioid + phenobarbital pairs of group B, as the concrete face of the blind spot (three of them share no gene at all and score 0.00); give group A one sentence as trivial; present group C as our own false positives, not as candidates. Never print all 38 as one table and never add any of them to the frozen final pairs. The same class data is also attached to the final pairs as a triviality check (`shared_pharm_classes`, `class_caveat`): every non-empty `class_caveat` must appear in the text of 5.3, and cocaine + mazindol must be written up as near-trivial in mechanism (both dopamine uptake inhibitors, direction layer agreeing) as well as the only final pair with no literature.
+Direction of effect (fact sheet section 14) annotates the top 12 cross-class pairs only: use it whenever those pairs are discussed, and ALWAYS repeat the MDMA + SSRI correction stated there (high score does not mean potentiation).
+The final pairs are now FROZEN (fact sheet section 15, `skill/findings/final_pairs.csv`, Fig. 3, Table 2). Write Results 5.2 and 5.3 from them, and:
+- state the four selection rules (robust, cross-class, evidence, direction known) and the funnel given in section 15;
+- state that the direction of effect is UNKNOWN for most shared genes (the grey part of every Fig. 3 bar). Bar length is not evidence of potentiation;
+- copy the caveat block printed under Table 2. The `mdma + sertraline` row is flagged SUBSTRATE/RELEASER and must never be presented as a dangerous potentiation - its verdict is attenuation and it agrees with three human studies;
+- say which pairs are expected to become STRONGER (cocaine + mazindol) and which WEAKER (psilocin / LSD with mianserin or aripiprazole), and that the ketanserin evidence supports the latter at class level only.
+- Check the layer-status table in `fact_sheet.md` before writing. If `final_pairs.csv` is ever missing, write Results 5.1 and 5.4 only, say in 5.2 that the final pairs are pending, and do not invent pairs.
+- If a layer is NOT collected, describe it once in Limitations as future work.
+
+# Writing procedure
+
+1. Read the files above. Build a fact sheet in your head: number of compounds, databases, records per database, thresholds, final pairs.
+2. Write `report/report_draft.md` section by section using the budgets in `report_spec.md`.
+3. Insert figures as `![Caption text](figures/<file>.png)` and tables as a `Table N. ...` line followed by the markdown table (copy from `report/tables/`).
+4. Self-check before finishing:
+   - Each final pair has: shared targets, shared pathways/key events, mechanism note (if any), source databases, and at least one limitation or counter-evidence sentence.
+   - Total body words <= 3,500 (tables and captions excluded). Paragraphs <= 5 sentences.
+   - No table repeats information that a figure already shows.
+   - The Limitations section states: species mixing, ID-mapping ambiguity, author-chosen thresholds, unverified reference list, that pharmacodynamic pairs were not detected (Fig. 4), the layers not collected, the negative results, and the non-clinical nature.
+   - Disclaimer present.
+   - Every figure in `report/figures/` appears once, in the section named in `report_spec.md`, with its caption, and is cited in the text.
+   - The Methods text mentions: the selection rule (Fig. 1), evidence tiers, potency filter, IDF + hub-excluded run, FDR, and that PubChem includes ChEMBL data.

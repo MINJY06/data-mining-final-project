@@ -1,0 +1,13 @@
+pair,arm_a,arm_b,score,n_shared_genes,same_direction,opposite,unknown,interpretation
+levorphanol + phencyclidine,narcotic,psychotropic,0.686,8,3,0,5,effects may add
+LSD (lysergide) + mianserin,psychotropic,psychiatric,0.526,16,0,1,15,may partly cancel
+LSD (lysergide) + aripiprazole,psychotropic,psychiatric,0.499,23,0,1,22,may partly cancel
+psilocin + mianserin,psychotropic,psychiatric,0.477,14,1,4,9,mixed
+mdma + sertraline,psychotropic,psychiatric,0.47,18,0,3,15,may partly cancel
+mdma + mianserin,psychotropic,psychiatric,0.462,14,0,0,14,cannot tell
+cocaine + mazindol,narcotic,psychotropic,0.45,4,3,0,1,effects may add
+psilocin + aripiprazole,psychotropic,psychiatric,0.428,17,1,2,14,mixed
+psilocin + sertraline,psychotropic,psychiatric,0.423,11,1,0,10,effects may add
+LSD (lysergide) + citalopram,psychotropic,psychiatric,0.413,7,0,0,7,cannot tell
+mdma + paroxetine,psychotropic,psychiatric,0.408,12,0,2,10,may partly cancel
+fluvoxamine + etofenprox,psychiatric,pesticide,0.406,3,0,0,3,cannot tell

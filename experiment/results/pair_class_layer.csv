@@ -1,0 +1,1129 @@
+compound_a,compound_b,name_a,name_b,arm_a,arm_b,n_class_a,n_class_b,shared_classes,n_shared_classes,class_overlap,both_cns_depressant,both_cns_depressant_strict,cns_classes_a,cns_classes_b,either_missing_classes,cns_depressant,cns_depressant_strict
+F001,F002,cocaine,codeine,narcotic,narcotic,3,3,,0,0.0,no,no,,"Analgesics, Opioid; Narcotics",no,0,0
+F001,F003,cocaine,dextropropoxyphene,narcotic,narcotic,3,2,,0,0.0,no,no,,"Analgesics, Opioid; Narcotics",no,0,0
+F001,F004,cocaine,fentanyl,narcotic,narcotic,3,4,,0,0.0,no,no,,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",no,0,0
+F001,F005,cocaine,levorphanol,narcotic,narcotic,3,2,,0,0.0,no,no,,"Analgesics, Opioid; Narcotics",no,0,0
+F001,F006,cocaine,methadone,narcotic,narcotic,3,3,,0,0.0,no,no,,"Analgesics, Opioid; Narcotics",no,0,0
+F001,F007,cocaine,pethidine,narcotic,narcotic,3,3,,0,0.0,no,no,,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",no,0,0
+F001,F008,cocaine,2c-b,narcotic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F001,F009,cocaine,GHB,narcotic,psychotropic,3,0,,0,0.0,no,no,,,yes,0,0
+F001,F010,cocaine,LSD (lysergide),narcotic,psychotropic,3,3,,0,0.0,no,no,,,no,0,0
+F001,F011,cocaine,MDA (tenamfetamine),narcotic,psychotropic,3,3,,0,0.0,no,no,,,no,0,0
+F001,F012,cocaine,alprazolam,narcotic,psychotropic,3,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F001,F013,cocaine,amineptine,narcotic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F001,F014,cocaine,amphetamine,narcotic,psychotropic,3,6,Dopamine Uptake Inhibitors,1,0.1049,no,no,,,no,0,0
+F001,F015,cocaine,carisoprodol,narcotic,psychotropic,3,1,,0,0.0,no,no,,,no,0,0
+F001,F016,cocaine,diazepam,narcotic,psychotropic,3,8,,0,0.0,no,no,,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,0,0
+F001,F017,cocaine,dmt,narcotic,psychotropic,3,3,,0,0.0,no,no,,,no,0,0
+F001,F018,cocaine,mazindol,narcotic,psychotropic,3,3,Dopamine Uptake Inhibitors,1,0.1776,no,no,,,no,0,0
+F001,F019,cocaine,mdma,narcotic,psychotropic,3,3,,0,0.0,no,no,,,no,0,0
+F001,F020,cocaine,mescaline,narcotic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F001,F021,cocaine,nordazepam,narcotic,psychotropic,3,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,no,0,0
+F001,F022,cocaine,oxazepam,narcotic,psychotropic,3,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F001,F023,cocaine,pentobarbital,narcotic,psychotropic,3,0,,0,0.0,no,no,,,yes,0,0
+F001,F024,cocaine,phencyclidine,narcotic,psychotropic,3,3,,0,0.0,no,no,,,no,0,0
+F001,F025,cocaine,phenobarbital,narcotic,psychotropic,3,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F001,F026,cocaine,pma,narcotic,psychotropic,3,1,,0,0.0,no,no,,,no,0,0
+F001,F027,cocaine,psilocin,narcotic,psychotropic,3,1,,0,0.0,no,no,,,no,0,0
+F001,F028,cocaine,zolpidem,narcotic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F001,F029,cocaine,aripiprazole,narcotic,psychiatric,3,6,,0,0.0,no,no,,,no,0,0
+F001,F030,cocaine,chlorpromazine,narcotic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F001,F031,cocaine,citalopram,narcotic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F001,F032,cocaine,clozapine,narcotic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F001,F033,cocaine,fluoxetine,narcotic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F001,F034,cocaine,fluvoxamine,narcotic,psychiatric,3,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F001,F035,cocaine,haloperidol,narcotic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F001,F036,cocaine,mianserin,narcotic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F001,F037,cocaine,paroxetine,narcotic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F001,F038,cocaine,phenelzine,narcotic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F001,F039,cocaine,sertraline,narcotic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F001,F040,cocaine,sulpiride,narcotic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F001,F041,cocaine,bifenthrin,narcotic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F001,F042,cocaine,cypermethrin,narcotic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F001,F044,cocaine,deltamethrin,narcotic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F001,F045,cocaine,etofenprox,narcotic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F001,F046,cocaine,permethrin,narcotic,pesticide,3,2,,0,0.0,no,no,,,no,0,0
+F001,F047,cocaine,phenothrin,narcotic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F001,F048,cocaine,piperonyl butoxide,narcotic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F001,F049,cocaine,prallethrin,narcotic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F002,F003,codeine,dextropropoxyphene,narcotic,narcotic,3,2,"Analgesics, Opioid; Narcotics",2,0.5935,yes,yes,"Analgesics, Opioid; Narcotics","Analgesics, Opioid; Narcotics",no,1,1
+F002,F004,codeine,fentanyl,narcotic,narcotic,3,4,"Analgesics, Opioid; Narcotics",2,0.3348,yes,yes,"Analgesics, Opioid; Narcotics","Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",no,1,1
+F002,F005,codeine,levorphanol,narcotic,narcotic,3,2,"Analgesics, Opioid; Narcotics",2,0.5935,yes,yes,"Analgesics, Opioid; Narcotics","Analgesics, Opioid; Narcotics",no,1,1
+F002,F006,codeine,methadone,narcotic,narcotic,3,3,"Analgesics, Opioid; Antitussive Agents; Narcotics",3,1.0,yes,yes,"Analgesics, Opioid; Narcotics","Analgesics, Opioid; Narcotics",no,1,1
+F002,F007,codeine,pethidine,narcotic,narcotic,3,3,"Analgesics, Opioid; Narcotics",2,0.4345,yes,yes,"Analgesics, Opioid; Narcotics","Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",no,1,1
+F002,F008,codeine,2c-b,narcotic,psychotropic,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F009,codeine,GHB,narcotic,psychotropic,3,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F002,F010,codeine,LSD (lysergide),narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F011,codeine,MDA (tenamfetamine),narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F012,codeine,alprazolam,narcotic,psychotropic,3,3,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F002,F013,codeine,amineptine,narcotic,psychotropic,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F014,codeine,amphetamine,narcotic,psychotropic,3,6,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F015,codeine,carisoprodol,narcotic,psychotropic,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F016,codeine,diazepam,narcotic,psychotropic,3,8,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics","Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,1,1
+F002,F017,codeine,dmt,narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F018,codeine,mazindol,narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F019,codeine,mdma,narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F020,codeine,mescaline,narcotic,psychotropic,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F021,codeine,nordazepam,narcotic,psychotropic,3,2,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators,no,1,1
+F002,F022,codeine,oxazepam,narcotic,psychotropic,3,3,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F002,F023,codeine,pentobarbital,narcotic,psychotropic,3,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F002,F024,codeine,phencyclidine,narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F025,codeine,phenobarbital,narcotic,psychotropic,3,6,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",GABA Modulators; Hypnotics and Sedatives,no,1,1
+F002,F026,codeine,pma,narcotic,psychotropic,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F027,codeine,psilocin,narcotic,psychotropic,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F028,codeine,zolpidem,narcotic,psychotropic,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F029,codeine,aripiprazole,narcotic,psychiatric,3,6,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F030,codeine,chlorpromazine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F031,codeine,citalopram,narcotic,psychiatric,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F032,codeine,clozapine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F033,codeine,fluoxetine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F034,codeine,fluvoxamine,narcotic,psychiatric,3,5,,0,0.0,yes,no,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents,no,1,0
+F002,F035,codeine,haloperidol,narcotic,psychiatric,3,4,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F036,codeine,mianserin,narcotic,psychiatric,3,4,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F037,codeine,paroxetine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F038,codeine,phenelzine,narcotic,psychiatric,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F039,codeine,sertraline,narcotic,psychiatric,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F040,codeine,sulpiride,narcotic,psychiatric,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F041,codeine,bifenthrin,narcotic,pesticide,3,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F002,F042,codeine,cypermethrin,narcotic,pesticide,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F044,codeine,deltamethrin,narcotic,pesticide,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F045,codeine,etofenprox,narcotic,pesticide,3,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F002,F046,codeine,permethrin,narcotic,pesticide,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F047,codeine,phenothrin,narcotic,pesticide,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F048,codeine,piperonyl butoxide,narcotic,pesticide,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F002,F049,codeine,prallethrin,narcotic,pesticide,3,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F003,F004,dextropropoxyphene,fentanyl,narcotic,narcotic,2,4,"Analgesics, Opioid; Narcotics",2,0.4345,yes,yes,"Analgesics, Opioid; Narcotics","Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",no,1,1
+F003,F005,dextropropoxyphene,levorphanol,narcotic,narcotic,2,2,"Analgesics, Opioid; Narcotics",2,1.0,yes,yes,"Analgesics, Opioid; Narcotics","Analgesics, Opioid; Narcotics",no,1,1
+F003,F006,dextropropoxyphene,methadone,narcotic,narcotic,2,3,"Analgesics, Opioid; Narcotics",2,0.5935,yes,yes,"Analgesics, Opioid; Narcotics","Analgesics, Opioid; Narcotics",no,1,1
+F003,F007,dextropropoxyphene,pethidine,narcotic,narcotic,2,3,"Analgesics, Opioid; Narcotics",2,0.6185,yes,yes,"Analgesics, Opioid; Narcotics","Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",no,1,1
+F003,F008,dextropropoxyphene,2c-b,narcotic,psychotropic,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F009,dextropropoxyphene,GHB,narcotic,psychotropic,2,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F003,F010,dextropropoxyphene,LSD (lysergide),narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F011,dextropropoxyphene,MDA (tenamfetamine),narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F012,dextropropoxyphene,alprazolam,narcotic,psychotropic,2,3,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F003,F013,dextropropoxyphene,amineptine,narcotic,psychotropic,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F014,dextropropoxyphene,amphetamine,narcotic,psychotropic,2,6,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F015,dextropropoxyphene,carisoprodol,narcotic,psychotropic,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F016,dextropropoxyphene,diazepam,narcotic,psychotropic,2,8,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics","Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,1,1
+F003,F017,dextropropoxyphene,dmt,narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F018,dextropropoxyphene,mazindol,narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F019,dextropropoxyphene,mdma,narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F020,dextropropoxyphene,mescaline,narcotic,psychotropic,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F021,dextropropoxyphene,nordazepam,narcotic,psychotropic,2,2,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators,no,1,1
+F003,F022,dextropropoxyphene,oxazepam,narcotic,psychotropic,2,3,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F003,F023,dextropropoxyphene,pentobarbital,narcotic,psychotropic,2,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F003,F024,dextropropoxyphene,phencyclidine,narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F025,dextropropoxyphene,phenobarbital,narcotic,psychotropic,2,6,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",GABA Modulators; Hypnotics and Sedatives,no,1,1
+F003,F026,dextropropoxyphene,pma,narcotic,psychotropic,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F027,dextropropoxyphene,psilocin,narcotic,psychotropic,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F028,dextropropoxyphene,zolpidem,narcotic,psychotropic,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F029,dextropropoxyphene,aripiprazole,narcotic,psychiatric,2,6,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F030,dextropropoxyphene,chlorpromazine,narcotic,psychiatric,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F031,dextropropoxyphene,citalopram,narcotic,psychiatric,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F032,dextropropoxyphene,clozapine,narcotic,psychiatric,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F033,dextropropoxyphene,fluoxetine,narcotic,psychiatric,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F034,dextropropoxyphene,fluvoxamine,narcotic,psychiatric,2,5,,0,0.0,yes,no,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents,no,1,0
+F003,F035,dextropropoxyphene,haloperidol,narcotic,psychiatric,2,4,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F036,dextropropoxyphene,mianserin,narcotic,psychiatric,2,4,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F037,dextropropoxyphene,paroxetine,narcotic,psychiatric,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F038,dextropropoxyphene,phenelzine,narcotic,psychiatric,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F039,dextropropoxyphene,sertraline,narcotic,psychiatric,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F040,dextropropoxyphene,sulpiride,narcotic,psychiatric,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F041,dextropropoxyphene,bifenthrin,narcotic,pesticide,2,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F003,F042,dextropropoxyphene,cypermethrin,narcotic,pesticide,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F044,dextropropoxyphene,deltamethrin,narcotic,pesticide,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F045,dextropropoxyphene,etofenprox,narcotic,pesticide,2,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F003,F046,dextropropoxyphene,permethrin,narcotic,pesticide,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F047,dextropropoxyphene,phenothrin,narcotic,pesticide,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F048,dextropropoxyphene,piperonyl butoxide,narcotic,pesticide,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F003,F049,dextropropoxyphene,prallethrin,narcotic,pesticide,2,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F004,F005,fentanyl,levorphanol,narcotic,narcotic,4,2,"Analgesics, Opioid; Narcotics",2,0.4345,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics","Analgesics, Opioid; Narcotics",no,1,1
+F004,F006,fentanyl,methadone,narcotic,narcotic,4,3,"Analgesics, Opioid; Narcotics",2,0.3348,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics","Analgesics, Opioid; Narcotics",no,1,1
+F004,F007,fentanyl,pethidine,narcotic,narcotic,4,3,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",3,0.7024,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics","Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",no,1,1
+F004,F008,fentanyl,2c-b,narcotic,psychotropic,4,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F009,fentanyl,GHB,narcotic,psychotropic,4,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,yes,0,0
+F004,F010,fentanyl,LSD (lysergide),narcotic,psychotropic,4,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F011,fentanyl,MDA (tenamfetamine),narcotic,psychotropic,4,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F012,fentanyl,alprazolam,narcotic,psychotropic,4,3,,0,0.0,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F004,F013,fentanyl,amineptine,narcotic,psychotropic,4,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F014,fentanyl,amphetamine,narcotic,psychotropic,4,6,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F015,fentanyl,carisoprodol,narcotic,psychotropic,4,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F016,fentanyl,diazepam,narcotic,psychotropic,4,8,"Adjuvants, Anesthesia; Anesthetics, Intravenous",2,0.22,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics","Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,1,1
+F004,F017,fentanyl,dmt,narcotic,psychotropic,4,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F018,fentanyl,mazindol,narcotic,psychotropic,4,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F019,fentanyl,mdma,narcotic,psychotropic,4,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F020,fentanyl,mescaline,narcotic,psychotropic,4,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F021,fentanyl,nordazepam,narcotic,psychotropic,4,2,,0,0.0,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",Anti-Anxiety Agents; GABA Modulators,no,1,1
+F004,F022,fentanyl,oxazepam,narcotic,psychotropic,4,3,,0,0.0,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F004,F023,fentanyl,pentobarbital,narcotic,psychotropic,4,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,yes,0,0
+F004,F024,fentanyl,phencyclidine,narcotic,psychotropic,4,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F025,fentanyl,phenobarbital,narcotic,psychotropic,4,6,,0,0.0,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",GABA Modulators; Hypnotics and Sedatives,no,1,1
+F004,F026,fentanyl,pma,narcotic,psychotropic,4,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F027,fentanyl,psilocin,narcotic,psychotropic,4,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F028,fentanyl,zolpidem,narcotic,psychotropic,4,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F029,fentanyl,aripiprazole,narcotic,psychiatric,4,6,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F030,fentanyl,chlorpromazine,narcotic,psychiatric,4,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F031,fentanyl,citalopram,narcotic,psychiatric,4,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F032,fentanyl,clozapine,narcotic,psychiatric,4,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F033,fentanyl,fluoxetine,narcotic,psychiatric,4,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F034,fentanyl,fluvoxamine,narcotic,psychiatric,4,5,,0,0.0,yes,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",Anti-Anxiety Agents,no,1,0
+F004,F035,fentanyl,haloperidol,narcotic,psychiatric,4,4,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F036,fentanyl,mianserin,narcotic,psychiatric,4,4,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F037,fentanyl,paroxetine,narcotic,psychiatric,4,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F038,fentanyl,phenelzine,narcotic,psychiatric,4,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F039,fentanyl,sertraline,narcotic,psychiatric,4,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F040,fentanyl,sulpiride,narcotic,psychiatric,4,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F041,fentanyl,bifenthrin,narcotic,pesticide,4,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,yes,0,0
+F004,F042,fentanyl,cypermethrin,narcotic,pesticide,4,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F044,fentanyl,deltamethrin,narcotic,pesticide,4,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F045,fentanyl,etofenprox,narcotic,pesticide,4,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,yes,0,0
+F004,F046,fentanyl,permethrin,narcotic,pesticide,4,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F047,fentanyl,phenothrin,narcotic,pesticide,4,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F048,fentanyl,piperonyl butoxide,narcotic,pesticide,4,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,no,0,0
+F004,F049,fentanyl,prallethrin,narcotic,pesticide,4,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Anesthetics, Intravenous; Narcotics",,yes,0,0
+F005,F006,levorphanol,methadone,narcotic,narcotic,2,3,"Analgesics, Opioid; Narcotics",2,0.5935,yes,yes,"Analgesics, Opioid; Narcotics","Analgesics, Opioid; Narcotics",no,1,1
+F005,F007,levorphanol,pethidine,narcotic,narcotic,2,3,"Analgesics, Opioid; Narcotics",2,0.6185,yes,yes,"Analgesics, Opioid; Narcotics","Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",no,1,1
+F005,F008,levorphanol,2c-b,narcotic,psychotropic,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F009,levorphanol,GHB,narcotic,psychotropic,2,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F005,F010,levorphanol,LSD (lysergide),narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F011,levorphanol,MDA (tenamfetamine),narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F012,levorphanol,alprazolam,narcotic,psychotropic,2,3,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F005,F013,levorphanol,amineptine,narcotic,psychotropic,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F014,levorphanol,amphetamine,narcotic,psychotropic,2,6,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F015,levorphanol,carisoprodol,narcotic,psychotropic,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F016,levorphanol,diazepam,narcotic,psychotropic,2,8,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics","Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,1,1
+F005,F017,levorphanol,dmt,narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F018,levorphanol,mazindol,narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F019,levorphanol,mdma,narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F020,levorphanol,mescaline,narcotic,psychotropic,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F021,levorphanol,nordazepam,narcotic,psychotropic,2,2,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators,no,1,1
+F005,F022,levorphanol,oxazepam,narcotic,psychotropic,2,3,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F005,F023,levorphanol,pentobarbital,narcotic,psychotropic,2,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F005,F024,levorphanol,phencyclidine,narcotic,psychotropic,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F025,levorphanol,phenobarbital,narcotic,psychotropic,2,6,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",GABA Modulators; Hypnotics and Sedatives,no,1,1
+F005,F026,levorphanol,pma,narcotic,psychotropic,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F027,levorphanol,psilocin,narcotic,psychotropic,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F028,levorphanol,zolpidem,narcotic,psychotropic,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F029,levorphanol,aripiprazole,narcotic,psychiatric,2,6,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F030,levorphanol,chlorpromazine,narcotic,psychiatric,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F031,levorphanol,citalopram,narcotic,psychiatric,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F032,levorphanol,clozapine,narcotic,psychiatric,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F033,levorphanol,fluoxetine,narcotic,psychiatric,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F034,levorphanol,fluvoxamine,narcotic,psychiatric,2,5,,0,0.0,yes,no,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents,no,1,0
+F005,F035,levorphanol,haloperidol,narcotic,psychiatric,2,4,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F036,levorphanol,mianserin,narcotic,psychiatric,2,4,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F037,levorphanol,paroxetine,narcotic,psychiatric,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F038,levorphanol,phenelzine,narcotic,psychiatric,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F039,levorphanol,sertraline,narcotic,psychiatric,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F040,levorphanol,sulpiride,narcotic,psychiatric,2,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F041,levorphanol,bifenthrin,narcotic,pesticide,2,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F005,F042,levorphanol,cypermethrin,narcotic,pesticide,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F044,levorphanol,deltamethrin,narcotic,pesticide,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F045,levorphanol,etofenprox,narcotic,pesticide,2,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F005,F046,levorphanol,permethrin,narcotic,pesticide,2,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F047,levorphanol,phenothrin,narcotic,pesticide,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F048,levorphanol,piperonyl butoxide,narcotic,pesticide,2,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F005,F049,levorphanol,prallethrin,narcotic,pesticide,2,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F006,F007,methadone,pethidine,narcotic,narcotic,3,3,"Analgesics, Opioid; Narcotics",2,0.4345,yes,yes,"Analgesics, Opioid; Narcotics","Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",no,1,1
+F006,F008,methadone,2c-b,narcotic,psychotropic,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F009,methadone,GHB,narcotic,psychotropic,3,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F006,F010,methadone,LSD (lysergide),narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F011,methadone,MDA (tenamfetamine),narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F012,methadone,alprazolam,narcotic,psychotropic,3,3,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F006,F013,methadone,amineptine,narcotic,psychotropic,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F014,methadone,amphetamine,narcotic,psychotropic,3,6,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F015,methadone,carisoprodol,narcotic,psychotropic,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F016,methadone,diazepam,narcotic,psychotropic,3,8,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics","Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,1,1
+F006,F017,methadone,dmt,narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F018,methadone,mazindol,narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F019,methadone,mdma,narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F020,methadone,mescaline,narcotic,psychotropic,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F021,methadone,nordazepam,narcotic,psychotropic,3,2,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators,no,1,1
+F006,F022,methadone,oxazepam,narcotic,psychotropic,3,3,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F006,F023,methadone,pentobarbital,narcotic,psychotropic,3,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F006,F024,methadone,phencyclidine,narcotic,psychotropic,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F025,methadone,phenobarbital,narcotic,psychotropic,3,6,,0,0.0,yes,yes,"Analgesics, Opioid; Narcotics",GABA Modulators; Hypnotics and Sedatives,no,1,1
+F006,F026,methadone,pma,narcotic,psychotropic,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F027,methadone,psilocin,narcotic,psychotropic,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F028,methadone,zolpidem,narcotic,psychotropic,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F029,methadone,aripiprazole,narcotic,psychiatric,3,6,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F030,methadone,chlorpromazine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F031,methadone,citalopram,narcotic,psychiatric,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F032,methadone,clozapine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F033,methadone,fluoxetine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F034,methadone,fluvoxamine,narcotic,psychiatric,3,5,,0,0.0,yes,no,"Analgesics, Opioid; Narcotics",Anti-Anxiety Agents,no,1,0
+F006,F035,methadone,haloperidol,narcotic,psychiatric,3,4,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F036,methadone,mianserin,narcotic,psychiatric,3,4,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F037,methadone,paroxetine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F038,methadone,phenelzine,narcotic,psychiatric,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F039,methadone,sertraline,narcotic,psychiatric,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F040,methadone,sulpiride,narcotic,psychiatric,3,3,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F041,methadone,bifenthrin,narcotic,pesticide,3,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F006,F042,methadone,cypermethrin,narcotic,pesticide,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F044,methadone,deltamethrin,narcotic,pesticide,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F045,methadone,etofenprox,narcotic,pesticide,3,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F006,F046,methadone,permethrin,narcotic,pesticide,3,2,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F047,methadone,phenothrin,narcotic,pesticide,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F048,methadone,piperonyl butoxide,narcotic,pesticide,3,1,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,no,0,0
+F006,F049,methadone,prallethrin,narcotic,pesticide,3,0,,0,0.0,no,no,"Analgesics, Opioid; Narcotics",,yes,0,0
+F007,F008,pethidine,2c-b,narcotic,psychotropic,3,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F009,pethidine,GHB,narcotic,psychotropic,3,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,yes,0,0
+F007,F010,pethidine,LSD (lysergide),narcotic,psychotropic,3,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F011,pethidine,MDA (tenamfetamine),narcotic,psychotropic,3,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F012,pethidine,alprazolam,narcotic,psychotropic,3,3,,0,0.0,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F007,F013,pethidine,amineptine,narcotic,psychotropic,3,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F014,pethidine,amphetamine,narcotic,psychotropic,3,6,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F015,pethidine,carisoprodol,narcotic,psychotropic,3,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F016,pethidine,diazepam,narcotic,psychotropic,3,8,"Adjuvants, Anesthesia",1,0.1042,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics","Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,1,1
+F007,F017,pethidine,dmt,narcotic,psychotropic,3,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F018,pethidine,mazindol,narcotic,psychotropic,3,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F019,pethidine,mdma,narcotic,psychotropic,3,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F020,pethidine,mescaline,narcotic,psychotropic,3,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F021,pethidine,nordazepam,narcotic,psychotropic,3,2,,0,0.0,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators,no,1,1
+F007,F022,pethidine,oxazepam,narcotic,psychotropic,3,3,,0,0.0,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F007,F023,pethidine,pentobarbital,narcotic,psychotropic,3,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,yes,0,0
+F007,F024,pethidine,phencyclidine,narcotic,psychotropic,3,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F025,pethidine,phenobarbital,narcotic,psychotropic,3,6,,0,0.0,yes,yes,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",GABA Modulators; Hypnotics and Sedatives,no,1,1
+F007,F026,pethidine,pma,narcotic,psychotropic,3,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F027,pethidine,psilocin,narcotic,psychotropic,3,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F028,pethidine,zolpidem,narcotic,psychotropic,3,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F029,pethidine,aripiprazole,narcotic,psychiatric,3,6,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F030,pethidine,chlorpromazine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F031,pethidine,citalopram,narcotic,psychiatric,3,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F032,pethidine,clozapine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F033,pethidine,fluoxetine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F034,pethidine,fluvoxamine,narcotic,psychiatric,3,5,,0,0.0,yes,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",Anti-Anxiety Agents,no,1,0
+F007,F035,pethidine,haloperidol,narcotic,psychiatric,3,4,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F036,pethidine,mianserin,narcotic,psychiatric,3,4,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F037,pethidine,paroxetine,narcotic,psychiatric,3,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F038,pethidine,phenelzine,narcotic,psychiatric,3,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F039,pethidine,sertraline,narcotic,psychiatric,3,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F040,pethidine,sulpiride,narcotic,psychiatric,3,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F041,pethidine,bifenthrin,narcotic,pesticide,3,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,yes,0,0
+F007,F042,pethidine,cypermethrin,narcotic,pesticide,3,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F044,pethidine,deltamethrin,narcotic,pesticide,3,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F045,pethidine,etofenprox,narcotic,pesticide,3,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,yes,0,0
+F007,F046,pethidine,permethrin,narcotic,pesticide,3,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F047,pethidine,phenothrin,narcotic,pesticide,3,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F048,pethidine,piperonyl butoxide,narcotic,pesticide,3,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,no,0,0
+F007,F049,pethidine,prallethrin,narcotic,pesticide,3,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Analgesics, Opioid; Narcotics",,yes,0,0
+F008,F009,2c-b,GHB,psychotropic,psychotropic,2,0,,0,0.0,no,no,,,yes,0,0
+F008,F010,2c-b,LSD (lysergide),psychotropic,psychotropic,2,3,,0,0.0,no,no,,,no,0,0
+F008,F011,2c-b,MDA (tenamfetamine),psychotropic,psychotropic,2,3,,0,0.0,no,no,,,no,0,0
+F008,F012,2c-b,alprazolam,psychotropic,psychotropic,2,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F008,F013,2c-b,amineptine,psychotropic,psychotropic,2,2,,0,0.0,no,no,,,no,0,0
+F008,F014,2c-b,amphetamine,psychotropic,psychotropic,2,6,,0,0.0,no,no,,,no,0,0
+F008,F015,2c-b,carisoprodol,psychotropic,psychotropic,2,1,,0,0.0,no,no,,,no,0,0
+F008,F016,2c-b,diazepam,psychotropic,psychotropic,2,8,,0,0.0,no,no,,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,0,0
+F008,F017,2c-b,dmt,psychotropic,psychotropic,2,3,,0,0.0,no,no,,,no,0,0
+F008,F018,2c-b,mazindol,psychotropic,psychotropic,2,3,,0,0.0,no,no,,,no,0,0
+F008,F019,2c-b,mdma,psychotropic,psychotropic,2,3,,0,0.0,no,no,,,no,0,0
+F008,F020,2c-b,mescaline,psychotropic,psychotropic,2,2,,0,0.0,no,no,,,no,0,0
+F008,F021,2c-b,nordazepam,psychotropic,psychotropic,2,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,no,0,0
+F008,F022,2c-b,oxazepam,psychotropic,psychotropic,2,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F008,F023,2c-b,pentobarbital,psychotropic,psychotropic,2,0,,0,0.0,no,no,,,yes,0,0
+F008,F024,2c-b,phencyclidine,psychotropic,psychotropic,2,3,,0,0.0,no,no,,,no,0,0
+F008,F025,2c-b,phenobarbital,psychotropic,psychotropic,2,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F008,F026,2c-b,pma,psychotropic,psychotropic,2,1,,0,0.0,no,no,,,no,0,0
+F008,F027,2c-b,psilocin,psychotropic,psychotropic,2,1,,0,0.0,no,no,,,no,0,0
+F008,F028,2c-b,zolpidem,psychotropic,psychotropic,2,2,,0,0.0,no,no,,,no,0,0
+F008,F029,2c-b,aripiprazole,psychotropic,psychiatric,2,6,,0,0.0,no,no,,,no,0,0
+F008,F030,2c-b,chlorpromazine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F008,F031,2c-b,citalopram,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F008,F032,2c-b,clozapine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F008,F033,2c-b,fluoxetine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F008,F034,2c-b,fluvoxamine,psychotropic,psychiatric,2,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F008,F035,2c-b,haloperidol,psychotropic,psychiatric,2,4,,0,0.0,no,no,,,no,0,0
+F008,F036,2c-b,mianserin,psychotropic,psychiatric,2,4,,0,0.0,no,no,,,no,0,0
+F008,F037,2c-b,paroxetine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F008,F038,2c-b,phenelzine,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F008,F039,2c-b,sertraline,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F008,F040,2c-b,sulpiride,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F008,F041,2c-b,bifenthrin,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F008,F042,2c-b,cypermethrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F008,F044,2c-b,deltamethrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F008,F045,2c-b,etofenprox,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F008,F046,2c-b,permethrin,psychotropic,pesticide,2,2,,0,0.0,no,no,,,no,0,0
+F008,F047,2c-b,phenothrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F008,F048,2c-b,piperonyl butoxide,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F008,F049,2c-b,prallethrin,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F009,F010,GHB,LSD (lysergide),psychotropic,psychotropic,0,3,,0,0.0,no,no,,,yes,0,0
+F009,F011,GHB,MDA (tenamfetamine),psychotropic,psychotropic,0,3,,0,0.0,no,no,,,yes,0,0
+F009,F012,GHB,alprazolam,psychotropic,psychotropic,0,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,yes,0,0
+F009,F013,GHB,amineptine,psychotropic,psychotropic,0,2,,0,0.0,no,no,,,yes,0,0
+F009,F014,GHB,amphetamine,psychotropic,psychotropic,0,6,,0,0.0,no,no,,,yes,0,0
+F009,F015,GHB,carisoprodol,psychotropic,psychotropic,0,1,,0,0.0,no,no,,,yes,0,0
+F009,F016,GHB,diazepam,psychotropic,psychotropic,0,8,,0,0.0,no,no,,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",yes,0,0
+F009,F017,GHB,dmt,psychotropic,psychotropic,0,3,,0,0.0,no,no,,,yes,0,0
+F009,F018,GHB,mazindol,psychotropic,psychotropic,0,3,,0,0.0,no,no,,,yes,0,0
+F009,F019,GHB,mdma,psychotropic,psychotropic,0,3,,0,0.0,no,no,,,yes,0,0
+F009,F020,GHB,mescaline,psychotropic,psychotropic,0,2,,0,0.0,no,no,,,yes,0,0
+F009,F021,GHB,nordazepam,psychotropic,psychotropic,0,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,yes,0,0
+F009,F022,GHB,oxazepam,psychotropic,psychotropic,0,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,yes,0,0
+F009,F023,GHB,pentobarbital,psychotropic,psychotropic,0,0,,0,0.0,no,no,,,yes,0,0
+F009,F024,GHB,phencyclidine,psychotropic,psychotropic,0,3,,0,0.0,no,no,,,yes,0,0
+F009,F025,GHB,phenobarbital,psychotropic,psychotropic,0,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,yes,0,0
+F009,F026,GHB,pma,psychotropic,psychotropic,0,1,,0,0.0,no,no,,,yes,0,0
+F009,F027,GHB,psilocin,psychotropic,psychotropic,0,1,,0,0.0,no,no,,,yes,0,0
+F009,F028,GHB,zolpidem,psychotropic,psychotropic,0,2,,0,0.0,no,no,,,yes,0,0
+F009,F029,GHB,aripiprazole,psychotropic,psychiatric,0,6,,0,0.0,no,no,,,yes,0,0
+F009,F030,GHB,chlorpromazine,psychotropic,psychiatric,0,3,,0,0.0,no,no,,,yes,0,0
+F009,F031,GHB,citalopram,psychotropic,psychiatric,0,2,,0,0.0,no,no,,,yes,0,0
+F009,F032,GHB,clozapine,psychotropic,psychiatric,0,3,,0,0.0,no,no,,,yes,0,0
+F009,F033,GHB,fluoxetine,psychotropic,psychiatric,0,3,,0,0.0,no,no,,,yes,0,0
+F009,F034,GHB,fluvoxamine,psychotropic,psychiatric,0,5,,0,0.0,no,no,,Anti-Anxiety Agents,yes,0,0
+F009,F035,GHB,haloperidol,psychotropic,psychiatric,0,4,,0,0.0,no,no,,,yes,0,0
+F009,F036,GHB,mianserin,psychotropic,psychiatric,0,4,,0,0.0,no,no,,,yes,0,0
+F009,F037,GHB,paroxetine,psychotropic,psychiatric,0,3,,0,0.0,no,no,,,yes,0,0
+F009,F038,GHB,phenelzine,psychotropic,psychiatric,0,2,,0,0.0,no,no,,,yes,0,0
+F009,F039,GHB,sertraline,psychotropic,psychiatric,0,2,,0,0.0,no,no,,,yes,0,0
+F009,F040,GHB,sulpiride,psychotropic,psychiatric,0,3,,0,0.0,no,no,,,yes,0,0
+F009,F041,GHB,bifenthrin,psychotropic,pesticide,0,0,,0,0.0,no,no,,,yes,0,0
+F009,F042,GHB,cypermethrin,psychotropic,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F009,F044,GHB,deltamethrin,psychotropic,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F009,F045,GHB,etofenprox,psychotropic,pesticide,0,0,,0,0.0,no,no,,,yes,0,0
+F009,F046,GHB,permethrin,psychotropic,pesticide,0,2,,0,0.0,no,no,,,yes,0,0
+F009,F047,GHB,phenothrin,psychotropic,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F009,F048,GHB,piperonyl butoxide,psychotropic,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F009,F049,GHB,prallethrin,psychotropic,pesticide,0,0,,0,0.0,no,no,,,yes,0,0
+F010,F011,LSD (lysergide),MDA (tenamfetamine),psychotropic,psychotropic,3,3,Hallucinogens,1,0.1563,no,no,,,no,0,0
+F010,F012,LSD (lysergide),alprazolam,psychotropic,psychotropic,3,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F010,F013,LSD (lysergide),amineptine,psychotropic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F010,F014,LSD (lysergide),amphetamine,psychotropic,psychotropic,3,6,,0,0.0,no,no,,,no,0,0
+F010,F015,LSD (lysergide),carisoprodol,psychotropic,psychotropic,3,1,,0,0.0,no,no,,,no,0,0
+F010,F016,LSD (lysergide),diazepam,psychotropic,psychotropic,3,8,,0,0.0,no,no,,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,0,0
+F010,F017,LSD (lysergide),dmt,psychotropic,psychotropic,3,3,Hallucinogens; Serotonin Antagonists; Serotonin Receptor Agonists,3,1.0,no,no,,,no,0,0
+F010,F018,LSD (lysergide),mazindol,psychotropic,psychotropic,3,3,,0,0.0,no,no,,,no,0,0
+F010,F019,LSD (lysergide),mdma,psychotropic,psychotropic,3,3,Hallucinogens,1,0.1563,no,no,,,no,0,0
+F010,F020,LSD (lysergide),mescaline,psychotropic,psychotropic,3,2,Hallucinogens; Serotonin Receptor Agonists,2,0.6528,no,no,,,no,0,0
+F010,F021,LSD (lysergide),nordazepam,psychotropic,psychotropic,3,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,no,0,0
+F010,F022,LSD (lysergide),oxazepam,psychotropic,psychotropic,3,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F010,F023,LSD (lysergide),pentobarbital,psychotropic,psychotropic,3,0,,0,0.0,no,no,,,yes,0,0
+F010,F024,LSD (lysergide),phencyclidine,psychotropic,psychotropic,3,3,Hallucinogens,1,0.1502,no,no,,,no,0,0
+F010,F025,LSD (lysergide),phenobarbital,psychotropic,psychotropic,3,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F010,F026,LSD (lysergide),pma,psychotropic,psychotropic,3,1,Hallucinogens,1,0.2759,no,no,,,no,0,0
+F010,F027,LSD (lysergide),psilocin,psychotropic,psychotropic,3,1,Hallucinogens,1,0.2759,no,no,,,no,0,0
+F010,F028,LSD (lysergide),zolpidem,psychotropic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F010,F029,LSD (lysergide),aripiprazole,psychotropic,psychiatric,3,6,,0,0.0,no,no,,,no,0,0
+F010,F030,LSD (lysergide),chlorpromazine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F010,F031,LSD (lysergide),citalopram,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F010,F032,LSD (lysergide),clozapine,psychotropic,psychiatric,3,3,Serotonin Antagonists,1,0.1914,no,no,,,no,0,0
+F010,F033,LSD (lysergide),fluoxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F010,F034,LSD (lysergide),fluvoxamine,psychotropic,psychiatric,3,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F010,F035,LSD (lysergide),haloperidol,psychotropic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F010,F036,LSD (lysergide),mianserin,psychotropic,psychiatric,3,4,Serotonin Antagonists,1,0.1519,no,no,,,no,0,0
+F010,F037,LSD (lysergide),paroxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F010,F038,LSD (lysergide),phenelzine,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F010,F039,LSD (lysergide),sertraline,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F010,F040,LSD (lysergide),sulpiride,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F010,F041,LSD (lysergide),bifenthrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F010,F042,LSD (lysergide),cypermethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F010,F044,LSD (lysergide),deltamethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F010,F045,LSD (lysergide),etofenprox,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F010,F046,LSD (lysergide),permethrin,psychotropic,pesticide,3,2,,0,0.0,no,no,,,no,0,0
+F010,F047,LSD (lysergide),phenothrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F010,F048,LSD (lysergide),piperonyl butoxide,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F010,F049,LSD (lysergide),prallethrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F011,F012,MDA (tenamfetamine),alprazolam,psychotropic,psychotropic,3,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F011,F013,MDA (tenamfetamine),amineptine,psychotropic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F011,F014,MDA (tenamfetamine),amphetamine,psychotropic,psychotropic,3,6,Adrenergic Uptake Inhibitors,1,0.105,no,no,,,no,0,0
+F011,F015,MDA (tenamfetamine),carisoprodol,psychotropic,psychotropic,3,1,,0,0.0,no,no,,,no,0,0
+F011,F016,MDA (tenamfetamine),diazepam,psychotropic,psychotropic,3,8,,0,0.0,no,no,,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,0,0
+F011,F017,MDA (tenamfetamine),dmt,psychotropic,psychotropic,3,3,Hallucinogens,1,0.1563,no,no,,,no,0,0
+F011,F018,MDA (tenamfetamine),mazindol,psychotropic,psychotropic,3,3,Adrenergic Uptake Inhibitors,1,0.189,no,no,,,no,0,0
+F011,F019,MDA (tenamfetamine),mdma,psychotropic,psychotropic,3,3,Adrenergic Uptake Inhibitors; Hallucinogens; Serotonin Agents,3,1.0,no,no,,,no,0,0
+F011,F020,MDA (tenamfetamine),mescaline,psychotropic,psychotropic,3,2,Hallucinogens,1,0.1945,no,no,,,no,0,0
+F011,F021,MDA (tenamfetamine),nordazepam,psychotropic,psychotropic,3,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,no,0,0
+F011,F022,MDA (tenamfetamine),oxazepam,psychotropic,psychotropic,3,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F011,F023,MDA (tenamfetamine),pentobarbital,psychotropic,psychotropic,3,0,,0,0.0,no,no,,,yes,0,0
+F011,F024,MDA (tenamfetamine),phencyclidine,psychotropic,psychotropic,3,3,Hallucinogens,1,0.1469,no,no,,,no,0,0
+F011,F025,MDA (tenamfetamine),phenobarbital,psychotropic,psychotropic,3,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F011,F026,MDA (tenamfetamine),pma,psychotropic,psychotropic,3,1,Hallucinogens,1,0.2649,no,no,,,no,0,0
+F011,F027,MDA (tenamfetamine),psilocin,psychotropic,psychotropic,3,1,Hallucinogens,1,0.2649,no,no,,,no,0,0
+F011,F028,MDA (tenamfetamine),zolpidem,psychotropic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F011,F029,MDA (tenamfetamine),aripiprazole,psychotropic,psychiatric,3,6,,0,0.0,no,no,,,no,0,0
+F011,F030,MDA (tenamfetamine),chlorpromazine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F011,F031,MDA (tenamfetamine),citalopram,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F011,F032,MDA (tenamfetamine),clozapine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F011,F033,MDA (tenamfetamine),fluoxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F011,F034,MDA (tenamfetamine),fluvoxamine,psychotropic,psychiatric,3,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F011,F035,MDA (tenamfetamine),haloperidol,psychotropic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F011,F036,MDA (tenamfetamine),mianserin,psychotropic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F011,F037,MDA (tenamfetamine),paroxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F011,F038,MDA (tenamfetamine),phenelzine,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F011,F039,MDA (tenamfetamine),sertraline,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F011,F040,MDA (tenamfetamine),sulpiride,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F011,F041,MDA (tenamfetamine),bifenthrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F011,F042,MDA (tenamfetamine),cypermethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F011,F044,MDA (tenamfetamine),deltamethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F011,F045,MDA (tenamfetamine),etofenprox,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F011,F046,MDA (tenamfetamine),permethrin,psychotropic,pesticide,3,2,,0,0.0,no,no,,,no,0,0
+F011,F047,MDA (tenamfetamine),phenothrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F011,F048,MDA (tenamfetamine),piperonyl butoxide,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F011,F049,MDA (tenamfetamine),prallethrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F012,F013,alprazolam,amineptine,psychotropic,psychotropic,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F014,alprazolam,amphetamine,psychotropic,psychotropic,3,6,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F015,alprazolam,carisoprodol,psychotropic,psychotropic,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F016,alprazolam,diazepam,psychotropic,psychotropic,3,8,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,3,0.3314,yes,yes,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,1,1
+F012,F017,alprazolam,dmt,psychotropic,psychotropic,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F018,alprazolam,mazindol,psychotropic,psychotropic,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F019,alprazolam,mdma,psychotropic,psychotropic,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F020,alprazolam,mescaline,psychotropic,psychotropic,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F021,alprazolam,nordazepam,psychotropic,psychotropic,3,2,Anti-Anxiety Agents; GABA Modulators,2,0.6513,yes,yes,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,Anti-Anxiety Agents; GABA Modulators,no,1,1
+F012,F022,alprazolam,oxazepam,psychotropic,psychotropic,3,3,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,3,1.0,yes,yes,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F012,F023,alprazolam,pentobarbital,psychotropic,psychotropic,3,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,yes,0,0
+F012,F024,alprazolam,phencyclidine,psychotropic,psychotropic,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F025,alprazolam,phenobarbital,psychotropic,psychotropic,3,6,GABA Modulators; Hypnotics and Sedatives,2,0.2387,yes,yes,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,GABA Modulators; Hypnotics and Sedatives,no,1,1
+F012,F026,alprazolam,pma,psychotropic,psychotropic,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F027,alprazolam,psilocin,psychotropic,psychotropic,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F028,alprazolam,zolpidem,psychotropic,psychotropic,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F029,alprazolam,aripiprazole,psychotropic,psychiatric,3,6,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F030,alprazolam,chlorpromazine,psychotropic,psychiatric,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F031,alprazolam,citalopram,psychotropic,psychiatric,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F032,alprazolam,clozapine,psychotropic,psychiatric,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F033,alprazolam,fluoxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F034,alprazolam,fluvoxamine,psychotropic,psychiatric,3,5,Anti-Anxiety Agents,1,0.1245,yes,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,Anti-Anxiety Agents,no,1,0
+F012,F035,alprazolam,haloperidol,psychotropic,psychiatric,3,4,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F036,alprazolam,mianserin,psychotropic,psychiatric,3,4,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F037,alprazolam,paroxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F038,alprazolam,phenelzine,psychotropic,psychiatric,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F039,alprazolam,sertraline,psychotropic,psychiatric,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F040,alprazolam,sulpiride,psychotropic,psychiatric,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F041,alprazolam,bifenthrin,psychotropic,pesticide,3,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,yes,0,0
+F012,F042,alprazolam,cypermethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F044,alprazolam,deltamethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F045,alprazolam,etofenprox,psychotropic,pesticide,3,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,yes,0,0
+F012,F046,alprazolam,permethrin,psychotropic,pesticide,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F047,alprazolam,phenothrin,psychotropic,pesticide,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F048,alprazolam,piperonyl butoxide,psychotropic,pesticide,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F012,F049,alprazolam,prallethrin,psychotropic,pesticide,3,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,yes,0,0
+F013,F014,amineptine,amphetamine,psychotropic,psychotropic,2,6,,0,0.0,no,no,,,no,0,0
+F013,F015,amineptine,carisoprodol,psychotropic,psychotropic,2,1,,0,0.0,no,no,,,no,0,0
+F013,F016,amineptine,diazepam,psychotropic,psychotropic,2,8,,0,0.0,no,no,,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,0,0
+F013,F017,amineptine,dmt,psychotropic,psychotropic,2,3,,0,0.0,no,no,,,no,0,0
+F013,F018,amineptine,mazindol,psychotropic,psychotropic,2,3,,0,0.0,no,no,,,no,0,0
+F013,F019,amineptine,mdma,psychotropic,psychotropic,2,3,,0,0.0,no,no,,,no,0,0
+F013,F020,amineptine,mescaline,psychotropic,psychotropic,2,2,,0,0.0,no,no,,,no,0,0
+F013,F021,amineptine,nordazepam,psychotropic,psychotropic,2,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,no,0,0
+F013,F022,amineptine,oxazepam,psychotropic,psychotropic,2,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F013,F023,amineptine,pentobarbital,psychotropic,psychotropic,2,0,,0,0.0,no,no,,,yes,0,0
+F013,F024,amineptine,phencyclidine,psychotropic,psychotropic,2,3,,0,0.0,no,no,,,no,0,0
+F013,F025,amineptine,phenobarbital,psychotropic,psychotropic,2,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F013,F026,amineptine,pma,psychotropic,psychotropic,2,1,,0,0.0,no,no,,,no,0,0
+F013,F027,amineptine,psilocin,psychotropic,psychotropic,2,1,,0,0.0,no,no,,,no,0,0
+F013,F028,amineptine,zolpidem,psychotropic,psychotropic,2,2,,0,0.0,no,no,,,no,0,0
+F013,F029,amineptine,aripiprazole,psychotropic,psychiatric,2,6,,0,0.0,no,no,,,no,0,0
+F013,F030,amineptine,chlorpromazine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F013,F031,amineptine,citalopram,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F013,F032,amineptine,clozapine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F013,F033,amineptine,fluoxetine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F013,F034,amineptine,fluvoxamine,psychotropic,psychiatric,2,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F013,F035,amineptine,haloperidol,psychotropic,psychiatric,2,4,,0,0.0,no,no,,,no,0,0
+F013,F036,amineptine,mianserin,psychotropic,psychiatric,2,4,,0,0.0,no,no,,,no,0,0
+F013,F037,amineptine,paroxetine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F013,F038,amineptine,phenelzine,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F013,F039,amineptine,sertraline,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F013,F040,amineptine,sulpiride,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F013,F041,amineptine,bifenthrin,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F013,F042,amineptine,cypermethrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F013,F044,amineptine,deltamethrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F013,F045,amineptine,etofenprox,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F013,F046,amineptine,permethrin,psychotropic,pesticide,2,2,,0,0.0,no,no,,,no,0,0
+F013,F047,amineptine,phenothrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F013,F048,amineptine,piperonyl butoxide,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F013,F049,amineptine,prallethrin,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F014,F015,amphetamine,carisoprodol,psychotropic,psychotropic,6,1,,0,0.0,no,no,,,no,0,0
+F014,F016,amphetamine,diazepam,psychotropic,psychotropic,6,8,,0,0.0,no,no,,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,0,0
+F014,F017,amphetamine,dmt,psychotropic,psychotropic,6,3,,0,0.0,no,no,,,no,0,0
+F014,F018,amphetamine,mazindol,psychotropic,psychotropic,6,3,Adrenergic Uptake Inhibitors; Central Nervous System Stimulants; Dopamine Uptake Inhibitors,3,0.4374,no,no,,,no,0,0
+F014,F019,amphetamine,mdma,psychotropic,psychotropic,6,3,Adrenergic Uptake Inhibitors,1,0.105,no,no,,,no,0,0
+F014,F020,amphetamine,mescaline,psychotropic,psychotropic,6,2,,0,0.0,no,no,,,no,0,0
+F014,F021,amphetamine,nordazepam,psychotropic,psychotropic,6,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,no,0,0
+F014,F022,amphetamine,oxazepam,psychotropic,psychotropic,6,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F014,F023,amphetamine,pentobarbital,psychotropic,psychotropic,6,0,,0,0.0,no,no,,,yes,0,0
+F014,F024,amphetamine,phencyclidine,psychotropic,psychotropic,6,3,,0,0.0,no,no,,,no,0,0
+F014,F025,amphetamine,phenobarbital,psychotropic,psychotropic,6,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F014,F026,amphetamine,pma,psychotropic,psychotropic,6,1,,0,0.0,no,no,,,no,0,0
+F014,F027,amphetamine,psilocin,psychotropic,psychotropic,6,1,,0,0.0,no,no,,,no,0,0
+F014,F028,amphetamine,zolpidem,psychotropic,psychotropic,6,2,,0,0.0,no,no,,,no,0,0
+F014,F029,amphetamine,aripiprazole,psychotropic,psychiatric,6,6,,0,0.0,no,no,,,no,0,0
+F014,F030,amphetamine,chlorpromazine,psychotropic,psychiatric,6,3,,0,0.0,no,no,,,no,0,0
+F014,F031,amphetamine,citalopram,psychotropic,psychiatric,6,2,,0,0.0,no,no,,,no,0,0
+F014,F032,amphetamine,clozapine,psychotropic,psychiatric,6,3,,0,0.0,no,no,,,no,0,0
+F014,F033,amphetamine,fluoxetine,psychotropic,psychiatric,6,3,,0,0.0,no,no,,,no,0,0
+F014,F034,amphetamine,fluvoxamine,psychotropic,psychiatric,6,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F014,F035,amphetamine,haloperidol,psychotropic,psychiatric,6,4,,0,0.0,no,no,,,no,0,0
+F014,F036,amphetamine,mianserin,psychotropic,psychiatric,6,4,,0,0.0,no,no,,,no,0,0
+F014,F037,amphetamine,paroxetine,psychotropic,psychiatric,6,3,,0,0.0,no,no,,,no,0,0
+F014,F038,amphetamine,phenelzine,psychotropic,psychiatric,6,2,,0,0.0,no,no,,,no,0,0
+F014,F039,amphetamine,sertraline,psychotropic,psychiatric,6,2,,0,0.0,no,no,,,no,0,0
+F014,F040,amphetamine,sulpiride,psychotropic,psychiatric,6,3,,0,0.0,no,no,,,no,0,0
+F014,F041,amphetamine,bifenthrin,psychotropic,pesticide,6,0,,0,0.0,no,no,,,yes,0,0
+F014,F042,amphetamine,cypermethrin,psychotropic,pesticide,6,1,,0,0.0,no,no,,,no,0,0
+F014,F044,amphetamine,deltamethrin,psychotropic,pesticide,6,1,,0,0.0,no,no,,,no,0,0
+F014,F045,amphetamine,etofenprox,psychotropic,pesticide,6,0,,0,0.0,no,no,,,yes,0,0
+F014,F046,amphetamine,permethrin,psychotropic,pesticide,6,2,,0,0.0,no,no,,,no,0,0
+F014,F047,amphetamine,phenothrin,psychotropic,pesticide,6,1,,0,0.0,no,no,,,no,0,0
+F014,F048,amphetamine,piperonyl butoxide,psychotropic,pesticide,6,1,,0,0.0,no,no,,,no,0,0
+F014,F049,amphetamine,prallethrin,psychotropic,pesticide,6,0,,0,0.0,no,no,,,yes,0,0
+F015,F016,carisoprodol,diazepam,psychotropic,psychotropic,1,8,"Muscle Relaxants, Central",1,0.1393,no,no,,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",no,0,0
+F015,F017,carisoprodol,dmt,psychotropic,psychotropic,1,3,,0,0.0,no,no,,,no,0,0
+F015,F018,carisoprodol,mazindol,psychotropic,psychotropic,1,3,,0,0.0,no,no,,,no,0,0
+F015,F019,carisoprodol,mdma,psychotropic,psychotropic,1,3,,0,0.0,no,no,,,no,0,0
+F015,F020,carisoprodol,mescaline,psychotropic,psychotropic,1,2,,0,0.0,no,no,,,no,0,0
+F015,F021,carisoprodol,nordazepam,psychotropic,psychotropic,1,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,no,0,0
+F015,F022,carisoprodol,oxazepam,psychotropic,psychotropic,1,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F015,F023,carisoprodol,pentobarbital,psychotropic,psychotropic,1,0,,0,0.0,no,no,,,yes,0,0
+F015,F024,carisoprodol,phencyclidine,psychotropic,psychotropic,1,3,,0,0.0,no,no,,,no,0,0
+F015,F025,carisoprodol,phenobarbital,psychotropic,psychotropic,1,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F015,F026,carisoprodol,pma,psychotropic,psychotropic,1,1,,0,0.0,no,no,,,no,0,0
+F015,F027,carisoprodol,psilocin,psychotropic,psychotropic,1,1,,0,0.0,no,no,,,no,0,0
+F015,F028,carisoprodol,zolpidem,psychotropic,psychotropic,1,2,,0,0.0,no,no,,,no,0,0
+F015,F029,carisoprodol,aripiprazole,psychotropic,psychiatric,1,6,,0,0.0,no,no,,,no,0,0
+F015,F030,carisoprodol,chlorpromazine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F015,F031,carisoprodol,citalopram,psychotropic,psychiatric,1,2,,0,0.0,no,no,,,no,0,0
+F015,F032,carisoprodol,clozapine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F015,F033,carisoprodol,fluoxetine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F015,F034,carisoprodol,fluvoxamine,psychotropic,psychiatric,1,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F015,F035,carisoprodol,haloperidol,psychotropic,psychiatric,1,4,,0,0.0,no,no,,,no,0,0
+F015,F036,carisoprodol,mianserin,psychotropic,psychiatric,1,4,,0,0.0,no,no,,,no,0,0
+F015,F037,carisoprodol,paroxetine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F015,F038,carisoprodol,phenelzine,psychotropic,psychiatric,1,2,,0,0.0,no,no,,,no,0,0
+F015,F039,carisoprodol,sertraline,psychotropic,psychiatric,1,2,,0,0.0,no,no,,,no,0,0
+F015,F040,carisoprodol,sulpiride,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F015,F041,carisoprodol,bifenthrin,psychotropic,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F015,F042,carisoprodol,cypermethrin,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F015,F044,carisoprodol,deltamethrin,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F015,F045,carisoprodol,etofenprox,psychotropic,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F015,F046,carisoprodol,permethrin,psychotropic,pesticide,1,2,,0,0.0,no,no,,,no,0,0
+F015,F047,carisoprodol,phenothrin,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F015,F048,carisoprodol,piperonyl butoxide,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F015,F049,carisoprodol,prallethrin,psychotropic,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F016,F017,diazepam,dmt,psychotropic,psychotropic,8,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F018,diazepam,mazindol,psychotropic,psychotropic,8,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F019,diazepam,mdma,psychotropic,psychotropic,8,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F020,diazepam,mescaline,psychotropic,psychotropic,8,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F021,diazepam,nordazepam,psychotropic,psychotropic,8,2,Anti-Anxiety Agents; GABA Modulators,2,0.2158,yes,yes,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",Anti-Anxiety Agents; GABA Modulators,no,1,1
+F016,F022,diazepam,oxazepam,psychotropic,psychotropic,8,3,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,3,0.3314,yes,yes,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F016,F023,diazepam,pentobarbital,psychotropic,psychotropic,8,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,yes,0,0
+F016,F024,diazepam,phencyclidine,psychotropic,psychotropic,8,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F025,diazepam,phenobarbital,psychotropic,psychotropic,8,6,Anticonvulsants; GABA Modulators; Hypnotics and Sedatives,3,0.2476,yes,yes,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",GABA Modulators; Hypnotics and Sedatives,no,1,1
+F016,F026,diazepam,pma,psychotropic,psychotropic,8,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F027,diazepam,psilocin,psychotropic,psychotropic,8,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F028,diazepam,zolpidem,psychotropic,psychotropic,8,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F029,diazepam,aripiprazole,psychotropic,psychiatric,8,6,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F030,diazepam,chlorpromazine,psychotropic,psychiatric,8,3,Antiemetics,1,0.1017,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F031,diazepam,citalopram,psychotropic,psychiatric,8,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F032,diazepam,clozapine,psychotropic,psychiatric,8,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F033,diazepam,fluoxetine,psychotropic,psychiatric,8,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F034,diazepam,fluvoxamine,psychotropic,psychiatric,8,5,Anti-Anxiety Agents,1,0.0703,yes,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",Anti-Anxiety Agents,no,1,0
+F016,F035,diazepam,haloperidol,psychotropic,psychiatric,8,4,Antiemetics,1,0.0898,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F036,diazepam,mianserin,psychotropic,psychiatric,8,4,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F037,diazepam,paroxetine,psychotropic,psychiatric,8,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F038,diazepam,phenelzine,psychotropic,psychiatric,8,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F039,diazepam,sertraline,psychotropic,psychiatric,8,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F040,diazepam,sulpiride,psychotropic,psychiatric,8,3,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F041,diazepam,bifenthrin,psychotropic,pesticide,8,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,yes,0,0
+F016,F042,diazepam,cypermethrin,psychotropic,pesticide,8,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F044,diazepam,deltamethrin,psychotropic,pesticide,8,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F045,diazepam,etofenprox,psychotropic,pesticide,8,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,yes,0,0
+F016,F046,diazepam,permethrin,psychotropic,pesticide,8,2,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F047,diazepam,phenothrin,psychotropic,pesticide,8,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F048,diazepam,piperonyl butoxide,psychotropic,pesticide,8,1,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,no,0,0
+F016,F049,diazepam,prallethrin,psychotropic,pesticide,8,0,,0,0.0,no,no,"Adjuvants, Anesthesia; Anesthetics, Intravenous; Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives",,yes,0,0
+F017,F018,dmt,mazindol,psychotropic,psychotropic,3,3,,0,0.0,no,no,,,no,0,0
+F017,F019,dmt,mdma,psychotropic,psychotropic,3,3,Hallucinogens,1,0.1563,no,no,,,no,0,0
+F017,F020,dmt,mescaline,psychotropic,psychotropic,3,2,Hallucinogens; Serotonin Receptor Agonists,2,0.6528,no,no,,,no,0,0
+F017,F021,dmt,nordazepam,psychotropic,psychotropic,3,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,no,0,0
+F017,F022,dmt,oxazepam,psychotropic,psychotropic,3,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F017,F023,dmt,pentobarbital,psychotropic,psychotropic,3,0,,0,0.0,no,no,,,yes,0,0
+F017,F024,dmt,phencyclidine,psychotropic,psychotropic,3,3,Hallucinogens,1,0.1502,no,no,,,no,0,0
+F017,F025,dmt,phenobarbital,psychotropic,psychotropic,3,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F017,F026,dmt,pma,psychotropic,psychotropic,3,1,Hallucinogens,1,0.2759,no,no,,,no,0,0
+F017,F027,dmt,psilocin,psychotropic,psychotropic,3,1,Hallucinogens,1,0.2759,no,no,,,no,0,0
+F017,F028,dmt,zolpidem,psychotropic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F017,F029,dmt,aripiprazole,psychotropic,psychiatric,3,6,,0,0.0,no,no,,,no,0,0
+F017,F030,dmt,chlorpromazine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F017,F031,dmt,citalopram,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F017,F032,dmt,clozapine,psychotropic,psychiatric,3,3,Serotonin Antagonists,1,0.1914,no,no,,,no,0,0
+F017,F033,dmt,fluoxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F017,F034,dmt,fluvoxamine,psychotropic,psychiatric,3,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F017,F035,dmt,haloperidol,psychotropic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F017,F036,dmt,mianserin,psychotropic,psychiatric,3,4,Serotonin Antagonists,1,0.1519,no,no,,,no,0,0
+F017,F037,dmt,paroxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F017,F038,dmt,phenelzine,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F017,F039,dmt,sertraline,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F017,F040,dmt,sulpiride,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F017,F041,dmt,bifenthrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F017,F042,dmt,cypermethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F017,F044,dmt,deltamethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F017,F045,dmt,etofenprox,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F017,F046,dmt,permethrin,psychotropic,pesticide,3,2,,0,0.0,no,no,,,no,0,0
+F017,F047,dmt,phenothrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F017,F048,dmt,piperonyl butoxide,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F017,F049,dmt,prallethrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F018,F019,mazindol,mdma,psychotropic,psychotropic,3,3,Adrenergic Uptake Inhibitors,1,0.189,no,no,,,no,0,0
+F018,F020,mazindol,mescaline,psychotropic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F018,F021,mazindol,nordazepam,psychotropic,psychotropic,3,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,no,0,0
+F018,F022,mazindol,oxazepam,psychotropic,psychotropic,3,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F018,F023,mazindol,pentobarbital,psychotropic,psychotropic,3,0,,0,0.0,no,no,,,yes,0,0
+F018,F024,mazindol,phencyclidine,psychotropic,psychotropic,3,3,,0,0.0,no,no,,,no,0,0
+F018,F025,mazindol,phenobarbital,psychotropic,psychotropic,3,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F018,F026,mazindol,pma,psychotropic,psychotropic,3,1,,0,0.0,no,no,,,no,0,0
+F018,F027,mazindol,psilocin,psychotropic,psychotropic,3,1,,0,0.0,no,no,,,no,0,0
+F018,F028,mazindol,zolpidem,psychotropic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F018,F029,mazindol,aripiprazole,psychotropic,psychiatric,3,6,,0,0.0,no,no,,,no,0,0
+F018,F030,mazindol,chlorpromazine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F018,F031,mazindol,citalopram,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F018,F032,mazindol,clozapine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F018,F033,mazindol,fluoxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F018,F034,mazindol,fluvoxamine,psychotropic,psychiatric,3,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F018,F035,mazindol,haloperidol,psychotropic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F018,F036,mazindol,mianserin,psychotropic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F018,F037,mazindol,paroxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F018,F038,mazindol,phenelzine,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F018,F039,mazindol,sertraline,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F018,F040,mazindol,sulpiride,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F018,F041,mazindol,bifenthrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F018,F042,mazindol,cypermethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F018,F044,mazindol,deltamethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F018,F045,mazindol,etofenprox,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F018,F046,mazindol,permethrin,psychotropic,pesticide,3,2,,0,0.0,no,no,,,no,0,0
+F018,F047,mazindol,phenothrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F018,F048,mazindol,piperonyl butoxide,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F018,F049,mazindol,prallethrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F019,F020,mdma,mescaline,psychotropic,psychotropic,3,2,Hallucinogens,1,0.1945,no,no,,,no,0,0
+F019,F021,mdma,nordazepam,psychotropic,psychotropic,3,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,no,0,0
+F019,F022,mdma,oxazepam,psychotropic,psychotropic,3,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F019,F023,mdma,pentobarbital,psychotropic,psychotropic,3,0,,0,0.0,no,no,,,yes,0,0
+F019,F024,mdma,phencyclidine,psychotropic,psychotropic,3,3,Hallucinogens,1,0.1469,no,no,,,no,0,0
+F019,F025,mdma,phenobarbital,psychotropic,psychotropic,3,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F019,F026,mdma,pma,psychotropic,psychotropic,3,1,Hallucinogens,1,0.2649,no,no,,,no,0,0
+F019,F027,mdma,psilocin,psychotropic,psychotropic,3,1,Hallucinogens,1,0.2649,no,no,,,no,0,0
+F019,F028,mdma,zolpidem,psychotropic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F019,F029,mdma,aripiprazole,psychotropic,psychiatric,3,6,,0,0.0,no,no,,,no,0,0
+F019,F030,mdma,chlorpromazine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F019,F031,mdma,citalopram,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F019,F032,mdma,clozapine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F019,F033,mdma,fluoxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F019,F034,mdma,fluvoxamine,psychotropic,psychiatric,3,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F019,F035,mdma,haloperidol,psychotropic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F019,F036,mdma,mianserin,psychotropic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F019,F037,mdma,paroxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F019,F038,mdma,phenelzine,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F019,F039,mdma,sertraline,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F019,F040,mdma,sulpiride,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F019,F041,mdma,bifenthrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F019,F042,mdma,cypermethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F019,F044,mdma,deltamethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F019,F045,mdma,etofenprox,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F019,F046,mdma,permethrin,psychotropic,pesticide,3,2,,0,0.0,no,no,,,no,0,0
+F019,F047,mdma,phenothrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F019,F048,mdma,piperonyl butoxide,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F019,F049,mdma,prallethrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F020,F021,mescaline,nordazepam,psychotropic,psychotropic,2,2,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators,no,0,0
+F020,F022,mescaline,oxazepam,psychotropic,psychotropic,2,3,,0,0.0,no,no,,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,0,0
+F020,F023,mescaline,pentobarbital,psychotropic,psychotropic,2,0,,0,0.0,no,no,,,yes,0,0
+F020,F024,mescaline,phencyclidine,psychotropic,psychotropic,2,3,Hallucinogens,1,0.1852,no,no,,,no,0,0
+F020,F025,mescaline,phenobarbital,psychotropic,psychotropic,2,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F020,F026,mescaline,pma,psychotropic,psychotropic,2,1,Hallucinogens,1,0.4227,no,no,,,no,0,0
+F020,F027,mescaline,psilocin,psychotropic,psychotropic,2,1,Hallucinogens,1,0.4227,no,no,,,no,0,0
+F020,F028,mescaline,zolpidem,psychotropic,psychotropic,2,2,,0,0.0,no,no,,,no,0,0
+F020,F029,mescaline,aripiprazole,psychotropic,psychiatric,2,6,,0,0.0,no,no,,,no,0,0
+F020,F030,mescaline,chlorpromazine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F020,F031,mescaline,citalopram,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F020,F032,mescaline,clozapine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F020,F033,mescaline,fluoxetine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F020,F034,mescaline,fluvoxamine,psychotropic,psychiatric,2,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F020,F035,mescaline,haloperidol,psychotropic,psychiatric,2,4,,0,0.0,no,no,,,no,0,0
+F020,F036,mescaline,mianserin,psychotropic,psychiatric,2,4,,0,0.0,no,no,,,no,0,0
+F020,F037,mescaline,paroxetine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F020,F038,mescaline,phenelzine,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F020,F039,mescaline,sertraline,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F020,F040,mescaline,sulpiride,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F020,F041,mescaline,bifenthrin,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F020,F042,mescaline,cypermethrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F020,F044,mescaline,deltamethrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F020,F045,mescaline,etofenprox,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F020,F046,mescaline,permethrin,psychotropic,pesticide,2,2,,0,0.0,no,no,,,no,0,0
+F020,F047,mescaline,phenothrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F020,F048,mescaline,piperonyl butoxide,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F020,F049,mescaline,prallethrin,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F021,F022,nordazepam,oxazepam,psychotropic,psychotropic,2,3,Anti-Anxiety Agents; GABA Modulators,2,0.6513,yes,yes,Anti-Anxiety Agents; GABA Modulators,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,no,1,1
+F021,F023,nordazepam,pentobarbital,psychotropic,psychotropic,2,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,yes,0,0
+F021,F024,nordazepam,phencyclidine,psychotropic,psychotropic,2,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F025,nordazepam,phenobarbital,psychotropic,psychotropic,2,6,GABA Modulators,1,0.1153,yes,yes,Anti-Anxiety Agents; GABA Modulators,GABA Modulators; Hypnotics and Sedatives,no,1,1
+F021,F026,nordazepam,pma,psychotropic,psychotropic,2,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F027,nordazepam,psilocin,psychotropic,psychotropic,2,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F028,nordazepam,zolpidem,psychotropic,psychotropic,2,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F029,nordazepam,aripiprazole,psychotropic,psychiatric,2,6,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F030,nordazepam,chlorpromazine,psychotropic,psychiatric,2,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F031,nordazepam,citalopram,psychotropic,psychiatric,2,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F032,nordazepam,clozapine,psychotropic,psychiatric,2,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F033,nordazepam,fluoxetine,psychotropic,psychiatric,2,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F034,nordazepam,fluvoxamine,psychotropic,psychiatric,2,5,Anti-Anxiety Agents,1,0.1436,yes,no,Anti-Anxiety Agents; GABA Modulators,Anti-Anxiety Agents,no,1,0
+F021,F035,nordazepam,haloperidol,psychotropic,psychiatric,2,4,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F036,nordazepam,mianserin,psychotropic,psychiatric,2,4,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F037,nordazepam,paroxetine,psychotropic,psychiatric,2,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F038,nordazepam,phenelzine,psychotropic,psychiatric,2,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F039,nordazepam,sertraline,psychotropic,psychiatric,2,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F040,nordazepam,sulpiride,psychotropic,psychiatric,2,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F041,nordazepam,bifenthrin,psychotropic,pesticide,2,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,yes,0,0
+F021,F042,nordazepam,cypermethrin,psychotropic,pesticide,2,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F044,nordazepam,deltamethrin,psychotropic,pesticide,2,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F045,nordazepam,etofenprox,psychotropic,pesticide,2,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,yes,0,0
+F021,F046,nordazepam,permethrin,psychotropic,pesticide,2,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F047,nordazepam,phenothrin,psychotropic,pesticide,2,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F048,nordazepam,piperonyl butoxide,psychotropic,pesticide,2,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,no,0,0
+F021,F049,nordazepam,prallethrin,psychotropic,pesticide,2,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators,,yes,0,0
+F022,F023,oxazepam,pentobarbital,psychotropic,psychotropic,3,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,yes,0,0
+F022,F024,oxazepam,phencyclidine,psychotropic,psychotropic,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F025,oxazepam,phenobarbital,psychotropic,psychotropic,3,6,GABA Modulators; Hypnotics and Sedatives,2,0.2387,yes,yes,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,GABA Modulators; Hypnotics and Sedatives,no,1,1
+F022,F026,oxazepam,pma,psychotropic,psychotropic,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F027,oxazepam,psilocin,psychotropic,psychotropic,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F028,oxazepam,zolpidem,psychotropic,psychotropic,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F029,oxazepam,aripiprazole,psychotropic,psychiatric,3,6,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F030,oxazepam,chlorpromazine,psychotropic,psychiatric,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F031,oxazepam,citalopram,psychotropic,psychiatric,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F032,oxazepam,clozapine,psychotropic,psychiatric,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F033,oxazepam,fluoxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F034,oxazepam,fluvoxamine,psychotropic,psychiatric,3,5,Anti-Anxiety Agents,1,0.1245,yes,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,Anti-Anxiety Agents,no,1,0
+F022,F035,oxazepam,haloperidol,psychotropic,psychiatric,3,4,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F036,oxazepam,mianserin,psychotropic,psychiatric,3,4,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F037,oxazepam,paroxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F038,oxazepam,phenelzine,psychotropic,psychiatric,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F039,oxazepam,sertraline,psychotropic,psychiatric,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F040,oxazepam,sulpiride,psychotropic,psychiatric,3,3,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F041,oxazepam,bifenthrin,psychotropic,pesticide,3,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,yes,0,0
+F022,F042,oxazepam,cypermethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F044,oxazepam,deltamethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F045,oxazepam,etofenprox,psychotropic,pesticide,3,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,yes,0,0
+F022,F046,oxazepam,permethrin,psychotropic,pesticide,3,2,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F047,oxazepam,phenothrin,psychotropic,pesticide,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F048,oxazepam,piperonyl butoxide,psychotropic,pesticide,3,1,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F022,F049,oxazepam,prallethrin,psychotropic,pesticide,3,0,,0,0.0,no,no,Anti-Anxiety Agents; GABA Modulators; Hypnotics and Sedatives,,yes,0,0
+F023,F024,pentobarbital,phencyclidine,psychotropic,psychotropic,0,3,,0,0.0,no,no,,,yes,0,0
+F023,F025,pentobarbital,phenobarbital,psychotropic,psychotropic,0,6,,0,0.0,no,no,,GABA Modulators; Hypnotics and Sedatives,yes,0,0
+F023,F026,pentobarbital,pma,psychotropic,psychotropic,0,1,,0,0.0,no,no,,,yes,0,0
+F023,F027,pentobarbital,psilocin,psychotropic,psychotropic,0,1,,0,0.0,no,no,,,yes,0,0
+F023,F028,pentobarbital,zolpidem,psychotropic,psychotropic,0,2,,0,0.0,no,no,,,yes,0,0
+F023,F029,pentobarbital,aripiprazole,psychotropic,psychiatric,0,6,,0,0.0,no,no,,,yes,0,0
+F023,F030,pentobarbital,chlorpromazine,psychotropic,psychiatric,0,3,,0,0.0,no,no,,,yes,0,0
+F023,F031,pentobarbital,citalopram,psychotropic,psychiatric,0,2,,0,0.0,no,no,,,yes,0,0
+F023,F032,pentobarbital,clozapine,psychotropic,psychiatric,0,3,,0,0.0,no,no,,,yes,0,0
+F023,F033,pentobarbital,fluoxetine,psychotropic,psychiatric,0,3,,0,0.0,no,no,,,yes,0,0
+F023,F034,pentobarbital,fluvoxamine,psychotropic,psychiatric,0,5,,0,0.0,no,no,,Anti-Anxiety Agents,yes,0,0
+F023,F035,pentobarbital,haloperidol,psychotropic,psychiatric,0,4,,0,0.0,no,no,,,yes,0,0
+F023,F036,pentobarbital,mianserin,psychotropic,psychiatric,0,4,,0,0.0,no,no,,,yes,0,0
+F023,F037,pentobarbital,paroxetine,psychotropic,psychiatric,0,3,,0,0.0,no,no,,,yes,0,0
+F023,F038,pentobarbital,phenelzine,psychotropic,psychiatric,0,2,,0,0.0,no,no,,,yes,0,0
+F023,F039,pentobarbital,sertraline,psychotropic,psychiatric,0,2,,0,0.0,no,no,,,yes,0,0
+F023,F040,pentobarbital,sulpiride,psychotropic,psychiatric,0,3,,0,0.0,no,no,,,yes,0,0
+F023,F041,pentobarbital,bifenthrin,psychotropic,pesticide,0,0,,0,0.0,no,no,,,yes,0,0
+F023,F042,pentobarbital,cypermethrin,psychotropic,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F023,F044,pentobarbital,deltamethrin,psychotropic,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F023,F045,pentobarbital,etofenprox,psychotropic,pesticide,0,0,,0,0.0,no,no,,,yes,0,0
+F023,F046,pentobarbital,permethrin,psychotropic,pesticide,0,2,,0,0.0,no,no,,,yes,0,0
+F023,F047,pentobarbital,phenothrin,psychotropic,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F023,F048,pentobarbital,piperonyl butoxide,psychotropic,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F023,F049,pentobarbital,prallethrin,psychotropic,pesticide,0,0,,0,0.0,no,no,,,yes,0,0
+F024,F025,phencyclidine,phenobarbital,psychotropic,psychotropic,3,6,Excitatory Amino Acid Antagonists,1,0.1315,no,no,,GABA Modulators; Hypnotics and Sedatives,no,0,0
+F024,F026,phencyclidine,pma,psychotropic,psychotropic,3,1,Hallucinogens,1,0.2479,no,no,,,no,0,0
+F024,F027,phencyclidine,psilocin,psychotropic,psychotropic,3,1,Hallucinogens,1,0.2479,no,no,,,no,0,0
+F024,F028,phencyclidine,zolpidem,psychotropic,psychotropic,3,2,,0,0.0,no,no,,,no,0,0
+F024,F029,phencyclidine,aripiprazole,psychotropic,psychiatric,3,6,,0,0.0,no,no,,,no,0,0
+F024,F030,phencyclidine,chlorpromazine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F024,F031,phencyclidine,citalopram,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F024,F032,phencyclidine,clozapine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F024,F033,phencyclidine,fluoxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F024,F034,phencyclidine,fluvoxamine,psychotropic,psychiatric,3,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F024,F035,phencyclidine,haloperidol,psychotropic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F024,F036,phencyclidine,mianserin,psychotropic,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F024,F037,phencyclidine,paroxetine,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F024,F038,phencyclidine,phenelzine,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F024,F039,phencyclidine,sertraline,psychotropic,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F024,F040,phencyclidine,sulpiride,psychotropic,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F024,F041,phencyclidine,bifenthrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F024,F042,phencyclidine,cypermethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F024,F044,phencyclidine,deltamethrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F024,F045,phencyclidine,etofenprox,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F024,F046,phencyclidine,permethrin,psychotropic,pesticide,3,2,Enzyme Inhibitors,1,0.2866,no,no,,,no,0,0
+F024,F047,phencyclidine,phenothrin,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F024,F048,phencyclidine,piperonyl butoxide,psychotropic,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F024,F049,phencyclidine,prallethrin,psychotropic,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F025,F026,phenobarbital,pma,psychotropic,psychotropic,6,1,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F027,phenobarbital,psilocin,psychotropic,psychotropic,6,1,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F028,phenobarbital,zolpidem,psychotropic,psychotropic,6,2,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F029,phenobarbital,aripiprazole,psychotropic,psychiatric,6,6,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F030,phenobarbital,chlorpromazine,psychotropic,psychiatric,6,3,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F031,phenobarbital,citalopram,psychotropic,psychiatric,6,2,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F032,phenobarbital,clozapine,psychotropic,psychiatric,6,3,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F033,phenobarbital,fluoxetine,psychotropic,psychiatric,6,3,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F034,phenobarbital,fluvoxamine,psychotropic,psychiatric,6,5,,0,0.0,yes,no,GABA Modulators; Hypnotics and Sedatives,Anti-Anxiety Agents,no,1,0
+F025,F035,phenobarbital,haloperidol,psychotropic,psychiatric,6,4,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F036,phenobarbital,mianserin,psychotropic,psychiatric,6,4,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F037,phenobarbital,paroxetine,psychotropic,psychiatric,6,3,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F038,phenobarbital,phenelzine,psychotropic,psychiatric,6,2,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F039,phenobarbital,sertraline,psychotropic,psychiatric,6,2,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F040,phenobarbital,sulpiride,psychotropic,psychiatric,6,3,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F041,phenobarbital,bifenthrin,psychotropic,pesticide,6,0,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,yes,0,0
+F025,F042,phenobarbital,cypermethrin,psychotropic,pesticide,6,1,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F044,phenobarbital,deltamethrin,psychotropic,pesticide,6,1,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F045,phenobarbital,etofenprox,psychotropic,pesticide,6,0,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,yes,0,0
+F025,F046,phenobarbital,permethrin,psychotropic,pesticide,6,2,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F047,phenobarbital,phenothrin,psychotropic,pesticide,6,1,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F048,phenobarbital,piperonyl butoxide,psychotropic,pesticide,6,1,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,no,0,0
+F025,F049,phenobarbital,prallethrin,psychotropic,pesticide,6,0,,0,0.0,no,no,GABA Modulators; Hypnotics and Sedatives,,yes,0,0
+F026,F027,pma,psilocin,psychotropic,psychotropic,1,1,Hallucinogens,1,1.0,no,no,,,no,0,0
+F026,F028,pma,zolpidem,psychotropic,psychotropic,1,2,,0,0.0,no,no,,,no,0,0
+F026,F029,pma,aripiprazole,psychotropic,psychiatric,1,6,,0,0.0,no,no,,,no,0,0
+F026,F030,pma,chlorpromazine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F026,F031,pma,citalopram,psychotropic,psychiatric,1,2,,0,0.0,no,no,,,no,0,0
+F026,F032,pma,clozapine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F026,F033,pma,fluoxetine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F026,F034,pma,fluvoxamine,psychotropic,psychiatric,1,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F026,F035,pma,haloperidol,psychotropic,psychiatric,1,4,,0,0.0,no,no,,,no,0,0
+F026,F036,pma,mianserin,psychotropic,psychiatric,1,4,,0,0.0,no,no,,,no,0,0
+F026,F037,pma,paroxetine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F026,F038,pma,phenelzine,psychotropic,psychiatric,1,2,,0,0.0,no,no,,,no,0,0
+F026,F039,pma,sertraline,psychotropic,psychiatric,1,2,,0,0.0,no,no,,,no,0,0
+F026,F040,pma,sulpiride,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F026,F041,pma,bifenthrin,psychotropic,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F026,F042,pma,cypermethrin,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F026,F044,pma,deltamethrin,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F026,F045,pma,etofenprox,psychotropic,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F026,F046,pma,permethrin,psychotropic,pesticide,1,2,,0,0.0,no,no,,,no,0,0
+F026,F047,pma,phenothrin,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F026,F048,pma,piperonyl butoxide,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F026,F049,pma,prallethrin,psychotropic,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F027,F028,psilocin,zolpidem,psychotropic,psychotropic,1,2,,0,0.0,no,no,,,no,0,0
+F027,F029,psilocin,aripiprazole,psychotropic,psychiatric,1,6,,0,0.0,no,no,,,no,0,0
+F027,F030,psilocin,chlorpromazine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F027,F031,psilocin,citalopram,psychotropic,psychiatric,1,2,,0,0.0,no,no,,,no,0,0
+F027,F032,psilocin,clozapine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F027,F033,psilocin,fluoxetine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F027,F034,psilocin,fluvoxamine,psychotropic,psychiatric,1,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F027,F035,psilocin,haloperidol,psychotropic,psychiatric,1,4,,0,0.0,no,no,,,no,0,0
+F027,F036,psilocin,mianserin,psychotropic,psychiatric,1,4,,0,0.0,no,no,,,no,0,0
+F027,F037,psilocin,paroxetine,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F027,F038,psilocin,phenelzine,psychotropic,psychiatric,1,2,,0,0.0,no,no,,,no,0,0
+F027,F039,psilocin,sertraline,psychotropic,psychiatric,1,2,,0,0.0,no,no,,,no,0,0
+F027,F040,psilocin,sulpiride,psychotropic,psychiatric,1,3,,0,0.0,no,no,,,no,0,0
+F027,F041,psilocin,bifenthrin,psychotropic,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F027,F042,psilocin,cypermethrin,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F027,F044,psilocin,deltamethrin,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F027,F045,psilocin,etofenprox,psychotropic,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F027,F046,psilocin,permethrin,psychotropic,pesticide,1,2,,0,0.0,no,no,,,no,0,0
+F027,F047,psilocin,phenothrin,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F027,F048,psilocin,piperonyl butoxide,psychotropic,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F027,F049,psilocin,prallethrin,psychotropic,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F028,F029,zolpidem,aripiprazole,psychotropic,psychiatric,2,6,,0,0.0,no,no,,,no,0,0
+F028,F030,zolpidem,chlorpromazine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F028,F031,zolpidem,citalopram,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F028,F032,zolpidem,clozapine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F028,F033,zolpidem,fluoxetine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F028,F034,zolpidem,fluvoxamine,psychotropic,psychiatric,2,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F028,F035,zolpidem,haloperidol,psychotropic,psychiatric,2,4,,0,0.0,no,no,,,no,0,0
+F028,F036,zolpidem,mianserin,psychotropic,psychiatric,2,4,,0,0.0,no,no,,,no,0,0
+F028,F037,zolpidem,paroxetine,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F028,F038,zolpidem,phenelzine,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F028,F039,zolpidem,sertraline,psychotropic,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F028,F040,zolpidem,sulpiride,psychotropic,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F028,F041,zolpidem,bifenthrin,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F028,F042,zolpidem,cypermethrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F028,F044,zolpidem,deltamethrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F028,F045,zolpidem,etofenprox,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F028,F046,zolpidem,permethrin,psychotropic,pesticide,2,2,,0,0.0,no,no,,,no,0,0
+F028,F047,zolpidem,phenothrin,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F028,F048,zolpidem,piperonyl butoxide,psychotropic,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F028,F049,zolpidem,prallethrin,psychotropic,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F029,F030,aripiprazole,chlorpromazine,psychiatric,psychiatric,6,3,Antipsychotic Agents,1,0.095,no,no,,,no,0,0
+F029,F031,aripiprazole,citalopram,psychiatric,psychiatric,6,2,,0,0.0,no,no,,,no,0,0
+F029,F032,aripiprazole,clozapine,psychiatric,psychiatric,6,3,Antipsychotic Agents,1,0.0927,no,no,,,no,0,0
+F029,F033,aripiprazole,fluoxetine,psychiatric,psychiatric,6,3,,0,0.0,no,no,,,no,0,0
+F029,F034,aripiprazole,fluvoxamine,psychiatric,psychiatric,6,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F029,F035,aripiprazole,haloperidol,psychiatric,psychiatric,6,4,Antipsychotic Agents,1,0.0831,no,no,,,no,0,0
+F029,F036,aripiprazole,mianserin,psychiatric,psychiatric,6,4,,0,0.0,no,no,,,no,0,0
+F029,F037,aripiprazole,paroxetine,psychiatric,psychiatric,6,3,,0,0.0,no,no,,,no,0,0
+F029,F038,aripiprazole,phenelzine,psychiatric,psychiatric,6,2,Antidepressive Agents,1,0.1196,no,no,,,no,0,0
+F029,F039,aripiprazole,sertraline,psychiatric,psychiatric,6,2,Antidepressive Agents,1,0.1262,no,no,,,no,0,0
+F029,F040,aripiprazole,sulpiride,psychiatric,psychiatric,6,3,Antipsychotic Agents,1,0.097,no,no,,,no,0,0
+F029,F041,aripiprazole,bifenthrin,psychiatric,pesticide,6,0,,0,0.0,no,no,,,yes,0,0
+F029,F042,aripiprazole,cypermethrin,psychiatric,pesticide,6,1,,0,0.0,no,no,,,no,0,0
+F029,F044,aripiprazole,deltamethrin,psychiatric,pesticide,6,1,,0,0.0,no,no,,,no,0,0
+F029,F045,aripiprazole,etofenprox,psychiatric,pesticide,6,0,,0,0.0,no,no,,,yes,0,0
+F029,F046,aripiprazole,permethrin,psychiatric,pesticide,6,2,,0,0.0,no,no,,,no,0,0
+F029,F047,aripiprazole,phenothrin,psychiatric,pesticide,6,1,,0,0.0,no,no,,,no,0,0
+F029,F048,aripiprazole,piperonyl butoxide,psychiatric,pesticide,6,1,,0,0.0,no,no,,,no,0,0
+F029,F049,aripiprazole,prallethrin,psychiatric,pesticide,6,0,,0,0.0,no,no,,,yes,0,0
+F030,F031,chlorpromazine,citalopram,psychiatric,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F030,F032,chlorpromazine,clozapine,psychiatric,psychiatric,3,3,Antipsychotic Agents,1,0.1693,no,no,,,no,0,0
+F030,F033,chlorpromazine,fluoxetine,psychiatric,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F030,F034,chlorpromazine,fluvoxamine,psychiatric,psychiatric,3,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F030,F035,chlorpromazine,haloperidol,psychiatric,psychiatric,3,4,Antiemetics; Antipsychotic Agents; Dopamine Antagonists,3,0.6875,no,no,,,no,0,0
+F030,F036,chlorpromazine,mianserin,psychiatric,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F030,F037,chlorpromazine,paroxetine,psychiatric,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F030,F038,chlorpromazine,phenelzine,psychiatric,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F030,F039,chlorpromazine,sertraline,psychiatric,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F030,F040,chlorpromazine,sulpiride,psychiatric,psychiatric,3,3,Antipsychotic Agents; Dopamine Antagonists,2,0.5068,no,no,,,no,0,0
+F030,F041,chlorpromazine,bifenthrin,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F030,F042,chlorpromazine,cypermethrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F030,F044,chlorpromazine,deltamethrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F030,F045,chlorpromazine,etofenprox,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F030,F046,chlorpromazine,permethrin,psychiatric,pesticide,3,2,,0,0.0,no,no,,,no,0,0
+F030,F047,chlorpromazine,phenothrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F030,F048,chlorpromazine,piperonyl butoxide,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F030,F049,chlorpromazine,prallethrin,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F031,F032,citalopram,clozapine,psychiatric,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F031,F033,citalopram,fluoxetine,psychiatric,psychiatric,2,3,"Antidepressive Agents, Second-Generation; Selective Serotonin Reuptake Inhibitors",2,0.6008,no,no,,,no,0,0
+F031,F034,citalopram,fluvoxamine,psychiatric,psychiatric,2,5,"Antidepressive Agents, Second-Generation; Selective Serotonin Reuptake Inhibitors",2,0.3257,no,no,,Anti-Anxiety Agents,no,0,0
+F031,F035,citalopram,haloperidol,psychiatric,psychiatric,2,4,,0,0.0,no,no,,,no,0,0
+F031,F036,citalopram,mianserin,psychiatric,psychiatric,2,4,"Antidepressive Agents, Second-Generation",1,0.1561,no,no,,,no,0,0
+F031,F037,citalopram,paroxetine,psychiatric,psychiatric,2,3,"Antidepressive Agents, Second-Generation; Selective Serotonin Reuptake Inhibitors",2,0.6008,no,no,,,no,0,0
+F031,F038,citalopram,phenelzine,psychiatric,psychiatric,2,2,,0,0.0,no,no,,,no,0,0
+F031,F039,citalopram,sertraline,psychiatric,psychiatric,2,2,Selective Serotonin Reuptake Inhibitors,1,0.3221,no,no,,,no,0,0
+F031,F040,citalopram,sulpiride,psychiatric,psychiatric,2,3,"Antidepressive Agents, Second-Generation",1,0.2296,no,no,,,no,0,0
+F031,F041,citalopram,bifenthrin,psychiatric,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F031,F042,citalopram,cypermethrin,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F031,F044,citalopram,deltamethrin,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F031,F045,citalopram,etofenprox,psychiatric,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F031,F046,citalopram,permethrin,psychiatric,pesticide,2,2,,0,0.0,no,no,,,no,0,0
+F031,F047,citalopram,phenothrin,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F031,F048,citalopram,piperonyl butoxide,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F031,F049,citalopram,prallethrin,psychiatric,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F032,F033,clozapine,fluoxetine,psychiatric,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F032,F034,clozapine,fluvoxamine,psychiatric,psychiatric,3,5,,0,0.0,no,no,,Anti-Anxiety Agents,no,0,0
+F032,F035,clozapine,haloperidol,psychiatric,psychiatric,3,4,Antipsychotic Agents,1,0.1348,no,no,,,no,0,0
+F032,F036,clozapine,mianserin,psychiatric,psychiatric,3,4,Serotonin Antagonists,1,0.1419,no,no,,,no,0,0
+F032,F037,clozapine,paroxetine,psychiatric,psychiatric,3,3,,0,0.0,no,no,,,no,0,0
+F032,F038,clozapine,phenelzine,psychiatric,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F032,F039,clozapine,sertraline,psychiatric,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F032,F040,clozapine,sulpiride,psychiatric,psychiatric,3,3,Antipsychotic Agents,1,0.1759,no,no,,,no,0,0
+F032,F041,clozapine,bifenthrin,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F032,F042,clozapine,cypermethrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F032,F044,clozapine,deltamethrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F032,F045,clozapine,etofenprox,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F032,F046,clozapine,permethrin,psychiatric,pesticide,3,2,,0,0.0,no,no,,,no,0,0
+F032,F047,clozapine,phenothrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F032,F048,clozapine,piperonyl butoxide,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F032,F049,clozapine,prallethrin,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F033,F034,fluoxetine,fluvoxamine,psychiatric,psychiatric,3,5,"Antidepressive Agents, Second-Generation; Selective Serotonin Reuptake Inhibitors",2,0.2677,no,no,,Anti-Anxiety Agents,no,0,0
+F033,F035,fluoxetine,haloperidol,psychiatric,psychiatric,3,4,,0,0.0,no,no,,,no,0,0
+F033,F036,fluoxetine,mianserin,psychiatric,psychiatric,3,4,"Antidepressive Agents, Second-Generation",1,0.1286,no,no,,,no,0,0
+F033,F037,fluoxetine,paroxetine,psychiatric,psychiatric,3,3,"Antidepressive Agents, Second-Generation; Cytochrome P-450 CYP2D6 Inhibitors; Selective Serotonin Reuptake Inhibitors",3,1.0,no,no,,,no,0,0
+F033,F038,fluoxetine,phenelzine,psychiatric,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F033,F039,fluoxetine,sertraline,psychiatric,psychiatric,3,2,Selective Serotonin Reuptake Inhibitors,1,0.2275,no,no,,,no,0,0
+F033,F040,fluoxetine,sulpiride,psychiatric,psychiatric,3,3,"Antidepressive Agents, Second-Generation",1,0.1746,no,no,,,no,0,0
+F033,F041,fluoxetine,bifenthrin,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F033,F042,fluoxetine,cypermethrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F033,F044,fluoxetine,deltamethrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F033,F045,fluoxetine,etofenprox,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F033,F046,fluoxetine,permethrin,psychiatric,pesticide,3,2,,0,0.0,no,no,,,no,0,0
+F033,F047,fluoxetine,phenothrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F033,F048,fluoxetine,piperonyl butoxide,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F033,F049,fluoxetine,prallethrin,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F034,F035,fluvoxamine,haloperidol,psychiatric,psychiatric,5,4,,0,0.0,no,no,Anti-Anxiety Agents,,no,0,0
+F034,F036,fluvoxamine,mianserin,psychiatric,psychiatric,5,4,"Antidepressive Agents, Second-Generation",1,0.0937,no,no,Anti-Anxiety Agents,,no,0,0
+F034,F037,fluvoxamine,paroxetine,psychiatric,psychiatric,5,3,"Antidepressive Agents, Second-Generation; Selective Serotonin Reuptake Inhibitors",2,0.2677,no,no,Anti-Anxiety Agents,,no,0,0
+F034,F038,fluvoxamine,phenelzine,psychiatric,psychiatric,5,2,,0,0.0,no,no,Anti-Anxiety Agents,,no,0,0
+F034,F039,fluvoxamine,sertraline,psychiatric,psychiatric,5,2,Selective Serotonin Reuptake Inhibitors,1,0.1403,no,no,Anti-Anxiety Agents,,no,0,0
+F034,F040,fluvoxamine,sulpiride,psychiatric,psychiatric,5,3,"Antidepressive Agents, Second-Generation",1,0.1159,no,no,Anti-Anxiety Agents,,no,0,0
+F034,F041,fluvoxamine,bifenthrin,psychiatric,pesticide,5,0,,0,0.0,no,no,Anti-Anxiety Agents,,yes,0,0
+F034,F042,fluvoxamine,cypermethrin,psychiatric,pesticide,5,1,,0,0.0,no,no,Anti-Anxiety Agents,,no,0,0
+F034,F044,fluvoxamine,deltamethrin,psychiatric,pesticide,5,1,,0,0.0,no,no,Anti-Anxiety Agents,,no,0,0
+F034,F045,fluvoxamine,etofenprox,psychiatric,pesticide,5,0,,0,0.0,no,no,Anti-Anxiety Agents,,yes,0,0
+F034,F046,fluvoxamine,permethrin,psychiatric,pesticide,5,2,,0,0.0,no,no,Anti-Anxiety Agents,,no,0,0
+F034,F047,fluvoxamine,phenothrin,psychiatric,pesticide,5,1,,0,0.0,no,no,Anti-Anxiety Agents,,no,0,0
+F034,F048,fluvoxamine,piperonyl butoxide,psychiatric,pesticide,5,1,,0,0.0,no,no,Anti-Anxiety Agents,,no,0,0
+F034,F049,fluvoxamine,prallethrin,psychiatric,pesticide,5,0,,0,0.0,no,no,Anti-Anxiety Agents,,yes,0,0
+F035,F036,haloperidol,mianserin,psychiatric,psychiatric,4,4,,0,0.0,no,no,,,no,0,0
+F035,F037,haloperidol,paroxetine,psychiatric,psychiatric,4,3,,0,0.0,no,no,,,no,0,0
+F035,F038,haloperidol,phenelzine,psychiatric,psychiatric,4,2,,0,0.0,no,no,,,no,0,0
+F035,F039,haloperidol,sertraline,psychiatric,psychiatric,4,2,,0,0.0,no,no,,,no,0,0
+F035,F040,haloperidol,sulpiride,psychiatric,psychiatric,4,3,Antipsychotic Agents; Dopamine Antagonists,2,0.3743,no,no,,,no,0,0
+F035,F041,haloperidol,bifenthrin,psychiatric,pesticide,4,0,,0,0.0,no,no,,,yes,0,0
+F035,F042,haloperidol,cypermethrin,psychiatric,pesticide,4,1,,0,0.0,no,no,,,no,0,0
+F035,F044,haloperidol,deltamethrin,psychiatric,pesticide,4,1,,0,0.0,no,no,,,no,0,0
+F035,F045,haloperidol,etofenprox,psychiatric,pesticide,4,0,,0,0.0,no,no,,,yes,0,0
+F035,F046,haloperidol,permethrin,psychiatric,pesticide,4,2,,0,0.0,no,no,,,no,0,0
+F035,F047,haloperidol,phenothrin,psychiatric,pesticide,4,1,,0,0.0,no,no,,,no,0,0
+F035,F048,haloperidol,piperonyl butoxide,psychiatric,pesticide,4,1,,0,0.0,no,no,,,no,0,0
+F035,F049,haloperidol,prallethrin,psychiatric,pesticide,4,0,,0,0.0,no,no,,,yes,0,0
+F036,F037,mianserin,paroxetine,psychiatric,psychiatric,4,3,"Antidepressive Agents, Second-Generation",1,0.1286,no,no,,,no,0,0
+F036,F038,mianserin,phenelzine,psychiatric,psychiatric,4,2,,0,0.0,no,no,,,no,0,0
+F036,F039,mianserin,sertraline,psychiatric,psychiatric,4,2,,0,0.0,no,no,,,no,0,0
+F036,F040,mianserin,sulpiride,psychiatric,psychiatric,4,3,"Antidepressive Agents, Second-Generation",1,0.1309,no,no,,,no,0,0
+F036,F041,mianserin,bifenthrin,psychiatric,pesticide,4,0,,0,0.0,no,no,,,yes,0,0
+F036,F042,mianserin,cypermethrin,psychiatric,pesticide,4,1,,0,0.0,no,no,,,no,0,0
+F036,F044,mianserin,deltamethrin,psychiatric,pesticide,4,1,,0,0.0,no,no,,,no,0,0
+F036,F045,mianserin,etofenprox,psychiatric,pesticide,4,0,,0,0.0,no,no,,,yes,0,0
+F036,F046,mianserin,permethrin,psychiatric,pesticide,4,2,,0,0.0,no,no,,,no,0,0
+F036,F047,mianserin,phenothrin,psychiatric,pesticide,4,1,,0,0.0,no,no,,,no,0,0
+F036,F048,mianserin,piperonyl butoxide,psychiatric,pesticide,4,1,,0,0.0,no,no,,,no,0,0
+F036,F049,mianserin,prallethrin,psychiatric,pesticide,4,0,,0,0.0,no,no,,,yes,0,0
+F037,F038,paroxetine,phenelzine,psychiatric,psychiatric,3,2,,0,0.0,no,no,,,no,0,0
+F037,F039,paroxetine,sertraline,psychiatric,psychiatric,3,2,Selective Serotonin Reuptake Inhibitors,1,0.2275,no,no,,,no,0,0
+F037,F040,paroxetine,sulpiride,psychiatric,psychiatric,3,3,"Antidepressive Agents, Second-Generation",1,0.1746,no,no,,,no,0,0
+F037,F041,paroxetine,bifenthrin,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F037,F042,paroxetine,cypermethrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F037,F044,paroxetine,deltamethrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F037,F045,paroxetine,etofenprox,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F037,F046,paroxetine,permethrin,psychiatric,pesticide,3,2,,0,0.0,no,no,,,no,0,0
+F037,F047,paroxetine,phenothrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F037,F048,paroxetine,piperonyl butoxide,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F037,F049,paroxetine,prallethrin,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F038,F039,phenelzine,sertraline,psychiatric,psychiatric,2,2,Antidepressive Agents,1,0.3164,no,no,,,no,0,0
+F038,F040,phenelzine,sulpiride,psychiatric,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F038,F041,phenelzine,bifenthrin,psychiatric,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F038,F042,phenelzine,cypermethrin,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F038,F044,phenelzine,deltamethrin,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F038,F045,phenelzine,etofenprox,psychiatric,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F038,F046,phenelzine,permethrin,psychiatric,pesticide,2,2,,0,0.0,no,no,,,no,0,0
+F038,F047,phenelzine,phenothrin,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F038,F048,phenelzine,piperonyl butoxide,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F038,F049,phenelzine,prallethrin,psychiatric,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F039,F040,sertraline,sulpiride,psychiatric,psychiatric,2,3,,0,0.0,no,no,,,no,0,0
+F039,F041,sertraline,bifenthrin,psychiatric,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F039,F042,sertraline,cypermethrin,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F039,F044,sertraline,deltamethrin,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F039,F045,sertraline,etofenprox,psychiatric,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F039,F046,sertraline,permethrin,psychiatric,pesticide,2,2,,0,0.0,no,no,,,no,0,0
+F039,F047,sertraline,phenothrin,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F039,F048,sertraline,piperonyl butoxide,psychiatric,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F039,F049,sertraline,prallethrin,psychiatric,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F040,F041,sulpiride,bifenthrin,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F040,F042,sulpiride,cypermethrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F040,F044,sulpiride,deltamethrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F040,F045,sulpiride,etofenprox,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F040,F046,sulpiride,permethrin,psychiatric,pesticide,3,2,,0,0.0,no,no,,,no,0,0
+F040,F047,sulpiride,phenothrin,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F040,F048,sulpiride,piperonyl butoxide,psychiatric,pesticide,3,1,,0,0.0,no,no,,,no,0,0
+F040,F049,sulpiride,prallethrin,psychiatric,pesticide,3,0,,0,0.0,no,no,,,yes,0,0
+F041,F042,bifenthrin,cypermethrin,pesticide,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F041,F044,bifenthrin,deltamethrin,pesticide,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F041,F045,bifenthrin,etofenprox,pesticide,pesticide,0,0,,0,0.0,no,no,,,yes,0,0
+F041,F046,bifenthrin,permethrin,pesticide,pesticide,0,2,,0,0.0,no,no,,,yes,0,0
+F041,F047,bifenthrin,phenothrin,pesticide,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F041,F048,bifenthrin,piperonyl butoxide,pesticide,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F041,F049,bifenthrin,prallethrin,pesticide,pesticide,0,0,,0,0.0,no,no,,,yes,0,0
+F042,F044,cypermethrin,deltamethrin,pesticide,pesticide,1,1,Insecticides,1,1.0,no,no,,,no,0,0
+F042,F045,cypermethrin,etofenprox,pesticide,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F042,F046,cypermethrin,permethrin,pesticide,pesticide,1,2,Insecticides,1,0.4534,no,no,,,no,0,0
+F042,F047,cypermethrin,phenothrin,pesticide,pesticide,1,1,Insecticides,1,1.0,no,no,,,no,0,0
+F042,F048,cypermethrin,piperonyl butoxide,pesticide,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F042,F049,cypermethrin,prallethrin,pesticide,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F044,F045,deltamethrin,etofenprox,pesticide,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F044,F046,deltamethrin,permethrin,pesticide,pesticide,1,2,Insecticides,1,0.4534,no,no,,,no,0,0
+F044,F047,deltamethrin,phenothrin,pesticide,pesticide,1,1,Insecticides,1,1.0,no,no,,,no,0,0
+F044,F048,deltamethrin,piperonyl butoxide,pesticide,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F044,F049,deltamethrin,prallethrin,pesticide,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F045,F046,etofenprox,permethrin,pesticide,pesticide,0,2,,0,0.0,no,no,,,yes,0,0
+F045,F047,etofenprox,phenothrin,pesticide,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F045,F048,etofenprox,piperonyl butoxide,pesticide,pesticide,0,1,,0,0.0,no,no,,,yes,0,0
+F045,F049,etofenprox,prallethrin,pesticide,pesticide,0,0,,0,0.0,no,no,,,yes,0,0
+F046,F047,permethrin,phenothrin,pesticide,pesticide,2,1,Insecticides,1,0.4534,no,no,,,no,0,0
+F046,F048,permethrin,piperonyl butoxide,pesticide,pesticide,2,1,,0,0.0,no,no,,,no,0,0
+F046,F049,permethrin,prallethrin,pesticide,pesticide,2,0,,0,0.0,no,no,,,yes,0,0
+F047,F048,phenothrin,piperonyl butoxide,pesticide,pesticide,1,1,,0,0.0,no,no,,,no,0,0
+F047,F049,phenothrin,prallethrin,pesticide,pesticide,1,0,,0,0.0,no,no,,,yes,0,0
+F048,F049,piperonyl butoxide,prallethrin,pesticide,pesticide,1,0,,0,0.0,no,no,,,yes,0,0

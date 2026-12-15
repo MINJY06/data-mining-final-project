@@ -1,0 +1,41 @@
+﻿name,arm,priority,source_list,why_included,notes
+permethrin,pesticide,core,course midterm list,Pyrethroid; VGSC-active in the course list; professor's original theme,CAS 52645-53-1; isomer mixture
+deltamethrin,pesticide,core,course midterm list,Pyrethroid with the most data among the list; VGSC modulator,CAS 52918-63-5
+cypermethrin,pesticide,core,course midterm list,Pyrethroid; list has zeta- and alpha- forms,CAS 52315-07-8 (zeta) / 67375-30-8 (alpha); isomer mixture - stereoisomer mapping unconfirmed
+bifenthrin,pesticide,core,course midterm list,Pyrethroid; human Nav1.8 EC50 reported in the midterm workbook,CAS 82657-04-3
+lambda-cyhalothrin,pesticide,core,course midterm list,Pyrethroid; has AChE and CYP3A4 numbers in the midterm workbook,CAS 91465-08-6
+piperonyl butoxide,pesticide,core,course midterm list,Synergist; CYP inhibitor (CYP3A4 IC50 0.045 uM from ChEMBL in the midterm workbook); positive-control mechanism,CAS 51-03-6
+prallethrin,pesticide,extended,course midterm list,Most frequent active in the list (19 cases),CAS 23031-36-9
+phenothrin,pesticide,extended,course midterm list,d-Phenothrin in the list; stereo form not captured by name lookup,CAS 26002-80-2
+etofenprox,pesticide,extended,course midterm list,Pyrethroid ether,CAS 80844-07-1
+transfluthrin,pesticide,extended,course midterm list,Pyrethroid,CAS 118712-89-3
+metofluthrin,pesticide,extended,course midterm list,Pyrethroid,CAS 240494-70-6
+imiprothrin,pesticide,extended,course midterm list,Pyrethroid,CAS 72963-72-5
+cyphenothrin,pesticide,extended,course midterm list,Pyrethroid,CAS 39515-40-7
+morphine,narcotic,core,INCB Yellow List 65th ed. (verified in INCB_PubChem xlsx by CID),Opioid; extensive data in most DBs,fill ids_code/schedule from INCB xlsx
+codeine,narcotic,core,INCB Yellow List 65th ed. (verified in INCB_PubChem xlsx by CID),Opioid; prodrug activated by CYP2D6 (ClinPGx guideline drug),fill ids_code/schedule from INCB xlsx
+diacetylmorphine,narcotic,extended,INCB Yellow List 65th ed. (verified in INCB_PubChem xlsx by CID),Heroin; opioid,fill ids_code/schedule from INCB xlsx
+fentanyl,narcotic,core,INCB Yellow List 65th ed. (verified in INCB_PubChem xlsx by CID),Opioid; CYP3A4 substrate,fill ids_code/schedule from INCB xlsx
+methadone,narcotic,core,INCB Yellow List 65th ed. (verified in INCB_PubChem xlsx by CID),Opioid; metabolised by several CYPs,fill ids_code/schedule from INCB xlsx
+oxycodone,narcotic,extended,INCB Yellow List 65th ed. (verified in INCB_PubChem xlsx by CID),Opioid; CYP3A4/2D6 substrate,fill ids_code/schedule from INCB xlsx
+cocaine,narcotic,core,INCB Yellow List 65th ed. (verified in INCB_PubChem xlsx by CID),Stimulant; monoamine transporter target; neuro/psychiatric adverse effects,fill ids_code/schedule from INCB xlsx
+amphetamine,psychotropic,core,INCB Green List 36th ed. (verified in INCB_PubChem xlsx by CID),Stimulant; monoamine release; CYP2D6 involvement,racemic vs enantiomers - check INCB row
+methamphetamine,psychotropic,core,INCB Green List 36th ed. (verified in INCB_PubChem xlsx by CID),Stimulant; neurotoxicity literature,racemate/enantiomer - check INCB row
+"3,4-methylenedioxymethamphetamine",psychotropic,core,INCB Green List 36th ed. (verified in INCB_PubChem xlsx by CID),MDMA; serotonergic neurotoxicity literature; CYP2D6 involvement,INCB abbreviation MDMA
+methylphenidate,psychotropic,extended,INCB Green List 36th ed. (verified in INCB_PubChem xlsx by CID),Stimulant; dopamine transporter,fill ids_code/schedule from INCB xlsx
+diazepam,psychotropic,core,INCB Green List 36th ed. (verified in INCB_PubChem xlsx by CID),Benzodiazepine; GABA-A; CYP2C19/3A4 substrate,fill ids_code/schedule from INCB xlsx
+alprazolam,psychotropic,core,INCB Green List 36th ed. (verified in INCB_PubChem xlsx by CID),Benzodiazepine; CYP3A4 substrate,fill ids_code/schedule from INCB xlsx
+clonazepam,psychotropic,extended,INCB Green List 36th ed. (verified in INCB_PubChem xlsx by CID),Benzodiazepine; CYP3A4 substrate,INCB PC 005 (not clonazolam PC 016)
+zolpidem,psychotropic,extended,INCB Green List 36th ed. (verified in INCB_PubChem xlsx by CID),Hypnotic; GABA-A; CYP3A4 substrate,fill ids_code/schedule from INCB xlsx
+phenobarbital,psychotropic,core,INCB Green List 36th ed. (verified in INCB_PubChem xlsx by CID),Barbiturate; classic CYP inducer,fill ids_code/schedule from INCB xlsx
+lysergide,psychotropic,extended,INCB Green List 36th ed. (verified in INCB_PubChem xlsx by CID),LSD; 5-HT2A agonist,name lookup; verify it is the INCB LSD row
+psilocybin,psychotropic,extended,INCB Green List 36th ed. (verified in INCB_PubChem xlsx by CID),5-HT2A agonist (prodrug of psilocin),fill ids_code/schedule from INCB xlsx
+haloperidol,psychiatric,core,clinical psychiatric (not INCB); check professor's notice list,Antipsychotic; the example the professor showed searchable in LINCS; CYP2D6/3A4 substrate,
+risperidone,psychiatric,core,clinical psychiatric (not INCB); check professor's notice list,Antipsychotic; CYP2D6 substrate (ClinPGx),
+clozapine,psychiatric,extended,clinical psychiatric (not INCB); check professor's notice list,Antipsychotic; CYP1A2 substrate,alt CID 2818 has the same formula (C18H19ClN4) - use whichever the target DB uses
+fluoxetine,psychiatric,core,clinical psychiatric (not INCB); check professor's notice list,SSRI; CYP2D6 inhibitor and substrate,
+paroxetine,psychiatric,core,clinical psychiatric (not INCB); check professor's notice list,SSRI; strong CYP2D6 inhibitor,
+fluvoxamine,psychiatric,extended,clinical psychiatric (not INCB); check professor's notice list,SSRI; CYP1A2/2C19 inhibitor,
+sertraline,psychiatric,extended,clinical psychiatric (not INCB); check professor's notice list,SSRI,
+carbamazepine,psychiatric,core,clinical psychiatric (not INCB); check professor's notice list,Mood stabiliser / anticonvulsant; CYP3A4 inducer; VGSC blocker,
+valproic acid,psychiatric,extended,clinical psychiatric (not INCB); check professor's notice list,Mood stabiliser / anticonvulsant,

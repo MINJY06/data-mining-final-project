@@ -1,0 +1,122 @@
+"""Convert report/report_draft.md (markdown subset) to a .docx and warn about length.
+
+Supported markdown: '# ' title, '## '/'### ' headings, paragraphs, '- ' bullets, **bold**, *italic*,
+pipe tables, and images on their own line: ![Caption](figures/x.png)  (path relative to the markdown file).
+
+Usage: python skill/scripts/build_report.py [--input report/report_draft.md --output report/final_report.docx --max-words 3500]
+"""
+from __future__ import annotations
+
+import argparse
+import re
+from pathlib import Path
+
+from docx import Document
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.shared import Cm, Pt
+
+ROOT = Path(__file__).resolve().parents[2]
+INLINE = re.compile(r"(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)")
+
+
+def add_runs(par, text: str) -> None:
+    for part in INLINE.split(text):
+        if part.startswith("**") and part.endswith("**") and len(part) > 4:
+            par.add_run(part[2:-2]).bold = True
+        elif part.startswith("*") and part.endswith("*") and len(part) > 2:
+            par.add_run(part[1:-1]).italic = True
+        else:
+            par.add_run(part)
+
+
+def add_table(doc: Document, rows: list[list[str]]) -> None:
+    ncol = max(len(r) for r in rows)
+    t = doc.add_table(rows=len(rows), cols=ncol)
+    t.style = "Table Grid"
+    for i, r in enumerate(rows):
+        for j in range(ncol):
+            cell = t.cell(i, j)
+            cell.text = ""
+            run = cell.paragraphs[0].add_run(r[j] if j < len(r) else "")
+            run.font.size = Pt(8)
+            run.bold = i == 0
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--input", default=str(ROOT / "report" / "report_draft.md"))
+    ap.add_argument("--output", default=str(ROOT / "report" / "final_report.docx"))
+    ap.add_argument("--max-words", type=int, default=3500)
+    a = ap.parse_args()
+
+    src = Path(a.input)
+    lines = src.read_text(encoding="utf-8").splitlines()
+
+    doc = Document()
+    for s in doc.sections:
+        s.left_margin = s.right_margin = s.top_margin = s.bottom_margin = Cm(2)
+    doc.styles["Normal"].font.name = "Calibri"
+    doc.styles["Normal"].font.size = Pt(10)
+
+    words, n_fig, title_done, in_refs = 0, 0, False, False
+    i = 0
+    while i < len(lines):
+        ln = lines[i].rstrip()
+        if not ln.strip():
+            i += 1
+            continue
+        if ln.startswith("|"):
+            block = []
+            while i < len(lines) and lines[i].startswith("|"):
+                cells = [c.strip() for c in lines[i].strip().strip("|").split("|")]
+                if not all(re.fullmatch(r":?-{3,}:?", c) for c in cells):
+                    block.append(cells)
+                i += 1
+            add_table(doc, block)
+            continue
+        m = re.fullmatch(r"!\[(.*)\]\((.*)\)", ln.strip())
+        if m:
+            n_fig += 1
+            img = (src.parent / m.group(2)).resolve()
+            if img.exists():
+                doc.add_picture(str(img), width=Cm(15))
+                doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
+            else:
+                print(f"[warn] missing image {img}")
+                doc.add_paragraph(f"[missing figure: {m.group(2)}]")
+            cap = doc.add_paragraph()
+            r = cap.add_run(f"Figure {n_fig}. {m.group(1)}")
+            r.italic = True
+            r.font.size = Pt(9)
+            cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        elif ln.startswith("# "):
+            doc.add_heading(ln[2:].strip(), level=1 if title_done else 0)
+            title_done = True
+        elif ln.startswith("## "):
+            h = ln[3:].strip()
+            in_refs = h.lower().startswith("reference")
+            doc.add_heading(h, level=1)
+        elif ln.startswith("### "):
+            doc.add_heading(ln[4:].strip(), level=2)
+        elif ln.startswith("- "):
+            p = doc.add_paragraph(style="List Bullet")
+            add_runs(p, ln[2:].strip())
+            if not in_refs:
+                words += len(ln.split())
+        else:
+            p = doc.add_paragraph()
+            add_runs(p, ln.strip())
+            if not (in_refs or re.match(r"^(Table|Figure) \d+\.", ln.strip())):
+                words += len(ln.split())
+        i += 1
+
+    out = Path(a.output)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    doc.save(out)
+    print(f"saved {out} | body words ~{words} (limit {a.max_words}) | figures {n_fig}")
+    if words > a.max_words:
+        print(f"[WARN] body is {words - a.max_words} words over the limit - tighten the skill's length rules")
+
+
+if __name__ == "__main__":
+    main()
