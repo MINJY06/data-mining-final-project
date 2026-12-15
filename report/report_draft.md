@@ -30,6 +30,8 @@ Table 1. Database x entity-type counts and number of compounds covered.
 
 ![Fig. 1. Flow chart of the rule-based selection of 49 compounds from three pools (INCB controlled substances, WHO ATC N05A/N06A psychiatric drugs, a pesticide list). Each step is a data-availability or structure-diversity filter; no compound was picked by hand.](figures/fig1_selection_funnel.png)
 
+Figure 1 shows the rule-based funnel: 320 INCB compounds shrink to 28 because most have too little bioactivity data; keeping at most two per structure family stops one chemical family from dominating.
+
 ![Fig. S1. Records extracted per database and entity type (1950 gene rows from ChEMBL and PubChem BioAssay, 2503 pathway rows from STRING enrichment).](figures/figS1_data_coverage.png)
 
 ## Linking method
@@ -65,7 +67,11 @@ Figure 2 shows the 12 strongest candidate pairs between different compound class
 
 ![Fig. 2. The 12 strongest candidate pairs between different compound classes (of 40 that stay in the top 100 with and without hub genes), with the number of shared genes and pathways and example shared genes. Candidates, not confirmed interactions.](figures/fig2_top_pairs.png)
 
+Figure 2 shows that the top pairs are explained by recognisable shared targets: NMDA-receptor genes (GRIN*) for levorphanol + phencyclidine; monoamine transporters SLC6A2/3/4 for cocaine + mazindol; serotonin, dopamine, and adrenergic receptors for LSD or DMT + mianserin.
+
 ![Fig. S2. Interaction-potential score for all 1128 pairs of 48 compounds, grouped by class; red boxes mark the 8 strongest robust cross-class pairs.](figures/figS2_pair_heatmap.png)
+
+Figure S2 shows bright blocks on the diagonal: same-class pairs score high trivially and are expected.
 
 Of 1128 scored pairs, 325 had target-overlap FDR < 0.05 (all genes) and 77 with hub genes removed; 82 were robust (top 100 in both runs). The strongest robust cross-class pairs include levorphanol + phencyclidine (0.686), LSD + mianserin (0.526), LSD + aripiprazole (0.499), psilocin + mianserin (0.477), mdma + sertraline (0.470), and cocaine + mazindol (0.450).
 
@@ -88,11 +94,20 @@ Table 2. Final compound pairs. All rows are computational hypotheses, not valida
 
 ![Fig. 3. Evidence behind each final pair. The left panel splits the shared target genes by direction of effect: blue = both compounds activate or both block the gene product (effects may add), orange = one activates and the other blocks (effects may cancel), grey = the direction could not be established for at least one of the two. The right panel counts shared pathways, for which no direction is available.](figures/fig3_evidence_breakdown.png)
 
+Figure 3 shows that grey dominates every bar, so for most shared genes the direction of effect is unknown - this is the main limitation and must be stated, not hidden.
+
+**Caveats that must be repeated in the text:**
+
+- **LSD (lysergide) + mianserin** - SHARED CLASS LABEL: both compounds are classified as Serotonin Antagonists, but the direction layer finds 'attenuation (hypothesis)', so the shared label does not mean a shared mechanism here; MeSH class labels are coarse and a compound can carry both agonist and antagonist labels.
+- **mdma + sertraline** - SUBSTRATE/RELEASER PAIR: mdma is carried by the transporter and reverses it rather than blocking it, so a blocker of that transporter STOPS it instead of adding to it. The direction layer now has a third category and gets this right; under the earlier binary activates/blocks label the verdict for this pair was the opposite of the human data. Where a gene here is resolved only by PubChem assay mode, the same mislabelling can still occur.
+- **cocaine + mazindol** - SAME MECHANISM CLASS: both compounds are classified as Dopamine Uptake Inhibitors, and the direction layer agrees they act the same way, so this pair is far less cross-mechanism than the differing source arms suggest - treat it as near-trivial.
+- **cocaine + mazindol** - ROBUSTNESS CAVEAT: every shared target gene is a hub gene: the no-hub run finds zero shared targets for this pair, so its place in the robust set rests on the pathway term alone; the pathway overlap is degenerate: the narrower compound has only 9 pathways and all of them are shared, so a Jaccard of 1.0 carries no information.
+
 ### 5.3 One paragraph per final pair
 
-Figure 6 draws every route between the two compounds of each pair: shared target genes, the CYP enzymes, and the shared pathways. It makes the main weakness visible - most shared genes carry no direction, so the verdicts below rest on a few resolved links.
+Figure 6 shows the web of links between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect. The unknown-direction count printed under each panel is the main limitation - most shared genes have no known direction.
 
-![Fig. 6. Every route between the two compounds of each final pair. A node is something both compounds reach: a shared target gene (box), a CYP enzyme (purple), or a shared pathway (small grey dot). Link shape gives the direction of effect on that gene: arrowhead = activates, bar = blocks, dashed arrow = releases (substrate/releaser), dotted = unknown. A gene box outlined in green means both compounds push it the same way (effects may add), red means they push it opposite ways (effects may cancel), and a pale box means the direction is unknown on at least one side. Layout is a spring layout with the two compounds pinned left and right; positions carry no meaning beyond the links.](figures/fig6_pair_paths.png)
+![Fig. 6. The web of links between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect. The count printed under each panel is the number of shared target genes whose direction of effect could not be established for either compound.](figures/fig6_pair_paths.png)
 
 **Levorphanol + phencyclidine** (rank 1, score 0.69, potentiation hypothesis, literature supports). Both compounds act at the NMDA receptor and the direction layer finds both blocking it (GRIN1, GRIN2A, GRIN2B). Levorphanol was shown to block NMDA-receptor-mediated neurotoxicity in cultured mouse cortical neurons; phencyclidine is a canonical NMDA channel blocker. No study of the two given together was located, and the levorphanol evidence is mouse neurons in vitro, not humans. Direction calls rest on PubChem assay mode with as little as one active call per gene, so this is the thinnest evidence. [PMID 3039122].
 
@@ -100,9 +115,9 @@ Figure 6 draws every route between the two compounds of each pair: shared target
 
 **LSD (lysergide) + aripiprazole** (rank 3, score 0.50, attenuation hypothesis, literature supports). Same ketanserin evidence as above. Aripiprazole is a 5-HT2A antagonist / partial agonist but was not the drug tested. [PMID 33059356; PMID 36342343]. Mechanism note: LSD inhibits CYP2D6, which metabolises aripiprazole.
 
-**Psilocin + mianserin** (rank 4, score 0.48, mixed verdict, literature supports). Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair. [PMID 33059356; PMID 36342343]. One shared gene pushes the same way, four opposite, nine unknown. Mechanism note: psilocin inhibits CYP2D6, which metabolises mianserin.
+**Psilocin + mianserin** (rank 4, score 0.48, mixed verdict, literature supports). Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested for this pair. [PMID 33059356; PMID 36342343]. Mechanism note: psilocin inhibits CYP2D6, which metabolises mianserin.
 
-**Mdma + sertraline** (rank 5, score 0.47, attenuation hypothesis, literature supports). SSRI pretreatment reduces MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological and cardiovascular/vegetative effects except body temperature; paroxetine 20 mg/day for 3 days before 100 mg MDMA markedly decreased physiological and subjective effects despite ~30% higher MDMA plasma levels. MDMA is a transporter substrate/releaser, so blocking SLC6A4 blocks MDMA rather than adding to it. This row read 'contradicts' until the direction layer gained a third category (activates / blocks / releases); with the binary label the verdict was 'potentiation', the opposite of the human data. It now reads 'attenuation' and agrees with these studies. [PMID 10731626; PMID 11106307; PMID 17890444]. Caveat: SUBSTRATE/RELEASER PAIR - MDMA is carried by the transporter and reverses it, so a blocker of that transporter stops it instead of adding to it. Where a gene here is resolved only by PubChem assay mode, the same mislabelling can still occur.
+**Mdma + sertraline** (rank 5, score 0.47, attenuation hypothesis, literature supports). SSRI pretreatment reduces MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological and cardiovascular/vegetative effects except body temperature; paroxetine 20 mg/day for 3 days before 100 mg MDMA markedly decreased physiological and subjective effects despite ~30% higher MDMA plasma levels. MDMA is a transporter substrate/releaser, so blocking SLC6A4 blocks MDMA rather than adding to it. This row read 'contradicts' until the direction layer gained a third category (activates / blocks / releases); with the binary label the verdict was 'potentiation', the opposite of the human data. It now reads 'attenuation' and agrees with these studies. [PMID 10731626; PMID 11106307; PMID 17890444]. Caveat: SUBSTRATE/RELEASER PAIR - MDMA is carried by the transporter and reverses it, so a blocker of that transporter stops it instead of adding to it. Where a gene here is resolved only by PubChem assay mode, the same mislabelling can still occur. Mechanism notes: mdma and sertraline are both substrates of CYP2B6 (possible competition); sertraline inhibits CYP2C19, which metabolises mdma; mdma inhibits CYP2D6, which metabolises sertraline.
 
 **Cocaine + mazindol** (rank 6, score 0.45, potentiation hypothesis, no literature). No human interaction study was located; both are monoamine reuptake inhibitors (blockers), so addition is a mechanistic hypothesis only. Both compounds are classified as Dopamine Uptake Inhibitors, and the direction layer agrees they act the same way, so this pair is far less cross-mechanism than the differing source arms suggest - treat it as near-trivial. Caveat: every shared target gene is a hub gene: the no-hub run finds zero shared targets, so its place in the robust set rests on the pathway term alone; the pathway overlap is degenerate (the narrower compound has only 9 pathways and all are shared, so a Jaccard of 1.0 carries no information). This is the only final pair with no literature at all.
 
@@ -174,7 +189,7 @@ Table PGx. Compounds with a CPIC/DPWG guideline or drug-label annotation.
 
 **DB coverage bias.** CTD curation depends on how much each chemical has been studied, so well-studied compounds (cocaine, clozapine, deltamethrin) get more genes than rarely studied ones. ChEMBL holds no curated mechanism row for LSD, psilocin, phencyclidine, or mianserin.
 
-**Author-chosen thresholds.** Every threshold (gene count 10/5, structure-cut 0.7/0.8, potency 10 uM, FDR 0.05, evidence weights 1.0/0.6/0.3, score weights 0.4/0.3/0.3) is the authors' choice.
+**Author-chosen thresholds.** Every threshold (gene count 10/5, structure-cut 0.7/0.8, potency 10 uM, FDR 0.05, evidence weights 1.0/0.6/0.3, score weights 0.4/0.3/0.3) is our choice.
 
 **Unverified reference list.** Sources for the 60-pair answer key were searched and graded, but full texts of PubMed-only references were not read (abstract level). Two stored URLs were dead (the 2016 FDA Drug Safety Communication, HTTP 404, marked ARCHIVED; the FDA CYP2D6 page, HTTP 404); live replacements are cited with access date 2026-12-14. Three QT pairs cite the methadone label, which names neither drug; their claim rests on each drug's own labelling, not read. The methadone label documents QT prolongation for methadone alone, never an additive effect, so all six QT pairs are class-level reasoning. The FDA 2016 action covers US-marketed products, but dextropropoxyphene was withdrawn in the US and nordazepam is not US-marketed, so two compounds fall outside the cited document. The WHO piperonyl-butoxide document (8 June 2021) never writes 'cytochrome P450'; it says 'oxidative and esterase-based metabolism' and is about insecticidal action plus human exposure to treated nets, so the 'CYP inhibition' wording is an interpretation, and these 7 pairs stay secondary-only.
 

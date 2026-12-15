@@ -87,6 +87,57 @@ def main():
     print(f"  {len(PARTS) - len(missing)} files, {kb:.1f} KB, ~{int(len(text) / 3.2):,} tokens, version {version}")
     if missing:
         print("  [warn] missing parts:", ", ".join(missing))
+    write_chunks(text, version)
+
+
+def write_chunks(text, version, target_kb=34):
+    """Also write the bundle in paste-sized pieces.
+
+    A chat box truncates a long paste silently, which is exactly the failure we
+    are trying to stop. Splitting at '## ' boundaries keeps every section whole,
+    and each piece tells the reader to wait rather than start on partial
+    instructions.
+    """
+    lines = text.split("\n")
+    limit = int(target_kb * 1024)
+    chunks, cur, size = [], [], 0
+    for ln in lines:
+        b = len(ln.encode("utf-8")) + 1
+        # only break where a new section starts, and only once the piece is full
+        if cur and size + b > limit and (ln.startswith("## ") or ln.startswith("<!-- ===== BEGIN")):
+            chunks.append(cur); cur, size = [], 0
+        cur.append(ln); size += b
+    if cur:
+        chunks.append(cur)
+    # a tiny tail is not worth a paste of its own
+    if len(chunks) > 1 and len("\n".join(chunks[-1]).encode("utf-8")) < limit * 0.25:
+        # NB: `chunks[-2] += chunks.pop()` looks equivalent and is not - the pop
+        # shifts the index and the += mutates in place, which drops a whole chunk
+        # and leaves two aliases of another. Keep this explicit.
+        tail = chunks.pop()
+        chunks[-1] = chunks[-1] + tail
+
+    total = len(chunks)
+    old = sorted(SKILL.glob("SKILL_BUNDLE_part*.md"))
+    for f in old:
+        f.unlink()
+    if total < 2:
+        print("  (fits in one paste; no parts written)")
+        return
+    for i, body in enumerate(chunks, 1):
+        head = [f"# SKILL BUNDLE - VERSION {version} - PART {i} OF {total}", ""]
+        if i < total:
+            head += [f"STOP. This is part {i} of {total}. The instructions are incomplete until all {total} parts arrive.",
+                     f"Reply with exactly `PART {i} OF {total} RECEIVED` and nothing else. Do NOT write the report yet,",
+                     "do not summarise, do not comment on the content.", ""]
+        else:
+            head += [f"This is the LAST part ({i} of {total}). You now have the complete instruction set.",
+                     f"Before writing, state `SKILL VERSION: {version}`, confirm you can see",
+                     "`=== END OF SKILL BUNDLE ===` below, and list the eight figure files from part 1.", ""]
+        head += ["---", ""]
+        dst = SKILL / f"SKILL_BUNDLE_part{i}of{total}.md"
+        dst.write_text("\n".join(head + body), encoding="utf-8")
+        print(f"  part {i}/{total}: {dst.name}  {len('\n'.join(body).encode('utf-8')) / 1024:.1f} KB")
 
 
 if __name__ == "__main__":
