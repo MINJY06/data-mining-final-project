@@ -195,6 +195,9 @@ ax.set_title("Fig. S1  Records extracted per database and entity type", loc="lef
 fig.tight_layout(); fig.savefig(OUT / "figS1_data_coverage.png", dpi=300); plt.close(fig)
 t = cov.copy(); t["total"] = t.sum(axis=1); t = t.reset_index().rename(columns={"database": "Database"})
 t["compounds"] = [prof[prof.database == d].compound_id.nunique() for d in t.Database]
+# NOTE: build_fact_sheet.py OVERWRITES table1_coverage.md later in the run order with a
+# fuller table (CTD and the enzyme rows included). This three-row version is the fallback
+# if only this script is run; do not cite it as Table 1.
 (TAB / "table1_coverage.md").write_text(md_table(t, "{:.0f}"), encoding="utf-8"); t.to_csv(TAB / "table1_coverage.csv", index=False)
 
 # ---------------------------------------------------------------- Fig. 3 + Table 2: only after the final pairs are frozen

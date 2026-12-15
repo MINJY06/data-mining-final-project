@@ -128,7 +128,7 @@ def write_chunks(text, version, target_kb=20):
     if cur:
         chunks.append(cur)
     # a tiny tail is not worth a paste of its own
-    if len(chunks) > 1 and len("\n".join(chunks[-1]).encode("utf-8")) < limit * 0.25:
+    if len(chunks) > 1 and len("\n".join(chunks[-1]).encode("utf-8")) < limit * 0.5:
         # NB: `chunks[-2] += chunks.pop()` looks equivalent and is not - the pop
         # shifts the index and the += mutates in place, which drops a whole chunk
         # and leaves two aliases of another. Keep this explicit.

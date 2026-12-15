@@ -1,5 +1,10 @@
-| Database | gene | pathway | total | compounds |
-|---|---|---|---|---|
-| ChEMBL | 531 | 0 | 531 | 39 |
-| PubChem BioAssay | 1419 | 0 | 1419 | 48 |
-| STRING enrichment | 0 | 2503 | 2503 | 42 |
+| Database | entity type | rows | compounds |
+|---|---|---|---|
+| STRING enrichment (KEGG, Reactome, WikiPathways) | pathway | 2503 | 42 |
+| PubChem BioAssay | gene | 1419 | 48 |
+| CTD | gene | 732 | 44 |
+| ChEMBL | gene | 531 | 39 |
+| PubChem BioAssay | enzyme | 38 | 18 |
+| ClinPGx | enzyme | 31 | 17 |
+| ChEMBL | enzyme | 23 | 9 |
+| **total** | | **5277** | |

@@ -37,7 +37,7 @@ Check those three things yourself, say in one line that they check out, and writ
 
 **How to read:** One bar per database and entity type; the length is the number of extracted rows, not a quality score. A short bar means that source contributed few rows here, not that it is a weak database.
 
-**Take-away:** The evidence is not spread evenly across the sources - gene rows from ChEMBL and PubChem BioAssay dominate the compound profiles, while the enzyme and pathway layers are much smaller. How much has been measured, not biology, is what makes some compounds easier to pair than others; say so when citing the figure. (This figure had no take-away line until 2026-12-15, while the rules require one for every figure.)
+**Take-away:** The evidence is not spread evenly across the sources - gene rows from ChEMBL and PubChem BioAssay dominate the compound profiles, while the enzyme and pathway layers are much smaller. How much has been measured, not biology, is what makes some compounds easier to pair than others; say so when citing the figure.
 ## Fig. S2  `figures/figS2_score_distribution.png`  (supplement)
 
 **Caption:** All 1128 compound pairs. Panel A is the distribution of the interaction-potential score, with the six final pairs marked in red. Panel B is the same score split by which two compound classes meet.
@@ -52,11 +52,16 @@ Check those three things yourself, say in one line that they check out, and writ
 
 <!-- ===== BEGIN skill/sources/table1_coverage.md ===== -->
 
-| Database | gene | pathway | total | compounds |
-|---|---|---|---|---|
-| ChEMBL | 531 | 0 | 531 | 39 |
-| PubChem BioAssay | 1419 | 0 | 1419 | 48 |
-| STRING enrichment | 0 | 2503 | 2503 | 42 |
+| Database | entity type | rows | compounds |
+|---|---|---|---|
+| STRING enrichment (KEGG, Reactome, WikiPathways) | pathway | 2503 | 42 |
+| PubChem BioAssay | gene | 1419 | 48 |
+| CTD | gene | 732 | 44 |
+| ChEMBL | gene | 531 | 39 |
+| PubChem BioAssay | enzyme | 38 | 18 |
+| ClinPGx | enzyme | 31 | 17 |
+| ChEMBL | enzyme | 23 | 9 |
+| **total** | | **5277** | |
 
 <!-- ===== END skill/sources/table1_coverage.md ===== -->
 
