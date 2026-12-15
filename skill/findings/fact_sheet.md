@@ -42,6 +42,21 @@ A layer marked NOT collected / NOT used must be named in Limitations and must no
 
 ## 4. Extracted records (Table 1, Fig. S1)
 
+COPY THE TABLE BELOW INTO THE REPORT AS Table 1, EVERY ROW. It must name every database whose
+rows enter the pair score, not only the target-gene ones: a Table 1 with three rows understates
+the database diversity. Counts come straight from the profile files.
+
+| Database | entity type | rows | compounds |
+|---|---|---|---|
+| STRING enrichment (KEGG, Reactome, WikiPathways) | pathway | 2503 | 42 |
+| PubChem BioAssay | gene | 1419 | 48 |
+| CTD | gene | 732 | 44 |
+| ChEMBL | gene | 531 | 39 |
+| PubChem BioAssay | enzyme | 38 | 18 |
+| ClinPGx | enzyme | 31 | 17 |
+| ChEMBL | enzyme | 23 | 9 |
+| **total** | | **5277** | |
+
 - Target-gene rows: 1950 (ChEMBL 531; PubChem BioAssay 1419). Pathway rows: 2503.
 - Median distinct genes per compound by arm: narcotic 7, pesticide 20, psychiatric 44, psychotropic 18.
 - Evidence tiers (rows): ChEMBL: tier 1=531; PubChem BioAssay: tier 1=1326, tier 2=93.
@@ -194,6 +209,7 @@ Interpretation: the disease layer is descriptive. Individual genes (ADRA2A, HTR1
 
 - 34 of 49 compounds resolve to a ClinPGx chemical (illicit substances and pesticides mostly do not); 23 have at least one PGx record (495 records: clinical annotations, CPIC/DPWG guidelines, drug-label annotations). ClinPGx evidence levels: 1A-1B high, 2A-2B moderate, 3 low, 4 preliminary (level 4 is ignored).
 - Enzyme rows in the score: `substrate_of` from ClinPGx (guideline/label or level 1A-2B = tier 1; level 3 with Metabolism/PK or Dosage = tier 2) and `inhibits` from tier-1 activity on the 5 CYP-panel isoforms (CYP1A2, 2C9, 2C19, 2D6, 3A4). 92 rows, 31 compounds.
+- The 92 enzyme rows are NOT all ClinPGx. Split by source: ChEMBL 23 rows / 9 compounds, ClinPGx 31 rows / 17 compounds, PubChem BioAssay 38 rows / 18 compounds. Do not write that the enzyme layer came from ClinPGx alone.
 - Mechanism score: 1.0 if one compound inhibits an enzyme that metabolises the other, 0.5 if both are substrates of the same enzyme. 250 pairs score 1.0 and 10 score 0.5 (of 1128).
 - Score rule: score = score_base (target + pathway, renormalised) unless a mechanism exists, then 0.7 x score_base + 0.3 x mechanism. A missing mechanism never lowers a pair (no data is not no interaction). `score_noenzyme` is the old score without this layer.
 - CIRCULARITY WARNING: enzyme data come from drug-label-based sources (ClinPGx, labels) and the reference list of documented interactions is also label-based, so the PK validation of `score` is NOT independent. Quote `score_noenzyme` as the independent test and `score` as the knowledge-assisted one (see Section 6).
