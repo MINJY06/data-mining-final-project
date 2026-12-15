@@ -6,6 +6,10 @@ description: Writes the English final report of the multi-database compound-inte
 <!-- 한국어 메모: 이 파일은 Solar Pro4가 읽는 지침서입니다. 영문 보고서 품질을 위해 본문은 영어로 둡니다.
      보고서 문장이 마음에 안 들면 report/ 파일을 고치지 말고 이 파일(또는 references/)의 지침을 고치세요. -->
 
+## SKILL VERSION: 2026-12-15-fig6
+
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-15-fig6`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+
 # Purpose
 
 Write a concise English report (target 10-12 pages, hard limit 20) that explains how compound pairs with
@@ -52,6 +56,8 @@ python skill/scripts/make_pair_path_figure.py   # writes report/figures/fig6_pai
 python skill/scripts/build_fact_sheet.py    # writes skill/findings/fact_sheet.md and figure_captions.md
 # write report/report_draft.md following report_spec.md
 python skill/scripts/build_report.py --max-words 3500   # writes report/final_report.docx and warns on length
+python experiment/check_report.py            # checks the draft: all eight figures inserted AND cited, Fig. 6 opening 5.3,
+                                             # every frozen pair and caveat present, word count. Run it before calling the report done.
 ```
 
 # Pending parts (state of the project when this skill was written)

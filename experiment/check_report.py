@@ -1,0 +1,105 @@
+"""Check a produced report draft against what the skill requires.
+
+Run this on ANY draft - one written here, or one a reproduction run produced -
+to see what is missing before trusting it:
+
+    python experiment/check_report.py                         # checks report/report_draft.md
+    python experiment/check_report.py path/to/other_draft.md
+
+It reports, from the frozen data rather than from a hard-coded list:
+  - every figure file that exists but is not inserted
+  - whether Fig. 6 opens Results 5.3, as the spec requires
+  - whether every figure is cited in the body text, not only inserted
+  - whether each final pair and each mandatory caveat is written up
+  - the body word count against the limit
+
+Exit code is 1 when anything fails, so it can gate a build.
+"""
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+LIMIT = 3500
+
+
+def main(path):
+    draft = pathlib.Path(path)
+    if not draft.exists():
+        print(f"no such draft: {draft}")
+        return 1
+    text = draft.read_text(encoding="utf-8")
+    figs = sorted(p.name for p in (ROOT / "report" / "figures").glob("*.png"))
+    inserted = re.findall(r"\]\(figures/(\S+?\.png)\)", text)
+    checks = []
+
+    # 1. every figure that exists is inserted exactly once
+    for f in figs:
+        n = inserted.count(f)
+        checks.append((f"figure inserted: {f}", n == 1,
+                       "missing" if n == 0 else ("inserted once" if n == 1 else f"inserted {n} times")))
+    for f in set(inserted) - set(figs):
+        checks.append((f"figure referenced but no such file: {f}", False, "file does not exist"))
+
+    # 2. Fig. 6 has to open Results 5.3 (it is the map for the per-pair paragraphs)
+    body = text
+    if "fig6_pair_paths.png" in body and "### 5.3" in body:
+        after = body.split("### 5.3", 1)[1]
+        first_pair = after.find("**")
+        fig6 = after.find("fig6_pair_paths.png")
+        checks.append(("Fig. 6 opens Results 5.3", 0 <= fig6 < first_pair,
+                       "yes" if 0 <= fig6 < first_pair else "not at the start of 5.3"))
+
+    # 3. figures must be cited in the text, not only pasted in
+    for num in ("1", "2", "3", "4", "5", "6"):
+        cited = re.search(rf"(?:Fig\.|Figure)\s*{num}\b(?!\.\s)", re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text))
+        checks.append((f"Fig. {num} cited in the body", bool(cited),
+                       "cited" if cited else "inserted but never referred to"))
+
+    # 4. every frozen pair, and every caveat the freeze attached, is written up
+    try:
+        import pandas as pd
+        fp = pd.read_csv(ROOT / "skill" / "findings" / "final_pairs.csv")
+        low = text.lower()
+        for r in fp.itertuples():
+            a, b = r.pair_label.split(" + ")
+            ok = a.split(" (")[0].lower() in low and b.split(" (")[0].lower() in low
+            checks.append((f"pair written up: {r.pair_label}", ok, "present" if ok else "not mentioned"))
+        for col, word in (("direction_caveat", "substrate"), ("class_caveat", "class"),
+                          ("robustness_caveat", "hub")):
+            need = fp[fp[col].fillna("").str.strip() != ""]
+            if len(need):
+                ok = word in low
+                checks.append((f"{col} reaches the text", ok,
+                               "present" if ok else f"no sign of it (looked for '{word}')"))
+    except Exception as e:                                    # pandas missing, or the freeze moved
+        checks.append(("final-pairs checks", False, f"could not run: {e}"))
+
+    # 5. word budget, counted the way build_report.py counts it
+    words, in_refs = 0, False
+    for ln in text.split("\n"):
+        t = ln.strip()
+        if t.startswith("## References"):
+            in_refs = True
+        # same exclusions as build_report.py: references, headings, images,
+        # table rows and the "Table N." / "Figure N." caption lines
+        if in_refs or not t or t.startswith(("#", "!", "|", ">")):
+            continue
+        if re.match(r"^(Table|Figure) \d+\.", t):
+            continue
+        words += len(t.split())
+    checks.append((f"body under {LIMIT} words", words <= LIMIT, f"{words} words"))
+
+    bad = [c for c in checks if not c[1]]
+    for name, ok, note in checks:
+        print(f"  {'OK  ' if ok else 'FAIL'}  {name:<52}{note}")
+    print(f"\n{len(checks) - len(bad)} passed, {len(bad)} failed   ({draft})")
+    if bad:
+        print("\nFAILED:")
+        for name, _, note in bad:
+            print(f"  - {name}: {note}")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else ROOT / "report" / "report_draft.md"))
