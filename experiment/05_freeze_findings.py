@@ -28,6 +28,8 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
+import re
+
 import pandas as pd
 
 from common import DATA, FINDINGS, RESULTS
@@ -156,6 +158,17 @@ def main() -> None:
                            "mean a shared mechanism here; MeSH class labels are coarse and a compound "
                            "can carry both agonist and antagonist labels (fact sheet section 16)")
         pick["class_caveat"] = cav
+
+    # ---- mechanism_note arrives with internal compound IDs (F010 inhibits CYP2D6, which metabolises
+    # F036). The report cannot quote that, and the reproducibility test on skill/ flagged it, so the
+    # IDs are rewritten to compound names here, at the source.
+    if "mechanism_note" in pick.columns:
+        _id2name = dict(zip(cf.compound_id, cf.name))
+        def _names(txt):
+            if not isinstance(txt, str) or not txt.strip():
+                return txt
+            return re.sub(r"\bF\d{3}\b", lambda m: _id2name.get(m.group(0), m.group(0)), txt)
+        pick["mechanism_note"] = pick.mechanism_note.map(_names)
 
     # ---- robustness check: does rule 1 actually mean anything for this pair?
     # A reproducibility test on skill/ found that cocaine + mazindol is labelled robust although the
