@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-16-cites - PART 2 OF 9
+# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 2 OF 9
 
 This is part 2 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -9,6 +9,26 @@ If you FETCHED this from a URL: ignore the line above - there is nobody to wait 
 other 8 parts now and write only once you have all 9.
 
 ---
+
+## Figures and tables (generated, do not redraw)
+
+Figures live in `report/figures/` (made by `skill/scripts/make_figures.py`); captions and take-aways are in `skill/findings/figure_captions.md`.
+
+- Fig. 1  `fig1_selection_funnel.png`   flow chart: how 49 compounds were selected by rule (Data sources)
+- Fig. 2  `fig2_top_pairs.png`          strongest cross-class candidate pairs with their shared genes (Results 5.1)
+- Fig. 3  `fig3_evidence_breakdown.png` shared target genes per FINAL pair, split by direction of effect (Results 5.2; only after final pairs are frozen)
+- Fig. 4  `fig4_pair_paths.png`         every connection between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect (Results 5.3)
+- Fig. 5  `fig5_validation_ranks.png`   answer-key test: where documented pairs rank in our list (Results 5.4 and Limitations)
+- Fig. 6  `fig6_pgx_matrix.png`         individual differences: genes with PGx evidence per compound (Results 5.5, bonus item); full list in `report/tables/table_pgx.md`
+- Fig. S1 `figS1_data_coverage.png`     records per database. It is generated on every run, so by hard rule 4 it must be inserted, in the Data sources section or an appendix. 'Optional' here means it may go in an appendix, NOT that it may be omitted.
+- Fig. S2 `figS2_score_distribution.png` supplement: the score over all 1128 pairs, and split by class combination (being in the same class does NOT raise the score: p = 0.52)
+- Table 1 `table1_coverage.md`          database x entity-type counts and number of compounds covered
+- Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and literature notes (only after freezing). Copy the table AND the caveat / literature blocks printed under it; the caveat block is mandatory.
+
+Rules for figures: insert each figure at the place named above with `![<caption from figure_captions.md>](figures/<file>.png)`;
+cite it in the text ("Fig. 2 shows ..."); after each figure add the take-away from `figure_captions.md` in one or two sentences of your own words;
+do not describe a figure that does not exist (Fig. 3 and Table 2 exist only while the final pairs are frozen; if their files are missing, say in 5.2 that the final pairs are pending instead of describing them).
+Captions: at most two sentences, state what is plotted and the key take-away.
 
 ## Style
 
@@ -51,13 +71,15 @@ ChEMBL: human targets with pChEMBL >= 5, tier 1. Pathways: STRING enrichment (KE
 ## Pair score (`experiment/03_score_pairs.py`)
 For compounds A and B, per level L in {target (gene/protein), pathway}:
 
-    w_X(e) = evidence_weight(tier) * IDF(e),   IDF(e) = ln(N / df(e)) / ln(N)   (N = scored compounds, df = compounds containing e)
+    w_X(e) = evidence_weight(tier) x IDF(e),   IDF(e) = ln(N / df(e)) / ln(N)   (N = scored compounds, df = compounds containing e)
     wJaccard_L(A,B) = sum_e min(w_A(e), w_B(e)) / sum_e max(w_A(e), w_B(e))
 
 Hypergeometric tail probability p = P(overlap >= observed) (equivalent to Fisher's exact test), Benjamini-Hochberg FDR over all pairs.
 The gene universe is the union of observed genes, which makes p-values optimistic; ranks are the primary output.
 
-    score = 0.4 * wJaccard_target + 0.3 * wJaccard_pathway + 0.3 * M
+    score = 0.4 x wJaccard_target + 0.3 x wJaccard_pathway + 0.3 x M
+    (write multiplication as 'x', never as '*': a markdown renderer eats a bare asterisk as
+     emphasis and the operators vanish from the finished document.)
 
 M = mechanism term: 1.0 if one compound inhibits an enzyme that the other is a substrate of, 0.5 if both are substrates of one enzyme, else 0.
 Enzyme data: `substrate_of` from ClinPGx (CPIC/DPWG guideline, drug-label annotation or clinical annotation level 1A-2B = tier 1; level 3 of type Metabolism/PK or Dosage = tier 2; level 4 and pseudogenes ignored; genes CYP* and UGT* only);
@@ -203,63 +225,6 @@ choosing medication.
 - Avoid: "proves", "dangerous mixture", "safe", "antidote", "recommended combination".
 - Separate observed facts (database records) from computational predictions (scores, STRING neighbours).
 - Direction (stronger vs weaker effect) is stated only from the `direction_verdict` column of `final_pairs.csv` or a mechanism note there, and always as a hypothesis. Where `direction_caveat` or `class_caveat` is filled in, repeat it; where the verdict rests on genes whose direction is unknown, say so.
-
-## Mandatory disclaimer (put in Limitations, verbatim or very close)
-"These results are computational hypotheses derived from public databases. They do not establish clinical
-effects, are not validated antidotes or therapies, and must not be used for medical decisions or for responding
-to poisoning."
-
-## Allowed sources
-Peer-reviewed papers; official institutions (FDA, EMA, OECD, NIH/NLM/NCBI, EMBL-EBI, INCB, WHO); the databases
-listed in `db_descriptions.md`. Not allowed: blogs, forums, news, or any claim without a traceable source.
-When a blog points to a primary source, cite the primary source only.
-
-## INCB list caveats to mention if relevant
-List rows are not unique compounds; INCB lists differ from national legal lists and from all clinically used
-psychiatric drugs; unmatched or ambiguous PubChem links were excluded rather than guessed.
-
-<!-- ===== END skill/references/safety_and_sources.md ===== -->
-
----
-
-<!-- ===== BEGIN skill/references/reference_list.md ===== -->
-
-# Reference list (verified; COPY IT, do not write references from memory)
-
-Every entry below was checked against the publisher's own record (Crossref DOI lookup) or against
-NCBI E-utilities on 2026-12-15. Copy this list into the References section as it stands. Do not add
-a reference that is not here, and do not reword an entry. This governs the REFERENCES SECTION. The
-answer-key CSV cites perhaps ten further papers in its per-pair notes; cite any of those inline as a bare
-'PMID 12345678' where the note is used, and do NOT promote them to the reference list - we have not checked
-them, and a full record for one would have to be written from memory, which is a citation written from memory is exactly
-the error this file exists to prevent.
-
-If you need a source that is not in this list, say in the text that it was not verified rather than
-inventing a volume or a year.
-
-## Methods and statistics
-
-1. Rivals I, Personnaz L, Taing L, Potier MC. Enrichment or depletion of a GO category within a
-   class of genes: which test? Bioinformatics. 2007;23(4):401-407. doi:10.1093/bioinformatics/btl633
-2. Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical and powerful approach
-   to multiple testing. J R Stat Soc Series B Stat Methodol. 1995;57(1):289-300.
-   doi:10.1111/j.2517-6161.1995.tb02031.x
-3. Judson RS, Houck KA, Martin MT, Richard AM, Knudsen TB, et al. Editor's Highlight: Analysis of
-   the effects of cell stress and cytotoxicity on in vitro assay activity across a diverse chemical
-   and assay space. Toxicol Sci. 2016;152(2):323-339. doi:10.1093/toxsci/kfw092
-4. Cheng F, Kovacs IA, Barabasi AL. Network-based prediction of drug combinations. Nat Commun.
-   2019;10:1197. doi:10.1038/s41467-019-09186-x
-5. Sparck Jones K. A statistical interpretation of term specificity and its application in
-   retrieval. J Doc. 1972;28(1):11-21. doi:10.1108/eb026526
-
-Notes from the check, which you may use but need not print:
-
-- Entry 2's title was shortened to "Controlling the false discovery rate" in an earlier draft. That
-  is not the paper's title; the full title is above.
-- Entry 3 has an erratum (Toxicol Sci. 2016;153(2):409, doi:10.1093/toxsci/kfw148). The article
-  cited above is the original; the erratum changes nothing we rely on.
-- Entry 5 was reprinted in J Doc. 2004;60(5):493-502 (doi:10.1108/00220410410560573). Cite the 1972
-  original, as above.
 
 
 ---

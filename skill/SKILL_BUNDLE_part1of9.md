@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-16-cites - PART 1 OF 9
+# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 1 OF 9
 
 This is part 1 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -10,13 +10,13 @@ other 8 parts now and write only once you have all 9.
 
 ---
 
-# SKILL BUNDLE - VERSION 2026-12-16-cites
+# SKILL BUNDLE - VERSION 2026-12-16-solar
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-16-cites`.
+1. State the version: `SKILL VERSION: 2026-12-16-solar`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -65,9 +65,9 @@ guess returns 404 with no fallback.
 
 (If you are already reading this inside the bundle, ignore this section - you have everything.)
 
-## SKILL VERSION: 2026-12-16-cites
+## SKILL VERSION: 2026-12-16-solar
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-16-cites`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-16-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -166,36 +166,22 @@ The final pairs are now FROZEN (fact sheet section 15, `skill/findings/final_pai
 Target: 10-12 pages (limit 20). Body <= 3,500 words (tables/captions/references excluded). Shorter is rewarded
 when quality is equal, so cut prose before cutting figures.
 
+The 'Must contain' column is written TO YOU. Everything in it is an instruction: what to put in the
+section, in what order, and what to leave out. None of it is text to copy. In particular a parenthesis
+there is a note to the writer, never part of a heading - a reader of an earlier version of this file
+printed a heading reading '5.3 Per-pair routes (Fig. 4 first)', which is this column leaking into the
+report. Headings are the section names in the 'Section' column, nothing more.
+
 | # | Section | Budget | Must contain |
 |---|---|---|---|
 | 1 | Abstract | <= 150 words | question, data sources (count), method in one sentence, number of final pairs, one-line caveat |
 | 2 | Introduction | <= 200 words | why interactions between psychoactive / controlled compounds and neurotoxic or psychiatric adverse effects matter; the question; scope (public data, hypotheses only) |
 | 3 | Data sources | <= 300 words + Table 1 + Fig. 1 | each database used and its role (compound list: INCB, WHO ATC, PubChem, NCBI Gene; profiles: ChEMBL, PubChem BioAssay; pathways: STRING), what was extracted, record counts (`table1_coverage.md`), the selection rule (Fig. 1, `project_record.md`) |
 | 4 | Linking method | <= 400 words | identifier mapping (CID, gene symbols), species handling, evidence tiers and weights, STRING expansion if used, thresholds, score formula (copy from `methods_definitions.md`) |
-| 5 | Results | <= 1,400 words | 5.1 overview heatmap (Fig. 2) and the robust cross-class pairs; 5.2 final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen; 5.3 Fig. 4 FIRST (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 120 words each): shared targets/pathways, mechanism, the direction verdict and whether literature supports or contradicts it, sources, caveat. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 4 prints it under each panel, and the body has no room for it; 5.4 validation against documented interactions (Fig. 5, with its caveats) AND the pharmacological class layer of fact-sheet section 16 - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 neuro/psychiatric link and individual variability (only if the data exist - see layer status) |
+| 5 | Results | <= 1,400 words | 5.1 overview heatmap (Fig. 2) and the robust cross-class pairs; 5.2 final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen; 5.3 titled exactly 'One paragraph per final pair' - place Fig. 4 at the top of the section, BEFORE the paragraphs (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 120 words each): shared targets/pathways, mechanism, the direction verdict and whether literature supports or contradicts it, sources, caveat. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 4 prints it under each panel, and the body has no room for it; 5.4 validation against documented interactions (Fig. 5, with its caveats) AND the pharmacological class layer of fact-sheet section 16 - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 neuro/psychiatric link and individual variability (only if the data exist - see layer status) |
 | 6 | Limitations and counter-evidence | <= 300 words | species mixing, ID mapping, absence of experimental validation, DB coverage bias, author-chosen thresholds, unverified reference list, PD pairs not detected (Fig. 5) and the fact that only a human-curated class layer recovers them (section 16, with its circularity), every layer whose status in the fact-sheet layer table contains NOT USED, plus the never-collected resources listed at the end of db_descriptions.md, negative results (FAERS, pathways, CTD), counter-evidence (Cheng 2019), the mandatory disclaimer |
 | 7 | Conclusion | <= 120 words | which pairs, why they are worth follow-up, what would falsify them |
 | 8 | References | - | COPY `reference_list.md` AS IT STANDS. Every entry there was checked against the publisher's record; a reference written from memory is the one error this section cannot survive. Do not add an entry that is not in that file, and do not reword one. Retrieval dates are already in it, taken from `provenance_log.csv` |
-
-## Figures and tables (generated, do not redraw)
-
-Figures live in `report/figures/` (made by `skill/scripts/make_figures.py`); captions and take-aways are in `skill/findings/figure_captions.md`.
-
-- Fig. 1  `fig1_selection_funnel.png`   flow chart: how 49 compounds were selected by rule (Data sources)
-- Fig. 2  `fig2_top_pairs.png`          strongest cross-class candidate pairs with their shared genes (Results 5.1)
-- Fig. 3  `fig3_evidence_breakdown.png` shared target genes per FINAL pair, split by direction of effect (Results 5.2; only after final pairs are frozen)
-- Fig. 4  `fig4_pair_paths.png`         every connection between the two compounds of each final pair: shared target genes, CYP enzymes and shared pathways, with link shape giving the direction of effect (Results 5.3)
-- Fig. 5  `fig5_validation_ranks.png`   answer-key test: where documented pairs rank in our list (Results 5.4 and Limitations)
-- Fig. 6  `fig6_pgx_matrix.png`         individual differences: genes with PGx evidence per compound (Results 5.5, bonus item); full list in `report/tables/table_pgx.md`
-- Fig. S1 `figS1_data_coverage.png`     records per database. It is generated on every run, so by hard rule 4 it must be inserted, in the Data sources section or an appendix. 'Optional' here means it may go in an appendix, NOT that it may be omitted.
-- Fig. S2 `figS2_score_distribution.png` supplement: the score over all 1128 pairs, and split by class combination (being in the same class does NOT raise the score: p = 0.52)
-- Table 1 `table1_coverage.md`          database x entity-type counts and number of compounds covered
-- Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and literature notes (only after freezing). Copy the table AND the caveat / literature blocks printed under it; the caveat block is mandatory.
-
-Rules for figures: insert each figure at the place named above with `![<caption from figure_captions.md>](figures/<file>.png)`;
-cite it in the text ("Fig. 2 shows ..."); after each figure add the take-away from `figure_captions.md` in one or two sentences of your own words;
-do not describe a figure that does not exist (Fig. 3 and Table 2 exist only while the final pairs are frozen; if their files are missing, say in 5.2 that the final pairs are pending instead of describing them).
-Captions: at most two sentences, state what is plotted and the key take-away.
 
 
 ---

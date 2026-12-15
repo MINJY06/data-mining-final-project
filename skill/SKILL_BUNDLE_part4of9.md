@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-16-cites - PART 4 OF 9
+# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 4 OF 9
 
 This is part 4 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -9,6 +9,44 @@ If you FETCHED this from a URL: ignore the line above - there is nobody to wait 
 other 8 parts now and write only once you have all 9.
 
 ---
+
+## 1. Layer status
+
+**Database count for the abstract** (report_spec section 1 asks for a count, so it is fixed here rather than left to the writer). Distinct public sources actually USED - INCB, WHO ATC, PubChem (compound records, BioAssay and MeSH pharmacological classification), NCBI Gene, ChEMBL, STRING, ClinPGx, CTD, GEO, PubMed, FDA/DailyMed labels, WHO documents: **12**. Queried but NOT used in any result: openFDA FAERS and AOP-Wiki - 2, both reported as negative results. Use 12 in the abstract and name the two rejected ones in Limitations.
+
+| Layer | Status | Note |
+|---|---|---|
+| Compound list (INCB, WHO ATC, pesticides) | done | 49 compounds |
+| Target genes (ChEMBL, PubChem BioAssay) | done | 1950 rows |
+| Pathways (STRING enrichment: KEGG, Reactome, WikiPathways) | done | 2503 rows |
+| Adverse events (openFDA FAERS) | tested, NOT used in score | chance-level and confounded, see Section 'Negative results' |
+| Enzyme / metabolism + individual differences (ClinPGx API, CYP-panel assays) | done | 92 enzyme rows for 31 compounds; 495 ClinPGx PGx records for 23 compounds; 260 pairs have a documented enzyme mechanism |
+| Pharmacological classes (PubChem / MeSH) | done, reported SEPARATELY (never in the score) | 43/49 compounds, 123 class rows; pre-specified CNS-depressant rule reaches AUROC 0.98 on the sedation pairs that the score misses (section 16). Partly circular: report with that caveat |
+| AOP-Wiki key events | collected twice, NOT used in score | stressor route rejected on coverage (section 12); MIE-gene route gave 41/49 compounds but its 4 candidates were rejected on direction of effect (sections 13, 14). Report as a negative result, not as a missing layer |
+| Disease gene sets (GEO: GSE174409 OUD, GSE87194 schizophrenia, GSE101521 depression) | done | 471 rows; no neurotoxicity-exposure set |
+| CTD (curated chemical-gene interactions, direct actions only) | done | 732 rows for 44 compounds; downloaded manually under CTD non-commercial terms; the bot check was never bypassed. PUT THIS PROVENANCE IN THE CTD CITATION LINE, NOT IN THE BODY: a sentence about what entered the score should say what the rows are, not who fetched them |
+| Final pairs frozen (skill/findings/final_pairs.csv) | done |  |
+
+A layer marked NOT collected / NOT used must be named in Limitations and must not be described as part of the results.
+
+## 2. Compounds
+
+- Final list: 49 compounds = 21 psychotropic, 12 psychiatric, 9 pesticide, 7 narcotic (`data/compounds_final.csv`).
+- Scored with human genes: 48 compounds, 1128 pairs. No human gene after the potency filter (excluded from scoring): cyphenothrin.
+- Names by arm:
+  - narcotic: cocaine, codeine, dextropropoxyphene, fentanyl, levorphanol, methadone, pethidine
+  - psychotropic: 2c-b, GHB, LSD (lysergide), MDA (tenamfetamine), alprazolam, amineptine, amphetamine, carisoprodol, diazepam, dmt, mazindol, mdma, mescaline, nordazepam, oxazepam, pentobarbital, phencyclidine, phenobarbital, pma, psilocin, zolpidem
+  - psychiatric: aripiprazole, chlorpromazine, citalopram, clozapine, fluoxetine, fluvoxamine, haloperidol, mianserin, paroxetine, phenelzine, sertraline, sulpiride
+  - pesticide: bifenthrin, cypermethrin, cyphenothrin, deltamethrin, etofenprox, permethrin, phenothrin, piperonyl butoxide, prallethrin
+
+## 3. Selection funnel (Fig. 1)
+
+- INCB rows with a PubChem CID: 320 unique CIDs; mixtures removed (cannabis, opium, poppy, coca leaf): 1; single compounds 319.
+- Enough data (one database >= 10 genes and the other >= 5): 44; structure groups: 19; kept (max 2 per group): 28.
+- Psychiatric (WHO ATC N05A/N06A): 134 resolved to a CID; enough data 103; structure groups 21; kept 1 per group, top 12 = 12.
+- Pesticides (course list): 13 with a CID; PubChem genes >= 10: 9.
+- Structure grouping: Morgan fingerprint radius 2, 2048 bits, Tanimoto distance, average linkage; cut 0.7 (INCB) and 0.8 (psychiatric).
+- All thresholds (10, 5, 0.7, 0.8, cap 2) are the authors' choices, not taken from the literature.
 
 ## 4. Extracted records (Table 1, Fig. S1)
 

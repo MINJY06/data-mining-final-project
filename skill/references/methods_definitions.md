@@ -26,13 +26,15 @@ ChEMBL: human targets with pChEMBL >= 5, tier 1. Pathways: STRING enrichment (KE
 ## Pair score (`experiment/03_score_pairs.py`)
 For compounds A and B, per level L in {target (gene/protein), pathway}:
 
-    w_X(e) = evidence_weight(tier) * IDF(e),   IDF(e) = ln(N / df(e)) / ln(N)   (N = scored compounds, df = compounds containing e)
+    w_X(e) = evidence_weight(tier) x IDF(e),   IDF(e) = ln(N / df(e)) / ln(N)   (N = scored compounds, df = compounds containing e)
     wJaccard_L(A,B) = sum_e min(w_A(e), w_B(e)) / sum_e max(w_A(e), w_B(e))
 
 Hypergeometric tail probability p = P(overlap >= observed) (equivalent to Fisher's exact test), Benjamini-Hochberg FDR over all pairs.
 The gene universe is the union of observed genes, which makes p-values optimistic; ranks are the primary output.
 
-    score = 0.4 * wJaccard_target + 0.3 * wJaccard_pathway + 0.3 * M
+    score = 0.4 x wJaccard_target + 0.3 x wJaccard_pathway + 0.3 x M
+    (write multiplication as 'x', never as '*': a markdown renderer eats a bare asterisk as
+     emphasis and the operators vanish from the finished document.)
 
 M = mechanism term: 1.0 if one compound inhibits an enzyme that the other is a substrate of, 0.5 if both are substrates of one enzyme, else 0.
 Enzyme data: `substrate_of` from ClinPGx (CPIC/DPWG guideline, drug-label annotation or clinical annotation level 1A-2B = tier 1; level 3 of type Metabolism/PK or Dosage = tier 2; level 4 and pseudogenes ignored; genes CYP* and UGT* only);
