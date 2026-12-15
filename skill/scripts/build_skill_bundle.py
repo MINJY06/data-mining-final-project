@@ -136,7 +136,9 @@ def write_chunks(text, version, target_kb=34):
                      "Do NOT write the report yet. First reply with ONLY these three lines, so the paste",
                      "can be checked before you spend a long answer on a truncated instruction set:",
                      f"1. `SKILL VERSION: {version}`",
-                     "2. whether you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom of this part",
+                     "2. the LAST line of THIS message, copied verbatim. (Do not answer from memory or from an",
+                     "   earlier part: part 1 quotes the end marker in its own instructions, so saying you can",
+                     "   'see' it proves nothing. Scroll to the bottom of this message and copy what is there.)",
                      "3. the eight figure file names listed in part 1, in order",
                      "",
                      "Then STOP and wait. Write the report only after the next message says `GO`.", ""]
