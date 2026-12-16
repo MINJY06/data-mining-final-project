@@ -287,11 +287,23 @@ if (FIND / "final_pairs.csv").exists() and (FIND / "evidence_table.csv").exists(
             s = _clean(s).split(". ")[0].rstrip(".")
             w = s.split()
             return " ".join(w[:n]) + ("..." if len(w) > n else "")
-        notes = [f"- **{r.pair_label}** - {_first(c)}" for r in fp.itertuples()
+        notes = [f"| {r.pair_label} | {_first(c)} |" for r in fp.itertuples()
                  for c in (getattr(r, "direction_caveat", ""), getattr(r, "class_caveat", ""), getattr(r, "robustness_caveat", ""))
                  if isinstance(c, str) and c.strip()]
         if notes:
-            md += ["", "**Caveats. Each one must be STATED in the body, but in ONE SENTENCE of your own - the full wording below stays here in the table, which does not count against the word limit. Do not paste these paragraphs into the body:**", ""] + notes
+            # These are TABLE ROWS, not prose. Run 4 echoed the one-sentence rule as a heading
+            # and pasted the blocks under it; run 6 (solar max) printed "Caveats." as a heading
+            # and pasted all ten lines - 340 words, the entire overrun of section 5.2. The
+            # instruction used to live INSIDE the bold heading, so a writer rendered the heading
+            # and dropped the instruction with the rest of the formatting. It now sits on its own
+            # lines, and the content is a table, which cannot be pasted as a paragraph by accident.
+            md += ["",
+                   "TABLE 2 FOOTNOTES - the rows below are PART OF TABLE 2 and are printed under it already.",
+                   "Do NOT copy them into the body. In the body, state each caveat in ONE SENTENCE OF YOUR OWN.",
+                   "Table rows do not count against the word limit; body sentences do.",
+                   "",
+                   "| pair | caveat (table content - not body text) |",
+                   "|---|---|"] + notes
         lits = []
         for r in fp.itertuples():
             note = getattr(r, "literature_note", "")
@@ -301,9 +313,15 @@ if (FIND / "final_pairs.csv").exists() and (FIND / "evidence_table.csv").exists(
             refs = f" [{refs}]" if isinstance(refs, str) and refs.strip() else ""
             rel, lvl = str(r.literature_relation), str(r.literature_level)
             head = "no human study found" if rel == "none" else f"literature {rel} this ({lvl})"
-            lits.append(f"- **{r.pair_label}** - {head}: {_first(note)}{refs}")
+            lits.append(f"| {r.pair_label} | {head}: {_first(note)}{refs} |")
         if lits:
-            md += ["", "**Literature checked for these pairs:**", ""] + lits
+            md += ["",
+                   "TABLE 2 FOOTNOTES, continued - literature. Same rule: these are table rows.",
+                   "Each final pair's paragraph in section 5.3 says in ONE clause whether the literature",
+                   "supports it and at what level. Do NOT reproduce this list in the body.",
+                   "",
+                   "| pair | literature (table content - not body text) |",
+                   "|---|---|"] + lits
         (TAB / "table2_final_pairs.md").write_text("\n".join(md) + "\n", encoding="utf-8")
         fp.to_csv(TAB / "table2_final_pairs.csv", index=False)
         print("fig3 + table2 written")

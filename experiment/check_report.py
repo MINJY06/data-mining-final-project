@@ -128,6 +128,21 @@ def main(path):
         _dates = re.findall(r'accessed \d{4}|accessed \d{1,2} \w+|re-cited \(', _prose, re.I)
         checks.append(("no access date in the body", not _dates,
                        "none" if not _dates else f"{_dates[:3]} - the reference list carries these"))
+        # 3g. the Table 2 footnote blocks pasted into the body as prose. Solar max printed
+        # "Caveats." as a heading and copied all ten footnote lines underneath: 340 words,
+        # the entire overrun of section 5.2. They are table rows and belong in the table.
+        for _lbl, _pat in (("the 'Caveats.' block", r'^\**Caveats[.:]\s*\**$'),
+                           ("the literature block", r'^\**Literature checked for these pairs')):
+            _hit = re.search(_pat, _body, re.M | re.I)
+            checks.append((f"{_lbl} is not pasted into the body", not _hit,
+                           "absent" if not _hit else
+                           "pasted as a heading - those lines are Table 2 footnotes"))
+        # a run of lines that each open with "<pair> - " is the footnote list copied verbatim
+        _rows = len(re.findall(r'^\**[A-Za-z0-9() +]+\**\s+[-–—]\s+(?:SHARED|SUBSTRATE|SAME MECHANISM|ROBUSTNESS|literature supports|no human study)',
+                               _body, re.M | re.I))
+        checks.append(("Table 2 footnote rows are not repeated as prose", _rows < 3,
+                       f"{_rows} line(s)" if _rows < 3 else
+                       f"{_rows} footnote lines copied into the body - state each in one sentence of your own"))
 
     # 4. every frozen pair, and every caveat the freeze attached, is written up
     try:

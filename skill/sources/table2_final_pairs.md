@@ -16,18 +16,26 @@ that also shares a MeSH pharmacological class is less cross-mechanism than its a
 | 6 | cocaine + mazindol | narcotic / psychotropic | 0.45 | 4 | 9 | 6 | 3 | 0 | 1 | potentiation (hypothesis) | Dopamine Uptake Inhibitors | none |
 
 
-**Caveats. Each one must be STATED in the body, but in ONE SENTENCE of your own - the full wording below stays here in the table, which does not count against the word limit. Do not paste these paragraphs into the body:**
+TABLE 2 FOOTNOTES - the rows below are PART OF TABLE 2 and are printed under it already.
+Do NOT copy them into the body. In the body, state each caveat in ONE SENTENCE OF YOUR OWN.
+Table rows do not count against the word limit; body sentences do.
 
-- **LSD (lysergide) + mianserin** - SHARED CLASS LABEL: both compounds are classified as Serotonin Antagonists, but the direction layer finds 'attenuation (hypothesis)', so the shared label does not mean a shared...
-- **mdma + sertraline** - SUBSTRATE/RELEASER PAIR: mdma is carried by the transporter and reverses it rather than blocking it, so a blocker of that transporter STOPS it instead of adding...
-- **cocaine + mazindol** - SAME MECHANISM CLASS: both compounds are classified as Dopamine Uptake Inhibitors, and the direction layer agrees they act the same way, so this pair is far...
-- **cocaine + mazindol** - ROBUSTNESS CAVEAT: every shared target gene is a hub gene: the no-hub run finds zero shared targets for this pair, so its place in the robust...
+| pair | caveat (table content - not body text) |
+|---|---|
+| LSD (lysergide) + mianserin | SHARED CLASS LABEL: both compounds are classified as Serotonin Antagonists, but the direction layer finds 'attenuation (hypothesis)', so the shared label does not mean a shared... |
+| mdma + sertraline | SUBSTRATE/RELEASER PAIR: mdma is carried by the transporter and reverses it rather than blocking it, so a blocker of that transporter STOPS it instead of adding... |
+| cocaine + mazindol | SAME MECHANISM CLASS: both compounds are classified as Dopamine Uptake Inhibitors, and the direction layer agrees they act the same way, so this pair is far... |
+| cocaine + mazindol | ROBUSTNESS CAVEAT: every shared target gene is a hub gene: the no-hub run finds zero shared targets for this pair, so its place in the robust... |
 
-**Literature checked for these pairs:**
+TABLE 2 FOOTNOTES, continued - literature. Same rule: these are table rows.
+Each final pair's paragraph in section 5.3 says in ONE clause whether the literature
+supports it and at what level. Do NOT reproduce this list in the body.
 
-- **levorphanol + phencyclidine** - literature supports this (mechanism-level in animal tissue (not this pair in humans)): Both compounds act at the NMDA receptor and our direction layer finds both BLOCKING it (GRIN1, GRIN2A, GRIN2B) [PMID 3039122]
-- **LSD (lysergide) + mianserin** - literature supports this (class-level (not these two drugs)): A 5-HT2A antagonist blunts LSD in humans: ketanserin given before 100 ug LSD almost fully blocked the acute subjective response; ketanserin 40 mg given 1 h... [PMID 30355445; PMID 36342343]
-- **LSD (lysergide) + aripiprazole** - literature supports this (class-level (not these two drugs)): Same ketanserin evidence as above [PMID 30355445; PMID 36342343]
-- **psilocin + mianserin** - literature supports this (class-level (not these two drugs)): Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested... [PMID 30355445; PMID 36342343]
-- **mdma + sertraline** - literature supports this (human studies of the same mechanism): SSRI pretreatment REDUCES MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological effects and all cardiovascular/vegetative effects except body temperature; paroxetine 20... [PMID 10731626; PMID 11106307; PMID 17890444]
-- **cocaine + mazindol** - no human study found: No human interaction study was located for this pair; both are monoamine reuptake inhibitors (blockers), so addition is a mechanistic hypothesis only
+| pair | literature (table content - not body text) |
+|---|---|
+| levorphanol + phencyclidine | literature supports this (mechanism-level in animal tissue (not this pair in humans)): Both compounds act at the NMDA receptor and our direction layer finds both BLOCKING it (GRIN1, GRIN2A, GRIN2B) [PMID 3039122] |
+| LSD (lysergide) + mianserin | literature supports this (class-level (not these two drugs)): A 5-HT2A antagonist blunts LSD in humans: ketanserin given before 100 ug LSD almost fully blocked the acute subjective response; ketanserin 40 mg given 1 h... [PMID 30355445; PMID 36342343] |
+| LSD (lysergide) + aripiprazole | literature supports this (class-level (not these two drugs)): Same ketanserin evidence as above [PMID 30355445; PMID 36342343] |
+| psilocin + mianserin | literature supports this (class-level (not these two drugs)): Ketanserin evidence is for LSD rather than psilocin; both act as 5-HT2A agonists so the antagonism is expected at the receptor level but was not tested... [PMID 30355445; PMID 36342343] |
+| mdma + sertraline | literature supports this (human studies of the same mechanism): SSRI pretreatment REDUCES MDMA effects: citalopram 40 mg iv before 1.5 mg/kg MDMA attenuated most psychological effects and all cardiovascular/vegetative effects except body temperature; paroxetine 20... [PMID 10731626; PMID 11106307; PMID 17890444] |
+| cocaine + mazindol | no human study found: No human interaction study was located for this pair; both are monoamine reuptake inhibitors (blockers), so addition is a mechanistic hypothesis only |
