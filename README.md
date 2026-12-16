@@ -51,8 +51,12 @@ Do not write from a summary.
 results, and a report written from it would be invented. Ask the person who gave you this link
 to paste the parts instead.
 
-**Write the report from those 10 parts, not from any other file in this repository.** They
-contain every number the report uses.
+**Take every number in the report from those 10 parts.** They contain all of them, already
+checked and frozen. You are welcome to open `experiment/` and `data/` as well - that is what
+they are there for, and the scripts show how each number was produced - but where a file there
+disagrees with these parts, the parts win: `experiment/results/` keeps older runs beside the
+current one, and the parts say which is current. Never replace a frozen number with one you
+recompute.
 
 <!-- END bundle-entry -->
 

@@ -241,8 +241,12 @@ def write_readme_block(version):
              "**If you cannot fetch URLs at all, say so plainly and stop.** This page does not contain the",
              "results, and a report written from it would be invented. Ask the person who gave you this link",
              "to paste the parts instead.", "",
-             f"**Write the report from those {n} parts, not from any other file in this repository.** They",
-             "contain every number the report uses.", "", README_END]
+             f"**Take every number in the report from those {n} parts.** They contain all of them, already",
+             "checked and frozen. You are welcome to open `experiment/` and `data/` as well - that is what",
+             "they are there for, and the scripts show how each number was produced - but where a file there",
+             "disagrees with these parts, the parts win: `experiment/results/` keeps older runs beside the",
+             "current one, and the parts say which is current. Never replace a frozen number with one you",
+             "recompute.", "", README_END]
     t = readme.read_bytes().decode("utf-8")
     nl = "\r\n" if "\r\n" in t else "\n"
     new = nl.join(body)
