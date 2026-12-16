@@ -44,7 +44,7 @@ Table 1. Database x entity-type counts and number of compounds covered.
 **Score formula.** For each pair of compounds A and B and each level L in {target (gene/protein), pathway}:
 
 ```
-w_X(e) = evidence_weight(tier) * IDF(e),   IDF(e) = ln(N / df(e)) / ln(N)
+w_X(e) = evidence_weight(tier) x IDF(e),   IDF(e) = ln(N / df(e)) / ln(N)
 wJaccard_L(A,B) = sum_e min(w_A(e), w_B(e)) / sum_e max(w_A(e), w_B(e))
 ```
 
@@ -55,7 +55,7 @@ The hypergeometric tail probability p = P(overlap >= observed) (equivalent to Fi
 The pair score is:
 
 ```
-score = 0.4 * wJaccard_target + 0.3 * wJaccard_pathway + 0.3 * M
+score = 0.4 x wJaccard_target + 0.3 x wJaccard_pathway + 0.3 x M
 ```
 
 where M (mechanism term) = 1.0 if one compound inhibits an enzyme that the other is a substrate of, 0.5 if both are substrates of one enzyme, else 0. Enzyme data come from ClinPGx `substrate_of` (CPIC/DPWG guideline, drug-label annotation, or clinical annotation level 1A-2B = tier 1; level 3 of type Metabolism/PK or Dosage = tier 2) and `inhibits` from tier-1 activity on the five CYP-panel isoforms (CYP1A2, 2C9, 2C19, 2D6, 3A4). A missing mechanism never lowers a pair because enzyme data are incomplete (illicit compounds and pesticides are mostly absent). The combination rule is: score_base = 0.571 x target + 0.429 x pathway (weights renormalised over the two layers that exist for every pair); if M > 0 then score = 0.7 x score_base + 0.3 x M, otherwise score = score_base. `score_noenzyme` (= score_base) is kept as an independent validation score because the enzyme data and the answer key are both label-based (circular). Weights are a modelling choice.

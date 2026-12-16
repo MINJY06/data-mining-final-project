@@ -82,6 +82,13 @@ def main(path):
     checks.append(("no table called 'Table PGx'", "Table PGx" not in text,
                    "numbered" if "Table PGx" not in text else "caption it 'Table 3.' instead"))
 
+    # 3d. multiplication written as '*'. methods_definitions.md forbids it (a markdown
+    # renderer eats a bare asterisk as emphasis); the report had it anyway, so the same
+    # operator appeared as '*' in one formula and 'x' in the next.
+    star_ops = re.findall(r'[0-9A-Za-z_)]\s\*\s[0-9A-Za-z_(]', text)
+    checks.append(("multiplication written as 'x', not '*'", not star_ops,
+                   "consistent" if not star_ops else f"{len(star_ops)} '*' operators left"))
+
     # 3c. safety and sources. safety_and_sources.md lists wording that must not appear and a
     # disclaimer that must; nothing checked either, so a slip would have reached the professor.
     disc = re.search(r'computational hypotheses', text, re.I)
