@@ -155,6 +155,8 @@ Two real Solar Pro 4 runs of this bundle wrote correct reports of **7,900** and 
 
 **Results is the one that runs away, and here is why.** The caveat and literature blocks under Table 2 are printed IN THE TABLE, and a table's rows do not count against the limit. One real run repeated those blocks as body prose and spent about 1,200 words on 5.3 alone. Do not do that. State each caveat in ONE sentence of your own and leave the full wording in the table. The reference version of this report fits 5.1 to 5.5 into 1,708 words, split roughly 90 / 415 / 485 / 345 / 380 - if a section of yours is twice one of those numbers, that section is where the overrun is, and duplicated table content is almost always the reason. Nothing in the text stopped it, because the caps sit in a table column that reads like advice. They are not advice. Do this before you hand the report over:
 
+0. **Write the report, then revise it in a SECOND PASS before you hand it over.** Three real runs wrote 7,900, 5,100 and 4,900 words in one pass; asked afterwards to cut, the same model reached 3,865 in one revision. One pass does not hit this budget. Plan for two.
+   When you revise, DO NOT lose a citation: that revision pass dropped the body's references to Fig. 1, Fig. 6 and Table 2 while shortening the sentences around them. Shorten the sentence, keep the name in it.
 1. **Count the body words** (tables, captions and the reference list do not count). Over 3,500, cut until it is under. Cut from Results first, then Linking method: those are where a long run puts the excess. Do NOT cut a figure, a table, a caveat, the disclaimer or a frozen number to make room - cut sentences that restate what a table already shows.
 2. **Tick off the eight figure files one by one** - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution. figS1 is the one that gets dropped; a real run dropped it. Each one carries its NUMBER in the caption.
 3. **Check that every table is referred to in the body**, Table 3 included. A real run printed Table 3 and never mentioned it.
@@ -196,50 +198,6 @@ The final pairs are now FROZEN (our working notes, section 15, `skill/findings/f
 <!-- ===== END skill/SKILL.md ===== -->
 
 ---
-
-<!-- ===== BEGIN skill/references/report_spec.md ===== -->
-
-# Report specification
-
-## Document format - the page target means nothing without this
-
-3,500 words is 8 pages at 10 pt and 25 pages at 14 pt double-spaced. The 20-page limit is therefore a
-limit on the FORMAT as much as on the writing. `build_report.py` produces exactly this, and anything
-written from this skill by hand or by another model should match it:
-
-| element | setting |
-|---|---|
-| margins | 2 cm, all four sides |
-| body text | Calibri 10 pt, single spacing |
-| figure captions | 9 pt |
-| table cells | 8 pt, 'Table Grid' borders, header row bold |
-| figure width | fit to the text column, never wider |
-| page numbers, headers, footers | none |
-
-At these settings the report lands at 10-14 pages with all eight figures and all THREE numbered tables
-(Table 1, Table 2, Table 3) in place.
-If you cannot control the format (you are a model returning text, not a file), say so once and write the
-body to the word budget; do NOT pad or cut the content to hit a page count you cannot measure.
-
-Target: 10-12 pages (limit 20). Body <= 3,500 words (tables/captions/references excluded). Shorter is rewarded
-when quality is equal, so cut prose before cutting figures.
-
-The 'Must contain' column is written TO YOU. Everything in it is an instruction: what to put in the
-section, in what order, and what to leave out. None of it is text to copy. In particular a parenthesis
-there is a note to the writer, never part of a heading - a reader of an earlier version of this file
-printed a heading reading '5.3 Per-pair routes (Fig. 4 first)', which is this column leaking into the
-report. Headings are the section names in the 'Section' column, nothing more.
-
-| # | Section | Budget | Must contain |
-|---|---|---|---|
-| 1 | Abstract | <= 150 words | question, data sources (count), method in one sentence, number of final pairs, one-line caveat |
-| 2 | Introduction | <= 200 words | why interactions between psychoactive / controlled compounds and neurotoxic or psychiatric adverse effects matter; the question; scope (public data, hypotheses only) |
-| 3 | Data sources | <= 300 words + Table 1 + Fig. 1 | each database used and its role (compound list: INCB, WHO ATC, PubChem, NCBI Gene; profiles: ChEMBL, PubChem BioAssay; pathways: STRING), what was extracted, record counts (`table1_coverage.md`), the selection rule (Fig. 1, `project_record.md`) |
-| 4 | Linking method | <= 400 words | identifier mapping (CID, gene symbols), species handling, evidence tiers and weights, STRING expansion if used, thresholds, score formula (copy from `methods_definitions.md`) |
-| 5 | Results | <= 1,750 words | 5.1 overview bar chart (Fig. 2) and the robust cross-class pairs; 5.2 final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen; 5.3 titled exactly 'One paragraph per final pair' - place Fig. 4 at the top of the section, BEFORE the paragraphs (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 120 words each): shared targets/pathways, mechanism, the direction verdict and whether literature supports or contradicts it, sources, caveat. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 4 prints it under each panel, and the body has no room for it; 5.4 validation against documented interactions (Fig. 5, with its caveats) AND the pharmacological class layer (described in our working notes; name the layer in the report, never the notes) - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 neuro/psychiatric link and individual variability (only if the data exist - see layer status). 5.5 MUST contain a sentence that refers to Table 3 by name, e.g. 'Table 3 lists the 21 compounds with guideline, label or pharmacogene-family evidence.' Two real runs printed Table 3 and never mentioned it |
-| 6 | Limitations and counter-evidence | <= 300 words | species mixing, ID mapping, absence of experimental validation, DB coverage bias, author-chosen thresholds, unverified reference list, PD pairs not detected (Fig. 5) and the fact that only a human-curated class layer recovers them (section 16, with its circularity), every layer whose status in the fact-sheet layer table contains NOT USED, plus the never-collected resources listed at the end of db_descriptions.md, negative results (FAERS, pathways, CTD), counter-evidence (Cheng 2019), the mandatory disclaimer |
-| 7 | Conclusion | <= 120 words | which pairs, why they are worth follow-up, what would falsify them |
-| 8 | References | - | COPY `reference_list.md` AS IT STANDS. Every entry there was checked against the publisher's record; a reference written from memory is the one error this section cannot survive. Do not add an entry that is not in that file, and do not reword one. Retrieval dates are already in it, taken from `provenance_log.csv` |
 
 
 ---

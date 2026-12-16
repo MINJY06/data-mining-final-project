@@ -10,6 +10,10 @@ other 9 parts now and write only once you have all 10.
 
 ---
 
+## Corrections made during the project (keep out of the results, may appear in the Methods as caveats)
+- "Genes confirmed by both ChEMBL and PubChem deserve a bonus" was retracted (not independent).
+- The first 18 narcotic/psychotropic compounds were picked from memory and then replaced by the rule above.
+
 ## Literature available for citation
 
 The list used to live here, with the warning 'check exact bibliographic details before submission'
