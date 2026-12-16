@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 6 OF 9
+# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 6 OF 10
 
-This is part 6 of 9. The instructions are incomplete until all 9 parts arrive.
+This is part 6 of 10. The instructions are incomplete until all 10 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 6 OF 9 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 6 OF 10 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 8 parts now and write only once you have all 9.
+other 9 parts now and write only once you have all 10.
 
 ---
 
@@ -148,5 +148,5 @@ The `## Fig. N` HEADER LINE IS A NOTE TO YOU, NOT CAPTION TEXT. Everything in it
 
 ---
 
-END OF PART 6 OF 9. This part may stop in the middle of a file or a table; that is how it
-was split, not damage. Continue with part 7 of 9.
+END OF PART 6 OF 10. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 7 of 10.

@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 1 OF 9
+# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 1 OF 10
 
-This is part 1 of 9. The instructions are incomplete until all 9 parts arrive.
+This is part 1 of 10. The instructions are incomplete until all 10 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 1 OF 9 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 1 OF 10 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 8 parts now and write only once you have all 9.
+other 9 parts now and write only once you have all 10.
 
 ---
 
@@ -244,5 +244,5 @@ report. Headings are the section names in the 'Section' column, nothing more.
 
 ---
 
-END OF PART 1 OF 9. This part may stop in the middle of a file or a table; that is how it
-was split, not damage. Continue with part 2 of 9.
+END OF PART 1 OF 10. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 2 of 10.

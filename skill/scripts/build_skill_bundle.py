@@ -137,7 +137,12 @@ def write_chunks(text, version, target_kb=20):
     if cur:
         chunks.append(cur)
     # a tiny tail is not worth a paste of its own
-    if len(chunks) > 1 and len("\n".join(chunks[-1]).encode("utf-8")) < limit * 0.5:
+    _tail_b = len("\n".join(chunks[-1]).encode("utf-8")) if chunks else 0
+    _prev_b = len("\n".join(chunks[-2]).encode("utf-8")) if len(chunks) > 1 else 0
+    # ... but only if the merge stays inside the size a fetcher takes whole. Merging a
+    # 12 KB tail into an 18 KB part once produced a 30.4 KB part, which is the problem
+    # the splitting exists to avoid.
+    if len(chunks) > 1 and _tail_b < limit * 0.5 and _prev_b + _tail_b <= limit * 1.4:
         # NB: `chunks[-2] += chunks.pop()` looks equivalent and is not - the pop
         # shifts the index and the += mutates in place, which drops a whole chunk
         # and leaves two aliases of another. Keep this explicit.
