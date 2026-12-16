@@ -280,7 +280,14 @@ if (FIND / "final_pairs.csv").exists() and (FIND / "evidence_table.csv").exists(
             """Drop cross-references to our own working files: this text is copied into the report."""
             s = re.sub(r"\s*\((?:see\s+)?fact sheet sections? [0-9]+(?: to [0-9]+)?\)", "", s)
             return re.sub(r"\s{2,}", " ", s).strip()
-        notes = [f"- **{r.pair_label}** - {_clean(c)}" for r in fp.itertuples()
+        def _first(s, n=26):
+            """First sentence, capped - the long form lives in final_pairs.csv.
+            Run 4 echoed the one-sentence rule as a heading and pasted the full blocks
+            under it anyway: 621 words in 5.2. A writer cannot paste what is not here."""
+            s = _clean(s).split(". ")[0].rstrip(".")
+            w = s.split()
+            return " ".join(w[:n]) + ("..." if len(w) > n else "")
+        notes = [f"- **{r.pair_label}** - {_first(c)}" for r in fp.itertuples()
                  for c in (getattr(r, "direction_caveat", ""), getattr(r, "class_caveat", ""), getattr(r, "robustness_caveat", ""))
                  if isinstance(c, str) and c.strip()]
         if notes:
@@ -294,7 +301,7 @@ if (FIND / "final_pairs.csv").exists() and (FIND / "evidence_table.csv").exists(
             refs = f" [{refs}]" if isinstance(refs, str) and refs.strip() else ""
             rel, lvl = str(r.literature_relation), str(r.literature_level)
             head = "no human study found" if rel == "none" else f"literature {rel} this ({lvl})"
-            lits.append(f"- **{r.pair_label}** - {head}: {_clean(note)}{refs}")
+            lits.append(f"- **{r.pair_label}** - {head}: {_first(note)}{refs}")
         if lits:
             md += ["", "**Literature checked for these pairs:**", ""] + lits
         (TAB / "table2_final_pairs.md").write_text("\n".join(md) + "\n", encoding="utf-8")

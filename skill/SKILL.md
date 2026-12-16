@@ -98,16 +98,19 @@ Two real Solar Pro 4 runs of this bundle wrote correct reports of **7,900** and 
 
 | section | words |
 |---|---|
-| Abstract | <= 200 |
-| Introduction | <= 250 |
-| Data sources | <= 450 |
+| Abstract | <= 130 |
+| Introduction | <= 110 |
+| Data sources | <= 390 |
 | Linking method | <= 600 |
 | **Results (5.1-5.5)** | **<= 1,750** |
-| Limitations | <= 350 |
-| Conclusion | <= 150 |
+| 5.1 / 5.2 / 5.3 / 5.4 / 5.5 | 100 / 430 / 500 / 350 / 370 |
+| Limitations | <= 590 |
+| Conclusion | <= 130 |
 | **body total** | **<= 3,500** |
 
 **Results is the one that runs away, and here is why.** The caveat and literature blocks under Table 2 are printed IN THE TABLE, and a table's rows do not count against the limit. One real run repeated those blocks as body prose and spent about 1,200 words on 5.3 alone. Do not do that. State each caveat in ONE sentence of your own and leave the full wording in the table. The reference version of this report fits 5.1 to 5.5 into 1,708 words, split roughly 90 / 415 / 485 / 345 / 380 - if a section of yours is twice one of those numbers, that section is where the overrun is, and duplicated table content is almost always the reason. Nothing in the text stopped it, because the caps sit in a table column that reads like advice. They are not advice. Do this before you hand the report over:
+
+**The cheapest words to lose are the ones a table already carries.** Table rows, figure captions and the reference list do NOT count against the limit; body sentences do. So a number that lives in Table 1, Table 2, Table 3 or a figure belongs THERE, and the body gets one sentence naming the table and saying what it shows. Never walk a reader through a table row by row in prose - that is the single biggest source of overrun in every run so far, and this project is marked on keeping the report short.
 
 0. **Write the report, then revise it in a SECOND PASS before you hand it over.** Three real runs wrote 7,900, 5,100 and 4,900 words in one pass; asked afterwards to cut, the same model reached 3,865 in one revision. One pass does not hit this budget. Plan for two.
    When you revise, DO NOT lose a citation: that revision pass dropped the body's references to Fig. 1, Fig. 6 and Table 2 while shortening the sentences around them. Shorten the sentence, keep the name in it.
