@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/S
 
 Together they are the complete instruction set: the writing rules, the method definitions, the
 database descriptions, the frozen results, the figure captions and the tables the report must
-copy. No part is larger than 28 KB (28,881 bytes - a fetcher counting CHARACTERS will report a similar but not identical number; that is not a mismatch).
+copy. No part is larger than 31 KB (31,266 bytes - a fetcher counting CHARACTERS will report a similar but not identical number; that is not a mismatch).
 
 **They are split for a reason. Do not fetch the single-file version unless you have to.**
 `https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE.md` holds the same text in one large file, but a fetcher that cuts a page

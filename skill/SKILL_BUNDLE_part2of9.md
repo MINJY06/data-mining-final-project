@@ -26,6 +26,8 @@ Figures live in `report/figures/` (made by `skill/scripts/make_figures.py`); cap
 - Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and literature notes (only after freezing). Copy the table AND the caveat / literature blocks printed under it; the caveat block is mandatory. Its caption is printed at the top of the file.
 - Table 3 `table_pgx.md`              compounds with a dosing guideline (CPIC, DPWG or CERSI) or a drug-label annotation (Results 5.5, bonus item). Caption it `Table 3.`, NOT `Table PGx.` - it is a numbered table like the other two.
 
+Rules for tables: every table must be referred to by name somewhere in the body ("Table 2 lists ..."), Table 3 included - a table nobody mentions reads as decoration. A table's own rows never count towards the word limit, so put detail THERE and keep the body sentence short.
+
 Rules for figures: insert each figure at the place named above with `![Fig. N. <caption from figure_captions.md>](figures/<file>.png)` - the NUMBER IS PART OF THE CAPTION (`![Fig. 1. Flow chart of ...]`, `![Fig. S1. Records extracted ...]`). A run that left the numbers out produced eight unnumbered images under a body that says 'Fig. 2 shows ...', pointing at nothing;
 cite it in the text ("Fig. 2 shows ..."); after each figure add the take-away from `figure_captions.md` in one or two sentences of your own words;
 do not describe a figure that does not exist (Fig. 3 and Table 2 exist only while the final pairs are frozen; if their files are missing, say in 5.2 that the final pairs are pending instead of describing them).
@@ -205,21 +207,6 @@ through PubChem. The abstract says TWELVE; do not recount from this list.
 <!-- ===== END skill/references/db_descriptions.md ===== -->
 
 ---
-
-<!-- ===== BEGIN skill/references/safety_and_sources.md ===== -->
-
-# Safety scope and source rules
-
-## Scope
-The project analyses public databases and literature. It does not request, and the report must not contain:
-purchase, synthesis, handling, administration or self-experimentation instructions for controlled substances;
-dosing instructions, recommendations or regimens for anyone to follow; or searches for combinations
-intended to increase toxicity. This does NOT ban the dose used in a published human study when it is
-quoted as evidence from a cited paper ('ketanserin 40 mg one hour after 100 ug LSD'): that is a
-description of what an experiment did, and the literature blocks under Table 2 contain several.
-Copy those as they stand. Never turn one into advice, a comparison of strengths, or a suggestion. Interaction candidates are computational
-hypotheses. They are not therapeutics, clinically validated antidotes, or guidance for treating poisoning or
-choosing medication.
 
 
 ---

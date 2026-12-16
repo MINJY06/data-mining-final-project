@@ -102,12 +102,12 @@ Two real Solar Pro 4 runs of this bundle wrote correct reports of **7,900** and 
 | Introduction | <= 250 |
 | Data sources | <= 450 |
 | Linking method | <= 600 |
-| **Results (5.1-5.5)** | **<= 1,400** |
-| Limitations | <= 300 |
+| **Results (5.1-5.5)** | **<= 1,750** |
+| Limitations | <= 350 |
 | Conclusion | <= 150 |
 | **body total** | **<= 3,500** |
 
-**Results is the one that runs away.** If 5.1 to 5.5 together come to more than 1,400 words you have written a different report from the one asked for, and no amount of trimming elsewhere fixes it: 5.3 is six paragraphs of at most 120 words (720 at the very most), which leaves about 680 for 5.1, 5.2, 5.4 and 5.5 together. Write them that short in the first place rather than writing long and cutting. Nothing in the text stopped it, because the caps sit in a table column that reads like advice. They are not advice. Do this before you hand the report over:
+**Results is the one that runs away, and here is why.** The caveat and literature blocks under Table 2 are printed IN THE TABLE, and a table's rows do not count against the limit. One real run repeated those blocks as body prose and spent about 1,200 words on 5.3 alone. Do not do that. State each caveat in ONE sentence of your own and leave the full wording in the table. The reference version of this report fits 5.1 to 5.5 into 1,708 words, split roughly 90 / 415 / 485 / 345 / 380 - if a section of yours is twice one of those numbers, that section is where the overrun is, and duplicated table content is almost always the reason. Nothing in the text stopped it, because the caps sit in a table column that reads like advice. They are not advice. Do this before you hand the report over:
 
 1. **Count the body words** (tables, captions and the reference list do not count). Over 3,500, cut until it is under. Cut from Results first, then Linking method: those are where a long run puts the excess. Do NOT cut a figure, a table, a caveat, the disclaimer or a frozen number to make room - cut sentences that restate what a table already shows.
 2. **Tick off the eight figure files one by one** - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution. figS1 is the one that gets dropped; a real run dropped it. Each one carries its NUMBER in the caption.

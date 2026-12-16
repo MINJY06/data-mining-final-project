@@ -284,7 +284,7 @@ if (FIND / "final_pairs.csv").exists() and (FIND / "evidence_table.csv").exists(
                  for c in (getattr(r, "direction_caveat", ""), getattr(r, "class_caveat", ""), getattr(r, "robustness_caveat", ""))
                  if isinstance(c, str) and c.strip()]
         if notes:
-            md += ["", "**Caveats that must be repeated in the text:**", ""] + notes
+            md += ["", "**Caveats. Each one must be STATED in the body, but in ONE SENTENCE of your own - the full wording below stays here in the table, which does not count against the word limit. Do not paste these paragraphs into the body:**", ""] + notes
         lits = []
         for r in fp.itertuples():
             note = getattr(r, "literature_note", "")
