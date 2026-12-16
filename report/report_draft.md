@@ -136,9 +136,9 @@ That blind spot was repaired outside the score by a pharmacological class layer 
 
 **Individual differences (ClinPGx, Figure 6).** Twenty-three compounds have ClinPGx evidence (495 records); Table 3 lists the 21 with guideline, label or pharmacogene-family evidence. CYP2D6 is the dominant gene (guidelines for most antipsychotics, SSRIs, and codeine). Because many top enzyme-mechanism pairs involve a CYP2D6 inhibitor and a CYP2D6 substrate, a person's genotype and phenoconversion by the inhibitor could make the same pair more or less hazardous.
 
-![Fig. 6. Individual differences. Dark cells mark genes for which a CPIC/DPWG dosing guideline or drug-label annotation exists; lighter cells are ClinPGx clinical annotations. 23 compounds have ClinPGx evidence.](figures/fig6_pgx_matrix.png)
+![Fig. 6. Individual differences. Dark cells mark genes for which a dosing guideline (CPIC, DPWG or CERSI) or a drug-label annotation exists; lighter cells are ClinPGx clinical annotations of high, moderate or low evidence. 23 compounds have ClinPGx evidence.](figures/fig6_pgx_matrix.png)
 
-Table 3. Compounds with a CPIC/DPWG guideline or drug-label annotation.
+Table 3. Compounds with a dosing guideline (CPIC, DPWG or CERSI) or a drug-label annotation.
 
 | compound | gene | strongest ClinPGx evidence | type |
 |---|---|---|---|
