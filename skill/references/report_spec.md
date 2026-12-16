@@ -15,7 +15,8 @@ written from this skill by hand or by another model should match it:
 | figure width | fit to the text column, never wider |
 | page numbers, headers, footers | none |
 
-At these settings the report lands at 10-14 pages with all eight figures and all four tables in place.
+At these settings the report lands at 10-14 pages with all eight figures and all THREE numbered tables
+(Table 1, Table 2, Table 3) in place.
 If you cannot control the format (you are a model returning text, not a file), say so once and write the
 body to the word budget; do NOT pad or cut the content to hit a page count you cannot measure.
 
@@ -52,6 +53,7 @@ Figures live in `report/figures/` (made by `skill/scripts/make_figures.py`); cap
 - Fig. S1 `figS1_data_coverage.png`     records per database. It is generated on every run, so by hard rule 4 it must be inserted, in the Data sources section or an appendix. 'Optional' here means it may go in an appendix, NOT that it may be omitted.
 - Fig. S2 `figS2_score_distribution.png` supplement: the score over all 1128 pairs, and split by class combination (being in the same class does NOT raise the score: p = 0.52)
 - Table 1 `table1_coverage.md`          database x entity-type counts and number of compounds covered
+- Table 3 `table_pgx.md`              compounds with a CPIC/DPWG guideline or drug-label annotation (Results 5.5, bonus item). Caption it `Table 3.`, NOT `Table PGx.` - it is a numbered table like the other two.
 - Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and literature notes (only after freezing). Copy the table AND the caveat / literature blocks printed under it; the caveat block is mandatory.
 
 Rules for figures: insert each figure at the place named above with `![<caption from figure_captions.md>](figures/<file>.png)`;

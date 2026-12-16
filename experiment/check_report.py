@@ -56,6 +56,19 @@ def main(path):
         checks.append((f"Fig. {num} cited in the body", bool(cited),
                        "cited" if cited else "inserted but never referred to"))
 
+    # 3b. tables. Eight figures were checked; the three tables were not checked at all,
+    # which is how 'Table PGx.' sat in the report as an unnumbered table for days.
+    body_no_tables = re.sub(r'^\|.*$', '', text, flags=re.M)
+    for num, must in (("1", "Database"), ("2", "rank"), ("3", "compound | gene")):
+        cap = re.search(rf'^Table {num}\. \S', text, re.M)
+        checks.append((f"Table {num} captioned", bool(cap),
+                       "captioned" if cap else f"no line starting 'Table {num}.'"))
+        cited = re.search(rf'Table {num}\b(?!\.\s)', body_no_tables)
+        checks.append((f"Table {num} cited in the body", bool(cited),
+                       "cited" if cited else "printed but never referred to"))
+    checks.append(("no table called 'Table PGx'", "Table PGx" not in text,
+                   "numbered" if "Table PGx" not in text else "caption it 'Table 3.' instead"))
+
     # 4. every frozen pair, and every caveat the freeze attached, is written up
     try:
         import pandas as pd

@@ -134,11 +134,11 @@ That blind spot was repaired outside the score by a pharmacological class layer 
 
 **CTD curated disease gene sets.** Five CTD disease pages (downloaded manually; direct evidence only): Opioid-Related Disorders (21 genes, 4 in the universe), Substance-Related Disorders (413, 55), Major Depressive Disorder (25, 4), Schizophrenia (174, 26), Neurotoxicity Syndromes (134, 17). Main result: 11 of 230 compound-disease tests had BH q < 0.05 (about 12 p < 0.05 expected; 54 observed). The significant compounds - fluoxetine, mianserin, methadone, paroxetine, LSD, clozapine, citalopram, haloperidol - are driven by well-known aminergic and opioid genes (dopamine, serotonin, histamine, muscarinic and opioid receptors, SLC6A4). This behaves like a positive control for the target profiles, not like evidence for a drug-drug interaction.
 
-**Individual differences (ClinPGx, Figure 6).** Twenty-three compounds have ClinPGx evidence (495 records: clinical annotations, CPIC/DPWG guidelines, drug-label annotations). CYP2D6 is the dominant gene (guidelines for most antipsychotics, SSRIs, and codeine). Because many top enzyme-mechanism pairs involve a CYP2D6 inhibitor and a CYP2D6 substrate, a person's genotype and phenoconversion by the inhibitor could make the same pair more or less hazardous.
+**Individual differences (ClinPGx, Figure 6).** Twenty-three compounds have ClinPGx evidence (495 records); Table 3 lists the 21 with guideline, label or pharmacogene-family evidence. CYP2D6 is the dominant gene (guidelines for most antipsychotics, SSRIs, and codeine). Because many top enzyme-mechanism pairs involve a CYP2D6 inhibitor and a CYP2D6 substrate, a person's genotype and phenoconversion by the inhibitor could make the same pair more or less hazardous.
 
 ![Fig. 6. Individual differences. Dark cells mark genes for which a CPIC/DPWG dosing guideline or drug-label annotation exists; lighter cells are ClinPGx clinical annotations. 23 compounds have ClinPGx evidence.](figures/fig6_pgx_matrix.png)
 
-Table PGx. Compounds with a CPIC/DPWG guideline or drug-label annotation.
+Table 3. Compounds with a CPIC/DPWG guideline or drug-label annotation.
 
 | compound | gene | strongest ClinPGx evidence | type |
 |---|---|---|---|

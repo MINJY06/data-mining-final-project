@@ -23,6 +23,7 @@ Figures live in `report/figures/` (made by `skill/scripts/make_figures.py`); cap
 - Fig. S1 `figS1_data_coverage.png`     records per database. It is generated on every run, so by hard rule 4 it must be inserted, in the Data sources section or an appendix. 'Optional' here means it may go in an appendix, NOT that it may be omitted.
 - Fig. S2 `figS2_score_distribution.png` supplement: the score over all 1128 pairs, and split by class combination (being in the same class does NOT raise the score: p = 0.52)
 - Table 1 `table1_coverage.md`          database x entity-type counts and number of compounds covered
+- Table 3 `table_pgx.md`              compounds with a CPIC/DPWG guideline or drug-label annotation (Results 5.5, bonus item). Caption it `Table 3.`, NOT `Table PGx.` - it is a numbered table like the other two.
 - Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and literature notes (only after freezing). Copy the table AND the caveat / literature blocks printed under it; the caveat block is mandatory.
 
 Rules for figures: insert each figure at the place named above with `![<caption from figure_captions.md>](figures/<file>.png)`;
@@ -219,12 +220,6 @@ description of what an experiment did, and the literature blocks under Table 2 c
 Copy those as they stand. Never turn one into advice, a comparison of strengths, or a suggestion. Interaction candidates are computational
 hypotheses. They are not therapeutics, clinically validated antidotes, or guidance for treating poisoning or
 choosing medication.
-
-## Wording rules
-- Use: "candidate", "hypothesis", "may", "is consistent with", "shares targets with".
-- Avoid: "proves", "dangerous mixture", "safe", "antidote", "recommended combination".
-- Separate observed facts (database records) from computational predictions (scores, STRING neighbours).
-- Direction (stronger vs weaker effect) is stated only from the `direction_verdict` column of `final_pairs.csv` or a mechanism note there, and always as a hypothesis. Where `direction_caveat` or `class_caveat` is filled in, repeat it; where the verdict rests on genes whose direction is unknown, say so.
 
 
 ---

@@ -106,7 +106,9 @@ reproducibility from this skill, and brevity. Prefer figures and tables over pro
     - `pair_literature_notes.csv`, `direction_curated.csv` - the PubMed IDs and document quotes behind the pairs and the direction calls
     - `known_interactions.csv`, `known_interaction_documents.csv` - the reference pairs, their source URLs, verification grades and access dates
     - `compounds_final.csv`, `README.md` - the compound list and the data dictionary
-    - `table1_coverage.md`, `table2_final_pairs.md`, `table_pgx.md` - the rendered tables, copy unchanged
+    - `table1_coverage.md`, `table2_final_pairs.md`, `table_pgx.md` - the rendered tables, copy unchanged.
+      They are Table 1, Table 2 and Table 3 in the report. The third one's FILE is called table_pgx.md;
+      its CAPTION is `Table 3.` Never write `Table PGx.` as a caption.
     - `pair_direction_gene.csv`, `pair_direction_summary.csv` - the per-gene direction calls behind Fig. 3
 11. Figures are in `report/figures/*.png`. You are NOT expected to open them, and in most runs you cannot - if you are reading this through a pasted bundle there is no file system at all. That changes nothing: insert each figure as a markdown image line `![Caption](figures/<name>.png)`, taking the caption from `figure_captions.md`, which is written for exactly this purpose. Writing that line IS inserting the figure. Never skip a figure, and never write that a figure is unavailable, because you cannot see the image. What you must not do is INVENT a description: say only what the caption and take-away say. (An earlier version of this rule said to leave figures out when the folder could not be opened; that was wrong and produced reports with figures missing.)
 
@@ -188,7 +190,8 @@ written from this skill by hand or by another model should match it:
 | figure width | fit to the text column, never wider |
 | page numbers, headers, footers | none |
 
-At these settings the report lands at 10-14 pages with all eight figures and all four tables in place.
+At these settings the report lands at 10-14 pages with all eight figures and all THREE numbered tables
+(Table 1, Table 2, Table 3) in place.
 If you cannot control the format (you are a model returning text, not a file), say so once and write the
 body to the word budget; do NOT pad or cut the content to hit a page count you cannot measure.
 
