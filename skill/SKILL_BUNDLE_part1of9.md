@@ -133,6 +133,15 @@ python skill/scripts/build_fact_sheet.py    # writes skill/findings/fact_sheet.m
 python skill/scripts/build_report.py --max-words 3500   # writes report/final_report.docx and warns on length
 python experiment/check_report.py            # checks the draft: all eight figures inserted AND cited, Fig. 4 opening 5.3,
                                              # every frozen pair and caveat present, word count. Run it before calling the report done.
+
+## Before you call the report done, COUNT
+
+A real Solar Pro 4 run of this bundle wrote a correct report of **7,900 words** against the 3,500 limit - Results alone was 4,236 words against its 1,400 cap. Nothing in the text stopped it, because the caps sit in a table column that reads like advice. They are not advice. Do this before you hand the report over:
+
+1. **Count the body words** (tables, captions and the reference list do not count). Over 3,500, cut until it is under. Cut from Results first, then Linking method: those are where a long run puts the excess. Do NOT cut a figure, a table, a caveat, the disclaimer or a frozen number to make room - cut sentences that restate what a table already shows.
+2. **Tick off the eight figure files one by one** - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution. figS1 is the one that gets dropped; a real run dropped it. Each one carries its NUMBER in the caption.
+3. **Check that every table is referred to in the body**, Table 3 included. A real run printed Table 3 and never mentioned it.
+
 ```
 
 # State of the project (everything named here is FINISHED - nothing is pending)
