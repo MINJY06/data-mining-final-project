@@ -1,5 +1,24 @@
 # Report specification
 
+## Document format - the page target means nothing without this
+
+3,500 words is 8 pages at 10 pt and 25 pages at 14 pt double-spaced. The 20-page limit is therefore a
+limit on the FORMAT as much as on the writing. `build_report.py` produces exactly this, and anything
+written from this skill by hand or by another model should match it:
+
+| element | setting |
+|---|---|
+| margins | 2 cm, all four sides |
+| body text | Calibri 10 pt, single spacing |
+| figure captions | 9 pt |
+| table cells | 8 pt, 'Table Grid' borders, header row bold |
+| figure width | fit to the text column, never wider |
+| page numbers, headers, footers | none |
+
+At these settings the report lands at 10-14 pages with all eight figures and all four tables in place.
+If you cannot control the format (you are a model returning text, not a file), say so once and write the
+body to the word budget; do NOT pad or cut the content to hit a page count you cannot measure.
+
 Target: 10-12 pages (limit 20). Body <= 3,500 words (tables/captions/references excluded). Shorter is rewarded
 when quality is equal, so cut prose before cutting figures.
 

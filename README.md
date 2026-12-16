@@ -92,10 +92,17 @@ python experiment/04_disease_link.py --data-dir data/examples --profiles toy_pro
 
 ## How the report is reproduced (graders)
 
+0. **먼저 모델의 추론(reasoning/thinking) 설정을 최대로 올린다.** 이 작업은 9개 파트에 걸친 긴 지침을
+   끝까지 기억하면서 숫자를 그대로 옮기고 표를 재구성해야 하므로, 추론 예산이 낮으면 뒷부분 지침을
+   흘리거나 숫자를 요약해버린다. 이 설정은 **붙여넣기 전에 사람이 골라야** 한다 — 지침서 안에 적어두면
+   모델이 그 줄을 읽는 시점에는 이미 늦다.
+   (2026-12-16 기준 확인된 것: Solar Pro4가 링크만 받아 최종 6쌍·점수·판정·인용을 모두 정확히 재현했다.
+   어느 추론 설정에서 돌린 것인지는 기록되지 않았으므로, 최대로 두는 것이 안전한 기본값이다.)
+
 1. Solar Pro4에게 번들 파트(이 README 위쪽 `READ THIS FIRST` 블록의 raw 링크 목록)를 **붙여넣거나 가져오게 해서** 보고서를 작성하게 한다.
    모델에는 파일 시스템이 없으므로 "`skill/SKILL.md`를 읽어라"는 지시는 동작하지 않는다. 한 번에 다 넣기 어려우면
    위 목록의 파트를 순서대로 붙여넣는다(한 덩어리가 30 KB 이하).
-2. 모델이 먼저 버전 문자열 `SKILL VERSION: 2026-12-15-renum`과 마지막 줄 `=== END OF SKILL BUNDLE ===`,
+2. 모델이 먼저 버전 문자열(`SKILL VERSION: ...` — 값은 위 `READ THIS FIRST` 블록과 part 1 첫 줄에 적힌 것과 같아야 한다)과 마지막 줄 `=== END OF SKILL BUNDLE ===`,
    그림 파일 8개 이름을 말하는지 확인한다. 셋 중 하나라도 틀리면 지침서가 잘려서 들어간 것이다.
 3. `python skill/scripts/make_figures.py` 로 그림/표를 재생성하고, `python skill/scripts/build_report.py` 로 docx를 만든다.
 4. 보고서 문장을 고치고 싶으면 보고서를 직접 고치지 말고 `skill/` 안의 지침을 고친다.

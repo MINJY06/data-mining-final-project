@@ -19,6 +19,16 @@ guess returns 404 with no fallback.
 
 (If you are already reading this inside the bundle, ignore this section - you have everything.)
 
+## Give this your full reasoning budget
+
+This is a long task: nine parts of instructions, six frozen pairs, five figures with fixed captions,
+four tables to rebuild and about twenty numbers that must be copied EXACTLY. Work that is done at low
+effort loses the back half of the instructions and starts paraphrasing numbers instead of copying them.
+If you can raise your own reasoning or thinking effort, raise it now, before you read further. If that
+setting belongs to the person who gave you this, the README asks them to set it to maximum first - and
+if you can tell that you are running at low effort, say so in your reply rather than writing a worse
+report silently.
+
 ## SKILL VERSION: 2026-12-16-solar
 
 Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-16-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
