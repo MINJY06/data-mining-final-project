@@ -106,7 +106,10 @@ def main(path):
         checks.append((f"banned wording absent: '{w}'", n == 0,
                        "absent" if n == 0 else f"appears {n}x - safety_and_sources.md forbids it"))
     # every PMID cited in the body must be in the reference list
-    _ri = text.find('## References')
+    # A writer that numbers its sections writes '## 8. References'; a literal find() for
+    # '## References' missed it and silently skipped every check below this line.
+    _rm = re.search(r'^#{1,3}\s*(?:\d+\.?\s*)?References\s*$', text, re.M | re.I)
+    _ri = _rm.start() if _rm else -1
     if _ri > 0:
         _body, _refs = text[:_ri], text[_ri:]
         orphan = sorted(set(re.findall(r'PMID[: ]*(\d{6,9})', _body)) -
