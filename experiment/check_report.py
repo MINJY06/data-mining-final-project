@@ -60,7 +60,7 @@ def main(path):
     # which is how 'Table PGx.' sat in the report as an unnumbered table for days.
     body_no_tables = re.sub(r'^\|.*$', '', text, flags=re.M)
     for num, must in (("1", "Database"), ("2", "rank"), ("3", "compound | gene")):
-        cap = re.search(rf'^Table {num}\. \S', text, re.M)
+        cap = re.search(rf'^\**Table {num}\. \S', text, re.M)
         checks.append((f"Table {num} captioned", bool(cap),
                        "captioned" if cap else f"no line starting 'Table {num}.'"))
         cited = re.search(rf'Table {num}\b(?!\.\s)', body_no_tables)
