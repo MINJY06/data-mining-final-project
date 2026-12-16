@@ -2,15 +2,16 @@
 
 ## Document format - the page target means nothing without this
 
-3,500 words is 8 pages at 10 pt and 25 pages at 14 pt double-spaced. The 20-page limit is therefore a
+3,500 words is about 14 pages at 11 pt single-spaced and 25 pages at 14 pt double-spaced. The 20-page limit is therefore a
 limit on the FORMAT as much as on the writing. `build_report.py` produces exactly this, and anything
 written from this skill by hand or by another model should match it:
 
 | element | setting |
 |---|---|
 | margins | 2 cm, all four sides |
-| body text | Calibri 10 pt, single spacing |
+| body text | Times New Roman 11 pt, single spacing |
 | figure captions | 9 pt |
+| headings | left at the Word theme styles, blue - a deliberate choice, not an oversight |
 | table cells | 8 pt, 'Table Grid' borders, header row bold |
 | figure width | fit to the text column, never wider |
 | page numbers, headers, footers | none |

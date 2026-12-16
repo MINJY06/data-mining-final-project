@@ -70,8 +70,13 @@ def main() -> None:
     doc = Document()
     for s in doc.sections:
         s.left_margin = s.right_margin = s.top_margin = s.bottom_margin = Cm(2)
-    doc.styles["Normal"].font.name = "Calibri"
-    doc.styles["Normal"].font.size = Pt(10)
+    # Times New Roman 11 pt: the body font of the genre (IEEE, Elsevier and Springer
+    # manuscript templates, and the English body of most Korean theses). Calibri 10 pt is
+    # Word's UI default and reads as a Word document rather than as a paper. The heading
+    # styles are left at the Word theme (blue) on purpose - that is a decision, not an
+    # oversight; do not "fix" them to black unless asked.
+    doc.styles["Normal"].font.name = "Times New Roman"
+    doc.styles["Normal"].font.size = Pt(11)
 
     words, n_fig, title_done, in_refs = 0, 0, False, False
     i = 0
