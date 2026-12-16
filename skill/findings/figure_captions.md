@@ -2,6 +2,8 @@
 
 Use the caption text unchanged under the figure. The report text should then add the 'take-away' in its own words, once.
 
+The `## Fig. N` HEADER LINE IS A NOTE TO YOU, NOT CAPTION TEXT. Everything in it - the file name, and the parenthesis saying which section the figure belongs in - is placement instruction. Print ONLY the text after `**Caption:**`. A reader of an earlier version printed a header parenthesis as a section heading. The captions are already written and are authoritative: use them whatever their length, and do not shorten one to meet a sentence count.
+
 ## Fig. 1  `figures/fig1_selection_funnel.png`  (section: Data sources)
 
 **Caption:** Flow chart of the rule-based selection of 49 compounds from three pools (INCB controlled substances, WHO ATC N05A/N06A psychiatric drugs, a pesticide list). Each step is a data-availability or structure-diversity filter.
@@ -26,6 +28,8 @@ Use the caption text unchanged under the figure. The report text should then add
 
 ## Fig. 4  `figures/fig4_pair_paths.png`  (section: Results 5.3, place it before the per-pair paragraphs)
 
+**Caption:** Every route between the two compounds of each final pair: shared target genes (boxes), shared CYP enzymes (purple) and shared pathways (grey dots), with link shape giving the direction of effect and box colour saying whether the two compounds push the gene the same way, opposite ways or unknown. One panel per pair; the footer of each panel counts how many shared genes have a direction on both sides.
+
 **How to read it:** one panel per final pair. Every node is something BOTH compounds reach - a shared target gene (box), a CYP enzyme (purple), or a shared pathway (small grey dot). Link shape gives the direction of effect: arrowhead activates, bar blocks, dashed arrow releases (substrate/releaser), dotted unknown. A green gene box means both compounds push it the same way (effects may ADD), red means opposite ways (effects may CANCEL), pale means unknown on at least one side. The layout is a spring layout with the compounds pinned left and right, so position itself carries no meaning.
 
 **Take-away:** The web looks dense, but almost all of it is pale or grey: across the six pairs only 16 of 83 shared (pair, gene) links have a direction on both sides. The verdicts therefore rest on a handful of resolved links, not on the size of the web, and the per-panel footers give that count pair by pair. Say this when citing the figure; do not let it look like more evidence than it is.
@@ -39,7 +43,7 @@ Use the caption text unchanged under the figure. The report text should then add
 
 ## Fig. 6  `figures/fig6_pgx_matrix.png`  (section: Results 5.5 individual differences)
 
-**Caption:** Individual differences. Dark cells mark genes for which a CPIC/DPWG dosing guideline or a drug-label annotation exists; lighter cells are ClinPGx clinical annotations of high, moderate or low evidence. 23 compounds have ClinPGx evidence.
+**Caption:** Individual differences. Dark cells mark genes for which a dosing guideline (CPIC, DPWG or CERSI) or a drug-label annotation exists; lighter cells are ClinPGx clinical annotations of high, moderate or low evidence. 23 compounds have ClinPGx evidence.
 
 **How to read:** One row per compound, one column per gene (rows sorted by strongest evidence). A coloured cell means variants of that gene are documented to change a person's exposure or response; an empty cell means no ClinPGx evidence, not 'no effect'.
 **Take-away:** CYP2D6 is the dominant gene (guidelines for most antipsychotics, SSRIs and codeine). Because many of our top enzyme-mechanism pairs involve a CYP2D6 inhibitor and a CYP2D6 substrate, a person's genotype (poor vs ultrarapid metaboliser) and phenoconversion by the inhibitor could make the same pair more or less hazardous. Illicit substances are mostly absent, which is a data gap, not evidence of no variation. This is a hypothesis, not clinical advice.

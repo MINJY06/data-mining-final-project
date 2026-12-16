@@ -22,14 +22,14 @@ Figures live in `report/figures/` (made by `skill/scripts/make_figures.py`); cap
 - Fig. 6  `fig6_pgx_matrix.png`         individual differences: genes with PGx evidence per compound (Results 5.5, bonus item); full list in `report/tables/table_pgx.md`
 - Fig. S1 `figS1_data_coverage.png`     records per database. It is generated on every run, so by hard rule 4 it must be inserted, in the Data sources section or an appendix. 'Optional' here means it may go in an appendix, NOT that it may be omitted.
 - Fig. S2 `figS2_score_distribution.png` supplement: the score over all 1128 pairs, and split by class combination (being in the same class does NOT raise the score: p = 0.52)
-- Table 1 `table1_coverage.md`          database x entity-type counts and number of compounds covered
-- Table 3 `table_pgx.md`              compounds with a CPIC/DPWG guideline or drug-label annotation (Results 5.5, bonus item). Caption it `Table 3.`, NOT `Table PGx.` - it is a numbered table like the other two.
-- Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and literature notes (only after freezing). Copy the table AND the caveat / literature blocks printed under it; the caveat block is mandatory.
+- Table 1 `table1_coverage.md`          database x entity-type counts and number of compounds covered. The file is a bare table: caption it `Table 1. Records extracted per database and entity type.` yourself.
+- Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and literature notes (only after freezing). Copy the table AND the caveat / literature blocks printed under it; the caveat block is mandatory. Its caption is printed at the top of the file.
+- Table 3 `table_pgx.md`              compounds with a dosing guideline (CPIC, DPWG or CERSI) or a drug-label annotation (Results 5.5, bonus item). Caption it `Table 3.`, NOT `Table PGx.` - it is a numbered table like the other two.
 
 Rules for figures: insert each figure at the place named above with `![<caption from figure_captions.md>](figures/<file>.png)`;
 cite it in the text ("Fig. 2 shows ..."); after each figure add the take-away from `figure_captions.md` in one or two sentences of your own words;
 do not describe a figure that does not exist (Fig. 3 and Table 2 exist only while the final pairs are frozen; if their files are missing, say in 5.2 that the final pairs are pending instead of describing them).
-Captions: at most two sentences, state what is plotted and the key take-away.
+Captions: use the `**Caption:**` text of `figure_captions.md` VERBATIM, whatever its length - every figure has one, and the `## Fig. N` header line above it is a note to you, not caption text. The two-sentence rule below applies only to a caption you have to write yourself: state what is plotted and the key take-away.
 
 ## Style
 

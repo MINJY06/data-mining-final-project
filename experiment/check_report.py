@@ -66,6 +66,19 @@ def main(path):
         cited = re.search(rf'Table {num}\b(?!\.\s)', body_no_tables)
         checks.append((f"Table {num} cited in the body", bool(cited),
                        "cited" if cited else "printed but never referred to"))
+    # 3b2. writer notes leaking into the document. The skill files address the WRITER in
+    # parentheses ('(section: Results 5.3, ...)'); one such note reached a finished report as
+    # a heading, so look for the wording of every note that sits next to text meant to be copied.
+    leaks = ('(section:', 'bonus item)', 'place it before', 'only if the data exist',
+             'Fig. 4 first', 'COPY THE TABLE', 'do not edit)', 'fact sheet section')
+    for lk in leaks:
+        checks.append((f"no writer note {lk!r}", lk.lower() not in text.lower(),
+                       "absent" if lk.lower() not in text.lower() else "instruction text printed in the report"))
+    figlines = re.findall(r'^!\[(.*?)\]\((.*?)\)', text, re.M)
+    uncapped = [f for a, f in figlines if not a.strip().startswith('Fig.') or len(a) < 40]
+    checks.append(("every figure has a real caption", not uncapped,
+                   f"{len(figlines)} captioned" if not uncapped else f"missing/short: {uncapped}"))
+
     checks.append(("no table called 'Table PGx'", "Table PGx" not in text,
                    "numbered" if "Table PGx" not in text else "caption it 'Table 3.' instead"))
 

@@ -19,7 +19,7 @@ The blind spot of this project is that the score asks only 'do these two compoun
 Two variants were computed, and only the second one works:
 
 - `class_overlap` (IDF-weighted Jaccard of the two class sets, the same shape as the target and pathway levels): sedation pairs AUROC 0.55. It FAILS, and the reason is instructive: opioids are classed as Narcotics / Analgesics, Opioid and benzodiazepines as GABA Modulators / Hypnotics and Sedatives, so the two groups share no class either. Sharing a label is just as blind as sharing a gene.
-- `cns_depressant` (a PRE-SPECIFIED rule: both compounds carry a class from a fixed list of CNS-depressant classes): sedation pairs AUROC **0.98** (p 9.9e-100, n=28), The p-value is scipy mannwhitneyu's NORMAL APPROXIMATION on an almost binary rule, where the tie correction shrinks the variance; read it as 'very small', never as a calibrated number, and never report it to two digits as if it were one. The AUROC is the result; the p is not. against **0.37** for the main score on the same pairs. All 28 sedation pairs are flagged.
+- `cns_depressant` (a PRE-SPECIFIED rule: both compounds carry a class from a fixed list of CNS-depressant classes): sedation pairs AUROC **0.98** (p < 1e-99, n=28), The p-value is scipy mannwhitneyu's NORMAL APPROXIMATION on an almost binary rule, where the tie correction shrinks the variance; read it as 'very small', never as a calibrated number. Print it as 'p < 1e-99', never as a two-digit figure that looks calibrated. The AUROC is the result; the p is not. against **0.37** for the main score on the same pairs. All 28 sedation pairs are flagged.
 
 Three things must be said with this result, in the report:
 
@@ -54,6 +54,8 @@ Output: `experiment/results/pair_class_layer.csv`. Beyond the answer key the rul
 
 Use the caption text unchanged under the figure. The report text should then add the 'take-away' in its own words, once.
 
+The `## Fig. N` HEADER LINE IS A NOTE TO YOU, NOT CAPTION TEXT. Everything in it - the file name, and the parenthesis saying which section the figure belongs in - is placement instruction. Print ONLY the text after `**Caption:**`. A reader of an earlier version printed a header parenthesis as a section heading. The captions are already written and are authoritative: use them whatever their length, and do not shorten one to meet a sentence count.
+
 ## Fig. 1  `figures/fig1_selection_funnel.png`  (section: Data sources)
 
 **Caption:** Flow chart of the rule-based selection of 49 compounds from three pools (INCB controlled substances, WHO ATC N05A/N06A psychiatric drugs, a pesticide list). Each step is a data-availability or structure-diversity filter.
@@ -78,6 +80,8 @@ Use the caption text unchanged under the figure. The report text should then add
 
 ## Fig. 4  `figures/fig4_pair_paths.png`  (section: Results 5.3, place it before the per-pair paragraphs)
 
+**Caption:** Every route between the two compounds of each final pair: shared target genes (boxes), shared CYP enzymes (purple) and shared pathways (grey dots), with link shape giving the direction of effect and box colour saying whether the two compounds push the gene the same way, opposite ways or unknown. One panel per pair; the footer of each panel counts how many shared genes have a direction on both sides.
+
 **How to read it:** one panel per final pair. Every node is something BOTH compounds reach - a shared target gene (box), a CYP enzyme (purple), or a shared pathway (small grey dot). Link shape gives the direction of effect: arrowhead activates, bar blocks, dashed arrow releases (substrate/releaser), dotted unknown. A green gene box means both compounds push it the same way (effects may ADD), red means opposite ways (effects may CANCEL), pale means unknown on at least one side. The layout is a spring layout with the compounds pinned left and right, so position itself carries no meaning.
 
 **Take-away:** The web looks dense, but almost all of it is pale or grey: across the six pairs only 16 of 83 shared (pair, gene) links have a direction on both sides. The verdicts therefore rest on a handful of resolved links, not on the size of the web, and the per-panel footers give that count pair by pair. Say this when citing the figure; do not let it look like more evidence than it is.
@@ -91,7 +95,7 @@ Use the caption text unchanged under the figure. The report text should then add
 
 ## Fig. 6  `figures/fig6_pgx_matrix.png`  (section: Results 5.5 individual differences)
 
-**Caption:** Individual differences. Dark cells mark genes for which a CPIC/DPWG dosing guideline or a drug-label annotation exists; lighter cells are ClinPGx clinical annotations of high, moderate or low evidence. 23 compounds have ClinPGx evidence.
+**Caption:** Individual differences. Dark cells mark genes for which a dosing guideline (CPIC, DPWG or CERSI) or a drug-label annotation exists; lighter cells are ClinPGx clinical annotations of high, moderate or low evidence. 23 compounds have ClinPGx evidence.
 
 **How to read:** One row per compound, one column per gene (rows sorted by strongest evidence). A coloured cell means variants of that gene are documented to change a person's exposure or response; an empty cell means no ClinPGx evidence, not 'no effect'.
 **Take-away:** CYP2D6 is the dominant gene (guidelines for most antipsychotics, SSRIs and codeine). Because many of our top enzyme-mechanism pairs involve a CYP2D6 inhibitor and a CYP2D6 substrate, a person's genotype (poor vs ultrarapid metaboliser) and phenoconversion by the inhibitor could make the same pair more or less hazardous. Illicit substances are mostly absent, which is a data gap, not evidence of no variation. This is a hypothesis, not clinical advice.
