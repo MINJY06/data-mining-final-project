@@ -10,6 +10,54 @@ other 9 parts now and write only once you have all 10.
 
 ---
 
+## What is still not verified
+
+Say this in Limitations rather than hiding it:
+
+- Full texts of the PubMed-only references were read at abstract level only.
+- The six QT pairs rest on drug labels, not on a study of the pair. Two are drug-specific
+  (the CELEXA label names methadone and chlorpromazine); four are class-level.
+- No US chlorpromazine label states a QT risk at all. Four labelers were searched on 2026-12-15.
+
+<!-- ===== END skill/references/reference_list.md ===== -->
+
+---
+
+<!-- ===== BEGIN skill/references/project_record.md ===== -->
+
+# Project record: what was done, why, and what did not work
+
+Use this file for the *reasoning* behind the pipeline (Linking method, Limitations, Conclusion). Numbers are NOT here:
+take them from `skill/findings/fact_sheet.md`. Dead ends are listed on purpose; the report states the important ones.
+
+## Question
+Which compounds (controlled narcotics, psychotropics, psychiatric drugs, pesticides) may interact - strengthening or weakening
+each other's effects - judged from public databases? "Interaction" is operationalised as **overlap of target genes and
+pathways**, plus metabolic (enzyme) evidence where available. The output is a ranked list of computational hypotheses.
+
+## Pipeline (script -> output)
+| step | script | what it does |
+|---|---|---|
+| 1 | `experiment/00*.py` | Build compound pools: INCB Yellow/Green lists matched to PubChem CIDs; WHO ATC N05A/N06A psychiatric drugs; course pesticide list. Count available data per compound. |
+| 2 | `00h_species_filter.py` | Look up the species of every PubChem gene ID in NCBI Gene (human / mouse / rat kept; rodent genes collapsed to the human symbol). |
+| 3 | `00f`, `00i` | Select the final 49 compounds with an explicit rule (see below). |
+| 4 | `10_collect_profiles.py` | Target genes per compound: ChEMBL human targets (pChEMBL >= 5, tier 1); PubChem BioAssay actives (potency <= 10 uM tier 1, active without potency tier 2, weaker dropped). |
+| 5 | `11_collect_pathways.py` | STRING enrichment of each compound's human gene set against KEGG, Reactome, WikiPathways (FDR <= 0.05, >= 2 genes). |
+| 6 | `03_score_pairs.py` | Weighted-Jaccard overlap per level, IDF down-weighting of common entities, hypergeometric p, Benjamini-Hochberg FDR, run with and without hub genes. |
+| 7 | `06_validate_known_pairs.py` | AUROC against `data/known_interactions.csv`. |
+| 8 | `12`, `13` | Adverse-event layer test (openFDA FAERS) - negative result. |
+| 9 | `05_freeze_findings.py` | freeze the final pairs into `skill/findings/` (done; see item 6 and fact sheet section 15). |
+
+## Selection rule for compounds (why these 49)
+- Pool: INCB rows with a PubChem CID; mixtures removed; footnote digits stripped from names.
+- Eligible: max(ChEMBL human targets, PubChem genes) >= 10 and min >= 5. A single database with many genes and nothing else was rejected because it
+  admitted data-poor compounds; requiring both >= 10 was rejected because it dropped clinically central drugs (e.g. methadone, cocaine, phenobarbital).
+- Diversity: cluster by structure (Morgan r=2, 2048 bits, Tanimoto, average linkage, cut 0.7); keep at most 2 per group, ranked by data availability.
+  Grouping by target-set similarity was tried and rejected (degenerate: 23 of 31 compounds fell in one cluster).
+- Psychiatric arm: WHO ATC N05A/N06A, cut 0.8, one per group, top 12. Pesticide arm: PubChem genes >= 10 (ChEMBL has almost no pesticide data - documented exception).
+- Reason for the rule: the professor supplied no psychiatric-drug list we could use, and hand-picking drugs is not defensible; an availability + diversity rule is reproducible.
+- Honest caveat: every threshold is the authors' choice.
+
 ## Design decisions and the reason for each
 - **Evidence tiers** (1 experimental, 2 derived, 3 predicted; weights 1.0/0.6/0.3): lets weak evidence count less instead of being discarded.
 - **Potency filter on PubChem actives**: high-throughput "active" calls without potency are often cytotoxicity artefacts (Judson et al. 2016); dropping > 10 uM calls removed generic hub genes (generic genes present in >= 20 of the 48 compounds fell from 11 to 1; this is a descriptive count, NOT the hub definition used in the pipeline, which is presence in >= 25% of compounds - see methods_definitions).

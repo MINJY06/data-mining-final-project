@@ -48,13 +48,31 @@ These budgets are what the work actually takes - they are the reference report's
 | # | Section | Budget | Must contain |
 |---|---|---|---|
 | 1 | Abstract | <= 130 words | question, data sources (count), method in one sentence, number of final pairs, one-line caveat |
-| 2 | Introduction | <= 110 words | why interactions between psychoactive / controlled compounds and neurotoxic or psychiatric adverse effects matter; the question; scope (public data, hypotheses only) |
+| 2 | Introduction | <= 110 words | why interactions between psychoactive / controlled compounds and neurotoxic or psychiatric adverse effects matter; the question. Do NOT close it by restating the scope or the hypothesis caveat: the Abstract caveat and the mandatory disclaimer already carry both, and a reader who meets the caveat twice in the first half page reads the whole report as boilerplate |
 | 3 | Data sources | <= 390 words + Table 1 + Fig. 1 | each database used and its role (compound list: INCB, WHO ATC, PubChem, NCBI Gene; profiles: ChEMBL, PubChem BioAssay; pathways: STRING), what was extracted, record counts (`table1_coverage.md`), the selection rule (Fig. 1, `project_record.md`) |
-| 4 | Linking method | <= 600 words | identifier mapping (CID, gene symbols), species handling, evidence tiers and weights, STRING expansion if used, thresholds, score formula (copy from `methods_definitions.md`) |
+| 4 | Linking method | <= 600 words | identifier mapping (CID, gene symbols), species handling, evidence tiers and weights, STRING expansion if used, thresholds, score formula (copy from `methods_definitions.md`), and the REASON behind each cut-off you state - the top 100 and the top 12 both have one in `methods_definitions.md` and in our working notes, section 14, and a cut-off given without its reason reads as a cherry-pick to a marker |
 | 5 | Results | <= 1,750 words | 5.1 (<= 100 words) overview bar chart (Fig. 2) and the robust cross-class pairs; 5.2 (<= 430 words) final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen; 5.3 (<= 500 words) titled exactly 'One paragraph per final pair' - place Fig. 4 at the top of the section, BEFORE the paragraphs (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 120 words each): shared targets/pathways, mechanism, the direction verdict and whether literature supports or contradicts it, sources, caveat. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 4 prints it under each panel, and the body has no room for it; 5.4 (<= 350 words) validation against documented interactions (Fig. 5, with its caveats) AND the pharmacological class layer (described in our working notes; name the layer in the report, never the notes) - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 (<= 370 words) neuro/psychiatric link and individual variability (only if the data exist - see layer status). 5.5 MUST contain a sentence that refers to Table 3 by name, e.g. 'Table 3 lists the 21 compounds with guideline, label or pharmacogene-family evidence.' Two real runs printed Table 3 and never mentioned it |
-| 6 | Limitations and counter-evidence | <= 590 words | species mixing, ID mapping, absence of experimental validation, DB coverage bias, author-chosen thresholds, unverified reference list, PD pairs not detected (Fig. 5) and the fact that only a human-curated class layer recovers them (section 16, with its circularity), every layer whose status in the fact-sheet layer table contains NOT USED, plus the never-collected resources listed at the end of db_descriptions.md, negative results (FAERS, pathways, CTD), counter-evidence (Cheng 2019), the mandatory disclaimer |
+| 6 | Limitations and counter-evidence | <= 590 words | species mixing, ID mapping, absence of experimental validation, DB coverage bias, author-chosen thresholds, unverified reference list, PD pairs not detected (Fig. 5) and the fact that only a human-curated class layer recovers them (section 16, with its circularity), every layer whose status in the fact-sheet layer table contains NOT USED, plus the never-collected resources listed at the end of db_descriptions.md, negative results (FAERS, pathways, CTD), counter-evidence (Cheng 2019), the mandatory disclaimer. ONE SENTENCE EACH, the mandatory disclaimer excepted - it is copied in full. The two rejected layers (FAERS, AOP-Wiki) get one sentence each: the reason for the rejection and the single number that carries it, never the whole rejection history - that is what the working notes are for, and a run that told it in full spent 150 words on layers that produced nothing. NEVER restate an access date, a dead URL or a re-citation in the body: the reference list carries every one of them, and a reader who wants a date looks there. A limitation that a rule already CLOSED says so with its cost in the same sentence ("...which cost no compound: all 49 resolve to one CID"), because a risk stated without its outcome reads as a problem left unsolved |
 | 7 | Conclusion | <= 130 words | which pairs, why they are worth follow-up, what would falsify them |
 | 8 | References | - | COPY `reference_list.md` AS IT STANDS. Every entry there was checked against the publisher's record; a reference written from memory is the one error this section cannot survive. Do not add an entry that is not in that file, and do not reword one. Retrieval dates are already in it, taken from `provenance_log.csv` |
+
+## Say it once
+
+Each statement below is worth making, and worth making ONCE. A reader who meets the same sentence in
+four sections reads it as padding, and this project is marked on keeping the report short. Real runs
+spent 100-150 words repeating exactly these.
+
+| Statement | Belongs in | And nowhere else |
+|---|---|---|
+| the outputs are computational hypotheses, not validated interactions | the Abstract caveat (one line) and the mandatory disclaimer in Limitations | NOT in the Introduction and NOT in the Conclusion. The Table 2 and Fig. 2 captions keep their own short reminder, because a table or a figure is read apart from the body and captions do not count against the word limit |
+| the four freeze rules, spelled out | Results 5.2 | the Abstract and Conclusion say "four stated rules" and move on |
+| the definition of *robust* (top 100 in both runs), with its reason | Linking method, where the threshold is introduced | Results say "robust" and do not re-define it |
+| that direction was annotated for the top 12 pairs only, with its reason | Linking method | Results 5.2 may call it a ranking cut-off in a clause, never a second explanation |
+| ChEMBL holds no curated mechanism row for LSD, psilocin, phencyclidine or mianserin | Limitations, under DB coverage bias | not again in the Linking method |
+
+Before you call the report done, search your own draft for `hypothes`, `robust`, `top 12` and
+`four rules`. Where one turns up in more sections than its row allows, cut the later ones: the first
+mention is the one that was explaining something.
 
 ## Figures and tables (generated, do not redraw)
 
@@ -97,6 +115,9 @@ Captions: use the `**Caption:**` text of `figure_captions.md` VERBATIM, whatever
 ## Identifiers
 - Compounds are identified by INCB IDS code (when available) and PubChem CID (`data/compounds.csv`).
   Compounds with `cid_status` other than `confirmed` are excluded from scoring and listed as ambiguous/unmatched.
+  State the COST of that rule, not just the rule: in the final pool it cost nothing - all 49 scored compounds
+  resolve to exactly one CID (`data/compounds_final.csv`, 49 rows, 49 distinct CIDs, none missing). Written
+  without the cost it reads to a marker as an unsolved problem that was left in the report.
 - Genes/proteins are compared by upper-cased official symbol. Entities from other species are compared by symbol only
   and flagged in `species`; this is an approximation and a stated limitation.
 
@@ -136,6 +157,7 @@ Enzyme data: `substrate_of` from ClinPGx (CPIC/DPWG guideline, drug-label annota
 Combination rule: score_base = 0.571 x target + 0.429 x pathway (weights 0.4 : 0.3 renormalised over the two layers that exist for every pair). If M > 0: score = 0.7 x score_base + 0.3 x M, otherwise score = score_base.
 Reason: enzyme data are incomplete (illicit compounds and pesticides are mostly absent from ClinPGx), so a missing mechanism means "no data" and never lowers a pair. `score_noenzyme` (= score_base) is kept as an independent validation score because the enzyme data and the answer key are both label-based (circular).
 Two runs are always made: all genes, and "no-hub" (entities present in >= 25% of compounds removed). A pair is *robust* if it is in the top 100 of both.
+Where the 100 comes from, which the report must give once: it is a rank-stability test, not a significance test. The question is whether a pair survives deleting the promiscuous entities, so the cut-off was fixed before any pair was looked at; 100 is about the top 9% of the 1128 pairs and the same order as the 77 pairs passing FDR < 0.05 in the no-hub run, which keeps it from swallowing the significant set or cutting inside it. It is author-chosen, is listed as such in Limitations, and no sensitivity analysis over the cut-off was run. A threshold given with no reason reads as arbitrary even when it is not.
 Weights are a modelling choice, not fitted. The score ranks candidates; it does not estimate effect size or direction.
 Primary analysis uses human genes only; `--species hmr` adds mouse and rat genes collapsed to human symbols (sensitivity analysis).
 
@@ -170,55 +192,6 @@ unresolved, because a releaser and a receptor agonist do not act on the same axi
 robust cross-class pairs. Coverage is low and that is itself a result: ChEMBL holds no curated mechanism row for
 LSD, psilocin, phencyclidine or mianserin, and mianserin is an approved phase-4 drug, so the gap is database
 coverage rather than the compounds being illicit.
-
-## Pharmacological class layer (`experiment/28_pharm_classes.py`, `29_class_layer_eval.py`)
-MeSH pharmacological classes per compound from PubChem PUG-View. Two pair-level variants:
-`class_overlap` = IDF-weighted Jaccard of the two class sets (fails on the blind spot: opioids and
-benzodiazepines share no class either); `cns_depressant` = a PRE-SPECIFIED rule that both compounds
-carry a class from a fixed CNS-depressant list (Narcotics; Analgesics, Opioid; Hypnotics and Sedatives;
-GABA Modulators; Anti-Anxiety Agents; Anesthetics, Intravenous; Adjuvants, Anesthesia; Central Nervous
-System Depressants; Barbiturates). The list was fixed before any AUROC was computed; Anticonvulsants and
-Antipsychotic Agents were deliberately excluded. A post-hoc sensitivity variant drops "Anti-Anxiety
-Agents" and is always labelled post-hoc. NEITHER variant is added to the pair score: both are
-label-based and the sedation pairs in the answer key come from a class-level regulatory warning, so the
-test is partly circular. Report the layer separately, with that caveat, exactly as the enzyme layer.
-
-Triviality check on the final pairs: selection rule 2 requires the two compounds to come from
-different source arms, but an arm records which list a compound came from, not its pharmacology.
-`05_freeze_findings.py` therefore attaches `shared_pharm_classes` and `class_caveat` to every final
-pair from the class layer. A shared class plus a `potentiation` verdict means the pair is close to
-trivial; a shared class with an `attenuation` or `mixed` verdict means the class label is coarse,
-not that the mechanism is shared. Repeat any non-empty caveat in the report text.
-
-## Final pair selection (`experiment/05_freeze_findings.py`)
-Four rules, applied in this order and printed as a funnel when the script runs:
-1. `robust` - top 100 in both the "all" and the "no-hub" ranking.
-2. cross-class - the two compounds belong to different arms (same-arm pairs score high trivially).
-3. evidence - score >= min-score (0.1) and shared entities from >= 2 databases.
-4. direction known - at least one shared target gene whose direction of effect is established for BOTH compounds.
-   Without this a pair cannot be called stronger or weaker, which is the question the project asks. Because
-   direction was annotated only for the top 12 pairs of rule 1-3, this rule selects from within those 12; it is a
-   ranking cut-off, not a hand-picked list.
-The top N by score (default 6) are frozen in `skill/findings/final_pairs.csv`, with per-pair counts of same /
-opposite / unknown shared genes, a `direction_verdict`, a `direction_caveat` (substrate-releaser rule), and
-hand-checked literature notes from `data/pair_literature_notes.csv`. `evidence_table.csv` carries the per-gene
-direction, which Fig. 3 stacks by colour.
-
-<!-- ===== END skill/references/methods_definitions.md ===== -->
-
----
-
-<!-- ===== BEGIN skill/references/db_descriptions.md ===== -->
-
-# Database descriptions
-
-Describe a database only if it appears below under USED. The count for the abstract is fixed in
-section 1 of `fact_sheet.md`; do not recount it yourself. One or two sentences each, adapted to what
-was actually extracted (retrieval dates in `provenance_log.csv`).
-
-An earlier version of this file was one flat list in which CTD and AOP-Wiki each appeared twice, with a
-short generic line and a long specific one, and readers reported it as a contradiction. The three
-headings below exist so that each resource appears exactly once, under the status it actually has.
 
 
 ---

@@ -3,6 +3,9 @@
 ## Identifiers
 - Compounds are identified by INCB IDS code (when available) and PubChem CID (`data/compounds.csv`).
   Compounds with `cid_status` other than `confirmed` are excluded from scoring and listed as ambiguous/unmatched.
+  State the COST of that rule, not just the rule: in the final pool it cost nothing - all 49 scored compounds
+  resolve to exactly one CID (`data/compounds_final.csv`, 49 rows, 49 distinct CIDs, none missing). Written
+  without the cost it reads to a marker as an unsolved problem that was left in the report.
 - Genes/proteins are compared by upper-cased official symbol. Entities from other species are compared by symbol only
   and flagged in `species`; this is an approximation and a stated limitation.
 
@@ -42,6 +45,7 @@ Enzyme data: `substrate_of` from ClinPGx (CPIC/DPWG guideline, drug-label annota
 Combination rule: score_base = 0.571 x target + 0.429 x pathway (weights 0.4 : 0.3 renormalised over the two layers that exist for every pair). If M > 0: score = 0.7 x score_base + 0.3 x M, otherwise score = score_base.
 Reason: enzyme data are incomplete (illicit compounds and pesticides are mostly absent from ClinPGx), so a missing mechanism means "no data" and never lowers a pair. `score_noenzyme` (= score_base) is kept as an independent validation score because the enzyme data and the answer key are both label-based (circular).
 Two runs are always made: all genes, and "no-hub" (entities present in >= 25% of compounds removed). A pair is *robust* if it is in the top 100 of both.
+Where the 100 comes from, which the report must give once: it is a rank-stability test, not a significance test. The question is whether a pair survives deleting the promiscuous entities, so the cut-off was fixed before any pair was looked at; 100 is about the top 9% of the 1128 pairs and the same order as the 77 pairs passing FDR < 0.05 in the no-hub run, which keeps it from swallowing the significant set or cutting inside it. It is author-chosen, is listed as such in Limitations, and no sensitivity analysis over the cut-off was run. A threshold given with no reason reads as arbitrary even when it is not.
 Weights are a modelling choice, not fitted. The score ranks candidates; it does not estimate effect size or direction.
 Primary analysis uses human genes only; `--species hmr` adds mouse and rat genes collapsed to human symbols (sensitivity analysis).
 

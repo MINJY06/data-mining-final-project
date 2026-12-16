@@ -113,6 +113,21 @@ def main(path):
                         set(re.findall(r'PMID[: ]*(\d{6,9})', _refs)))
         checks.append(("every PMID cited is in the references", not orphan,
                        "all listed" if not orphan else f"missing from References: {orphan}"))
+        # 3e. say it once (report_spec.md 'Say it once'): a statement repeated in every
+        # section reads as padding, and this project is marked on keeping the report short.
+        _prose = re.sub(r'^!\[.*?\]\(.*?\)\s*$', '', _body, flags=re.M)   # drop figure captions
+        _prose = re.sub(r'^\**Table \d+\..*$', '', _prose, flags=re.M)    # drop table captions
+        for _label, _pat, _cap in (
+                ("the 'top 100' definition", r'top 100', 2),
+                ("the hypothesis caveat", r'computational hypothes\w*', 3)):
+            _n = len(re.findall(_pat, _prose, re.I))
+            checks.append((f"{_label} is not repeated", _n <= _cap,
+                           f"{_n}x" if _n <= _cap else
+                           f"{_n}x in the body - report_spec.md allows {_cap}"))
+        # 3f. access dates and URL maintenance belong to the reference list only.
+        _dates = re.findall(r'accessed \d{4}|accessed \d{1,2} \w+|re-cited \(', _prose, re.I)
+        checks.append(("no access date in the body", not _dates,
+                       "none" if not _dates else f"{_dates[:3]} - the reference list carries these"))
 
     # 4. every frozen pair, and every caveat the freeze attached, is written up
     try:

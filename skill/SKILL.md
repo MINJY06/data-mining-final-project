@@ -117,6 +117,17 @@ Two real Solar Pro 4 runs of this bundle wrote correct reports of **7,900** and 
 1. **Count the body words** (tables, captions and the reference list do not count). Over 3,500, cut until it is under. Cut from Results first, then Linking method: those are where a long run puts the excess. Do NOT cut a figure, a table, a caveat, the disclaimer or a frozen number to make room - cut sentences that restate what a table already shows.
 2. **Tick off the eight figure files one by one** - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution. figS1 is the one that gets dropped; a real run dropped it. Each one carries its NUMBER in the caption.
 3. **Check that every table is referred to in the body**, Table 3 included. A real run printed Table 3 and never mentioned it.
+4. **Search the draft for `hypothes`, `robust`, `top 12` and `four rules`.** Each of those belongs in the one or two
+   places the `Say it once` table of `report_spec.md` names. A real run stated "these are computational hypotheses,
+   not validated interactions" in the Abstract, the Introduction, a table caption, Limitations AND the Conclusion -
+   five times, about 60 wasted words, and it makes the report read like boilerplate rather than like a result. Keep
+   the FIRST mention, which is the one that was explaining something, plus the mandatory disclaimer, and cut the rest.
+5. **Every cut-off you state needs its reason in the same sentence** - the top 100 and the top 12 both have one in
+   `methods_definitions.md` and in our working notes, section 14. A reader who meets a bare "the top 12 pairs" asks
+   why 12, and a number with no answer to that reads as a cherry-pick.
+6. **No access date, dead URL or re-citation in the body.** The reference list carries all of them. A real run spent
+   a Limitations sentence saying which URLs were replaced and when; that belongs in the reference list and the
+   working notes, nowhere else.
 
 ```
 
