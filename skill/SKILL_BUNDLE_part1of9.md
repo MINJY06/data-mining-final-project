@@ -67,7 +67,7 @@ guess returns 404 with no fallback.
 
 ## Give this your full reasoning budget
 
-This is a long task: nine parts of instructions, six frozen pairs, five figures with fixed captions,
+This is a long task: nine parts of instructions, six frozen pairs, EIGHT figures with fixed captions,
 four tables to rebuild and about twenty numbers that must be copied EXACTLY. Work that is done at low
 effort loses the back half of the instructions and starts paraphrasing numbers instead of copying them.
 If you can raise your own reasoning or thinking effort, raise it now, before you read further. If that
