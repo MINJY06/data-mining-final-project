@@ -423,7 +423,11 @@ choosing medication.
 ## Mandatory disclaimer (put in Limitations, verbatim or very close)
 "These results are computational hypotheses derived from public databases. They do not establish clinical
 effects, are not validated antidotes or therapies, and must not be used for medical decisions or for responding
-to poisoning."
+to poisoning. No combination or dose was searched, ranked or reported for its capacity to increase toxicity: "stronger" here means a larger predicted overlap of molecular targets, nothing more."
+
+The last sentence matters because the project ranks pairs by how STRONGLY they may interact, and a
+reader who meets that ranking cold can read it as a search for more toxic combinations. Say what the
+ranking is and is not. Do not drop this sentence to save words.
 
 ## Allowed sources
 Peer-reviewed papers; official institutions (FDA, EMA, OECD, NIH/NLM/NCBI, EMBL-EBI, INCB, WHO); the databases

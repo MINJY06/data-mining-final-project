@@ -182,13 +182,13 @@ Table 3. Compounds with a CPIC/DPWG guideline or drug-label annotation.
 
 **ID-mapping ambiguity.** Compounds with a PubChem CID status other than `confirmed` were excluded rather than guessed.
 
-**Absence of experimental validation.** All results are computational hypotheses from public databases. They do not establish clinical effects.
+**Absence of experimental validation.** No pair was tested in cells, animals or people.
 
 **DB coverage bias.** CTD curation depends on how much each chemical has been studied, so well-studied compounds (cocaine, clozapine, deltamethrin) get more genes than rarely studied ones. ChEMBL holds no curated mechanism row for LSD, psilocin, phencyclidine, or mianserin.
 
 **Author-chosen thresholds.** Every threshold (gene count 10/5, structure-cut 0.7/0.8, potency 10 uM, FDR 0.05, evidence weights 1.0/0.6/0.3, score weights 0.4/0.3/0.3) is our choice.
 
-**Unverified reference list.** Sources for the 60-pair answer key were searched and graded, but full texts of PubMed-only references were not read (abstract level). Two stored URLs were dead (the 2016 FDA Drug Safety Communication, HTTP 404, marked ARCHIVED; the FDA CYP2D6 page, HTTP 404); live replacements are cited with access date 2026-12-14. All six QT pairs had cited the methadone label, which names neither drug in three of them; each was re-cited (2026-12-15) from a label carrying the pair-relevant sentence. No US chlorpromazine label states a QT risk. The FDA 2016 action covers US-marketed products, but dextropropoxyphene was withdrawn in the US and nordazepam is not US-marketed, so two compounds fall outside the cited document. The WHO piperonyl-butoxide document (8 June 2021) never writes 'cytochrome P450'; it says 'oxidative and esterase-based metabolism' and is about insecticidal action plus human exposure to treated nets, so the 'CYP inhibition' wording is an interpretation, and these 7 pairs stay secondary-only.
+**Unverified reference list.** The 60-pair answer key was graded, but PubMed-only references were read at abstract level. Two stored URLs were dead (the 2016 FDA Drug Safety Communication and the FDA CYP2D6 page); live replacements are cited, accessed 2026-12-14. All six QT pairs had cited the methadone label, which names neither drug in three of them; each was re-cited (2026-12-15) from the most relevant label, read in full, and the three haloperidol pairs stay class-level because no label names both drugs. No US chlorpromazine label states a QT risk. Dextropropoxyphene was withdrawn in the US and nordazepam is not US-marketed, so two compounds fall outside the FDA 2016 action. The WHO piperonyl-butoxide document (8 June 2021) never writes 'cytochrome P450' but 'oxidative and esterase-based metabolism', so the 'CYP inhibition' wording is our interpretation and those 7 pairs stay secondary-only.
 
 **Pharmacodynamic pairs not detected.** The score asks only 'do these two compounds act on the same gene?'. An opioid and a benzodiazepine share no gene, so additive respiratory depression is invisible (sedation pairs AUROC 0.37 with the main score, 0.41 with the independent score). Only a human-curated pharmacological class layer reaches AUROC 0.98 on those same pairs, and that layer is partly circular and specific to one blind spot. It is reported separately and never merged into the pair score.
 
@@ -196,7 +196,7 @@ Table 3. Compounds with a CPIC/DPWG guideline or drug-label annotation.
 
 **Negative results.** The pathway layer yielded shared pathways that are generic CNS terms and did not improve pharmacodynamic pairs. The GEO disease-gene overlap was a null result at the pair level. Cheng, Kovacs, and Barabasi (2019, Nat Commun 10:1197) report that shared targets do not predict therapeutic drug combinations.
 
-**Mandatory disclaimer.** These results are computational hypotheses derived from public databases. They do not establish clinical effects, are not validated antidotes or therapies, and must not be used for medical decisions or for responding to poisoning.
+**Mandatory disclaimer.** These results are computational hypotheses derived from public databases. They do not establish clinical effects, are not validated antidotes or therapies, and must not be used for medical decisions or for responding to poisoning. No combination or dose was searched, ranked or reported for its capacity to increase toxicity: "stronger" here means a larger predicted overlap of molecular targets, nothing more.
 
 ## Conclusion
 

@@ -69,6 +69,31 @@ def main(path):
     checks.append(("no table called 'Table PGx'", "Table PGx" not in text,
                    "numbered" if "Table PGx" not in text else "caption it 'Table 3.' instead"))
 
+    # 3c. safety and sources. safety_and_sources.md lists wording that must not appear and a
+    # disclaimer that must; nothing checked either, so a slip would have reached the professor.
+    disc = re.search(r'computational hypotheses', text, re.I)
+    checks.append(("mandatory disclaimer present", bool(disc),
+                   "present" if disc else "no 'computational hypotheses' sentence"))
+    for phrase in ('must not be used', 'antidote'):
+        ok = phrase in text.lower()
+        checks.append((f"disclaimer says '{phrase}'", ok, "present" if ok else "missing"))
+    # banned wording. 'safe' and 'antidote' are banned as CLAIMS, so look for the claim shapes
+    # rather than the bare word - the disclaimer itself has to say 'not validated antidotes'.
+    banned = ('proves', 'dangerous mixture', 'recommended combination', 'we recommend',
+              'is safe', 'are safe', 'proven interaction', 'as an antidote')
+    for w in banned:
+        n = len(re.findall(rf'\b{re.escape(w)}\b', text, re.I))
+        checks.append((f"banned wording absent: '{w}'", n == 0,
+                       "absent" if n == 0 else f"appears {n}x - safety_and_sources.md forbids it"))
+    # every PMID cited in the body must be in the reference list
+    _ri = text.find('## References')
+    if _ri > 0:
+        _body, _refs = text[:_ri], text[_ri:]
+        orphan = sorted(set(re.findall(r'PMID[: ]*(\d{6,9})', _body)) -
+                        set(re.findall(r'PMID[: ]*(\d{6,9})', _refs)))
+        checks.append(("every PMID cited is in the references", not orphan,
+                       "all listed" if not orphan else f"missing from References: {orphan}"))
+
     # 4. every frozen pair, and every caveat the freeze attached, is written up
     try:
         import pandas as pd
