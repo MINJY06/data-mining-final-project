@@ -122,7 +122,11 @@ def main() -> None:
             title_done = True
         elif ln.startswith("## "):
             h = ln[3:].strip()
-            in_refs = h.lower().startswith("reference")
+            # A writer that numbers its sections writes "## 8. References". Matching the
+            # bare word missed it, so the whole reference list counted as body words -
+            # 634 of them, enough to print a false "over the limit" warning on a report
+            # that was comfortably under it. Strip any leading number first.
+            in_refs = re.match(r"^\d*\.?\s*reference", h, re.I) is not None
             doc.add_heading(h, level=1)
         elif ln.startswith("### "):
             doc.add_heading(ln[4:].strip(), level=2)
@@ -134,7 +138,7 @@ def main() -> None:
         else:
             p = doc.add_paragraph()
             add_runs(p, ln.strip())
-            if not (in_refs or re.match(r"^(Table|Figure) \d+\.", ln.strip())):
+            if not (in_refs or re.match(r"^\**(Table|Figure|Fig\.) S?\d+\.", ln.strip())):
                 words += len(ln.split())
         i += 1
 

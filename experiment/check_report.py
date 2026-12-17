@@ -170,13 +170,16 @@ def main(path):
     words, in_refs = 0, False
     for ln in text.split("\n"):
         t = ln.strip()
-        if t.startswith("## References"):
+        # Same numbering trap as the References anchor above: a writer that numbers its
+        # sections writes "## 8. References", and the whole reference list was then
+        # counted as body words - 634 of them, enough to fail a report that passed.
+        if re.match(r"^#{1,3}\s*(?:\d+\.?\s*)?References\s*$", t, re.I):
             in_refs = True
         # same exclusions as build_report.py: references, headings, images,
         # table rows and the "Table N." / "Figure N." caption lines
         if in_refs or not t or t.startswith(("#", "!", "|", ">")):
             continue
-        if re.match(r"^(Table|Figure) \d+\.", t):
+        if re.match(r"^\**(Table|Figure|Fig\.) S?\d+\.", t):
             continue
         words += len(t.split())
     checks.append((f"body under {LIMIT} words", words <= LIMIT, f"{words} words"))
