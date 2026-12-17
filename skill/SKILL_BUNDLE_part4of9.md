@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 4 OF 10
+# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 4 OF 9
 
-This is part 4 of 10. The instructions are incomplete until all 10 parts arrive.
+This is part 4 of 9. The instructions are incomplete until all 9 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 4 OF 10 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 4 OF 9 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 9 parts now and write only once you have all 10.
+other 8 parts now and write only once you have all 9.
 
 ---
 
@@ -122,6 +122,8 @@ Do not cite anything that is not in this list or in a provided file.
 Every number below comes from a file in data/ or experiment/results/. Quote only these numbers.
 
 ## 1. Layer status
+
+**Compounds selected vs scored** (say BOTH in the report, with the reason). Selected into the final pool: **49**. Actually scored: **48**, giving C(48,2) = **1128** pairs. The difference is cyphenothrin (F043): it entered the pool on its mouse/rat gene count, has no human target gene, and the primary analysis is human-only. So N in the IDF formula is 48, not 49. A report that writes "1128 pairs from 49 compounds" with no explanation invites the reader to compute C(49,2) = 1176 and conclude the scores are wrong.
 
 **Database count for the abstract** (report_spec section 1 asks for a count, so it is fixed here rather than left to the writer). Distinct public sources actually USED - INCB, WHO ATC, PubChem (compound records, BioAssay and MeSH pharmacological classification), NCBI Gene, ChEMBL, STRING, ClinPGx, CTD, GEO, PubMed, FDA/DailyMed labels, WHO documents: **12**. Queried but NOT used in any result: openFDA FAERS and AOP-Wiki - 2, both reported as negative results. Use 12 in the abstract and name the two rejected ones in Limitations.
 
@@ -282,5 +284,5 @@ Interpretation: shared-gene evidence (and the enzyme layer) separates metabolic 
 
 ---
 
-END OF PART 4 OF 10. This part may stop in the middle of a file or a table; that is how it
-was split, not damage. Continue with part 5 of 10.
+END OF PART 4 OF 9. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 5 of 9.

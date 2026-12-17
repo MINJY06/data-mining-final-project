@@ -1,12 +1,12 @@
-# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 7 OF 10
+# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 7 OF 9
 
-This is part 7 of 10. The instructions are incomplete until all 10 parts arrive.
+This is part 7 of 9. The instructions are incomplete until all 9 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 7 OF 10 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 7 OF 9 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 9 parts now and write only once you have all 10.
+other 8 parts now and write only once you have all 9.
 
 ---
 
@@ -23,7 +23,7 @@ other 9 parts now and write only once you have all 10.
 **Caption:** Answer-key test. Each dot is a documented interacting pair (60 pairs; filled dot = official source found, hollow = weak or no source); its position is where our score ranks it among all 1128 pairs (100% = highest). Blue = metabolic, orange = pharmacodynamic.
 
 **How to read:** Dots to the right of the dashed line (50%) mean our score ranked the known pair higher than a random pair; dots stacked at about 10% are pairs that share no gene at all.
-**Take-away:** Using the score WITHOUT the enzyme layer (an independent test), pairs whose drugs share targets or enzymes rank high (serotonergic, MAOI and QT pairs: AUROC 0.76; metabolic pairs with official sources and no piperonyl butoxide: AUROC 0.80, n=7), while additive-sedation pairs (opioid or barbiturate + benzodiazepine) rank at or below chance (AUROC 0.41) because the two drugs act on different receptors. Adding the enzyme layer (drug-label-based, so partly circular with the answer key) raises these to 0.92 and 0.86. The score finds shared-target and metabolic overlap, not every interaction; the sedation result is a built-in blind spot, and the metabolic result rests on few pairs. That blind spot is repaired, outside the score, by the pharmacological class layer of section 16: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the same sedation pairs. State both numbers together, with the circularity caveat.
+**Take-away:** Using the score WITHOUT the enzyme layer (an independent test): serotonergic, MAOI and QT pairs AUROC 0.76 (n=18); metabolic pairs with official sources and no piperonyl butoxide AUROC 0.80 (n=7, p=0.0027); additive-sedation pairs (opioid or barbiturate + benzodiazepine) AUROC 0.41 (n=28), at or below chance because the two drugs act on different receptors. Adding the enzyme layer (drug-label-based, so partly circular with the answer key) lifts those SAME two subsets to 0.86 (serotonergic/MAOI/QT) and 0.92 (metabolic) - in that order. ALWAYS print the subset and its n beside an AUROC. The all-pairs figures are different numbers: all 14 metabolic pairs give 0.86 on the no-enzyme score, against 0.80 for the 7 with official sources. Printed bare, those two read as one number stated twice, and that is exactly how a reviewer read them. The score finds shared-target and metabolic overlap, not every interaction; the sedation result is a built-in blind spot, and the metabolic result rests on few pairs. That blind spot is repaired, outside the score, by the pharmacological class layer of section 16: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the same sedation pairs. State both numbers together, with the circularity caveat.
 
 ## Fig. 6  `figures/fig6_pgx_matrix.png`  (section: Results 5.5 individual differences)
 
@@ -120,104 +120,39 @@ supports it and at what level. Do NOT reproduce this list in the body.
 
 | compound | gene | strongest ClinPGx evidence | type |
 |---|---|---|---|
-| GHB | ALDH5A1 | drug label | PGx testing not specified in the label |
-| alprazolam | CYP3A4 | clinical annotation, level 3 | Toxicity |
-| amphetamine | DRD2 | clinical annotation, level 3 | Other |
-| amphetamine | OPRM1 | clinical annotation, level 3 | Efficacy |
 | aripiprazole | CYP2D6 | guideline (DPWG) | DPWG |
-| aripiprazole | CYP3A4 | drug label | PGx testing not specified in the label |
-| aripiprazole | DRD2 | clinical annotation, level 3 | Efficacy |
-| aripiprazole | ABCB1 | clinical annotation, level 3 | Metabolism/PK |
-| carisoprodol | CYP2C19 | drug label | PGx testing not specified in the label |
 | citalopram | CYP2C19 | guideline (DPWG) | DPWG |
 | citalopram | CYP2D6 | guideline (DPWG) | DPWG |
 | citalopram | SLC6A4 | guideline (CPIC) | CPIC |
 | citalopram | HTR2A | guideline (CPIC) | CPIC |
-| citalopram | ABCB1 | clinical annotation, level 3 | Efficacy |
-| citalopram | HTR1B | clinical annotation, level 3 | Toxicity |
 | clozapine | ACKR1 | guideline (CERSI) | CERSI |
 | clozapine | CYP1A2 | guideline (DPWG) | DPWG |
 | clozapine | CYP2D6 | guideline (DPWG) | DPWG |
-| clozapine | HTR3A | clinical annotation, level 3 | Efficacy |
-| clozapine | DRD3 | clinical annotation, level 3 | Efficacy |
-| clozapine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| clozapine | HTR2C | clinical annotation, level 3 | Toxicity |
-| clozapine | DRD2 | clinical annotation, level 3 | Toxicity |
-| clozapine | COMT | clinical annotation, level 3 | Efficacy |
-| clozapine | DRD1 | clinical annotation, level 3 | Efficacy |
-| clozapine | HLA-DRB3 | clinical annotation, level 3 | Toxicity |
-| clozapine | HTR1A | clinical annotation, level 3 | Efficacy |
-| clozapine | HLA-DRB1 | clinical annotation, level 3 | Toxicity |
-| clozapine | UGT1A1 | clinical annotation, level 3 | Metabolism/PK |
-| clozapine | SLC6A3 | clinical annotation, level 3 | Efficacy |
-| cocaine | OPRM1 | clinical annotation, level 3 | Toxicity |
-| cocaine | DRD2 | clinical annotation, level 3 | Other |
 | codeine | CYP2D6 | guideline (CPIC) | CPIC |
 | codeine | COMT | guideline (CPIC) | CPIC |
 | codeine | OPRM1 | guideline (CPIC) | CPIC |
-| codeine | ABCB1 | clinical annotation, level 3 | Toxicity |
-| codeine | UGT2B7 | clinical annotation, level 3 | Dosage |
-| diazepam | CYP2C19 | clinical annotation, level 3 | Metabolism/PK |
 | fentanyl | COMT | guideline (CPIC) | CPIC |
 | fentanyl | OPRM1 | guideline (CPIC) | CPIC |
-| fentanyl | CYP3A4 | clinical annotation, level 2A | Dosage |
-| fentanyl | CYP2D6 | clinical annotation, level 3 | Dosage |
-| fentanyl | ABCB1 | clinical annotation, level 3 | Dosage; Efficacy |
-| fentanyl | CYP3A5 | clinical annotation, level 3 | Toxicity |
-| fentanyl | UGT2B7 | clinical annotation, level 3 | Efficacy |
 | fluoxetine | HTR2A | guideline (CPIC) | CPIC |
 | fluoxetine | CYP2D6 | guideline (DPWG) | DPWG |
 | fluoxetine | SLC6A4 | guideline (CPIC) | CPIC |
-| fluoxetine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| fluoxetine | HTR1A | clinical annotation, level 3 | Efficacy |
-| fluoxetine | HTR1B | clinical annotation, level 3 | Efficacy |
 | fluvoxamine | CYP2D6 | guideline (DPWG) | DPWG |
 | fluvoxamine | HTR2A | guideline (CPIC) | CPIC |
 | fluvoxamine | SLC6A4 | guideline (CPIC) | CPIC |
 | fluvoxamine | CYP2C19 | guideline (DPWG) | DPWG |
-| fluvoxamine | HTR1A | clinical annotation, level 3 | Efficacy |
-| fluvoxamine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| fluvoxamine | COMT | clinical annotation, level 3 | Efficacy |
 | haloperidol | CYP2D6 | guideline (DPWG) | DPWG |
-| haloperidol | ABCB5 | clinical annotation, level 3 | Toxicity |
-| haloperidol | COMT | clinical annotation, level 3 | Toxicity |
-| haloperidol | SLC6A5 | clinical annotation, level 3 | Toxicity |
-| mdma | SLC6A2 | clinical annotation, level 3 | Other |
-| mdma | CYP2C19 | clinical annotation, level 3 | Toxicity |
-| mdma | CYP2B6 | clinical annotation, level 3 | Metabolism/PK |
 | methadone | OPRM1 | guideline (CPIC) | CPIC |
 | methadone | CYP2B6 | guideline (CPIC) | CPIC |
 | methadone | CYP2D6 | guideline (CPIC) | CPIC |
 | methadone | COMT | guideline (CPIC) | CPIC |
-| methadone | DRD2 | clinical annotation, level 3 | Dosage |
-| methadone | ABCB1 | clinical annotation, level 3 | Metabolism/PK |
-| methadone | UGT2B7 | clinical annotation, level 3 | Efficacy; Toxicity |
-| methadone | CYP3A4 | clinical annotation, level 3 | Toxicity |
-| methadone | SLC6A4 | clinical annotation, level 3 | Efficacy |
-| methadone | CYP2A7P1 | clinical annotation, level 3 | Toxicity |
-| methadone | DRD1 | clinical annotation, level 3 | Dosage |
-| mianserin | CYP2D6 | clinical annotation, level 3 | Metabolism/PK |
-| oxazepam | UGT2B15 | clinical annotation, level 3 | Metabolism/PK |
 | paroxetine | HTR2A | guideline (CPIC) | CPIC |
 | paroxetine | SLC6A4 | guideline (CPIC) | CPIC |
 | paroxetine | CYP2D6 | guideline (CPIC) | CPIC |
-| paroxetine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| paroxetine | HTR1A | clinical annotation, level 3 | Efficacy |
-| paroxetine | CYP1A2 | clinical annotation, level 3 | Efficacy |
-| paroxetine | DRD3 | clinical annotation, level 3 | Efficacy |
-| paroxetine | HTR1B | clinical annotation, level 3 | Other |
-| paroxetine | HTR7 | clinical annotation, level 3 | Efficacy |
-| paroxetine | COMT | clinical annotation, level 3 | Efficacy |
-| phenobarbital | CYP1A1 | clinical annotation, level 3 | Efficacy |
-| phenobarbital | ABCB1 | clinical annotation, level 3 | Efficacy |
-| phenobarbital | HLA-B | clinical annotation, level 3 | Toxicity |
 | sertraline | HTR2A | guideline (CPIC) | CPIC |
 | sertraline | SLC6A4 | guideline (CPIC) | CPIC |
 | sertraline | CYP2C19 | guideline (CPIC) | CPIC |
 | sertraline | CYP2B6 | guideline (CPIC) | CPIC |
 | sertraline | CYP2D6 | guideline (DPWG) | DPWG |
-| sertraline | ABCB1 | clinical annotation, level 3 | Efficacy |
-| sertraline | HTR1A | clinical annotation, level 3 | Efficacy |
 
 <!-- ===== END skill/sources/table_pgx.md ===== -->
 
@@ -240,8 +175,32 @@ cocaine + mazindol,none,none found,"No human interaction study was located for t
 
 ---
 
+<!-- ===== BEGIN skill/sources/known_interactions.csv ===== -->
+
+﻿name_a,name_b,category,mechanism,source_to_verify,verification_status,source_url,source_note,verified_on,source_type,source_species,primary_pmid,primary_citation,decision_note,reviewed_on
+codeine,diazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+codeine,alprazolam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+codeine,oxazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+codeine,nordazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+dextropropoxyphene,diazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+dextropropoxyphene,alprazolam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+dextropropoxyphene,oxazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+dextropropoxyphene,nordazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+fentanyl,diazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+fentanyl,alprazolam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,primary pair-specific but different endpoint,non-human (rhesus monkey),36153004,"Berro LF, Zamarripa CA, Rowlett JK. Self-administration of fentanyl-alprazolam combinations by rhesus monkeys responding under a progressive-ratio schedule. J Pharmacol Exp Ther. 2022;383(3):199-207.",A study of this exact combination exists but measures reinforcing effects rather than respiratory depression; the respiratory-depression claim still rests on the FDA 2016 class warning. Status left at class-level.,2026-12-14
+fentanyl,oxazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+fentanyl,nordazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+levorphanol,diazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+levorphanol,alprazolam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+levorphanol,oxazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+levorphanol,nordazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+methadone,diazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+methadone,alprazolam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+methadone,oxazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+methadone,nordazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+pethidine,diazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
 
 ---
 
-END OF PART 7 OF 10. This part may stop in the middle of a file or a table; that is how it
-was split, not damage. Continue with part 8 of 10.
+END OF PART 7 OF 9. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 8 of 9.

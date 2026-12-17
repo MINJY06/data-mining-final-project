@@ -207,15 +207,16 @@ The final pairs are now FROZEN (our working notes, section 15, `skill/findings/f
 
 ## Document format - the page target means nothing without this
 
-3,500 words is 8 pages at 10 pt and 25 pages at 14 pt double-spaced. The 20-page limit is therefore a
+3,500 words is about 14 pages at 11 pt single-spaced and 25 pages at 14 pt double-spaced. The 20-page limit is therefore a
 limit on the FORMAT as much as on the writing. `build_report.py` produces exactly this, and anything
 written from this skill by hand or by another model should match it:
 
 | element | setting |
 |---|---|
 | margins | 2 cm, all four sides |
-| body text | Calibri 10 pt, single spacing |
+| body text | Times New Roman 11 pt, single spacing |
 | figure captions | 9 pt |
+| headings | left at the Word theme styles, blue - a deliberate choice, not an oversight |
 | table cells | 8 pt, 'Table Grid' borders, header row bold |
 | figure width | fit to the text column, never wider |
 | page numbers, headers, footers | none |
@@ -241,8 +242,8 @@ These budgets are what the work actually takes - they are the reference report's
 | 1 | Abstract | <= 130 words | question, data sources (count), method in one sentence, number of final pairs, one-line caveat |
 | 2 | Introduction | <= 110 words | why interactions between psychoactive / controlled compounds and neurotoxic or psychiatric adverse effects matter; the question. Do NOT close it by restating the scope or the hypothesis caveat: the Abstract caveat and the mandatory disclaimer already carry both, and a reader who meets the caveat twice in the first half page reads the whole report as boilerplate |
 | 3 | Data sources | <= 390 words + Table 1 + Fig. 1 | each database used and its role (compound list: INCB, WHO ATC, PubChem, NCBI Gene; profiles: ChEMBL, PubChem BioAssay; pathways: STRING), what was extracted, record counts (`table1_coverage.md`), the selection rule (Fig. 1, `project_record.md`) |
-| 4 | Linking method | <= 600 words | identifier mapping (CID, gene symbols), species handling, evidence tiers and weights, STRING expansion if used, thresholds, score formula (copy from `methods_definitions.md`), and the REASON behind each cut-off you state - the top 100 and the top 12 both have one in `methods_definitions.md` and in our working notes, section 14, and a cut-off given without its reason reads as a cherry-pick to a marker |
-| 5 | Results | <= 1,750 words | 5.1 (<= 100 words) overview bar chart (Fig. 2) and the robust cross-class pairs; 5.2 (<= 430 words) final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen; 5.3 (<= 500 words) titled exactly 'One paragraph per final pair' - place Fig. 4 at the top of the section, BEFORE the paragraphs (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 120 words each): shared targets/pathways, mechanism, the direction verdict and whether literature supports or contradicts it, sources, caveat. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 4 prints it under each panel, and the body has no room for it; 5.4 (<= 350 words) validation against documented interactions (Fig. 5, with its caveats) AND the pharmacological class layer (described in our working notes; name the layer in the report, never the notes) - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 (<= 370 words) neuro/psychiatric link and individual variability (only if the data exist - see layer status). 5.5 MUST contain a sentence that refers to Table 3 by name, e.g. 'Table 3 lists the 21 compounds with guideline, label or pharmacogene-family evidence.' Two real runs printed Table 3 and never mentioned it |
+| 4 | Linking method | <= 600 words | identifier mapping (CID, gene symbols), species handling, evidence tiers and weights, STRING expansion if used, thresholds, score formula (copy from `methods_definitions.md`), the fact that 49 compounds were SELECTED but 48 SCORED and why (our working notes give the compound and the reason; without it a reader computes C(49,2) = 1176, finds 1128 in the report and concludes the scores are wrong), and the REASON behind each cut-off you state - the top 100 and the top 12 both have one in `methods_definitions.md` and in our working notes, section 14, and a cut-off given without its reason reads as a cherry-pick to a marker |
+| 5 | Results | <= 1,750 words | 5.1 (<= 100 words) overview bar chart (Fig. 2) and the robust cross-class pairs; 5.2 (<= 430 words) final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen; 5.3 (<= 500 words) titled exactly 'One paragraph per final pair' - place Fig. 4 at the top of the section, BEFORE the paragraphs (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 120 words each): shared targets/pathways, mechanism, the direction verdict and whether literature supports or contradicts it, sources, caveat. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 4 prints it under each panel, and the body has no room for it; 5.4 (<= 350 words) validation against documented interactions (Fig. 5, with its caveats) AND the pharmacological class layer (described in our working notes; name the layer in the report, never the notes) - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and PRINT THE SUBSET AND n BESIDE EVERY AUROC - the validation numbers come from several different subsets (all 14 metabolic pairs, the 7 with official sources, the 18 serotonergic/MAOI/QT pairs, the 28 sedation pairs), and a reviewer who met 0.80 and 0.86 with no subset named read them as one quantity stated twice and back-calculated a p-value that fitted neither, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 (<= 370 words) neuro/psychiatric link and individual variability (only if the data exist - see layer status). 5.5 MUST contain a sentence that refers to Table 3 by name. Keep the count of the PRINTED table separate from the count of the full one, e.g. 'Twenty-three compounds have ClinPGx evidence and 21 pass the guideline, label or pharmacogene-family filter; Table 3 lists the 11 with a dosing guideline.' Never attach the full table's count to the printed table. Two real runs printed Table 3 and never mentioned it |
 | 6 | Limitations and counter-evidence | <= 590 words | species mixing, ID mapping, absence of experimental validation, DB coverage bias, author-chosen thresholds, unverified reference list, PD pairs not detected (Fig. 5) and the fact that only a human-curated class layer recovers them (section 16, with its circularity), every layer whose status in the fact-sheet layer table contains NOT USED, plus the never-collected resources listed at the end of db_descriptions.md, negative results (FAERS, pathways, CTD), counter-evidence (Cheng 2019), the mandatory disclaimer. ONE SENTENCE EACH, the mandatory disclaimer excepted - it is copied in full. The two rejected layers (FAERS, AOP-Wiki) get one sentence each: the reason for the rejection and the single number that carries it, never the whole rejection history - that is what the working notes are for, and a run that told it in full spent 150 words on layers that produced nothing. NEVER restate an access date, a dead URL or a re-citation in the body: the reference list carries every one of them, and a reader who wants a date looks there. A limitation that a rule already CLOSED says so with its cost in the same sentence ("...which cost no compound: all 49 resolve to one CID"), because a risk stated without its outcome reads as a problem left unsolved |
 | 7 | Conclusion | <= 130 words | which pairs, why they are worth follow-up, what would falsify them |
 | 8 | References | - | COPY `reference_list.md` AS IT STANDS. Every entry there was checked against the publisher's record; a reference written from memory is the one error this section cannot survive. Do not add an entry that is not in that file, and do not reword one. Retrieval dates are already in it, taken from `provenance_log.csv` |
@@ -279,7 +280,8 @@ Figures live in `report/figures/` (made by `skill/scripts/make_figures.py`); cap
 - Fig. S2 `figS2_score_distribution.png` supplement: the score over all 1128 pairs, and split by class combination (being in the same class does NOT raise the score: p = 0.52)
 - Table 1 `table1_coverage.md`          database x entity-type counts and number of compounds covered. The file is a bare table: caption it `Table 1. Records extracted per database and entity type.` yourself.
 - Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and literature notes (only after freezing). Copy the table AND the caveat / literature blocks printed under it; the caveat block is mandatory. Its caption is printed at the top of the file.
-- Table 3 `table_pgx.md`              compounds with a dosing guideline (CPIC, DPWG or CERSI) or a drug-label annotation (Results 5.5, bonus item). Caption it `Table 3.`, NOT `Table PGx.` - it is a numbered table like the other two.
+- Table 3 `table_pgx.md`              the 11 compounds with a dosing guideline (CPIC, DPWG or CERSI) (Results 5.5, bonus item). Caption it `Table 3.`, NOT `Table PGx.` - it is a numbered table like the other two.
+  COPY THAT FILE WHOLE and caption it for what it holds: `Table 3. Compounds with a dosing guideline (CPIC, DPWG or CERSI). Drug-label annotations and clinical annotations are in the full 98-row table, `report/tables/table_pgx_full.md`.` Do not promise label annotations in the caption - there are none in these rows. An earlier version printed 33 guideline rows under a caption promising guideline OR label, with a body sentence counting 21 compounds from the full table: three different sets on one page, and a reviewer found it from the PDF alone.
 
 Rules for tables: every table must be referred to by name somewhere in the body ("Table 2 lists ..."), Table 3 included - a table nobody mentions reads as decoration. A table's own rows never count towards the word limit, so put detail THERE and keep the body sentence short.
 
@@ -752,6 +754,8 @@ Every number below comes from a file in data/ or experiment/results/. Quote only
 
 ## 1. Layer status
 
+**Compounds selected vs scored** (say BOTH in the report, with the reason). Selected into the final pool: **49**. Actually scored: **48**, giving C(48,2) = **1128** pairs. The difference is cyphenothrin (F043): it entered the pool on its mouse/rat gene count, has no human target gene, and the primary analysis is human-only. So N in the IDF formula is 48, not 49. A report that writes "1128 pairs from 49 compounds" with no explanation invites the reader to compute C(49,2) = 1176 and conclude the scores are wrong.
+
 **Database count for the abstract** (report_spec section 1 asks for a count, so it is fixed here rather than left to the writer). Distinct public sources actually USED - INCB, WHO ATC, PubChem (compound records, BioAssay and MeSH pharmacological classification), NCBI Gene, ChEMBL, STRING, ClinPGx, CTD, GEO, PubMed, FDA/DailyMed labels, WHO documents: **12**. Queried but NOT used in any result: openFDA FAERS and AOP-Wiki - 2, both reported as negative results. Use 12 in the abstract and name the two rejected ones in Limitations.
 
 | Layer | Status | Note |
@@ -1219,7 +1223,7 @@ The `## Fig. N` HEADER LINE IS A NOTE TO YOU, NOT CAPTION TEXT. Everything in it
 **Caption:** Answer-key test. Each dot is a documented interacting pair (60 pairs; filled dot = official source found, hollow = weak or no source); its position is where our score ranks it among all 1128 pairs (100% = highest). Blue = metabolic, orange = pharmacodynamic.
 
 **How to read:** Dots to the right of the dashed line (50%) mean our score ranked the known pair higher than a random pair; dots stacked at about 10% are pairs that share no gene at all.
-**Take-away:** Using the score WITHOUT the enzyme layer (an independent test), pairs whose drugs share targets or enzymes rank high (serotonergic, MAOI and QT pairs: AUROC 0.76; metabolic pairs with official sources and no piperonyl butoxide: AUROC 0.80, n=7), while additive-sedation pairs (opioid or barbiturate + benzodiazepine) rank at or below chance (AUROC 0.41) because the two drugs act on different receptors. Adding the enzyme layer (drug-label-based, so partly circular with the answer key) raises these to 0.92 and 0.86. The score finds shared-target and metabolic overlap, not every interaction; the sedation result is a built-in blind spot, and the metabolic result rests on few pairs. That blind spot is repaired, outside the score, by the pharmacological class layer of section 16: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the same sedation pairs. State both numbers together, with the circularity caveat.
+**Take-away:** Using the score WITHOUT the enzyme layer (an independent test): serotonergic, MAOI and QT pairs AUROC 0.76 (n=18); metabolic pairs with official sources and no piperonyl butoxide AUROC 0.80 (n=7, p=0.0027); additive-sedation pairs (opioid or barbiturate + benzodiazepine) AUROC 0.41 (n=28), at or below chance because the two drugs act on different receptors. Adding the enzyme layer (drug-label-based, so partly circular with the answer key) lifts those SAME two subsets to 0.86 (serotonergic/MAOI/QT) and 0.92 (metabolic) - in that order. ALWAYS print the subset and its n beside an AUROC. The all-pairs figures are different numbers: all 14 metabolic pairs give 0.86 on the no-enzyme score, against 0.80 for the 7 with official sources. Printed bare, those two read as one number stated twice, and that is exactly how a reviewer read them. The score finds shared-target and metabolic overlap, not every interaction; the sedation result is a built-in blind spot, and the metabolic result rests on few pairs. That blind spot is repaired, outside the score, by the pharmacological class layer of section 16: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the same sedation pairs. State both numbers together, with the circularity caveat.
 
 ## Fig. 6  `figures/fig6_pgx_matrix.png`  (section: Results 5.5 individual differences)
 
@@ -1316,104 +1320,39 @@ supports it and at what level. Do NOT reproduce this list in the body.
 
 | compound | gene | strongest ClinPGx evidence | type |
 |---|---|---|---|
-| GHB | ALDH5A1 | drug label | PGx testing not specified in the label |
-| alprazolam | CYP3A4 | clinical annotation, level 3 | Toxicity |
-| amphetamine | DRD2 | clinical annotation, level 3 | Other |
-| amphetamine | OPRM1 | clinical annotation, level 3 | Efficacy |
 | aripiprazole | CYP2D6 | guideline (DPWG) | DPWG |
-| aripiprazole | CYP3A4 | drug label | PGx testing not specified in the label |
-| aripiprazole | DRD2 | clinical annotation, level 3 | Efficacy |
-| aripiprazole | ABCB1 | clinical annotation, level 3 | Metabolism/PK |
-| carisoprodol | CYP2C19 | drug label | PGx testing not specified in the label |
 | citalopram | CYP2C19 | guideline (DPWG) | DPWG |
 | citalopram | CYP2D6 | guideline (DPWG) | DPWG |
 | citalopram | SLC6A4 | guideline (CPIC) | CPIC |
 | citalopram | HTR2A | guideline (CPIC) | CPIC |
-| citalopram | ABCB1 | clinical annotation, level 3 | Efficacy |
-| citalopram | HTR1B | clinical annotation, level 3 | Toxicity |
 | clozapine | ACKR1 | guideline (CERSI) | CERSI |
 | clozapine | CYP1A2 | guideline (DPWG) | DPWG |
 | clozapine | CYP2D6 | guideline (DPWG) | DPWG |
-| clozapine | HTR3A | clinical annotation, level 3 | Efficacy |
-| clozapine | DRD3 | clinical annotation, level 3 | Efficacy |
-| clozapine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| clozapine | HTR2C | clinical annotation, level 3 | Toxicity |
-| clozapine | DRD2 | clinical annotation, level 3 | Toxicity |
-| clozapine | COMT | clinical annotation, level 3 | Efficacy |
-| clozapine | DRD1 | clinical annotation, level 3 | Efficacy |
-| clozapine | HLA-DRB3 | clinical annotation, level 3 | Toxicity |
-| clozapine | HTR1A | clinical annotation, level 3 | Efficacy |
-| clozapine | HLA-DRB1 | clinical annotation, level 3 | Toxicity |
-| clozapine | UGT1A1 | clinical annotation, level 3 | Metabolism/PK |
-| clozapine | SLC6A3 | clinical annotation, level 3 | Efficacy |
-| cocaine | OPRM1 | clinical annotation, level 3 | Toxicity |
-| cocaine | DRD2 | clinical annotation, level 3 | Other |
 | codeine | CYP2D6 | guideline (CPIC) | CPIC |
 | codeine | COMT | guideline (CPIC) | CPIC |
 | codeine | OPRM1 | guideline (CPIC) | CPIC |
-| codeine | ABCB1 | clinical annotation, level 3 | Toxicity |
-| codeine | UGT2B7 | clinical annotation, level 3 | Dosage |
-| diazepam | CYP2C19 | clinical annotation, level 3 | Metabolism/PK |
 | fentanyl | COMT | guideline (CPIC) | CPIC |
 | fentanyl | OPRM1 | guideline (CPIC) | CPIC |
-| fentanyl | CYP3A4 | clinical annotation, level 2A | Dosage |
-| fentanyl | CYP2D6 | clinical annotation, level 3 | Dosage |
-| fentanyl | ABCB1 | clinical annotation, level 3 | Dosage; Efficacy |
-| fentanyl | CYP3A5 | clinical annotation, level 3 | Toxicity |
-| fentanyl | UGT2B7 | clinical annotation, level 3 | Efficacy |
 | fluoxetine | HTR2A | guideline (CPIC) | CPIC |
 | fluoxetine | CYP2D6 | guideline (DPWG) | DPWG |
 | fluoxetine | SLC6A4 | guideline (CPIC) | CPIC |
-| fluoxetine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| fluoxetine | HTR1A | clinical annotation, level 3 | Efficacy |
-| fluoxetine | HTR1B | clinical annotation, level 3 | Efficacy |
 | fluvoxamine | CYP2D6 | guideline (DPWG) | DPWG |
 | fluvoxamine | HTR2A | guideline (CPIC) | CPIC |
 | fluvoxamine | SLC6A4 | guideline (CPIC) | CPIC |
 | fluvoxamine | CYP2C19 | guideline (DPWG) | DPWG |
-| fluvoxamine | HTR1A | clinical annotation, level 3 | Efficacy |
-| fluvoxamine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| fluvoxamine | COMT | clinical annotation, level 3 | Efficacy |
 | haloperidol | CYP2D6 | guideline (DPWG) | DPWG |
-| haloperidol | ABCB5 | clinical annotation, level 3 | Toxicity |
-| haloperidol | COMT | clinical annotation, level 3 | Toxicity |
-| haloperidol | SLC6A5 | clinical annotation, level 3 | Toxicity |
-| mdma | SLC6A2 | clinical annotation, level 3 | Other |
-| mdma | CYP2C19 | clinical annotation, level 3 | Toxicity |
-| mdma | CYP2B6 | clinical annotation, level 3 | Metabolism/PK |
 | methadone | OPRM1 | guideline (CPIC) | CPIC |
 | methadone | CYP2B6 | guideline (CPIC) | CPIC |
 | methadone | CYP2D6 | guideline (CPIC) | CPIC |
 | methadone | COMT | guideline (CPIC) | CPIC |
-| methadone | DRD2 | clinical annotation, level 3 | Dosage |
-| methadone | ABCB1 | clinical annotation, level 3 | Metabolism/PK |
-| methadone | UGT2B7 | clinical annotation, level 3 | Efficacy; Toxicity |
-| methadone | CYP3A4 | clinical annotation, level 3 | Toxicity |
-| methadone | SLC6A4 | clinical annotation, level 3 | Efficacy |
-| methadone | CYP2A7P1 | clinical annotation, level 3 | Toxicity |
-| methadone | DRD1 | clinical annotation, level 3 | Dosage |
-| mianserin | CYP2D6 | clinical annotation, level 3 | Metabolism/PK |
-| oxazepam | UGT2B15 | clinical annotation, level 3 | Metabolism/PK |
 | paroxetine | HTR2A | guideline (CPIC) | CPIC |
 | paroxetine | SLC6A4 | guideline (CPIC) | CPIC |
 | paroxetine | CYP2D6 | guideline (CPIC) | CPIC |
-| paroxetine | ABCB1 | clinical annotation, level 3 | Efficacy |
-| paroxetine | HTR1A | clinical annotation, level 3 | Efficacy |
-| paroxetine | CYP1A2 | clinical annotation, level 3 | Efficacy |
-| paroxetine | DRD3 | clinical annotation, level 3 | Efficacy |
-| paroxetine | HTR1B | clinical annotation, level 3 | Other |
-| paroxetine | HTR7 | clinical annotation, level 3 | Efficacy |
-| paroxetine | COMT | clinical annotation, level 3 | Efficacy |
-| phenobarbital | CYP1A1 | clinical annotation, level 3 | Efficacy |
-| phenobarbital | ABCB1 | clinical annotation, level 3 | Efficacy |
-| phenobarbital | HLA-B | clinical annotation, level 3 | Toxicity |
 | sertraline | HTR2A | guideline (CPIC) | CPIC |
 | sertraline | SLC6A4 | guideline (CPIC) | CPIC |
 | sertraline | CYP2C19 | guideline (CPIC) | CPIC |
 | sertraline | CYP2B6 | guideline (CPIC) | CPIC |
 | sertraline | CYP2D6 | guideline (DPWG) | DPWG |
-| sertraline | ABCB1 | clinical annotation, level 3 | Efficacy |
-| sertraline | HTR1A | clinical annotation, level 3 | Efficacy |
 
 <!-- ===== END skill/sources/table_pgx.md ===== -->
 

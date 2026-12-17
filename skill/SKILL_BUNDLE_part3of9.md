@@ -1,14 +1,33 @@
-# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 3 OF 10
+# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 3 OF 9
 
-This is part 3 of 10. The instructions are incomplete until all 10 parts arrive.
+This is part 3 of 9. The instructions are incomplete until all 9 parts arrive.
 
-If this text was PASTED to you: reply with exactly `PART 3 OF 10 RECEIVED` and nothing
+If this text was PASTED to you: reply with exactly `PART 3 OF 9 RECEIVED` and nothing
 else, then wait for the next part. Do not write the report, do not summarise, do not comment.
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
-other 9 parts now and write only once you have all 10.
+other 8 parts now and write only once you have all 9.
 
 ---
+
+## Disease linkage (`experiment/04_disease_link.py`)
+For each pair and disease context, we count shared target genes that belong to the disease gene set and report a
+hypergeometric p-value (background = distinct genes in profiles plus disease genes).
+
+## Direction of effect (`experiment/24_pair_direction.py`)
+For each shared target gene of a candidate pair we ask whether each compound ACTIVATES, BLOCKS or is RELEASED BY
+(is a substrate of) that gene product. The third category is not cosmetic: MDMA and the amphetamines are carried by
+a monoamine transporter and reverse it, so a blocker of that transporter stops them instead of adding to them.
+Sources in order: (0) `data/direction_curated.csv`, hand-entered rows that each carry a verbatim quote from a
+document in hand (FDA labels, one PubMed abstract); (1) ChEMBL curated mechanism (`action_type`, queried off both
+the molecule and its parent); (2) PubChem assay mode (agonist-, antagonist- or releaser-named assay in which the
+compound is Active); otherwise `unknown`. Direction is never guessed from the drug class.
+How two directions combine is stated in the script, not inferred: activates+activates, blocks+blocks and
+releases+releases give `same`; activates+blocks and blocks+releases give `opposite`; activates+releases is left
+unresolved, because a releaser and a receptor agonist do not act on the same axis. Annotated only for the top 12
+robust cross-class pairs. Coverage is low and that is itself a result: ChEMBL holds no curated mechanism row for
+LSD, psilocin, phencyclidine or mianserin, and mianserin is an approved phase-4 drug, so the gap is database
+coverage rather than the compounds being illicit.
 
 ## Pharmacological class layer (`experiment/28_pharm_classes.py`, `29_class_layer_eval.py`)
 MeSH pharmacological classes per compound from PubChem PUG-View. Two pair-level variants:
@@ -268,5 +287,5 @@ Two errors were found and fixed on 2026-12-15, both of them descriptions rather 
 
 ---
 
-END OF PART 3 OF 10. This part may stop in the middle of a file or a table; that is how it
-was split, not damage. Continue with part 4 of 10.
+END OF PART 3 OF 9. This part may stop in the middle of a file or a table; that is how it
+was split, not damage. Continue with part 4 of 9.
