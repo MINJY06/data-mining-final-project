@@ -113,12 +113,16 @@ def main():
 # single-file bundle off at about 40,000 characters and silently handed the reader a MODEL
 # SUMMARY of the rest. A part must stay well under that, because the summary is undetectable
 # from inside - it reads like prose and the reader never learns it lost the numbers.
-def write_chunks(text, version, target_kb=21):
+def write_chunks(text, version, target_kb=22):
     # 20 KB gave nine parts until the skill grew and a tenth appeared, which would have changed
     # every fetch URL, the "nine parts" the README and reproduce_report.py both state, and the
-    # part-9 end marker the handshake checks. 21 KB keeps nine, with every part under the 30 KB the builder warns at. The ceiling that matters is the
-    # ~40 KB at which a URL fetcher truncates and silently serves a summary instead; the largest
-    # part stays well under it, and the builder prints every size so this stays visible.
+    # part-9 end marker the handshake checks. 21 KB held nine for a while; it stopped once the
+    # spec grew again, so this is 22. The ceiling that matters is the ~40 KB at which a URL
+    # fetcher truncates and silently serves a summary instead. The 30 KB below is a margin, not
+    # that ceiling: at 22 KB three parts land near 31 KB, which is still a fifth short of 40, and
+    # that is the trade taken rather than renumber every URL for a tenth part of 8 KB. If a part
+    # ever approaches 36 KB, split the bundle instead of raising this again. Every size is
+    # printed on each build so the drift stays visible.
     """Also write the bundle in paste-sized pieces.
 
     A chat box truncates a long paste silently, which is exactly the failure we

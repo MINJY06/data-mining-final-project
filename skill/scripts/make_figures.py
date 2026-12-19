@@ -255,6 +255,23 @@ if (FIND / "final_pairs.csv").exists() and (FIND / "evidence_table.csv").exists(
         fig.tight_layout(); fig.savefig(OUT / "fig3_evidence_breakdown.png", dpi=300); plt.close(fig)
 
         # ---- Table 2
+        # The last column carries the LEVEL of the literature, not a yes/no. Printing
+        # "supports" five times made five unequal pairs look equally backed: one rests on
+        # human studies of the same mechanism, three on a class-level inference from a drug
+        # that was never given, one on an in-vitro animal result, and one on nothing. The
+        # level is already frozen in `literature_level`; only the long form is shortened here.
+        _LIT_SHORT = {
+            "human studies of the same mechanism": "human, same mechanism",
+            "class-level (not these two drugs)": "class-level",
+            "mechanism-level in animal tissue (not this pair in humans)": "animal tissue, mechanism",
+        }
+
+        def _lit_level(rel, lvl):
+            lvl = str(lvl or "").strip()
+            if not lvl or str(rel).strip().lower().startswith("none"):
+                return "none found"
+            return _LIT_SHORT.get(lvl, lvl)
+
         t2 = pd.DataFrame({
             "rank": fp["rank"],
             "pair": lab,
@@ -267,7 +284,9 @@ if (FIND / "final_pairs.csv").exists() and (FIND / "evidence_table.csv").exists(
             "direction verdict": fp["direction_verdict"],
             "shared pharm. class": [s if isinstance(s, str) and s.strip() else "-"
                                     for s in fp.get("shared_pharm_classes", pd.Series([""] * len(fp)))],
-            "literature": fp["literature_relation"],
+            "literature level": [_lit_level(rel, lvl) for rel, lvl in
+                                 zip(fp.get("literature_relation", pd.Series([""] * len(fp))),
+                                     fp.get("literature_level", pd.Series([""] * len(fp))))],
         })
         md = ["", "Table 2. Final compound pairs. All rows are computational hypotheses, not validated",
               "interactions. 'same dir.' / 'opposite' / 'unknown' count the shared target genes whose direction",

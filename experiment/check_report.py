@@ -173,6 +173,27 @@ def main(path):
                        f"{_rows} line(s)" if _rows < 3 else
                        f"{_rows} footnote lines copied into the body - state each in one sentence of your own"))
 
+        # 3h. Table 2's own columns copied back out in front of each 5.3 paragraph. One run
+        # opened all six with "(psychotropic / psychiatric; score 0.53; 16 shared targets,
+        # 36 shared pathways; 0 same, 1 opposite, 15 unknown; ...)" - 150 words of Results
+        # restating the row the reader had just read. Rank, score and verdict are allowed;
+        # the counts are not.
+        _dump = re.findall(r"\(\s*[^)]*\b\d+\s+shared\s+(?:targets|pathways)\b[^)]*\)", _body, re.I)
+        checks.append(("Table 2's counts are not reprinted before the pair paragraphs", len(_dump) < 2,
+                       f"{len(_dump)} paragraph tag(s)" if len(_dump) < 2 else
+                       f"{len(_dump)} paragraphs open by restating the Table 2 row - keep rank, score "
+                       f"and verdict, drop the counts"))
+        # 3i. the verdict words must be defined before the reader meets them in Table 2,
+        # not only in Limitations eleven pages later.
+        _t2 = _body.find("Table 2.")
+        _def = re.search(r"(?:potentiation|attenuation)[^.]{0,200}?not\b[^.]{0,120}?"
+                         r"(?:clinical toxicity|claims? about (?:clinical )?toxicity)", _body, re.I | re.S)
+        checks.append(("the verdict words are defined before Table 2",
+                       bool(_def) and (_t2 < 0 or _def.start() < _t2 + 200),
+                       "defined" if _def else
+                       "'potentiation' / 'attenuation' are used before they are defined - say once, by "
+                       "Table 2, that they describe the direction of shared targets, not clinical toxicity"))
+
     # 4. every frozen pair, and every caveat the freeze attached, is written up
     try:
         import pandas as pd

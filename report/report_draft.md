@@ -78,7 +78,7 @@ Of 1128 scored pairs, 325 had target-overlap FDR < 0.05 (all genes) and 77 with 
 
 The final pairs were frozen by four rules: (1) *robust*; (2) *cross-class* - the two compounds come from different arms; (3) *evidence* - score >= 0.1 and shared entities from at least 2 databases; (4) *direction known* - at least one shared target gene whose direction of effect is established for both compounds. Funnel: 1128 pairs -> 82 robust -> 40 cross-class -> 40 evidence -> 9 direction known -> frozen top 6.
 
-Table 2 lists the six final pairs. Most shared genes have no direction (the 'unknown' column and the grey part of every bar in Figure 3). Bar length is not evidence of potentiation; only the colours say whether a pair is expected to become stronger or weaker.
+'Potentiation', 'attenuation' and 'mixed' below describe the direction in which the two compounds push their shared targets, as read off public data; they are not claims about clinical toxicity. Table 2 lists the six final pairs. Most shared genes have no direction (the 'unknown' column and the grey part of every bar in Figure 3). Bar length is not evidence of potentiation; only the colours say whether a pair is expected to become stronger or weaker.
 
 Table 2. Final compound pairs. All rows are computational hypotheses, not validated interactions. 'same dir.' / 'opposite' / 'unknown' count the shared target genes whose direction of effect could be established for both compounds; 'unknown' is the dominant category and is the main limitation. 'shared pharm. class' is a triviality check: the pairs were required to come from different source arms, but an arm is an administrative label, so a pair that also shares a MeSH pharmacological class is less cross-mechanism than its arms suggest.
 

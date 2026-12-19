@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19i-solar - PART 1 OF 9
+# SKILL BUNDLE - VERSION 2026-12-20a - PART 1 OF 9
 
 This is part 1 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -10,13 +10,13 @@ other 8 parts now and write only once you have all 9.
 
 ---
 
-# SKILL BUNDLE - VERSION 2026-12-19i-solar
+# SKILL BUNDLE - VERSION 2026-12-20a
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-19i-solar`.
+1. State the version: `SKILL VERSION: 2026-12-20a`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -75,9 +75,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-19i-solar
+## SKILL VERSION: 2026-12-20a
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19i-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20a`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -216,8 +216,8 @@ freely - the exception is only a written report or draft.
 4c. **There are exactly THREE pipe tables**, and these are they: Table 1 records per database,
    Table 2 the final pairs, Table 3 the PGx table. Nothing else in the report is written with `|`.
 
-   Table 2's caveats and its literature list are NOT two more tables. They go under Table 2 as a
-   bold label and bullet lines, exactly like this:
+   Table 2's caveats are NOT a fourth table. They go under Table 2 as a bold label and bullet
+   lines, exactly like this:
 
    ```
    **Caveats that must be repeated in the text:**
@@ -229,6 +229,20 @@ freely - the exception is only a written report or draft.
    Two runs got this wrong in opposite directions: one pasted the caveats into the body as prose
    under a `Caveats.` heading (340 words of Results), the other turned them into two extra pipe
    tables. Five tables cost a third run three pages. Bullets under the table are the form.
+
+   **Do NOT print the literature list under Table 2.** It used to go there, and it said each
+   pair's evidence a third time: the LEVEL is already a Table 2 column, and the finding and its
+   PMIDs belong in that pair's paragraph in 5.3. One run spent 274 words of Results saying the
+   ketanserin result twice and the MDMA doses twice. Say each study once, in 5.3.
+
+4d. **A table's numbers are written once, in the table.** The paragraphs in 5.3 may open with a
+   short tag - rank, score and the direction verdict - and nothing more. Do NOT reprint the
+   shared-target count, the shared-pathway count, the database count or the same/opposite/unknown
+   counts: all six are Table 2 columns, the reader has just read them, and one run spent 150 words
+   of Results copying that row back out, six times over, in a parenthesis before each paragraph.
+   The same rule covers the literature: give the finding and the PMID, not the dose, the arm sizes
+   or the trial design, which the reference list and the cited paper already carry. Say in 5.3,
+   once, that the numbers stay in Table 2, then leave them there.
 
 5. Language: English only. Neutral, concise academic style. Call results *candidates* or *hypotheses*; never "proven", "dangerous combination" or "antidote".
 6. No dosage, synthesis, acquisition or use instructions. Include the mandatory disclaimer from `safety_and_sources.md`.
@@ -338,6 +352,7 @@ The final pairs are now FROZEN (our working notes, section 15, `skill/findings/f
 - state the four selection rules (robust, cross-class, evidence, direction known) and the funnel given in section 15;
 - state that the direction of effect is UNKNOWN for most shared genes (the grey part of every Fig. 3 bar). Bar length is not evidence of potentiation;
 - copy the caveat block printed under Table 2. The `mdma + sertraline` row is flagged SUBSTRATE/RELEASER and must never be presented as a dangerous potentiation - its verdict is attenuation and it agrees with three human studies;
+- say which pairs are expected to become STRONGER and which WEAKER. Take the membership from the `direction_verdict` column of `final_pairs.csv` and from the two bullets in fact sheet section 14 - never from memory and never from an older version of this file, because the frozen set changed once when the direction layer was widened. Note that one pair is 'mixed', not weaker, and that the ketanserin evidence supports the 5-HT2A pairs at class level only.
 
 ---
 

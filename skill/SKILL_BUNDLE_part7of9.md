@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19i-solar - PART 7 OF 9
+# SKILL BUNDLE - VERSION 2026-12-20a - PART 7 OF 9
 
 This is part 7 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -9,13 +9,6 @@ If you FETCHED this from a URL: ignore the line above - there is nobody to wait 
 other 8 parts now and write only once you have all 9.
 
 ---
-
-## Fig. 5  `figures/fig5_validation_ranks.png`  (section: Results 5.4 / Limitations)
-
-**Caption:** Answer-key test. Each dot is a documented interacting pair (60 pairs; filled dot = official source found, hollow = weak or no source); its position is where our score ranks it among all 1128 pairs (100% = highest). Blue = metabolic, orange = pharmacodynamic.
-
-**How to read:** Dots to the right of the dashed line (50%) mean our score ranked the known pair higher than a random pair; dots stacked at about 10% are pairs that share no gene at all.
-**Take-away:** Using the score WITHOUT the enzyme layer (an independent test): serotonergic, MAOI and QT pairs AUROC 0.76 (n=18); metabolic pairs with official sources and no piperonyl butoxide AUROC 0.80 (n=7, p=0.0027); additive-sedation pairs (opioid or barbiturate + benzodiazepine) AUROC 0.41 (n=28), at or below chance because the two drugs act on different receptors. Adding the enzyme layer (drug-label-based, so partly circular with the answer key) lifts those SAME two subsets to 0.86 (serotonergic/MAOI/QT) and 0.92 (metabolic) - in that order. ALWAYS print the subset and its n beside an AUROC. The all-pairs figures are different numbers: all 14 metabolic pairs give 0.86 on the no-enzyme score, against 0.80 for the 7 with official sources. Printed bare, those two read as one number stated twice, and that is exactly how a reviewer read them. The score finds shared-target and metabolic overlap, not every interaction; the sedation result is a built-in blind spot, and the metabolic result rests on few pairs. That blind spot is repaired, outside the score, by the pharmacological class layer of section 16: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the same sedation pairs. State both numbers together, with the circularity caveat.
 
 ## Fig. 6  `figures/fig6_pgx_matrix.png`  (section: Results 5.5 individual differences)
 
@@ -70,14 +63,14 @@ main limitation of this analysis. 'shared pharm. class' is a triviality check: t
 required to come from different source arms, but an arm is an administrative label, so a pair
 that also shares a MeSH pharmacological class is less cross-mechanism than its arms suggest.
 
-| rank | pair | classes | score | shared targets | shared pathways | DBs | same dir. | opposite | unknown | direction verdict | shared pharm. class | literature |
+| rank | pair | classes | score | shared targets | shared pathways | DBs | same dir. | opposite | unknown | direction verdict | shared pharm. class | literature level |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | levorphanol + phencyclidine | narcotic / psychotropic | 0.69 | 8 | 49 | 5 | 3 | 0 | 5 | potentiation (hypothesis) | - | supports |
-| 2 | LSD (lysergide) + mianserin | psychotropic / psychiatric | 0.53 | 16 | 36 | 7 | 0 | 1 | 15 | attenuation (hypothesis) | Serotonin Antagonists | supports |
-| 3 | LSD (lysergide) + aripiprazole | psychotropic / psychiatric | 0.50 | 23 | 39 | 7 | 0 | 1 | 22 | attenuation (hypothesis) | - | supports |
-| 4 | psilocin + mianserin | psychotropic / psychiatric | 0.48 | 14 | 34 | 7 | 1 | 4 | 9 | mixed (some targets add, some cancel) | - | supports |
-| 5 | mdma + sertraline | psychotropic / psychiatric | 0.47 | 18 | 35 | 7 | 0 | 3 | 15 | attenuation (hypothesis) | - | supports |
-| 6 | cocaine + mazindol | narcotic / psychotropic | 0.45 | 4 | 9 | 6 | 3 | 0 | 1 | potentiation (hypothesis) | Dopamine Uptake Inhibitors | none |
+| 1 | levorphanol + phencyclidine | narcotic / psychotropic | 0.69 | 8 | 49 | 5 | 3 | 0 | 5 | potentiation (hypothesis) | - | animal tissue, mechanism |
+| 2 | LSD (lysergide) + mianserin | psychotropic / psychiatric | 0.53 | 16 | 36 | 7 | 0 | 1 | 15 | attenuation (hypothesis) | Serotonin Antagonists | class-level |
+| 3 | LSD (lysergide) + aripiprazole | psychotropic / psychiatric | 0.50 | 23 | 39 | 7 | 0 | 1 | 22 | attenuation (hypothesis) | - | class-level |
+| 4 | psilocin + mianserin | psychotropic / psychiatric | 0.48 | 14 | 34 | 7 | 1 | 4 | 9 | mixed (some targets add, some cancel) | - | class-level |
+| 5 | mdma + sertraline | psychotropic / psychiatric | 0.47 | 18 | 35 | 7 | 0 | 3 | 15 | attenuation (hypothesis) | - | human, same mechanism |
+| 6 | cocaine + mazindol | narcotic / psychotropic | 0.45 | 4 | 9 | 6 | 3 | 0 | 1 | potentiation (hypothesis) | Dopamine Uptake Inhibitors | none found |
 
 
 TABLE 2 FOOTNOTES - the rows below are PART OF TABLE 2 and are printed under it already.
@@ -199,6 +192,10 @@ sertraline,phenelzine,PD,serotonin syndrome (SSRI + MAOI),drug labels,verified,h
 paroxetine,phenelzine,PD,serotonin syndrome (SSRI + MAOI),drug labels,verified,https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/011909s036lbl.pdf,"Nardil label: contraindicated with serotonergic agents incl. this drug; serious, sometimes fatal reactions",2026-12-14,,,,,,
 citalopram,phenelzine,PD,serotonin syndrome (SSRI + MAOI),drug labels,verified,https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/011909s036lbl.pdf,"Nardil label: contraindicated with serotonergic agents incl. this drug; serious, sometimes fatal reactions",2026-12-14,,,,,,
 fluvoxamine,phenelzine,PD,serotonin syndrome (SSRI + MAOI),drug labels,class-level,https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/011909s036lbl.pdf,"Nardil label contraindicates serotonergic agents in general; names fluoxetine, paroxetine, sertraline, citalopram but not fluvoxamine",2026-12-14,,,,,,
+pethidine,phenelzine,PD,serotonin syndrome / hypertensive crisis with MAOI,drug labels,verified,https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/005010s055lbl.pdf,Demerol label: contraindicated with MAOIs (boxed warning),2026-12-14,drug label naming both drugs,human (label); supporting animal study,3345281,"US prescribing information for NARDIL (phenelzine sulfate), FDA label 011909s036: concomitant use with meperidine is contraindicated. US prescribing information for DEMEROL (meperidine), FDA label 005010s055: boxed warning on MAOI interactions, contraindicated within 14 days. Supporting animal study: Mackenzie JE, Frank LW. Br J Anaesth. 1988;60(2):216-21.","Both labels were read and both name the other drug: NARDIL contraindicates concomitant meperidine, and the DEMEROL boxed warning states that concomitant MAOI use can result in coma, severe respiratory depression, cyanosis and hypotension. This replaces the earlier note that the pair rested on a rabbit study.",2026-12-14
+mdma,phenelzine,PD,serotonin syndrome / hypertensive crisis with MAOI,drug labels,class-level,,"only MDMA + moclobemide fatal cases (Finland, Australia) found; moclobemide is a reversible MAOI-A, not phenelzine",2026-12-14,class document or class-level study,human,12603236;21570786,"Vuori E, Henry JA, Ojanpera I, Nieminen R, Savolainen T, Wahlsten P, Jantti M. Death following ingestion of MDMA (ecstasy) and moclobemide. Addiction. 2003;98(3):365-8. / Pilgrim JL, Gerostamoulos D, Woodford N, Drummer OH. Serotonin toxicity involving MDMA (ecstasy) and moclobemide. Forensic Sci Int. 2012;215(1-3):184-8.","Fatal serotonin toxicity is documented for MDMA with the MAOI moclobemide, not with phenelzine. Supported at MAOI class level only. Was 'not-found'.",2026-12-14
+amphetamine,phenelzine,PD,serotonin syndrome / hypertensive crisis with MAOI,drug labels,verified,https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/021303s032lbl.pdf,"Adderall XR (mixed amphetamine salts) label: contraindicated with MAOIs, hypertensive crisis; single-ingredient amphetamine label not checked",2026-12-14,primary pair-specific,human,14304064,"Lloyd JT, Walker DR. Death after combined dexamphetamine and phenelzine. Br Med J. 1965;2(5454):168-9.",Fatal case report naming both drugs.,2026-12-14
+mdma,fluoxetine,PD,serotonergic interaction (MDMA + SSRI),literature,verified,https://link.springer.com/content/pdf/10.1007/s00213-006-0576-z.pdf,Tancer & Johanson 2007 (epub 2006) Psychopharmacology: fluoxetine attenuated most positive MDMA effects (n=8),2026-12-14,primary pair-specific,human,17047932,"Tancer M, Johanson CE. The effects of fluoxetine on the subjective and physiological effects of 3,4-methylenedioxymethamphetamine (MDMA) in humans. Psychopharmacology (Berl). 2007;189(4):565-73.","CORRECTION of an earlier decision in this file. The PubMed relevance search did not surface this paper, so the pair was briefly downgraded to class-level. Reading the document stored in the answer key showed it IS a controlled human study of exactly this pair: fluoxetine 20 mg daily attenuated most positive subjective effects of 1.5 mg/kg MDMA and reduced the heart-rate increase, in 8 recreational MDMA users. Restored to verified.",2026-12-14
 
 ---
 
