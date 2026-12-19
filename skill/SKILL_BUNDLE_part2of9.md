@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19d-solar - PART 2 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19e-solar - PART 2 OF 9
 
 This is part 2 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -71,9 +71,22 @@ spent 100-150 words repeating exactly these.
 | that direction was annotated for the top 12 pairs only, with its reason | Linking method | Results 5.2 may call it a ranking cut-off in a clause, never a second explanation |
 | ChEMBL holds no curated mechanism row for LSD, psilocin, phencyclidine or mianserin | Limitations, under DB coverage bias | not again in the Linking method |
 
-Before you call the report done, search your own draft for `hypothes`, `robust`, `top 12` and
-`four rules`. Where one turns up in more sections than its row allows, cut the later ones: the first
-mention is the one that was explaining something.
+Before you call the report done, SEARCH AND COUNT. Not "look over it" - count the hits, because two
+of these are checked mechanically and a run that only glanced at them failed both:
+
+| search the body for | at most | where the last run put the extras |
+|---|---|---|
+| `top 100` | **2** | 4x: Linking method, Results 5.1, Results 5.2, Limitations |
+| `computational hypothes` | **3** | 4x: Abstract, Introduction, Limitations, Conclusion - and the row above forbids the Introduction and the Conclusion by name |
+| `robust` | - | Results re-defined it after Linking method already had |
+| `top 12` | - | - |
+| `four rules` | - | - |
+
+Figure and table captions do NOT count: `![Fig. ...](...)` lines and lines beginning `Table N.` are
+excluded before counting, so a caption may keep its own reminder.
+
+Where one turns up more often than its row allows, cut the LATER ones. The first mention is the one
+that was explaining something; the rest are restating it.
 
 ## Figures and tables (generated, do not redraw)
 

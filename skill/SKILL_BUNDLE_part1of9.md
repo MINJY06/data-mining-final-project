@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19d-solar - PART 1 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19e-solar - PART 1 OF 9
 
 This is part 1 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -10,13 +10,13 @@ other 8 parts now and write only once you have all 9.
 
 ---
 
-# SKILL BUNDLE - VERSION 2026-12-19d-solar
+# SKILL BUNDLE - VERSION 2026-12-19e-solar
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-19d-solar`.
+1. State the version: `SKILL VERSION: 2026-12-19e-solar`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -75,9 +75,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-19d-solar
+## SKILL VERSION: 2026-12-19e-solar
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19d-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19e-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -246,7 +246,7 @@ you are repeating the caveat and literature blocks that Table 2 already prints. 
    Do NOT cut a figure, a table, a caveat, the disclaimer or a frozen number to make room. Do NOT cut the per-database descriptions in Data sources or the score formula and its terms in Linking method: those two are what the work is marked on, and the same run started cutting exactly there. Cut sentences that restate what a table already shows.
 2. **Tick off the eight figure files one by one** - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution. figS1 is the one that gets dropped; a real run dropped it. Each one carries its NUMBER in the caption.
 3. **Check that every table is referred to in the body**, Table 3 included. A real run printed Table 3 and never mentioned it.
-4. **Search the draft for `hypothes`, `robust`, `top 12` and `four rules`.** Each of those belongs in the one or two
+4. **Search the draft and COUNT: `top 100` at most 2x, `computational hypothes` at most 3x** (figure and table captions are excluded from the count), and check `hypothes`, `robust`, `top 12` and `four rules` against the `Say it once` table. Each of those belongs in the one or two
    places the `Say it once` table of `report_spec.md` names. A real run stated "these are computational hypotheses,
    not validated interactions" in the Abstract, the Introduction, a table caption, Limitations AND the Conclusion -
    five times, about 60 wasted words, and it makes the report read like boilerplate rather than like a result. Keep

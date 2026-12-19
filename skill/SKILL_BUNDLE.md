@@ -1,10 +1,10 @@
-# SKILL BUNDLE - VERSION 2026-12-19d-solar
+# SKILL BUNDLE - VERSION 2026-12-19e-solar
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-19d-solar`.
+1. State the version: `SKILL VERSION: 2026-12-19e-solar`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -63,9 +63,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-19d-solar
+## SKILL VERSION: 2026-12-19e-solar
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19d-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19e-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -234,7 +234,7 @@ you are repeating the caveat and literature blocks that Table 2 already prints. 
    Do NOT cut a figure, a table, a caveat, the disclaimer or a frozen number to make room. Do NOT cut the per-database descriptions in Data sources or the score formula and its terms in Linking method: those two are what the work is marked on, and the same run started cutting exactly there. Cut sentences that restate what a table already shows.
 2. **Tick off the eight figure files one by one** - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution. figS1 is the one that gets dropped; a real run dropped it. Each one carries its NUMBER in the caption.
 3. **Check that every table is referred to in the body**, Table 3 included. A real run printed Table 3 and never mentioned it.
-4. **Search the draft for `hypothes`, `robust`, `top 12` and `four rules`.** Each of those belongs in the one or two
+4. **Search the draft and COUNT: `top 100` at most 2x, `computational hypothes` at most 3x** (figure and table captions are excluded from the count), and check `hypothes`, `robust`, `top 12` and `four rules` against the `Say it once` table. Each of those belongs in the one or two
    places the `Say it once` table of `report_spec.md` names. A real run stated "these are computational hypotheses,
    not validated interactions" in the Abstract, the Introduction, a table caption, Limitations AND the Conclusion -
    five times, about 60 wasted words, and it makes the report read like boilerplate rather than like a result. Keep
@@ -345,9 +345,22 @@ spent 100-150 words repeating exactly these.
 | that direction was annotated for the top 12 pairs only, with its reason | Linking method | Results 5.2 may call it a ranking cut-off in a clause, never a second explanation |
 | ChEMBL holds no curated mechanism row for LSD, psilocin, phencyclidine or mianserin | Limitations, under DB coverage bias | not again in the Linking method |
 
-Before you call the report done, search your own draft for `hypothes`, `robust`, `top 12` and
-`four rules`. Where one turns up in more sections than its row allows, cut the later ones: the first
-mention is the one that was explaining something.
+Before you call the report done, SEARCH AND COUNT. Not "look over it" - count the hits, because two
+of these are checked mechanically and a run that only glanced at them failed both:
+
+| search the body for | at most | where the last run put the extras |
+|---|---|---|
+| `top 100` | **2** | 4x: Linking method, Results 5.1, Results 5.2, Limitations |
+| `computational hypothes` | **3** | 4x: Abstract, Introduction, Limitations, Conclusion - and the row above forbids the Introduction and the Conclusion by name |
+| `robust` | - | Results re-defined it after Linking method already had |
+| `top 12` | - | - |
+| `four rules` | - | - |
+
+Figure and table captions do NOT count: `![Fig. ...](...)` lines and lines beginning `Table N.` are
+excluded before counting, so a caption may keep its own reminder.
+
+Where one turns up more often than its row allows, cut the LATER ones. The first mention is the one
+that was explaining something; the rest are restating it.
 
 ## Figures and tables (generated, do not redraw)
 
@@ -1594,6 +1607,6 @@ methadone_spl_camber,3,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=
 
 ---
 
-Bundle complete: 16 files, version 2026-12-19d-solar.
+Bundle complete: 16 files, version 2026-12-19e-solar.
 
 === END OF SKILL BUNDLE ===
