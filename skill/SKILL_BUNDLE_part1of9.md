@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-20c - PART 1 OF 9
+# SKILL BUNDLE - VERSION 2026-12-20d - PART 1 OF 9
 
 This is part 1 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -10,13 +10,13 @@ other 8 parts now and write only once you have all 9.
 
 ---
 
-# SKILL BUNDLE - VERSION 2026-12-20c
+# SKILL BUNDLE - VERSION 2026-12-20d
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-20c`.
+1. State the version: `SKILL VERSION: 2026-12-20d`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -75,9 +75,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-20c
+## SKILL VERSION: 2026-12-20d
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20c`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20d`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -269,7 +269,7 @@ python skill/scripts/make_pair_path_figure.py   # writes report/figures/fig4_pai
 python skill/scripts/build_fact_sheet.py    # writes skill/findings/fact_sheet.md and figure_captions.md
 # write report/report_draft.md following report_spec.md
 python skill/scripts/build_report.py --max-words 4000   # writes report/final_report.docx and warns on length
-python experiment/check_report.py <draft>.md # 66 checks: every figure inserted AND cited, Fig. 4 opening 5.3, every
+python experiment/check_report.py <draft>.md # 69 checks: every figure inserted AND cited, Fig. 4 opening 5.3, every
                                              # frozen pair and caveat present, the exact word count and the exact count
                                              # of each capped phrase. MANDATORY, and the LAST thing you do - see
                                              # 'Before you call the report done, RUN THE CHECKER'. Hand over at 0 failed.
@@ -286,8 +286,11 @@ This bundle points you at its own sections - 'our working notes, section 16', 'f
 python experiment/check_report.py <your draft>.md
 ```
 
-It prints 66 checks with the exact body word count, the exact number of times each capped
-phrase appears, and every figure that is inserted but never cited. Fix what it names, run it
+It prints 69 checks with the exact body word count, the exact number of times each capped
+phrase appears, the word count of 5.2, 5.3 and 5.4 against their own caps, and every figure
+that is inserted but never cited. The three subsection caps are new because a run that was
+204, 139 and 300 words over them still scored 66/66 on the old set and landed on exactly
+4,000 body words: with one ceiling a writer aims at the ceiling. Fix what it names, run it
 again, and hand the report over when it says 0 failed. **This is not optional and it is not
 part of reproducing the work - it is the last step of writing the report.** In most runs you
 clone the repository to read the skill, so in most runs you can run it.

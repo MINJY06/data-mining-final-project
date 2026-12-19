@@ -237,6 +237,32 @@ def main(path):
         words += len(t.split())
     checks.append((f"body under {LIMIT} words", words <= LIMIT, f"{words} words"))
 
+    # 5b. The three Results subsections that actually run away. report_spec.md has capped
+    # every section since the first version, but only the 4,000-word total was ever
+    # measured, so a run could pass with 5.4 at 650 against 350 and sit exactly on 4,000:
+    # one ceiling is a target, eleven are a shape. The three here are the ones a real run
+    # overran by 204, 139 and 300 words while scoring 66/66; the rest were out by under 25
+    # and are left to the spec, because a check per section is a check a writer stops
+    # reading. Counted exactly like the body total above.
+    sec_words, cur = {}, None
+    for ln in text.split("\n"):
+        t_ = ln.strip()
+        m = re.match(r"^#{1,4}\s*(5\.\d)\b", t_)
+        if m:
+            cur = m.group(1); sec_words.setdefault(cur, 0); continue
+        if t_.startswith("#"):
+            cur = None; continue
+        if cur is None or not t_ or t_.startswith(("!", "|", ">")):
+            continue
+        if re.match(r"^\**(Table|Figure|Fig\.) S?\d+\.", t_):
+            continue
+        sec_words[cur] = sec_words.get(cur, 0) + len(t_.split())
+    for sec, cap in (("5.2", 460), ("5.3", 440), ("5.4", 350)):
+        n = sec_words.get(sec)
+        checks.append((f"{sec} under {cap} words", n is None or n <= cap,
+                       "section not found" if n is None else
+                       f"{n} words" + ("" if n <= cap else f" - report_spec.md caps it at {cap}")))
+
     bad = [c for c in checks if not c[1]]
     for name, ok, note in checks:
         print(f"  {'OK  ' if ok else 'FAIL'}  {name:<52}{note}")
