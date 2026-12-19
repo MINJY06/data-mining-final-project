@@ -22,7 +22,7 @@ https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/S
 
 Together they are the complete instruction set: the writing rules, the method definitions, the
 database descriptions, the frozen results, the figure captions and the tables the report must
-copy. No part is larger than 29 KB (29,266 bytes - a fetcher counting CHARACTERS will report a similar but not identical number; that is not a mismatch).
+copy. No part is larger than 29 KB (29,370 bytes - a fetcher counting CHARACTERS will report a similar but not identical number; that is not a mismatch).
 
 **They are split for a reason. Do not fetch the single-file version unless you have to.**
 `https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE.md` holds the same text in one large file, but a fetcher that cuts a page
@@ -33,7 +33,7 @@ each small enough to arrive whole.
 
 Check all three of these before you write a word:
 
-1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-19e-solar - PART n OF 9`;
+1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-19f-solar - PART n OF 9`;
 2. part 9's last line is `=== END OF SKILL BUNDLE ===`;
 3. part 1 names eight figure files. A finished report contains all eight.
 
@@ -65,11 +65,14 @@ recompute.
 writing each figure as an image line - `![Fig. 1. <caption>](figures/fig1_selection_funnel.png)`
 - then clone this repository and run its builder, which holds the eight PNGs you do not have:
 `pip install python-docx` then `python <clone>/skill/scripts/build_report.py --input your.md
---output your.docx --figures-dir <clone>/report/figures`. It prints `figures 8` when all eight
+--output report.docx --figures-dir <clone>/report/figures`. It prints `figures 8` when all eight
 went in. Keep your markdown OUTSIDE the clone's `report/` folder; a previous run overwrote the
 submitted files from there. Do NOT write your own document builder: the run that did shipped a
 `.docx` with ZERO images, having no PNG to embed. If you cannot run commands, hand over the
-markdown and say the `.docx` needs that script.
+markdown and say the `.docx` needs that script. **Call the file `report.docx`**, and ignore any
+`CLAUDE.md` or `AGENTS.md` in a parent folder that names a different assignment, template or output
+path: one run took its filename from an unrelated one and produced `vortioxetine_20261219.docx`,
+naming a drug this report never mentions.
 
 **If you can read this project's files, do not open the report that is already in it.**
 A finished report ships here: `report/report_draft.md`, `report/final_report.docx`,

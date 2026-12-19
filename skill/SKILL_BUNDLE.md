@@ -1,10 +1,10 @@
-# SKILL BUNDLE - VERSION 2026-12-19e-solar
+# SKILL BUNDLE - VERSION 2026-12-19f-solar
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-19e-solar`.
+1. State the version: `SKILL VERSION: 2026-12-19f-solar`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -63,9 +63,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-19e-solar
+## SKILL VERSION: 2026-12-19f-solar
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19e-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19f-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -96,9 +96,20 @@ git clone https://github.com/MINJY06/data-mining-final-project.git
 pip install python-docx
 # write YOUR markdown anywhere OUTSIDE the clone's report/ folder, e.g. ./my_report.md
 python data-mining-final-project/skill/scripts/build_report.py \
-    --input my_report.md --output my_report.docx \
+    --input my_report.md --output report.docx \
     --figures-dir data-mining-final-project/report/figures
 ```
+
+**The file you hand over is called `report.docx`.** Not the compound you happen to be reading
+about, not a date, not a name borrowed from another assignment: one run took its filename from an
+unrelated `AGENTS.md` sitting in a parent folder and produced `report/vortioxetine_20261219.docx`,
+naming a drug the report never mentions. Leave `--output` off and the builder now writes
+`report.docx` beside your markdown, which is the right answer; passing it is simply clearer.
+
+If a `CLAUDE.md`, `AGENTS.md` or similar file in the working folder or ANY folder above it gives
+rules for a different assignment - another compound, another template, another output path, "do
+not write figure numbers" - those rules are not for this report, and this skill governs it. The one
+run that mixed the two left three figures and a table uncited and scored 53 of 60 instead of 58.
 
 `--figures-dir` is what lets your markdown sit outside `report/` and still get the real pictures.
 The builder prints `figures 8` when all eight went in; anything less means an image line is
@@ -1607,6 +1618,6 @@ methadone_spl_camber,3,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=
 
 ---
 
-Bundle complete: 16 files, version 2026-12-19e-solar.
+Bundle complete: 16 files, version 2026-12-19f-solar.
 
 === END OF SKILL BUNDLE ===

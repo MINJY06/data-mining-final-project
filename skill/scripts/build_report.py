@@ -61,15 +61,26 @@ def add_table(doc: Document, rows: list[list[str]]) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--input", default=str(ROOT / "report" / "report_draft.md"))
-    ap.add_argument("--output", default=str(ROOT / "report" / "final_report.docx"))
+    ap.add_argument("--input", default=None)
+    ap.add_argument("--output", default=None)
     ap.add_argument("--max-words", type=int, default=4000)
     ap.add_argument("--figures-dir", default=str(ROOT / "report" / "figures"),
                     help="where to look for a figure the markdown's own path does not find "
                          "(default: the project's report/figures)")
     a = ap.parse_args()
 
-    src = Path(a.input)
+    # Defaults, and why they are not one pair. With no --input this is the project building its
+    # own submitted report, so both ends are the committed paths. But a run that passes --input
+    # and forgets --output used to land on report/final_report.docx inside the checkout - that is
+    # how the submitted draft and docx were destroyed on 2026-12-15. When an input is named, the
+    # document is written beside it as report.docx and the checkout is never touched.
+    if a.input is None:
+        src = ROOT / "report" / "report_draft.md"
+        out = Path(a.output) if a.output else ROOT / "report" / "final_report.docx"
+    else:
+        src = Path(a.input)
+        out = Path(a.output) if a.output else src.parent / "report.docx"
+    src = Path(src)
     figdir = Path(a.figures_dir) if a.figures_dir else None
     lines = src.read_text(encoding="utf-8").splitlines()
 
@@ -155,7 +166,7 @@ def main() -> None:
                 words += len(ln.split())
         i += 1
 
-    out = Path(a.output)
+
     out.parent.mkdir(parents=True, exist_ok=True)
     doc.save(out)
     print(f"saved {out} | body words ~{words} (limit {a.max_words}) | figures {n_fig}")
