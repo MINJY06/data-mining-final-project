@@ -15,7 +15,7 @@ from pathlib import Path
 
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.shared import Cm, Pt
+from docx.shared import Cm, Pt, RGBColor
 
 ROOT = Path(__file__).resolve().parents[2]
 INLINE = re.compile(r"(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)")
@@ -100,6 +100,27 @@ def main() -> None:
     while i < len(lines):
         ln = lines[i].rstrip()
         if not ln.strip():
+            i += 1
+            continue
+        # A fenced block holds the scoring formulas. They used to be flattened into ordinary
+        # body paragraphs - Times New Roman, same size as the prose - so `wJaccard_L(A,B) =
+        # sum_e min(w_A(e), w_B(e))` read as a garbled sentence rather than as an equation.
+        # Set in a monospaced face, indented and spaced away from the prose, they read as
+        # formulas, and the underscores and parentheses line up.
+        if ln.strip().startswith("```"):
+            i += 1
+            while i < len(lines) and not lines[i].strip().startswith("```"):
+                code = lines[i].rstrip()
+                if code.strip():
+                    cp = doc.add_paragraph()
+                    cp.paragraph_format.left_indent = Cm(0.8)
+                    cp.paragraph_format.space_before = Pt(2)
+                    cp.paragraph_format.space_after = Pt(2)
+                    r = cp.add_run(code)
+                    r.font.name = "Consolas"
+                    r.font.size = Pt(10)
+                    r.font.color.rgb = RGBColor(0x1A, 0x1A, 0x1A)
+                i += 1
             i += 1
             continue
         if ln.startswith("|"):
