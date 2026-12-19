@@ -4,11 +4,13 @@ Supported markdown: '# ' title, '## '/'### ' headings, paragraphs, '- ' bullets,
 pipe tables, and images on their own line: ![Caption](figures/x.png)  (path relative to the markdown file).
 
 Usage: python skill/scripts/build_report.py [--input report/report_draft.md --output report/final_report.docx --max-words 4000]
+       Markdown kept outside report/? Add --figures-dir report/figures so the eight PNGs are still found.
 """
 from __future__ import annotations
 
 import argparse
 import re
+import pathlib
 from pathlib import Path
 
 from docx import Document
@@ -62,9 +64,13 @@ def main() -> None:
     ap.add_argument("--input", default=str(ROOT / "report" / "report_draft.md"))
     ap.add_argument("--output", default=str(ROOT / "report" / "final_report.docx"))
     ap.add_argument("--max-words", type=int, default=4000)
+    ap.add_argument("--figures-dir", default=str(ROOT / "report" / "figures"),
+                    help="where to look for a figure the markdown's own path does not find "
+                         "(default: the project's report/figures)")
     a = ap.parse_args()
 
     src = Path(a.input)
+    figdir = Path(a.figures_dir) if a.figures_dir else None
     lines = src.read_text(encoding="utf-8").splitlines()
 
     doc = Document()
@@ -98,6 +104,13 @@ def main() -> None:
         if m:
             n_fig += 1
             img = (src.parent / m.group(2)).resolve()
+            # A run that wrote its markdown outside report/ has no figures/ beside it. Rather
+            # than drop eight pictures silently, fall back to --figures-dir, which defaults to
+            # the project's own report/figures.
+            if not img.exists() and figdir:
+                alt = (figdir / pathlib.PurePath(m.group(2)).name)
+                if alt.exists():
+                    img = alt.resolve()
             if img.exists():
                 doc.add_picture(str(img), width=Cm(15))
                 doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER

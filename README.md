@@ -33,7 +33,7 @@ each small enough to arrive whole.
 
 Check all three of these before you write a word:
 
-1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-19c-solar - PART n OF 9`;
+1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-19d-solar - PART n OF 9`;
 2. part 9's last line is `=== END OF SKILL BUNDLE ===`;
 3. part 1 names eight figure files. A finished report contains all eight.
 
@@ -61,12 +61,15 @@ disagrees with these parts, the parts win: `experiment/results/` keeps older run
 current one, and the parts say which is current. Never replace a frozen number with one you
 recompute.
 
-**Hand over ONE markdown document, not a `.docx`.** You do not have the eight PNG files and
-you are not expected to: write each figure as an image line, exactly
-`![Fig. 1. <caption>](figures/fig1_selection_funnel.png)`, and let the project's own
-`skill/scripts/build_report.py` insert the picture later. Do not write a script to build a
-document. A run that built its own `.docx` shipped one with ZERO images, because it had no
-PNG to embed and turned the captions into plain sentences.
+**The deliverable is a `.docx`, and ONE script makes it.** Compose the report as markdown,
+writing each figure as an image line - `![Fig. 1. <caption>](figures/fig1_selection_funnel.png)`
+- then clone this repository and run its builder, which holds the eight PNGs you do not have:
+`pip install python-docx` then `python <clone>/skill/scripts/build_report.py --input your.md
+--output your.docx --figures-dir <clone>/report/figures`. It prints `figures 8` when all eight
+went in. Keep your markdown OUTSIDE the clone's `report/` folder; a previous run overwrote the
+submitted files from there. Do NOT write your own document builder: the run that did shipped a
+`.docx` with ZERO images, having no PNG to embed. If you cannot run commands, hand over the
+markdown and say the `.docx` needs that script.
 
 **If you can read this project's files, do not open the report that is already in it.**
 A finished report ships here: `report/report_draft.md`, `report/final_report.docx`,

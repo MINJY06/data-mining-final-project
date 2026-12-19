@@ -29,9 +29,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-19c-solar
+## SKILL VERSION: 2026-12-19d-solar
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19c-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19d-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -40,24 +40,41 @@ possible interaction were identified from several public databases, and why each
 The report is graded on: database diversity, how databases were linked, figure/table readability,
 reproducibility from this skill, and brevity. Prefer figures and tables over prose.
 
-# What you hand over is ONE markdown document
+# The deliverable is a .docx, and ONE script makes it
 
-Not a `.docx`. Not a PDF. Do not write a script to build one, and do not install anything.
-`skill/scripts/build_report.py` turns the markdown into `report/final_report.docx` later, in a
-checkout that has the figures; that step is not yours.
+Write the report as markdown first - that is the content, and it is all you have to compose. Then
+turn it into the Word document with the project's own builder. Do NOT write your own: a run that
+did produced an 867-line generator and a `.docx` with ZERO images, because it had no PNG to embed.
 
-**You do not have the figure files and you are not expected to.** The eight PNGs live in the
-checkout, not in this bundle. Write each one as an image line and nothing else:
+**You do not have the eight PNG files and you are not expected to.** They live in the repository,
+not in this bundle. Write each figure as an image line and nothing else:
 
 ```
 ![Fig. 1. <the caption from figure_captions.md, verbatim>](figures/fig1_selection_funnel.png)
 ```
 
-The builder puts the real picture there. A run that built its own `.docx` produced a document with
-ZERO images, because it had no PNG to embed and wrote the captions as plain sentences instead. That
-is the whole failure: the words were right and the report was unusable.
+## Making the .docx
 
-So: markdown only, image lines for all eight figures, pipe tables for the three tables, and stop.
+If you can run shell commands, do this - it is four lines and it is the only supported way:
+
+```bash
+git clone https://github.com/MINJY06/data-mining-final-project.git
+pip install python-docx
+# write YOUR markdown anywhere OUTSIDE the clone's report/ folder, e.g. ./my_report.md
+python data-mining-final-project/skill/scripts/build_report.py \
+    --input my_report.md --output my_report.docx \
+    --figures-dir data-mining-final-project/report/figures
+```
+
+`--figures-dir` is what lets your markdown sit outside `report/` and still get the real pictures.
+The builder prints `figures 8` when all eight went in; anything less means an image line is
+misspelt. Check that line before you hand the file over.
+
+Writing into the clone's `report/` folder is how a previous run destroyed the submitted draft and
+the submitted `.docx`. Keep your output beside the clone, never inside it.
+
+**If you cannot run commands**, hand over the markdown and say in one line that the `.docx` needs
+`build_report.py` in a checkout. Markdown with correct numbers beats a document with no figures.
 
 # Do not read the report that already exists
 
