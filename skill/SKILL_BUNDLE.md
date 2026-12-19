@@ -1,10 +1,10 @@
-# SKILL BUNDLE - VERSION 2026-12-16-solar
+# SKILL BUNDLE - VERSION 2026-12-19-solar
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-16-solar`.
+1. State the version: `SKILL VERSION: 2026-12-19-solar`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -63,9 +63,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-16-solar
+## SKILL VERSION: 2026-12-19-solar
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-16-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -118,7 +118,7 @@ python skill/scripts/make_figures.py        # writes report/figures/*.png and re
 python skill/scripts/make_pair_path_figure.py   # writes report/figures/fig4_pair_paths.png (needs networkx; run after freezing)
 python skill/scripts/build_fact_sheet.py    # writes skill/findings/fact_sheet.md and figure_captions.md
 # write report/report_draft.md following report_spec.md
-python skill/scripts/build_report.py --max-words 3500   # writes report/final_report.docx and warns on length
+python skill/scripts/build_report.py --max-words 4000   # writes report/final_report.docx and warns on length
 python experiment/check_report.py            # checks the draft: all eight figures inserted AND cited, Fig. 4 opening 5.3,
                                              # every frozen pair and caveat present, word count. Run it before calling the report done.
 
@@ -128,7 +128,7 @@ This bundle points you at its own sections - 'our working notes, section 16', 'f
 
 ## Before you call the report done, COUNT
 
-Two real Solar Pro 4 runs of this bundle wrote correct reports of **7,900** and **5,100** words against the 3,500 limit; Results alone was 4,236 and then 3,293 against its 1,400 cap. Telling a writer to count once was not enough, so here are the budgets as a list you can tick off:
+Three real Solar Pro 4 runs of this bundle wrote correct reports of **7,900**, **5,100** and **3,700** words; Results alone was 4,236, then 3,293, against its cap. Telling a writer to count once was not enough, so here are the budgets as a list you can tick off:
 
 | section | words |
 |---|---|
@@ -140,15 +140,17 @@ Two real Solar Pro 4 runs of this bundle wrote correct reports of **7,900** and 
 | 5.1 / 5.2 / 5.3 / 5.4 / 5.5 | 100 / 430 / 500 / 350 / 370 |
 | Limitations | <= 590 |
 | Conclusion | <= 130 |
-| **body total** | **<= 3,500** |
+| **body total** | **target <= 3,500, HARD CEILING 4,000** |
 
 **Results is the one that runs away, and here is why.** The caveat and literature blocks under Table 2 are printed IN THE TABLE, and a table's rows do not count against the limit. One real run repeated those blocks as body prose and spent about 1,200 words on 5.3 alone. Do not do that. State each caveat in ONE sentence of your own and leave the full wording in the table. The reference version of this report fits 5.1 to 5.5 into 1,708 words, split roughly 90 / 415 / 485 / 345 / 380 - if a section of yours is twice one of those numbers, that section is where the overrun is, and duplicated table content is almost always the reason. Nothing in the text stopped it, because the caps sit in a table column that reads like advice. They are not advice. Do this before you hand the report over:
 
 **The cheapest words to lose are the ones a table already carries.** Table rows, figure captions and the reference list do NOT count against the limit; body sentences do. So a number that lives in Table 1, Table 2, Table 3 or a figure belongs THERE, and the body gets one sentence naming the table and saying what it shows. Never walk a reader through a table row by row in prose - that is the single biggest source of overrun in every run so far, and this project is marked on keeping the report short.
 
-0. **Write the report, then revise it in a SECOND PASS before you hand it over.** Three real runs wrote 7,900, 5,100 and 4,900 words in one pass; asked afterwards to cut, the same model reached 3,865 in one revision. One pass does not hit this budget. Plan for two.
+0. **Write the report, then revise it ONCE before you hand it over - once, not until it fits.** Three real runs wrote 7,900, 5,100 and 4,900 words in one pass; asked afterwards to cut, the same model reached 3,865 in one revision. One pass does not hit this budget. Plan for two, and stop at two.
    When you revise, DO NOT lose a citation: that revision pass dropped the body's references to Fig. 1, Fig. 6 and Table 2 while shortening the sentences around them. Shorten the sentence, keep the name in it.
-1. **Count the body words** (tables, captions and the reference list do not count). Over 3,500, cut until it is under. Cut from Results first, then Linking method: those are where a long run puts the excess. Do NOT cut a figure, a table, a caveat, the disclaimer or a frozen number to make room - cut sentences that restate what a table already shows.
+1. **Count the body words** (tables, captions and the reference list do not count). The target is 3,500; the HARD CEILING is 4,000. Make ONE cutting pass, from Results first and then Linking method. **If the count is 4,000 or under after that pass, hand the report over. Do not trim again.**
+   Nobody may be there to stop you. A real run reached 3,929, then 3,736, and went on shaving the last two hundred words instead of finishing; the person watching had to interrupt it. The binding limit is TWENTY PAGES, and 4,000 words is about fifteen. Two hundred words over target costs nothing. A report that never arrives costs everything.
+   Do NOT cut a figure, a table, a caveat, the disclaimer or a frozen number to make room. Do NOT cut the per-database descriptions in Data sources or the score formula and its terms in Linking method: those two are what the work is marked on, and the same run started cutting exactly there. Cut sentences that restate what a table already shows.
 2. **Tick off the eight figure files one by one** - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution. figS1 is the one that gets dropped; a real run dropped it. Each one carries its NUMBER in the caption.
 3. **Check that every table is referred to in the body**, Table 3 included. A real run printed Table 3 and never mentioned it.
 4. **Search the draft for `hypothes`, `robust`, `top 12` and `four rules`.** Each of those belongs in the one or two
@@ -190,7 +192,7 @@ The final pairs are now FROZEN (our working notes, section 15, `skill/findings/f
 3. Insert figures as `![Caption text](figures/<file>.png)` and tables as a `Table N. ...` line followed by the markdown table (copy from `report/tables/`).
 4. Self-check before finishing:
    - Each final pair has: shared targets, shared pathways/key events, mechanism note (if any), source databases, and at least one limitation or counter-evidence sentence.
-   - Total body words <= 3,500 (tables and captions excluded). Paragraphs <= 5 sentences.
+   - Total body words <= 4,000, target 3,500 (tables and captions excluded). Paragraphs <= 5 sentences.
    - No table repeats information that a figure already shows.
    - The Limitations section states: species mixing, ID-mapping ambiguity, author-chosen thresholds, unverified reference list, that pharmacodynamic pairs were not detected (Fig. 5), the layers not collected, the negative results, and the non-clinical nature.
    - Disclaimer present.
@@ -226,7 +228,7 @@ At these settings the report lands at 10-14 pages with all eight figures and all
 If you cannot control the format (you are a model returning text, not a file), say so once and write the
 body to the word budget; do NOT pad or cut the content to hit a page count you cannot measure.
 
-Target: 10-12 pages (limit 20). Body <= 3,500 words (tables/captions/references excluded). Shorter is rewarded
+Target: 10-12 pages (limit 20). Body target 3,500 words, hard ceiling 4,000 (tables/captions/references excluded). Shorter is rewarded
 when quality is equal, so cut prose before cutting figures.
 
 The 'Must contain' column is written TO YOU. Everything in it is an instruction: what to put in the
@@ -235,7 +237,7 @@ there is a note to the writer, never part of a heading - a reader of an earlier 
 printed a heading reading '5.3 Per-pair routes (Fig. 4 first)', which is this column leaking into the
 report. Headings are the section names in the 'Section' column, nothing more.
 
-These budgets are what the work actually takes - they are the reference report's own section lengths, rounded up, not aspirations. Earlier versions of this file published caps the reference report itself missed by 50-90%, and a writer who sees one impossible cap stops believing all of them. They now add up to 3,690 while the binding limit is 3,500: the slack is about 190 words for the whole report, not 190 per section.
+These budgets are what the work actually takes - they are the reference report's own section lengths, rounded up, not aspirations. Earlier versions of this file published caps the reference report itself missed by 50-90%, and a writer who sees one impossible cap stops believing all of them. They now add up to 3,690 against a 3,500 target: the slack is about 190 words for the whole report, not 190 per section. Above 3,500 keep cutting only until 4,000, the hard ceiling; past one revision pass, hand the report over rather than keep shaving.
 
 | # | Section | Budget | Must contain |
 |---|---|---|---|
@@ -1511,6 +1513,6 @@ methadone_spl_camber,3,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=
 
 ---
 
-Bundle complete: 16 files, version 2026-12-16-solar.
+Bundle complete: 16 files, version 2026-12-19-solar.
 
 === END OF SKILL BUNDLE ===

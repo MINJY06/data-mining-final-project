@@ -1,19 +1,25 @@
-# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 9 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19-solar - PART 9 OF 9
 
 This is the LAST part (9 of 9). You now have the complete instruction set.
 
-Do NOT write the report yet. First reply with ONLY these three lines, so the paste
-can be checked before you spend a long answer on a truncated instruction set:
-1. `SKILL VERSION: 2026-12-16-solar`
+State these three things before the report, so a truncated instruction set is caught
+before anyone reads a long answer written from one:
+1. `SKILL VERSION: 2026-12-19-solar`
 2. the LAST line of THIS message, copied verbatim. (Do not answer from memory or from an
    earlier part: part 1 quotes the end marker in its own instructions, so saying you can
    'see' it proves nothing. Scroll to the bottom of this message and copy what is there.)
 3. the eight figure file names listed in part 1, in order
 
-Then STOP and wait. Write the report only after the next message says `GO`.
+If any of the three is wrong, say which and STOP. Do not write the report from a
+damaged instruction set.
 
-If you FETCHED the parts from URLs rather than being given them, there is nobody to say `GO`.
-Check those three things yourself, say in one line that they check out, and write the report.
+**If you FETCHED these parts from URLs, there is nobody to prompt you again.** Put the
+three lines at the top of your reply and then write the whole report in that SAME reply.
+Do not stop, do not ask whether to begin, and do not wait for a `GO` that is not coming.
+
+If instead a person PASTED the parts to you one message at a time, they are waiting:
+reply with the three lines only, then stop and write the report when the next message
+says `GO`.
 
 ---
 
@@ -85,6 +91,6 @@ methadone_spl_camber,3,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=
 
 ---
 
-Bundle complete: 16 files, version 2026-12-16-solar.
+Bundle complete: 16 files, version 2026-12-19-solar.
 
 === END OF SKILL BUNDLE ===

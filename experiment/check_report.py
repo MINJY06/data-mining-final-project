@@ -20,7 +20,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-LIMIT = 3500
+LIMIT = 4000   # hard ceiling; the skill's target is 3,500 (SKILL.md 'COUNT')
 
 
 def main(path):

@@ -3,7 +3,7 @@
 Supported markdown: '# ' title, '## '/'### ' headings, paragraphs, '- ' bullets, **bold**, *italic*,
 pipe tables, and images on their own line: ![Caption](figures/x.png)  (path relative to the markdown file).
 
-Usage: python skill/scripts/build_report.py [--input report/report_draft.md --output report/final_report.docx --max-words 3500]
+Usage: python skill/scripts/build_report.py [--input report/report_draft.md --output report/final_report.docx --max-words 4000]
 """
 from __future__ import annotations
 
@@ -61,7 +61,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", default=str(ROOT / "report" / "report_draft.md"))
     ap.add_argument("--output", default=str(ROOT / "report" / "final_report.docx"))
-    ap.add_argument("--max-words", type=int, default=3500)
+    ap.add_argument("--max-words", type=int, default=4000)
     a = ap.parse_args()
 
     src = Path(a.input)

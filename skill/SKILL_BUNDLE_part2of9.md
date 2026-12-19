@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-16-solar - PART 2 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19-solar - PART 2 OF 9
 
 This is part 2 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -35,7 +35,7 @@ At these settings the report lands at 10-14 pages with all eight figures and all
 If you cannot control the format (you are a model returning text, not a file), say so once and write the
 body to the word budget; do NOT pad or cut the content to hit a page count you cannot measure.
 
-Target: 10-12 pages (limit 20). Body <= 3,500 words (tables/captions/references excluded). Shorter is rewarded
+Target: 10-12 pages (limit 20). Body target 3,500 words, hard ceiling 4,000 (tables/captions/references excluded). Shorter is rewarded
 when quality is equal, so cut prose before cutting figures.
 
 The 'Must contain' column is written TO YOU. Everything in it is an instruction: what to put in the
@@ -44,7 +44,7 @@ there is a note to the writer, never part of a heading - a reader of an earlier 
 printed a heading reading '5.3 Per-pair routes (Fig. 4 first)', which is this column leaking into the
 report. Headings are the section names in the 'Section' column, nothing more.
 
-These budgets are what the work actually takes - they are the reference report's own section lengths, rounded up, not aspirations. Earlier versions of this file published caps the reference report itself missed by 50-90%, and a writer who sees one impossible cap stops believing all of them. They now add up to 3,690 while the binding limit is 3,500: the slack is about 190 words for the whole report, not 190 per section.
+These budgets are what the work actually takes - they are the reference report's own section lengths, rounded up, not aspirations. Earlier versions of this file published caps the reference report itself missed by 50-90%, and a writer who sees one impossible cap stops believing all of them. They now add up to 3,690 against a 3,500 target: the slack is about 190 words for the whole report, not 190 per section. Above 3,500 keep cutting only until 4,000, the hard ceiling; past one revision pass, hand the report over rather than keep shaving.
 
 | # | Section | Budget | Must contain |
 |---|---|---|---|
