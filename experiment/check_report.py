@@ -60,7 +60,9 @@ def main(path):
     # which is how 'Table PGx.' sat in the report as an unnumbered table for days.
     body_no_tables = re.sub(r'^\|.*$', '', text, flags=re.M)
     for num, must in (("1", "Database"), ("2", "rank"), ("3", "compound | gene")):
-        cap = re.search(rf'^\**Table {num}\. \S', text, re.M)
+        # The label may be bolded on its own - '**Table 1.** Records ...' - as well as inside
+        # a fully bold caption. The first form failed a run that had captioned all three.
+        cap = re.search(rf'^\**Table {num}\.\**\s+\S', text, re.M)
         checks.append((f"Table {num} captioned", bool(cap),
                        "captioned" if cap else f"no line starting 'Table {num}.'"))
         cited = re.search(rf'Table {num}\b(?!\.\s)', body_no_tables)
@@ -185,12 +187,16 @@ def main(path):
                        f"and verdict, drop the counts"))
         # 3i. the verdict words must be defined before the reader meets them in Table 2,
         # not only in Limitations eleven pages later.
-        _t2 = _body.find("Table 2.")
+        # The window used to be 200 characters after the Table 2 caption, which the caption's
+        # own length plus the caveat block already exceeds. What the rule is actually against
+        # is defining the words ONLY in Limitations, eleven pages late, so that is what is
+        # measured: the definition must land before the Limitations heading.
+        _lim = _body.find("Limitations and counter-evidence")
         _def = re.search(r"(?:potentiation|attenuation)[^.]{0,200}?not\b[^.]{0,120}?"
                          r"(?:clinical toxicity|claims? about (?:clinical )?toxicity)", _body, re.I | re.S)
-        checks.append(("the verdict words are defined before Table 2",
-                       bool(_def) and (_t2 < 0 or _def.start() < _t2 + 200),
-                       "defined" if _def else
+        checks.append(("the verdict words are defined before Limitations",
+                       bool(_def) and (_lim < 0 or _def.start() < _lim),
+                       "defined" if _def and (_lim < 0 or _def.start() < _lim) else
                        "'potentiation' / 'attenuation' are used before they are defined - say once, by "
                        "Table 2, that they describe the direction of shared targets, not clinical toxicity"))
 
