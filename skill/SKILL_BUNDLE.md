@@ -1,10 +1,10 @@
-# SKILL BUNDLE - VERSION 2026-12-20e
+# SKILL BUNDLE - VERSION 2026-12-20f
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-20e`.
+1. State the version: `SKILL VERSION: 2026-12-20f`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -63,9 +63,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-20e
+## SKILL VERSION: 2026-12-20f
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20e`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19i-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -203,13 +203,9 @@ freely - the exception is only a written report or draft.
 
 4c. **There are exactly THREE pipe tables**, and these are they: Table 1 records per database,
    Table 2 the final pairs, Table 3 the PGx table. Nothing else in the report is written with `|`.
-   The tier/weight table in `methods_definitions.md` is a reference for YOU, not a fourth
-   table: one run copied it into Linking method. Write those three weights as a sentence.
-   Each of the three carries a caption line of its own that BEGINS `Table 1.`, `Table 2.` or
-   `Table 3.` - one run printed all three tables with no caption line anywhere.
 
-   Table 2's caveats are NOT a fourth table. They go under Table 2 as a bold label and bullet
-   lines, exactly like this:
+   Table 2's caveats and its literature list are NOT two more tables. They go under Table 2 as a
+   bold label and bullet lines, exactly like this:
 
    ```
    **Caveats that must be repeated in the text:**
@@ -221,28 +217,6 @@ freely - the exception is only a written report or draft.
    Two runs got this wrong in opposite directions: one pasted the caveats into the body as prose
    under a `Caveats.` heading (340 words of Results), the other turned them into two extra pipe
    tables. Five tables cost a third run three pages. Bullets under the table are the form.
-
-   **Do NOT print the literature list under Table 2.** It used to go there, and it said each
-   pair's evidence a third time: the LEVEL is already a Table 2 column, and the finding and its
-   PMIDs belong in that pair's paragraph in 5.3. One run spent 274 words of Results saying the
-   ketanserin result twice and the MDMA doses twice. Say each study once, in 5.3.
-
-4d. **A table's numbers are written once, in the table.** The paragraphs in 5.3 may open with a
-   short tag - rank, score and the direction verdict - and nothing more. Do NOT reprint the
-   shared-target count, the shared-pathway count, the database count or the same/opposite/unknown
-   counts: all six are Table 2 columns, the reader has just read them, and one run spent 150 words
-   of Results copying that row back out, six times over, in a parenthesis before each paragraph.
-   The same rule covers the literature: give the finding and the PMID, not the dose, the arm sizes
-   or the trial design, which the reference list and the cited paper already carry. Say in 5.3,
-   once, that the numbers stay in Table 2, then leave them there.
-
-   **This rule is about NUMBERS. It is not about NAMES, and it never loosens rule 4.** Every
-   one of the eight figures and all three tables must still be called by its number in the
-   prose - `Fig. 3 shows ...`, `Table 1 lists ...` - and 4d excuses not one of them. The first
-   run to read this rule cited ONE table and NO figure in the whole report: eight pictures
-   sitting in the document that the text never mentions, and five of the eleven checks it
-   failed were exactly that. Naming a table costs four words and is required; copying its row
-   costs twenty-five and is banned. Do both halves.
 
 5. Language: English only. Neutral, concise academic style. Call results *candidates* or *hypotheses*; never "proven", "dangerous combination" or "antidote".
 6. No dosage, synthesis, acquisition or use instructions. Include the mandatory disclaimer from `safety_and_sources.md`.
@@ -257,42 +231,14 @@ python skill/scripts/make_pair_path_figure.py   # writes report/figures/fig4_pai
 python skill/scripts/build_fact_sheet.py    # writes skill/findings/fact_sheet.md and figure_captions.md
 # write report/report_draft.md following report_spec.md
 python skill/scripts/build_report.py --max-words 4000   # writes report/final_report.docx and warns on length
-python experiment/check_report.py <draft>.md # 70 checks: every figure inserted AND cited, Fig. 4 opening 5.3, every
-                                             # frozen pair and caveat present, the exact word count and the exact count
-                                             # of each capped phrase. MANDATORY, and the LAST thing you do - see
-                                             # 'Before you call the report done, RUN THE CHECKER'. Hand over at 0 failed.
+python experiment/check_report.py            # checks the draft: all eight figures inserted AND cited, Fig. 4 opening 5.3,
+                                             # every frozen pair and caveat present, word count. Run it before calling the report done.
 
 ## Never name our working files in the report
 
 This bundle points you at its own sections - 'our working notes, section 16', 'fact_sheet.md', 'final_pairs.csv', 'the answer key'. They are addresses INSIDE this instruction set. Your reader has none of them. A real run wrote `...repaired by a separate pharmacological-class layer (fact sheet section 16).` into the finished report, which tells the reader nothing and shows them our scaffolding. Name the thing itself ('the pharmacological class layer'), never where we keep it. The strings `fact sheet`, `fact_sheet.md` and `section 16` must not appear in the report at all.
 
-## Before you call the report done, RUN THE CHECKER
-
-**If you have a copy of the repository, do not count by hand. Run this, and it counts for you:**
-
-```powershell
-python experiment/check_report.py <your draft>.md
-```
-
-It prints 70 checks with the exact body word count, the exact number of times each capped
-phrase appears, the word count of 5.2, 5.3 and 5.4 against their own caps, and every figure
-that is inserted but never cited. The three subsection caps are new because a run that was
-204, 139 and 300 words over them still scored 66/66 on the old set and landed on exactly
-4,000 body words: with one ceiling a writer aims at the ceiling. Fix what it names, run it
-again, and hand the report over when it says 0 failed. **This is not optional and it is not
-part of reproducing the work - it is the last step of writing the report.** In most runs you
-clone the repository to read the skill, so in most runs you can run it.
-
-The three runs before this one failed 11, then 7, then 3 checks. Every one of those failures is
-something the script states outright: `body under 4000 words: 4035 words`, `the 'top 100'
-definition is not repeated: 3x in the body - report_spec.md allows 2`, `Fig. 2 cited in the
-body: inserted but never referred to`. None of them would have survived one run of the script.
-A writer who estimates a 4,000-word count is guessing; the script is not.
-
-If you genuinely have no file system - you are reading this as pasted text and there is no
-repository - then the manual budget below is what you have. Use it.
-
-## If you cannot run the checker, COUNT
+## Before you call the report done, COUNT
 
 Three real Solar Pro 4 runs of this bundle wrote correct reports of **7,900**, **5,100** and **3,700** words; Results alone was 4,236, then 3,293, against its cap. Telling a writer to count once was not enough, so here are the budgets as a list you can tick off:
 
@@ -436,15 +382,15 @@ there is a note to the writer, never part of a heading - a reader of an earlier 
 printed a heading reading '5.3 Per-pair routes (Fig. 4 first)', which is this column leaking into the
 report. Headings are the section names in the 'Section' column, nothing more.
 
-These budgets are what the work actually takes - they are the reference report's own section lengths, rounded up, not aspirations. Earlier versions of this file published caps the reference report itself missed by 50-90%, and a writer who sees one impossible cap stops believing all of them. They now add up to 3,680 against a 3,500 target: the slack is about 180 words for the whole report, not 180 per section. Above 3,500 keep cutting only until 4,000, the hard ceiling; past one revision pass, hand the report over rather than keep shaving.
+These budgets are what the work actually takes - they are the reference report's own section lengths, rounded up, not aspirations. Earlier versions of this file published caps the reference report itself missed by 50-90%, and a writer who sees one impossible cap stops believing all of them. They now add up to 3,690 against a 3,500 target: the slack is about 190 words for the whole report, not 190 per section. Above 3,500 keep cutting only until 4,000, the hard ceiling; past one revision pass, hand the report over rather than keep shaving.
 
 | # | Section | Budget | Must contain |
 |---|---|---|---|
 | 1 | Abstract | <= 130 words | question, data sources (count), method in one sentence, number of final pairs, one-line caveat |
 | 2 | Introduction | <= 110 words | why interactions between psychoactive / controlled compounds and neurotoxic or psychiatric adverse effects matter; the question. Do NOT close it by restating the scope or the hypothesis caveat: the Abstract caveat and the mandatory disclaimer already carry both, and a reader who meets the caveat twice in the first half page reads the whole report as boilerplate |
 | 3 | Data sources | <= 390 words + Table 1 + Fig. 1 | each database used and its role (compound list: INCB, WHO ATC, PubChem, NCBI Gene; profiles: ChEMBL, PubChem BioAssay; pathways: STRING), what was extracted, record counts (`table1_coverage.md`), the selection rule (Fig. 1, `project_record.md`) |
-| 4 | Linking method | <= 620 words | identifier mapping (CID, gene symbols), species handling, the fact that an entity found in several databases is collapsed to ONE entry carrying the highest tier weight it earns and that IDF counts compounds rather than records, so the per-database counts in Table 1 are NOT added together - a reader who meets '1419 PubChem genes' beside '531 ChEMBL genes' and is told nothing assumes the overlap was counted twice, and the code has deduplicated since the first run; evidence tiers and weights, STRING expansion if used, thresholds, score formula (copy from `methods_definitions.md`), the fact that 49 compounds were SELECTED but 48 SCORED and why (our working notes give the compound and the reason; without it a reader computes C(49,2) = 1176, finds 1128 in the report and concludes the scores are wrong), and the REASON behind each cut-off you state - the top 100 and the top 12 both have one in `methods_definitions.md` and in our working notes, section 14, and a cut-off given without its reason reads as a cherry-pick to a marker |
-| 5 | Results | <= 1,750 words | 5.1 (<= 100 words) overview bar chart (Fig. 2) and the robust cross-class pairs; 5.2 (<= 460 words) final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen. Two sentences are mandatory here - see 'The two sentences 5.2 must carry' below; 5.3 (<= 440 words) titled exactly 'One paragraph per final pair' - place Fig. 4 at the top of the section, BEFORE the paragraphs (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 90 words each): mechanism, the literature finding with its PMIDs, and the caveat. Hard rule 4d governs the opening tag and bans reprinting Table 2's counts or the trial detail behind a citation. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 4 prints it under each panel, and the body has no room for it; 5.4 (<= 350 words) validation against documented interactions (Fig. 5, with its caveats) AND the pharmacological class layer (described in our working notes; name the layer in the report, never the notes) - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and PRINT THE SUBSET AND n BESIDE EVERY AUROC - the validation numbers come from several different subsets (all 14 metabolic pairs, the 7 with official sources, the 18 serotonergic/MAOI/QT pairs, the 28 sedation pairs), and a reviewer who met 0.80 and 0.86 with no subset named read them as one quantity stated twice and back-calculated a p-value that fitted neither, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 (<= 370 words) neuro/psychiatric link and individual variability (only if the data exist - see layer status). 5.5 MUST contain a sentence that refers to Table 3 by name. Keep the count of the PRINTED table separate from the count of the full one, e.g. 'Twenty-three compounds have ClinPGx evidence and 21 pass the guideline, label or pharmacogene-family filter; Table 3 lists the 11 with a dosing guideline.' Never attach the full table's count to the printed table. Two real runs printed Table 3 and never mentioned it |
+| 4 | Linking method | <= 600 words | identifier mapping (CID, gene symbols), species handling, evidence tiers and weights, STRING expansion if used, thresholds, score formula (copy from `methods_definitions.md`), the fact that 49 compounds were SELECTED but 48 SCORED and why (our working notes give the compound and the reason; without it a reader computes C(49,2) = 1176, finds 1128 in the report and concludes the scores are wrong), and the REASON behind each cut-off you state - the top 100 and the top 12 both have one in `methods_definitions.md` and in our working notes, section 14, and a cut-off given without its reason reads as a cherry-pick to a marker |
+| 5 | Results | <= 1,750 words | 5.1 (<= 100 words) overview bar chart (Fig. 2) and the robust cross-class pairs; 5.2 (<= 430 words) final pairs table (Table 2), the four selection rules (robust, cross-class, evidence, direction known) and the evidence breakdown (Fig. 3), stating that direction is unknown for most shared genes - only if frozen; 5.3 (<= 500 words) titled exactly 'One paragraph per final pair' - place Fig. 4 at the top of the section, BEFORE the paragraphs (it is the map of every route between the two compounds and shows how few shared genes have a known direction), then one short paragraph per final pair (<= 120 words each): shared targets/pathways, mechanism, the direction verdict and whether literature supports or contradicts it, sources, caveat. Do NOT also write out the per-pair count of unknown-direction genes in the body: Fig. 4 prints it under each panel, and the body has no room for it; 5.4 (<= 350 words) validation against documented interactions (Fig. 5, with its caveats) AND the pharmacological class layer (described in our working notes; name the layer in the report, never the notes) - give both AUROCs on the sedation pairs (main score vs the pre-specified CNS-depressant rule), all three caveats, and PRINT THE SUBSET AND n BESIDE EVERY AUROC - the validation numbers come from several different subsets (all 14 metabolic pairs, the 7 with official sources, the 18 serotonergic/MAOI/QT pairs, the 28 sedation pairs), and a reviewer who met 0.80 and 0.86 with no subset named read them as one quantity stated twice and back-calculated a p-value that fitted neither, and name ONLY the 6 opioid + phenobarbital pairs of group B as examples (group A one sentence, group C as our own false positives); never list all 38 and never add them to the final pairs; 5.5 (<= 370 words) neuro/psychiatric link and individual variability (only if the data exist - see layer status). 5.5 MUST contain a sentence that refers to Table 3 by name. Keep the count of the PRINTED table separate from the count of the full one, e.g. 'Twenty-three compounds have ClinPGx evidence and 21 pass the guideline, label or pharmacogene-family filter; Table 3 lists the 11 with a dosing guideline.' Never attach the full table's count to the printed table. Two real runs printed Table 3 and never mentioned it |
 | 6 | Limitations and counter-evidence | <= 590 words | species mixing, ID mapping, absence of experimental validation, DB coverage bias, author-chosen thresholds, unverified reference list, PD pairs not detected (Fig. 5) and the fact that only a human-curated class layer recovers them (section 16, with its circularity), every layer whose status in the fact-sheet layer table contains NOT USED, plus the never-collected resources listed at the end of db_descriptions.md, negative results (FAERS, pathways, CTD), counter-evidence (Cheng 2019), the mandatory disclaimer. ONE SENTENCE EACH, the mandatory disclaimer excepted - it is copied in full. The two rejected layers (FAERS, AOP-Wiki) get one sentence each: the reason for the rejection and the single number that carries it, never the whole rejection history - that is what the working notes are for, and a run that told it in full spent 150 words on layers that produced nothing. NEVER restate an access date, a dead URL or a re-citation in the body: the reference list carries every one of them, and a reader who wants a date looks there. A limitation that a rule already CLOSED says so with its cost in the same sentence ("...which cost no compound: all 49 resolve to one CID"), because a risk stated without its outcome reads as a problem left unsolved |
 | 7 | Conclusion | <= 130 words | which pairs, why they are worth follow-up, what would falsify them |
 | 8 | References | - | COPY `reference_list.md` AS IT STANDS. Every entry there was checked against the publisher's record; a reference written from memory is the one error this section cannot survive. Do not add an entry that is not in that file, and do not reword one. Retrieval dates are already in it, taken from `provenance_log.csv` |
@@ -493,7 +439,7 @@ Figures live in `report/figures/` (made by `skill/scripts/make_figures.py`); cap
 - Fig. S1 `figS1_data_coverage.png`     records per database. It is generated on every run, so by hard rule 4 it must be inserted, in the Data sources section or an appendix. 'Optional' here means it may go in an appendix, NOT that it may be omitted.
 - Fig. S2 `figS2_score_distribution.png` supplement: the score over all 1128 pairs, and split by class combination (being in the same class does NOT raise the score: p = 0.52)
 - Table 1 `table1_coverage.md`          database x entity-type counts and number of compounds covered. The file is a bare table: caption it `Table 1. Records extracted per database and entity type.` yourself.
-- Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and the LEVEL of the literature behind each pair - human, class-level, animal tissue or none found (only after freezing). Copy the table AND the caveat block printed under it; the caveat block is mandatory. Do NOT copy a literature list into the report: the level is in the table and the findings belong in 5.3. Its caption is printed at the top of the file.
+- Table 2 `table2_final_pairs.md`       final pairs with score, evidence counts, direction counts, a direction verdict and the LEVEL of the literature behind each pair - human, class-level, animal tissue or none found (only after freezing). Copy the table AND the caveat block printed under it; the caveat block is mandatory. Its caption is printed at the top of the file.
 - Table 3 `table_pgx.md`              the 11 compounds with a dosing guideline (CPIC, DPWG or CERSI) (Results 5.5, bonus item). Caption it `Table 3.`, NOT `Table PGx.` - it is a numbered table like the other two.
   COPY THAT FILE WHOLE and caption it for what it holds: `Table 3. Compounds with a dosing guideline (CPIC, DPWG or CERSI). Drug-label annotations and clinical annotations are in the full 98-row table, `report/tables/table_pgx_full.md`.` Do not promise label annotations in the caption - there are none in these rows. An earlier version printed 33 guideline rows under a caption promising guideline OR label, with a body sentence counting 21 compounds from the full table: three different sets on one page, and a reviewer found it from the PDF alone.
 
@@ -503,23 +449,6 @@ Rules for figures: insert each figure at the place named above with `![Fig. N. <
 cite it in the text ("Fig. 2 shows ..."); after each figure add the take-away from `figure_captions.md` in ONE OR TWO SENTENCES OF YOUR OWN. The supplied take-away is written TO YOU and must not be printed: a run that printed it verbatim and then wrote its own paragraph spent 199 words on one figure where 40 would have done. One take-away per figure, yours, short;
 do not describe a figure that does not exist (Fig. 3 and Table 2 exist only while the final pairs are frozen; if their files are missing, say in 5.2 that the final pairs are pending instead of describing them).
 Captions: use the `**Caption:**` text of `figure_captions.md` VERBATIM, whatever its length - every figure has one, and the `## Fig. N` header line above it is a note to you, not caption text. The two-sentence rule below applies only to a caption you have to write yourself: state what is plotted and the key take-away.
-
-
-## The two sentences 5.2 must carry
-
-Both belong next to Table 2 - before it, or immediately after it.
-
-**(a) Define the verdict words.** 'Potentiation', 'attenuation' and 'mixed' describe the direction
-in which the two compounds push their shared targets, as read off public data; they are not claims
-about clinical toxicity. The report used to define this only in Limitations, eleven pages after the
-table where a reader first meets 'potentiation (hypothesis)' and decides what it means.
-
-**(b) Give the rank stability of the six.** Read `rank_all` and `rank_nohub` from
-`final_pairs.csv`: removing the hub genes moves the six from ranks 1, 5, 7, 10, 13 and 19 to
-1, 8, 6, 26, 18 and 7. The order changes; no direction verdict does, and the membership of the six
-does not. That sentence is the project's own reproducibility evidence and the report left it out.
-It also earns the cocaine + mazindol robustness caveat, because that pair rises to rank 7 while
-losing all four of its shared targets.
 
 ## Style
 
@@ -1742,6 +1671,6 @@ methadone_spl_camber,3,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=
 
 ---
 
-Bundle complete: 16 files, version 2026-12-20e.
+Bundle complete: 16 files, version 2026-12-20f.
 
 === END OF SKILL BUNDLE ===

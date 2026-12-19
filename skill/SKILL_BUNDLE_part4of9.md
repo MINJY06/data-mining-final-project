@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-20e - PART 4 OF 9
+# SKILL BUNDLE - VERSION 2026-12-20f - PART 4 OF 9
 
 This is part 4 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -10,61 +10,6 @@ other 8 parts now and write only once you have all 9.
 
 ---
 
-## Labels read in full for the answer key (DailyMed SPL, accessed 2026-12-15)
-
-These four were read because all six QT pairs had previously cited the methadone label alone.
-
-- CELEXA (citalopram) tablet, Allergan.
-  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177
-- HALOPERIDOL DECANOATE injection, Hikma Pharmaceuticals USA.
-  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=914026da-103a-4466-abd5-3763e9d55b67
-- CHLORPROMAZINE HYDROCHLORIDE tablet, Amneal Pharmaceuticals NY.
-  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa086a21-de85-4b03-af58-49b70acf8cf0
-- METHADONE HYDROCHLORIDE tablet, Camber Pharmaceuticals.
-  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f4cf84e-165c-489d-a668-0f715053f196
-
-What they say, and the one claim they do NOT support, is recorded in
-`known_interaction_documents.csv`; the short version is in fact sheet section 7.
-
-## Literature cited in the pair notes
-
-Every record below was fetched from PubMed on 2026-12-15 (esummary + abstract), not recalled.
-Copy the citation, not just the PMID.
-
-7.  Choi DW, Peters S, Viseskul V. Dextrorphan and levorphanol selectively block N-methyl-D-aspartate
-    receptor-mediated neurotoxicity on cortical neurons. J Pharmacol Exp Ther. 1987;242(2):713-720.
-    PMID 3039122. (levorphanol blocks NMDA-mediated neurotoxicity; mouse cortical neurons, in vitro)
-8.  Preller KH, Burt JB, Ji JL, et al. Changes in global and thalamic brain connectivity in LSD-induced
-    altered states of consciousness are attributable to the 5-HT2A receptor. eLife. 2018;7:e35082.
-    doi:10.7554/eLife.35082. PMID 30355445. (ketanserin given BEFORE 100 ug LSD fully blocked the
-    subjective and neural effects)
-9.  Becker AM, Klaiber A, Holze F, et al. Ketanserin reverses the acute response to LSD in a randomized,
-    double-blind, placebo-controlled, crossover study in healthy participants. Int J Neuropsychopharmacol.
-    2023;26(2):97-106. doi:10.1093/ijnp/pyac075. PMID 36342343. (ketanserin 40 mg 1 h AFTER 100 ug LSD cut
-    the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics)
-10. Holze F, Vizeli P, Ley L, et al. Acute dose-dependent effects of lysergic acid diethylamide in a
-    double-blind placebo-controlled study in healthy subjects. Neuropsychopharmacology. 2021;46(3):537-544.
-    doi:10.1038/s41386-020-00883-6. PMID 33059356. (LSD dose-response; cited ONLY for 'LSD activates
-    HTR2A' in direction_curated.csv - it is NOT a ketanserin study)
-11. Liechti ME, Baumann C, Gamma A, Vollenweider FX. Acute psychological effects of MDMA are attenuated by
-    the serotonin uptake inhibitor citalopram. Neuropsychopharmacology. 2000;22(5):513-521. PMID 10731626.
-12. Liechti ME, Vollenweider FX. The serotonin uptake inhibitor citalopram reduces acute cardiovascular and
-    vegetative effects of MDMA in healthy volunteers. J Psychopharmacol. 2000;14(3):269-274. PMID 11106307.
-    (CITALOPRAM, not paroxetine - an earlier draft of this list mislabelled it)
-13. Farre M, Abanades S, Roset PN, et al. Pharmacological interaction between MDMA (ecstasy) and paroxetine:
-    pharmacological effects and pharmacokinetics. J Pharmacol Exp Ther. 2007;323(3):954-962.
-    doi:10.1124/jpet.107.129056. PMID 17890444. (this is the paroxetine study)
-14. Tancer M, Johanson CE. The effects of fluoxetine on the subjective and physiological effects of MDMA in
-    humans. Psychopharmacology (Berl). 2007;189(4):565-573. doi:10.1007/s00213-006-0576-z. PMID 17047932.
-    (print the year as 2007, the issue year; the epub was 2006 Oct 18)
-
-Two errors were found and fixed on 2026-12-15, both of them descriptions rather than numbers:
-
-- PMID 33059356 was described as 'ketanserin before LSD'. It is Holze 2021, an LSD dose-response study
-  with no ketanserin arm. The ketanserin-pretreatment evidence is reference 8 (PMID 30355445), and the
-  doses previously printed for it (40 mg ketanserin, 200 ug LSD) were in neither paper.
-- PMID 11106307 was described as 'paroxetine before MDMA'. It is a CITALOPRAM study. The answer-key CSV
-  had it right all along; only the reference list was wrong.
 ## What is still not verified
 
 Say this in Limitations rather than hiding it:
@@ -275,6 +220,66 @@ Robust pairs between different arms (red boxes in Fig. 2), 40 total, strongest f
 | psilocin + aripiprazole | 0.428 | 17 | 36 |
 | psilocin + sertraline | 0.423 | 11 | 35 |
 | LSD (lysergide) + citalopram | 0.413 | 7 | 24 |
+
+## 6. Validation against documented interactions (Fig. 5)
+
+- Reference list `data/known_interactions.csv`: 60 pairs (46 pharmacodynamic, 14 metabolic). Sources were searched but only partly verified (see status counts below); the report must cite the URLs in the CSV and say which pairs are class-level only.
+- Metric: AUROC of documented pairs vs all other pairs (other pairs include unknown interactions, so AUROC is conservative). 0.5 = chance.
+
+| score | PK AUROC (p) | PD AUROC (p) |
+|---|---|---|
+| target_wjaccard | 0.86 (1e-06) | 0.58 (0.038) |
+| pathway_wjaccard | 0.85 (2e-06) | 0.49 (0.55) |
+| score_noenzyme | 0.86 (1e-06) | 0.55 (0.15) |
+| mechanism_score | 0.64 (0.006) | 0.57 (0.012) |
+| score | 0.83 (1e-05) | 0.56 (0.086) |
+| score_nohub | 0.84 (4e-06) | 0.53 (0.28) |
+
+- n: PK 14, PD 46 (as scored pairs).
+
+Median percentile of the combined score per mechanism group (1.0 = best of all pairs):
+
+| mechanism | n | median percentile |
+|---|---|---|
+| CYP2D6 inhibition changes exposure to substrate | 6 | 0.96 |
+| serotonergic interaction (MDMA + SSRI) | 4 | 0.96 |
+| serotonin syndrome (SSRI + MAOI) | 5 | 0.91 |
+| CYP1A2 inhibition raises clozapine exposure | 1 | 0.90 |
+| additive QT prolongation (hERG) | 6 | 0.86 |
+| CYP inhibition raises pyrethroid exposure (synergist) | 7 | 0.73 |
+| serotonin syndrome / hypertensive crisis with MAOI | 3 | 0.59 |
+| additive CNS/respiratory depression (opioid + benzodiazepine) | 24 | 0.43 |
+| additive CNS depression (barbiturate + benzodiazepine) | 4 | 0.24 |
+
+Source check of the reference list (`verification_status`, searched 2026-12-14; details, URLs and PubMed IDs per pair in the CSV): verified (drug-specific label or paper) 15, class-level (official warning or study covers the drug class, not the named pair) 38, secondary-only 7, not found 0.
+
+A PubMed source search over all 60 pairs (experiment/25, 26) looked for a paper naming BOTH drugs. 12 pairs now carry a PubMed ID with a full bibliographic record fetched from PubMed rather than typed from memory; the remaining pairs rest on the class-level documents already cited. Statuses changed for five pairs: MDMA + paroxetine not-found -> verified (a controlled human study of exactly that pair); MDMA + sertraline, MDMA + phenelzine and paroxetine + haloperidol not-found -> class-level; and paroxetine + aripiprazole class-level -> verified (the aripiprazole label names paroxetine). **The honest result of that search is itself a limitation: for the additive-sedation pairs no pair-specific primary study was found, so that part of the answer key is class-level by nature, and the PD AUROC is measured against regulatory class labels rather than against pair-specific evidence.** The AUROC values did not change, because the pairs did not change - only their evidence grades did.
+
+The source DOCUMENTS were then opened one by one (`data/known_interaction_documents.csv`), not just their URLs. State all of this in Limitations:
+
+- The FDA 2016 opioid + benzodiazepine action was read and CONFIRMED: on 31 August 2016 the FDA required class-wide boxed warnings and Medication Guides for prescription opioid analgesics, opioid-containing cough products and benzodiazepines (nearly 400 products), naming extreme sleepiness, respiratory depression, coma and death. It names example drugs, never individual pairs.
+- Two URLs stored in the answer key are DEAD: the 2016 Drug Safety Communication itself (HTTP 404; the FDA marks it ARCHIVED) and the FDA CYP2D6 page (HTTP 404). Live replacements are in the document table. Cite the live URLs with the access date 2026-12-14.
+- Scope caveat: the FDA action applies to US-marketed products, but dextropropoxyphene was withdrawn in the US and nordazepam is not US-marketed, so two of our compounds sit outside the document cited for their pairs.
+- The WHO piperonyl-butoxide document (8 June 2021) says PBO inhibits the oxidative and esterase-based metabolism of pyrethroids, prolonging their INSECTICIDAL action. It never writes 'cytochrome P450' (the words cytochrome, P450 and oxidase do not occur in it), and the rest is a human EXPOSURE assessment for treated nets, not a human interaction study. Our mechanism wording 'CYP inhibition' is therefore an interpretation, and these 7 pairs stay secondary-only.
+- The phenelzine (NARDIL) and meperidine (DEMEROL) labels both name the other drug, so pethidine + phenelzine is drug-specific, not class-level. The aripiprazole (ABILIFY) label names fluoxetine AND paroxetine as the CYP2D6 inhibitors requiring a dose cut, which upgraded paroxetine + aripiprazole to verified.
+- The phenobarbital label supports additive CNS depression but never writes 'benzodiazepine' (it says alcohol or other CNS depressants), so those 4 pairs stay class-level.
+- **A mis-citation in our own answer key, found by reading the document, and since repaired:** all six QT pairs cited the methadone label; it names neither drug in three of them (haloperidol + chlorpromazine, haloperidol + citalopram, chlorpromazine + citalopram). On 2026-12-15 each of the six was re-cited from the label most relevant to it, read in full. That did NOT give all six a label naming both drugs, and the grades say which is which: the CELEXA (citalopram) label names BOTH methadone and chlorpromazine in its list of QTc-prolonging drugs to avoid and states that concomitant use 'can cause additional QT prolongation compared to the use of CELEXA alone', so methadone + citalopram and chlorpromazine + citalopram moved class-level -> verified; the haloperidol label warns against concomitant QTc-prolonging drugs without naming any of them, so the three haloperidol pairs stay class-level. A further finding: FOUR US chlorpromazine labels (Amneal, Chartwell, Henry Schein, Aurobindo) were searched and contain NO QT, torsades or ECG statement at all, so chlorpromazine's QT attribution rests on the CELEXA label naming it, not on its own labelling. Grades moved verified 13 -> 15, class-level 40 -> 38; no AUROC in the report changed (the PD 'verified only' subset went n=9 -> 11, AUROC 0.81 either way).
+- **An error of ours that a document corrected:** MDMA + fluoxetine was briefly downgraded to class-level because the PubMed search missed the relevant paper. The study cited in the answer key turned out to be a controlled human study of exactly that pair (Tancer and Johanson 2007, PMID 17047932: fluoxetine attenuated most positive subjective effects of MDMA). It was restored to verified, and it adds a third SSRI to the human evidence that SSRIs BLUNT MDMA - the evidence against our own direction label for MDMA pairs (section 14).
+
+Combined-score AUROC by evidence quality of the reference pairs (n = pairs; top10% = pairs ranked in the top 10% of all pairs; chance = 10%):
+
+| reference subset | PK AUROC (p), n, top10% | PD AUROC (p), n, top10% |
+|---|---|---|
+| all listed pairs | 0.83 (1.1e-05), n=14, 4 | 0.56 (0.086), n=46, 9 |
+| verified + class-level (drop 'secondary-only' and 'not-found') | 0.92 (5.1e-05), n=7, 4 | 0.56 (0.086), n=46, 9 |
+| verified only (drug-specific primary source) | 0.95 (0.00084), n=4, 3 | 0.81 (0.00017), n=11, 5 |
+| all except the 7 piperonyl-butoxide pairs | 0.92 (5.1e-05), n=7, 4 | 0.56 (0.086), n=46, 9 |
+
+Split of the PD pairs: sedation pairs (opioid/barbiturate + benzodiazepine, 28 pairs) AUROC 0.37; serotonergic, MAOI and QT pairs (18 pairs) AUROC 0.86 (p 1.1e-07), top10% 9. The SAME split on `score_noenzyme`, which is what the Fig. 5 take-away quotes because that is the independent score: sedation 0.41, serotonergic/MAOI/QT 0.76; and PK on verified+class-level pairs without the piperonyl-butoxide rows 0.80. So the PD failure is concentrated in additive-sedation pairs (the two drugs act on different targets: opioid receptors vs GABA-A); pairs that share serotonin or monoamine targets are ranked well. All these pairs are class-level or verified, but the split was chosen after seeing the data (exploratory).
+
+Note: the 7 piperonyl-butoxide pairs HOLD THE PK RESULT DOWN, they do not prop it up - dropping them raises PK AUROC from 0.83 to 0.92. They also have the weakest sources. But without them PK has only 7 pairs and the estimate is unstable. State this in the report.
+
+Interpretation: shared-gene evidence (and the enzyme layer) separates metabolic (CYP) pairs, but not pharmacodynamic pairs. Do not claim the score predicts interactions in general.
 
 
 ---

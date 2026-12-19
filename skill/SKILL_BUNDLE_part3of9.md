@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-20e - PART 3 OF 9
+# SKILL BUNDLE - VERSION 2026-12-20f - PART 3 OF 9
 
 This is part 3 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -9,46 +9,6 @@ If you FETCHED this from a URL: ignore the line above - there is nobody to wait 
 other 8 parts now and write only once you have all 9.
 
 ---
-
-## Evidence tiers and weights (`experiment/common.py`)
-| tier | meaning | weight |
-|---|---|---|
-| 1 | experimental or expert-curated (e.g. ChEMBL/BindingDB assay, ClinPGx, AOP-Wiki) | 1.0 |
-| 2 | literature text mining | 0.6 |
-| 3 | predicted or neighbour expansion (e.g. STRING neighbour) | 0.3 |
-
-## Differentially expressed genes (disease / neurotoxicity sets)
-A gene is retained if |log2 fold change| >= 1 (about a two-fold difference between treated and control)
-and FDR <= 0.05 (false discovery rate; the expected share of false positives among the retained genes).
-Records without these values (curated associations) are kept as given.
-Microarray and RNA-seq datasets are not merged within one context.
-
-## Evidence from PubChem BioAssay (`experiment/10_collect_profiles.py`)
-Active outcomes with potency <= 10 uM are tier 1; active without a potency value tier 2; potency above 10 uM is dropped (cytotoxic-burst control).
-ChEMBL: human targets with pChEMBL >= 5, tier 1. Pathways: STRING enrichment (KEGG, Reactome, WikiPathways), FDR <= 0.05, >= 2 genes, tier 2.
-
-## Pair score (`experiment/03_score_pairs.py`)
-For compounds A and B, per level L in {target (gene/protein), pathway}:
-
-    w_X(e) = evidence_weight(tier) x IDF(e),   IDF(e) = ln(N / df(e)) / ln(N)   (N = scored compounds, df = compounds containing e)
-    wJaccard_L(A,B) = sum_e min(w_A(e), w_B(e)) / sum_e max(w_A(e), w_B(e))
-
-Hypergeometric tail probability p = P(overlap >= observed) (equivalent to Fisher's exact test), Benjamini-Hochberg FDR over all pairs.
-The gene universe is the union of observed genes, which makes p-values optimistic; ranks are the primary output.
-
-    score = 0.4 x wJaccard_target + 0.3 x wJaccard_pathway + 0.3 x M
-    (write multiplication as 'x', never as '*': a markdown renderer eats a bare asterisk as
-     emphasis and the operators vanish from the finished document.)
-
-M = mechanism term: 1.0 if one compound inhibits an enzyme that the other is a substrate of, 0.5 if both are substrates of one enzyme, else 0.
-Enzyme data: `substrate_of` from ClinPGx (CPIC/DPWG guideline, drug-label annotation or clinical annotation level 1A-2B = tier 1; level 3 of type Metabolism/PK or Dosage = tier 2; level 4 and pseudogenes ignored; genes CYP* and UGT* only);
-`inhibits` from tier-1 activity (ChEMBL pChEMBL >= 5 or PubChem potency <= 10 uM) on the five CYP-panel isoforms CYP1A2, 2C9, 2C19, 2D6, 3A4. Built by `experiment/17_collect_clinpgx.py` and `18_build_enzyme_profiles.py`.
-Combination rule: score_base = 0.571 x target + 0.429 x pathway (weights 0.4 : 0.3 renormalised over the two layers that exist for every pair). If M > 0: score = 0.7 x score_base + 0.3 x M, otherwise score = score_base.
-Reason: enzyme data are incomplete (illicit compounds and pesticides are mostly absent from ClinPGx), so a missing mechanism means "no data" and never lowers a pair. `score_noenzyme` (= score_base) is kept as an independent validation score because the enzyme data and the answer key are both label-based (circular).
-Two runs are always made: all genes, and "no-hub" (entities present in >= 25% of compounds removed). A pair is *robust* if it is in the top 100 of both.
-Where the 100 comes from, which the report must give once: it is a rank-stability test, not a significance test. The question is whether a pair survives deleting the promiscuous entities, so the cut-off was fixed before any pair was looked at; 100 is about the top 9% of the 1128 pairs and the same order as the 77 pairs passing FDR < 0.05 in the no-hub run, which keeps it from swallowing the significant set or cutting inside it. It is author-chosen, is listed as such in Limitations, and no sensitivity analysis over the cut-off was run. A threshold given with no reason reads as arbitrary even when it is not.
-Weights are a modelling choice, not fitted. The score ranks candidates; it does not estimate effect size or direction.
-Primary analysis uses human genes only; `--species hmr` adds mouse and rat genes collapsed to human symbols (sensitivity analysis).
 
 ## Validation (`experiment/06_validate_known_pairs.py`)
 AUROC (Mann-Whitney) of documented interacting pairs vs all other scored pairs, separately for metabolic (PK) and pharmacodynamic (PD) pairs.
@@ -282,6 +242,61 @@ sheet and in Table 1.)
 - AOP-Wiki, public JSON API, queried 2026-12-14. Not used in any result; it appears only among the
   negative results.
 
+## Labels read in full for the answer key (DailyMed SPL, accessed 2026-12-15)
+
+These four were read because all six QT pairs had previously cited the methadone label alone.
+
+- CELEXA (citalopram) tablet, Allergan.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177
+- HALOPERIDOL DECANOATE injection, Hikma Pharmaceuticals USA.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=914026da-103a-4466-abd5-3763e9d55b67
+- CHLORPROMAZINE HYDROCHLORIDE tablet, Amneal Pharmaceuticals NY.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa086a21-de85-4b03-af58-49b70acf8cf0
+- METHADONE HYDROCHLORIDE tablet, Camber Pharmaceuticals.
+  https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f4cf84e-165c-489d-a668-0f715053f196
+
+What they say, and the one claim they do NOT support, is recorded in
+`known_interaction_documents.csv`; the short version is in fact sheet section 7.
+
+## Literature cited in the pair notes
+
+Every record below was fetched from PubMed on 2026-12-15 (esummary + abstract), not recalled.
+Copy the citation, not just the PMID.
+
+7.  Choi DW, Peters S, Viseskul V. Dextrorphan and levorphanol selectively block N-methyl-D-aspartate
+    receptor-mediated neurotoxicity on cortical neurons. J Pharmacol Exp Ther. 1987;242(2):713-720.
+    PMID 3039122. (levorphanol blocks NMDA-mediated neurotoxicity; mouse cortical neurons, in vitro)
+8.  Preller KH, Burt JB, Ji JL, et al. Changes in global and thalamic brain connectivity in LSD-induced
+    altered states of consciousness are attributable to the 5-HT2A receptor. eLife. 2018;7:e35082.
+    doi:10.7554/eLife.35082. PMID 30355445. (ketanserin given BEFORE 100 ug LSD fully blocked the
+    subjective and neural effects)
+9.  Becker AM, Klaiber A, Holze F, et al. Ketanserin reverses the acute response to LSD in a randomized,
+    double-blind, placebo-controlled, crossover study in healthy participants. Int J Neuropsychopharmacol.
+    2023;26(2):97-106. doi:10.1093/ijnp/pyac075. PMID 36342343. (ketanserin 40 mg 1 h AFTER 100 ug LSD cut
+    the duration of subjective effects from 8.5 h to 3.5 h without changing LSD pharmacokinetics)
+10. Holze F, Vizeli P, Ley L, et al. Acute dose-dependent effects of lysergic acid diethylamide in a
+    double-blind placebo-controlled study in healthy subjects. Neuropsychopharmacology. 2021;46(3):537-544.
+    doi:10.1038/s41386-020-00883-6. PMID 33059356. (LSD dose-response; cited ONLY for 'LSD activates
+    HTR2A' in direction_curated.csv - it is NOT a ketanserin study)
+11. Liechti ME, Baumann C, Gamma A, Vollenweider FX. Acute psychological effects of MDMA are attenuated by
+    the serotonin uptake inhibitor citalopram. Neuropsychopharmacology. 2000;22(5):513-521. PMID 10731626.
+12. Liechti ME, Vollenweider FX. The serotonin uptake inhibitor citalopram reduces acute cardiovascular and
+    vegetative effects of MDMA in healthy volunteers. J Psychopharmacol. 2000;14(3):269-274. PMID 11106307.
+    (CITALOPRAM, not paroxetine - an earlier draft of this list mislabelled it)
+13. Farre M, Abanades S, Roset PN, et al. Pharmacological interaction between MDMA (ecstasy) and paroxetine:
+    pharmacological effects and pharmacokinetics. J Pharmacol Exp Ther. 2007;323(3):954-962.
+    doi:10.1124/jpet.107.129056. PMID 17890444. (this is the paroxetine study)
+14. Tancer M, Johanson CE. The effects of fluoxetine on the subjective and physiological effects of MDMA in
+    humans. Psychopharmacology (Berl). 2007;189(4):565-573. doi:10.1007/s00213-006-0576-z. PMID 17047932.
+    (print the year as 2007, the issue year; the epub was 2006 Oct 18)
+
+Two errors were found and fixed on 2026-12-15, both of them descriptions rather than numbers:
+
+- PMID 33059356 was described as 'ketanserin before LSD'. It is Holze 2021, an LSD dose-response study
+  with no ketanserin arm. The ketanserin-pretreatment evidence is reference 8 (PMID 30355445), and the
+  doses previously printed for it (40 mg ketanserin, 200 ug LSD) were in neither paper.
+- PMID 11106307 was described as 'paroxetine before MDMA'. It is a CITALOPRAM study. The answer-key CSV
+  had it right all along; only the reference list was wrong.
 
 ---
 

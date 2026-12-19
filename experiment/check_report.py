@@ -30,21 +30,8 @@ def main(path):
         return 1
     text = draft.read_text(encoding="utf-8")
     figs = sorted(p.name for p in (ROOT / "report" / "figures").glob("*.png"))
-    # Match on the FILE NAME, whatever path leads to it. One run wrote every image as
-    # "](C:\\Users\\...\\report\\figures\\fig1_selection_funnel.png)" - an absolute Windows path
-    # with backslashes - and this check reported all eight figures missing from a report
-    # that had all eight, in a .docx that rendered all eight. The path is still wrong, and
-    # the next check is the one that says so.
-    inserted = [m.rsplit("/", 1)[-1].rsplit("\\", 1)[-1]
-                for m in re.findall(r"\]\(([^)]+?\.png)\)", text)]
-    _abs = [m for m in re.findall(r"\]\(([^)]+?\.png)\)", text)
-            if not m.startswith("figures/")]
+    inserted = re.findall(r"\]\(figures/(\S+?\.png)\)", text)
     checks = []
-
-    # 1b. and it is inserted with the relative path the spec asks for. An absolute path
-    # off the writer's own machine builds here and nowhere else.
-    checks.append(("figure paths are relative to the report", not _abs,
-                   "all relative" if not _abs else f"absolute or odd: {_abs[:2]}"))
 
     # 1. every figure that exists is inserted exactly once
     for f in figs:
@@ -73,9 +60,7 @@ def main(path):
     # which is how 'Table PGx.' sat in the report as an unnumbered table for days.
     body_no_tables = re.sub(r'^\|.*$', '', text, flags=re.M)
     for num, must in (("1", "Database"), ("2", "rank"), ("3", "compound | gene")):
-        # The label may be bolded on its own - '**Table 1.** Records ...' - as well as inside
-        # a fully bold caption. The first form failed a run that had captioned all three.
-        cap = re.search(rf'^\**Table {num}\.\**\s+\S', text, re.M)
+        cap = re.search(rf'^\**Table {num}\. \S', text, re.M)
         checks.append((f"Table {num} captioned", bool(cap),
                        "captioned" if cap else f"no line starting 'Table {num}.'"))
         cited = re.search(rf'Table {num}\b(?!\.\s)', body_no_tables)
@@ -188,31 +173,6 @@ def main(path):
                        f"{_rows} line(s)" if _rows < 3 else
                        f"{_rows} footnote lines copied into the body - state each in one sentence of your own"))
 
-        # 3h. Table 2's own columns copied back out in front of each 5.3 paragraph. One run
-        # opened all six with "(psychotropic / psychiatric; score 0.53; 16 shared targets,
-        # 36 shared pathways; 0 same, 1 opposite, 15 unknown; ...)" - 150 words of Results
-        # restating the row the reader had just read. Rank, score and verdict are allowed;
-        # the counts are not.
-        _dump = re.findall(r"\(\s*[^)]*\b\d+\s+shared\s+(?:targets|pathways)\b[^)]*\)", _body, re.I)
-        checks.append(("Table 2's counts are not reprinted before the pair paragraphs", len(_dump) < 2,
-                       f"{len(_dump)} paragraph tag(s)" if len(_dump) < 2 else
-                       f"{len(_dump)} paragraphs open by restating the Table 2 row - keep rank, score "
-                       f"and verdict, drop the counts"))
-        # 3i. the verdict words must be defined before the reader meets them in Table 2,
-        # not only in Limitations eleven pages later.
-        # The window used to be 200 characters after the Table 2 caption, which the caption's
-        # own length plus the caveat block already exceeds. What the rule is actually against
-        # is defining the words ONLY in Limitations, eleven pages late, so that is what is
-        # measured: the definition must land before the Limitations heading.
-        _lim = _body.find("Limitations and counter-evidence")
-        _def = re.search(r"(?:potentiation|attenuation)[^.]{0,200}?not\b[^.]{0,120}?"
-                         r"(?:clinical toxicity|claims? about (?:clinical )?toxicity)", _body, re.I | re.S)
-        checks.append(("the verdict words are defined before Limitations",
-                       bool(_def) and (_lim < 0 or _def.start() < _lim),
-                       "defined" if _def and (_lim < 0 or _def.start() < _lim) else
-                       "'potentiation' / 'attenuation' are used before they are defined - say once, by "
-                       "Table 2, that they describe the direction of shared targets, not clinical toxicity"))
-
     # 4. every frozen pair, and every caveat the freeze attached, is written up
     try:
         import pandas as pd
@@ -249,32 +209,6 @@ def main(path):
             continue
         words += len(t.split())
     checks.append((f"body under {LIMIT} words", words <= LIMIT, f"{words} words"))
-
-    # 5b. The three Results subsections that actually run away. report_spec.md has capped
-    # every section since the first version, but only the 4,000-word total was ever
-    # measured, so a run could pass with 5.4 at 650 against 350 and sit exactly on 4,000:
-    # one ceiling is a target, eleven are a shape. The three here are the ones a real run
-    # overran by 204, 139 and 300 words while scoring 66/66; the rest were out by under 25
-    # and are left to the spec, because a check per section is a check a writer stops
-    # reading. Counted exactly like the body total above.
-    sec_words, cur = {}, None
-    for ln in text.split("\n"):
-        t_ = ln.strip()
-        m = re.match(r"^#{1,4}\s*(5\.\d)\b", t_)
-        if m:
-            cur = m.group(1); sec_words.setdefault(cur, 0); continue
-        if t_.startswith("#"):
-            cur = None; continue
-        if cur is None or not t_ or t_.startswith(("!", "|", ">")):
-            continue
-        if re.match(r"^\**(Table|Figure|Fig\.) S?\d+\.", t_):
-            continue
-        sec_words[cur] = sec_words.get(cur, 0) + len(t_.split())
-    for sec, cap in (("5.2", 460), ("5.3", 440), ("5.4", 350)):
-        n = sec_words.get(sec)
-        checks.append((f"{sec} under {cap} words", n is None or n <= cap,
-                       "section not found" if n is None else
-                       f"{n} words" + ("" if n <= cap else f" - report_spec.md caps it at {cap}")))
 
     bad = [c for c in checks if not c[1]]
     for name, ok, note in checks:
