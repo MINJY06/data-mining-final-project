@@ -7,6 +7,7 @@ the report's six pairs, scores, verdicts and citations.
     python experiment/reproduce_report.py                  # call the model and record the run
     python experiment/reproduce_report.py --dry-run        # no network: hash the inputs and stop
     python experiment/reproduce_report.py --verify experiment/reproduction_runs/<run>/run.json
+    python experiment/reproduce_report.py --check path/to/solar_reply.md --note "pasted by hand"
 
 Needs one environment variable for a real run:
 
@@ -377,6 +378,55 @@ def do_verify(args) -> int:
     return report_verdict(record, rec_path.parent)
 
 
+def do_check(args) -> int:
+    """Score a report somebody produced by hand - pasting the nine parts into a chat
+    session rather than calling the API. Same verification, same record shape, so a
+    hand-run leaves the same evidence; the API-only fields are absent and
+    `"transport": "manual"` says why."""
+    src = Path(args.check).resolve()
+    if not src.exists():
+        raise SystemExit(f"no such file: {args.check}")
+
+    parts = bundle_parts()
+    info = inspect_bundle(parts)
+    now = dt.datetime.now(dt.timezone.utc)
+    run_id = f"{now.strftime('%Y-%m-%d_%H%M')}_{args.model}_manual"
+    outdir = Path(args.output_dir).resolve() if args.output_dir else RUNS / run_id
+    if (ROOT / "report").resolve() in [outdir, *outdir.parents]:
+        raise SystemExit("refusing to write inside report/")
+    outdir.mkdir(parents=True, exist_ok=True)
+
+    draft = outdir / "report.md"
+    if src.resolve() != draft:
+        draft.write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
+
+    record = {
+        "schema": "reproduction-run/1",
+        "run_id": run_id,
+        "purpose": "regenerate the English report from the submitted skill alone",
+        "transport": "manual",
+        "note": args.note or "the nine bundle parts were pasted into a chat session by hand",
+        "recorded_utc": now.isoformat(timespec="seconds"),
+        "model_requested": args.model,
+        "reasoning_effort": args.reasoning,
+        "skill_version": info["skill_version"],
+        "bundle_intact": not info["problems"],
+        "bundle_problems": info["problems"],
+        "api_key_recorded": False,
+        "source_file": str(src),
+        "inputs": {
+            "sent_to_model": manifest(parts),
+            "bundle_built_from": manifest([ROOT / p for p in EVIDENCE]),
+            "chars_sent": info["chars"],
+        },
+        "output": {"path": rel(draft), "sha256": sha256(draft), "bytes": draft.stat().st_size},
+        "verification": verify_output(draft),
+    }
+    (outdir / "run.json").write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
+    print(f"recorded a manual run: {rel(draft)}")
+    return report_verdict(record, outdir)
+
+
 def report_verdict(record: dict, outdir: Path) -> int:
     v = record["verification"]
     fp, cr = v["final_pairs"], v["check_report"]
@@ -406,9 +456,16 @@ def main() -> int:
     ap.add_argument("--output-dir", help="where to write the run (default experiment/reproduction_runs/<run_id>)")
     ap.add_argument("--dry-run", action="store_true", help="hash the inputs and stop; no key, no network")
     ap.add_argument("--verify", metavar="RUN_JSON", help="re-verify a stored run; no key, no network")
+    ap.add_argument("--check", metavar="REPORT_MD",
+                    help="score a report produced by hand (parts pasted into a chat); no key, no network")
+    ap.add_argument("--note", help="with --check: one line on how the run was made")
     ap.add_argument("--no-write", action="store_true", help="with --verify: do not update the record")
     args = ap.parse_args()
-    return do_verify(args) if args.verify else do_run(args)
+    if args.verify:
+        return do_verify(args)
+    if args.check:
+        return do_check(args)
+    return do_run(args)
 
 
 if __name__ == "__main__":
