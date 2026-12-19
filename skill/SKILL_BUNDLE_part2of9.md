@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-20b - PART 2 OF 9
+# SKILL BUNDLE - VERSION 2026-12-20c - PART 2 OF 9
 
 This is part 2 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -10,6 +10,10 @@ other 8 parts now and write only once you have all 9.
 
 ---
 
+The pharmacological class layer (our working notes, section 16) is the one repair of the blind spot that worked: a pre-specified CNS-depressant rule reaches AUROC 0.98 on the sedation pairs the score misses (0.37). Whenever the blind spot or Fig. 5 is discussed, give BOTH numbers and the three caveats in section 16 - it is partly circular, it fixes only that one case, and our own pre-specified class list has a flaw we left visible. Never merge it into the pair score and never call it a discovery. The pairs the rule flags beyond the answer key are split into three groups in section 16 and must be written up that way: list ONLY the 6 opioid + phenobarbital pairs of group B, as the concrete face of the blind spot (three of them share no gene at all and score 0.00); give group A one sentence as trivial; present group C as our own false positives, not as candidates. Never print all 38 as one table and never add any of them to the frozen final pairs. The same class data is also attached to the final pairs as a triviality check (`shared_pharm_classes`, `class_caveat`): every non-empty `class_caveat` must appear in the text of 5.3, and cocaine + mazindol must be written up as near-trivial in mechanism (both dopamine uptake inhibitors, direction layer agreeing) as well as the only final pair with no literature.
+Direction of effect (our working notes, section 14) annotates the top 12 cross-class pairs only: use it whenever those pairs are discussed, and ALWAYS repeat the MDMA + SSRI correction stated there (high score does not mean potentiation).
+The final pairs are now FROZEN (our working notes, section 15, `skill/findings/final_pairs.csv`, Fig. 3, Fig. 4, Table 2). Write Results 5.2 and 5.3 from them, and:
+- OPEN 5.3 WITH Fig. 4 (`figures/fig4_pair_paths.png`), before the per-pair paragraphs. It is the map of every route between the two compounds of a pair, and it prints each pair's unknown-direction count under its panel. A report that reaches the per-pair paragraphs without this figure is INCOMPLETE. Because the figure prints those counts, do NOT also write them out pair by pair in the body - there is no word budget for both;
 - state the four selection rules (robust, cross-class, evidence, direction known) and the funnel given in section 15;
 - state that the direction of effect is UNKNOWN for most shared genes (the grey part of every Fig. 3 bar). Bar length is not evidence of potentiation;
 - copy the caveat block printed under Table 2. The `mdma + sertraline` row is flagged SUBSTRATE/RELEASER and must never be presented as a dangerous potentiation - its verdict is attenuation and it agrees with three human studies;
@@ -177,46 +181,6 @@ losing all four of its shared targets.
   without the cost it reads to a marker as an unsolved problem that was left in the report.
 - Genes/proteins are compared by upper-cased official symbol. Entities from other species are compared by symbol only
   and flagged in `species`; this is an approximation and a stated limitation.
-
-## Evidence tiers and weights (`experiment/common.py`)
-| tier | meaning | weight |
-|---|---|---|
-| 1 | experimental or expert-curated (e.g. ChEMBL/BindingDB assay, ClinPGx, AOP-Wiki) | 1.0 |
-| 2 | literature text mining | 0.6 |
-| 3 | predicted or neighbour expansion (e.g. STRING neighbour) | 0.3 |
-
-## Differentially expressed genes (disease / neurotoxicity sets)
-A gene is retained if |log2 fold change| >= 1 (about a two-fold difference between treated and control)
-and FDR <= 0.05 (false discovery rate; the expected share of false positives among the retained genes).
-Records without these values (curated associations) are kept as given.
-Microarray and RNA-seq datasets are not merged within one context.
-
-## Evidence from PubChem BioAssay (`experiment/10_collect_profiles.py`)
-Active outcomes with potency <= 10 uM are tier 1; active without a potency value tier 2; potency above 10 uM is dropped (cytotoxic-burst control).
-ChEMBL: human targets with pChEMBL >= 5, tier 1. Pathways: STRING enrichment (KEGG, Reactome, WikiPathways), FDR <= 0.05, >= 2 genes, tier 2.
-
-## Pair score (`experiment/03_score_pairs.py`)
-For compounds A and B, per level L in {target (gene/protein), pathway}:
-
-    w_X(e) = evidence_weight(tier) x IDF(e),   IDF(e) = ln(N / df(e)) / ln(N)   (N = scored compounds, df = compounds containing e)
-    wJaccard_L(A,B) = sum_e min(w_A(e), w_B(e)) / sum_e max(w_A(e), w_B(e))
-
-Hypergeometric tail probability p = P(overlap >= observed) (equivalent to Fisher's exact test), Benjamini-Hochberg FDR over all pairs.
-The gene universe is the union of observed genes, which makes p-values optimistic; ranks are the primary output.
-
-    score = 0.4 x wJaccard_target + 0.3 x wJaccard_pathway + 0.3 x M
-    (write multiplication as 'x', never as '*': a markdown renderer eats a bare asterisk as
-     emphasis and the operators vanish from the finished document.)
-
-M = mechanism term: 1.0 if one compound inhibits an enzyme that the other is a substrate of, 0.5 if both are substrates of one enzyme, else 0.
-Enzyme data: `substrate_of` from ClinPGx (CPIC/DPWG guideline, drug-label annotation or clinical annotation level 1A-2B = tier 1; level 3 of type Metabolism/PK or Dosage = tier 2; level 4 and pseudogenes ignored; genes CYP* and UGT* only);
-`inhibits` from tier-1 activity (ChEMBL pChEMBL >= 5 or PubChem potency <= 10 uM) on the five CYP-panel isoforms CYP1A2, 2C9, 2C19, 2D6, 3A4. Built by `experiment/17_collect_clinpgx.py` and `18_build_enzyme_profiles.py`.
-Combination rule: score_base = 0.571 x target + 0.429 x pathway (weights 0.4 : 0.3 renormalised over the two layers that exist for every pair). If M > 0: score = 0.7 x score_base + 0.3 x M, otherwise score = score_base.
-Reason: enzyme data are incomplete (illicit compounds and pesticides are mostly absent from ClinPGx), so a missing mechanism means "no data" and never lowers a pair. `score_noenzyme` (= score_base) is kept as an independent validation score because the enzyme data and the answer key are both label-based (circular).
-Two runs are always made: all genes, and "no-hub" (entities present in >= 25% of compounds removed). A pair is *robust* if it is in the top 100 of both.
-Where the 100 comes from, which the report must give once: it is a rank-stability test, not a significance test. The question is whether a pair survives deleting the promiscuous entities, so the cut-off was fixed before any pair was looked at; 100 is about the top 9% of the 1128 pairs and the same order as the 77 pairs passing FDR < 0.05 in the no-hub run, which keeps it from swallowing the significant set or cutting inside it. It is author-chosen, is listed as such in Limitations, and no sensitivity analysis over the cut-off was run. A threshold given with no reason reads as arbitrary even when it is not.
-Weights are a modelling choice, not fitted. The score ranks candidates; it does not estimate effect size or direction.
-Primary analysis uses human genes only; `--species hmr` adds mouse and rat genes collapsed to human symbols (sensitivity analysis).
 
 
 ---

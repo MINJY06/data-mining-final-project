@@ -29,9 +29,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-20b
+## SKILL VERSION: 2026-12-20c
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20b`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20c`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -223,14 +223,39 @@ python skill/scripts/make_pair_path_figure.py   # writes report/figures/fig4_pai
 python skill/scripts/build_fact_sheet.py    # writes skill/findings/fact_sheet.md and figure_captions.md
 # write report/report_draft.md following report_spec.md
 python skill/scripts/build_report.py --max-words 4000   # writes report/final_report.docx and warns on length
-python experiment/check_report.py            # checks the draft: all eight figures inserted AND cited, Fig. 4 opening 5.3,
-                                             # every frozen pair and caveat present, word count. Run it before calling the report done.
+python experiment/check_report.py <draft>.md # 66 checks: every figure inserted AND cited, Fig. 4 opening 5.3, every
+                                             # frozen pair and caveat present, the exact word count and the exact count
+                                             # of each capped phrase. MANDATORY, and the LAST thing you do - see
+                                             # 'Before you call the report done, RUN THE CHECKER'. Hand over at 0 failed.
 
 ## Never name our working files in the report
 
 This bundle points you at its own sections - 'our working notes, section 16', 'fact_sheet.md', 'final_pairs.csv', 'the answer key'. They are addresses INSIDE this instruction set. Your reader has none of them. A real run wrote `...repaired by a separate pharmacological-class layer (fact sheet section 16).` into the finished report, which tells the reader nothing and shows them our scaffolding. Name the thing itself ('the pharmacological class layer'), never where we keep it. The strings `fact sheet`, `fact_sheet.md` and `section 16` must not appear in the report at all.
 
-## Before you call the report done, COUNT
+## Before you call the report done, RUN THE CHECKER
+
+**If you have a copy of the repository, do not count by hand. Run this, and it counts for you:**
+
+```powershell
+python experiment/check_report.py <your draft>.md
+```
+
+It prints 66 checks with the exact body word count, the exact number of times each capped
+phrase appears, and every figure that is inserted but never cited. Fix what it names, run it
+again, and hand the report over when it says 0 failed. **This is not optional and it is not
+part of reproducing the work - it is the last step of writing the report.** In most runs you
+clone the repository to read the skill, so in most runs you can run it.
+
+The three runs before this one failed 11, then 7, then 3 checks. Every one of those failures is
+something the script states outright: `body under 4000 words: 4035 words`, `the 'top 100'
+definition is not repeated: 3x in the body - report_spec.md allows 2`, `Fig. 2 cited in the
+body: inserted but never referred to`. None of them would have survived one run of the script.
+A writer who estimates a 4,000-word count is guessing; the script is not.
+
+If you genuinely have no file system - you are reading this as pasted text and there is no
+repository - then the manual budget below is what you have. Use it.
+
+## If you cannot run the checker, COUNT
 
 Three real Solar Pro 4 runs of this bundle wrote correct reports of **7,900**, **5,100** and **3,700** words; Results alone was 4,236, then 3,293, against its cap. Telling a writer to count once was not enough, so here are the budgets as a list you can tick off:
 
