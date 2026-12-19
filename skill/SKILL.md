@@ -29,9 +29,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-19b-solar
+## SKILL VERSION: 2026-12-19c-solar
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19b-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19c-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -39,6 +39,25 @@ Write a concise English report (target 10-12 pages, hard limit 20) that explains
 possible interaction were identified from several public databases, and why each final pair may interact.
 The report is graded on: database diversity, how databases were linked, figure/table readability,
 reproducibility from this skill, and brevity. Prefer figures and tables over prose.
+
+# What you hand over is ONE markdown document
+
+Not a `.docx`. Not a PDF. Do not write a script to build one, and do not install anything.
+`skill/scripts/build_report.py` turns the markdown into `report/final_report.docx` later, in a
+checkout that has the figures; that step is not yours.
+
+**You do not have the figure files and you are not expected to.** The eight PNGs live in the
+checkout, not in this bundle. Write each one as an image line and nothing else:
+
+```
+![Fig. 1. <the caption from figure_captions.md, verbatim>](figures/fig1_selection_funnel.png)
+```
+
+The builder puts the real picture there. A run that built its own `.docx` produced a document with
+ZERO images, because it had no PNG to embed and wrote the captions as plain sentences instead. That
+is the whole failure: the words were right and the report was unusable.
+
+So: markdown only, image lines for all eight figures, pipe tables for the three tables, and stop.
 
 # Do not read the report that already exists
 
@@ -118,17 +137,40 @@ This bundle points you at its own sections - 'our working notes, section 16', 'f
 
 Three real Solar Pro 4 runs of this bundle wrote correct reports of **7,900**, **5,100** and **3,700** words; Results alone was 4,236, then 3,293, against its cap. Telling a writer to count once was not enough, so here are the budgets as a list you can tick off:
 
-| section | words |
-|---|---|
-| Abstract | <= 130 |
-| Introduction | <= 110 |
-| Data sources | <= 390 |
-| Linking method | <= 600 |
-| **Results (5.1-5.5)** | **<= 1,750** |
-| 5.1 / 5.2 / 5.3 / 5.4 / 5.5 | 100 / 430 / 500 / 350 / 370 |
-| Limitations | <= 590 |
-| Conclusion | <= 130 |
-| **body total** | **target <= 3,500, HARD CEILING 4,000** |
+**Check each section the moment you finish it, not at the end.** Counting once at the end has
+failed in every run: by then the overrun is spread over ten sections and one pass cannot recover it.
+Finish a section, count its sentences, cut it there if it is over, and only then start the next one.
+
+Sentences are easier to count than words and the cap is the same discipline. These are the real
+lengths of the reference report, not aspirations:
+
+| section | sentences | words |
+|---|---|---|
+| Abstract | 5 | <= 130 |
+| Introduction | 2 | <= 110 |
+| Data sources | 18 | <= 390 |
+| Linking method | 29 | <= 710 |
+| 5.1 Overview | 3 | <= 100 |
+| 5.2 Final pairs | 10 | <= 430 |
+| 5.3 One paragraph per pair | 29 | <= 500 |
+| 5.4 Validation | 16 | <= 390 |
+| 5.5 Individual differences | 14 | <= 370 |
+| Limitations | 23 | <= 590 |
+| Conclusion | 4 | <= 130 |
+| **body total** | **~153** | **target 3,500, HARD CEILING 4,000** |
+
+**Where it actually goes wrong.** Four real runs came in at 7,900, 5,100, 3,700 and 5,370 words. In
+the 5,370 run, Linking method was UNDER the reference length - the overrun was almost entirely two
+places:
+
+- **Results, +1,130 words.** 5.4 Validation ran 826 against 390, 5.3 ran 748 against 500, 5.2 ran
+  586 against 430, 5.1 ran 227 against 100. Every one of those sections had a table or a figure
+  beside it that already carried the numbers being narrated.
+- **Data sources, +390 words.** The per-database paragraph turned into a catalogue entry per
+  database. One sentence per database is the budget: what was taken and under which filter.
+
+If you are over in 5.4, you are retelling Fig. 5 and the answer-key table. If you are over in 5.3,
+you are repeating the caveat and literature blocks that Table 2 already prints. Those are the cuts.
 
 **Results is the one that runs away, and here is why.** The caveat and literature blocks under Table 2 are printed IN THE TABLE, and a table's rows do not count against the limit. One real run repeated those blocks as body prose and spent about 1,200 words on 5.3 alone. Do not do that. State each caveat in ONE sentence of your own and leave the full wording in the table. The reference version of this report fits 5.1 to 5.5 into 1,708 words, split roughly 90 / 415 / 485 / 345 / 380 - if a section of yours is twice one of those numbers, that section is where the overrun is, and duplicated table content is almost always the reason. Nothing in the text stopped it, because the caps sit in a table column that reads like advice. They are not advice. Do this before you hand the report over:
 

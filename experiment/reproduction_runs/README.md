@@ -55,8 +55,10 @@ found, and **the model's own text was not retained**. That gap is the reason `ru
 | 8 | 2026-12-16 | **Solar Pro 4** (via opencode), 9 parts pasted, 213,119 chars, reasoning variant `high` | no - output not retained | all six pairs with their scores (0.686 / 0.526 / 0.499 / 0.477 / 0.470 / 0.450), the verdicts, and the PMID set: nine PMIDs, none invented | 7,926 words against 3,500; eight images with no figure number; `(fact sheet section 16)` printed in the report; literature lines opened `(none, none found)`; Fig. S1 dropped and Table 3 never cited. Commit `e1397e7` |
 | 9 | 2026-12-16 | **Solar Pro 4**, same conditions | no - output not retained | the handshake worked: it stopped after the three self-checks and waited for GO. All eight figures present and numbered; the caveat block clean; 7,926 -> 5,109 words | 5,109 words still over 3,500, Results 3,293 against its 1,400 cap; `(fact sheet section 16)` returned from our own instruction prose; Table 3 printed and never cited. Commit `f7e07b2` |
 
-Run numbers 26 and 2 are the rows they occupy in `experiment/attempt_log.md`; 8 and 9 are the
-reproduction-test numbers the commits give them. The two numbering schemes were never reconciled
+| 10 | 2026-12-19 | **Solar Pro 4**, link only, empty directory | `2026-12-19_solar-pro-4_link-only/` | fetched all nine URLs unaided, no `GO` needed, all six pairs with caveats, eight figures captioned, 53/60 checks | built its own `.docx` and shipped it with ZERO images (no PNG reachable); 5,370 words against the 4,000 ceiling. Both fixed in `2026-12-19c-solar` |
+
+Run numbers 26 and 2 are the rows they occupy in `experiment/attempt_log.md`; 8, 9 and 10 are the
+reproduction-test numbers the commits give them (run 10 is attempt_log row 32). The two numbering schemes were never reconciled
 and are left as they were written.
 
 ## Reading a result

@@ -33,7 +33,7 @@ each small enough to arrive whole.
 
 Check all three of these before you write a word:
 
-1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-19b-solar - PART n OF 9`;
+1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-19c-solar - PART n OF 9`;
 2. part 9's last line is `=== END OF SKILL BUNDLE ===`;
 3. part 1 names eight figure files. A finished report contains all eight.
 
@@ -60,6 +60,13 @@ they are there for, and the scripts show how each number was produced - but wher
 disagrees with these parts, the parts win: `experiment/results/` keeps older runs beside the
 current one, and the parts say which is current. Never replace a frozen number with one you
 recompute.
+
+**Hand over ONE markdown document, not a `.docx`.** You do not have the eight PNG files and
+you are not expected to: write each figure as an image line, exactly
+`![Fig. 1. <caption>](figures/fig1_selection_funnel.png)`, and let the project's own
+`skill/scripts/build_report.py` insert the picture later. Do not write a script to build a
+document. A run that built its own `.docx` shipped one with ZERO images, because it had no
+PNG to embed and turned the captions into plain sentences.
 
 **If you can read this project's files, do not open the report that is already in it.**
 A finished report ships here: `report/report_draft.md`, `report/final_report.docx`,
