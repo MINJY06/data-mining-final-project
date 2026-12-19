@@ -1,10 +1,10 @@
-# SKILL BUNDLE - VERSION 2026-12-19g-solar
+# SKILL BUNDLE - VERSION 2026-12-19h-solar
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-19g-solar`.
+1. State the version: `SKILL VERSION: 2026-12-19h-solar`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -63,9 +63,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-19g-solar
+## SKILL VERSION: 2026-12-19h-solar
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19g-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19h-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -184,7 +184,28 @@ freely - the exception is only a written report or draft.
 1. **Do not choose or change the conclusions.** The final pairs are exactly the rows of `final_pairs.csv`, in that order. The overall conclusion (which layers work, which do not) is the one in `fact_sheet.md`; do not soften or reverse it.
 2. **Every number must come from a file** listed above, preferably `fact_sheet.md` (counts, scores, p-values, thresholds). Never estimate or invent numbers, genes, pathways, trials or citations.
 3. Describe as *used* only the databases listed as done in the layer-status table of `fact_sheet.md`. Layers whose status in that table says they were not used (the string reads `NOT used in score`; FAERS and AOP-Wiki are the two) go into Limitations or Negative results, never into Results. No layer is marked 'NOT collected'; resources that were never collected at all are listed at the end of `db_descriptions.md` and belong in Limitations as future work.
-4. Use the generated figures and tables unchanged (`report/figures/*.png`; the tables are copied into `skill/sources/`). THERE ARE EIGHT FIGURE FILES - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution - and a finished report contains all eight. Count them before you finish. Every figure that exists must be inserted with the caption from `figure_captions.md`, cited in the text, and followed by its take-away in your own words. Do not mention a figure whose file does not exist.
+4. Use the generated figures and tables unchanged (`report/figures/*.png`; the tables are copied into `skill/sources/`). THERE ARE EIGHT FIGURE FILES - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution - and a finished report contains all eight. Count them before you finish. Every figure that exists must be inserted with the caption from `figure_captions.md`, **cited by number in the paragraph immediately before or after it**, and followed by its take-away in your own words. Write the citation as you place the image, in the same breath - not as a pass at the end, which is how four runs in a row shipped figures that appear in the document and are never named in the text. The sentence that introduces a figure says `Fig. N` or `(Fig. N)`; the caption alone does not count, because the checker strips captions before it looks. Same for every table: `Table N` in the prose. Do not mention a figure whose file does not exist.
+4b. **The three scoring formulas go in a fenced block, each on its own line - never inside a sentence.**
+   The builder sets a fenced block in a monospaced face, indented, so `w_A(e)` and `sum_e` line up and
+   it reads as an equation. Buried in prose it is set in Times New Roman at body size and comes out as
+   garble: a run that wrote "entity weights were w_X(e) = evidence_weight(tier) x IDF(e)" mid-sentence
+   produced exactly that complaint from a reader. Write them like this, copying the text from
+   `report_spec.md`, and introduce the block with a short sentence before it:
+
+   ```
+   w_X(e) = evidence_weight(tier) x IDF(e),   IDF(e) = ln(N / df(e)) / ln(N)
+   wJaccard_L(A,B) = sum_e min(w_A(e), w_B(e)) / sum_e max(w_A(e), w_B(e))
+   ```
+
+   ```
+   score = 0.4 x wJaccard_target + 0.3 x wJaccard_pathway + 0.3 x M
+   ```
+
+4c. **There are exactly THREE tables**, the ones copied into `skill/sources/`: records per database,
+   the final pairs, and the PGx table. Do not invent a fourth. A run that built five tables came out
+   at 5,018 words and sixteen pages against the reference thirteen; the two extra tables restated
+   prose that was already there.
+
 5. Language: English only. Neutral, concise academic style. Call results *candidates* or *hypotheses*; never "proven", "dangerous combination" or "antidote".
 6. No dosage, synthesis, acquisition or use instructions. Include the mandatory disclaimer from `safety_and_sources.md`.
 7. Outside sources: only peer-reviewed papers or official institutions (e.g. FDA, OECD, NIH). No blogs or sources without provenance. If a claim has no source in the provided files, omit it.
@@ -212,6 +233,16 @@ Three real Solar Pro 4 runs of this bundle wrote correct reports of **7,900**, *
 **Check each section the moment you finish it, not at the end.** Counting once at the end has
 failed in every run: by then the overrun is spread over ten sections and one pass cannot recover it.
 Finish a section, count its sentences, cut it there if it is over, and only then start the next one.
+
+**Keep a running total, and stop at the gate.** Write the running word count after each section.
+When you finish Results 5.5 the total must be at or under **2,900**; the four sections after it are
+worth about 600 words together. Over 2,900 at that gate, you cut Results BEFORE writing Limitations
+- not afterwards, when an over-long report is already finished and one revision pass has never
+recovered more than a few hundred words. Four runs ended at 3,862, 4,290, 5,018 and 5,370 words
+because each one discovered the overrun after the last section was written.
+
+Cut by DELETING whole sentences, not by compressing them. Compression turns ten long sentences into
+ten dense ones and saves nothing; the length comes from saying things that need not be said at all.
 
 Sentences are easier to count than words and the cap is the same discipline. These are the real
 lengths of the reference report, not aspirations:
@@ -1628,6 +1659,6 @@ methadone_spl_camber,3,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=
 
 ---
 
-Bundle complete: 16 files, version 2026-12-19g-solar.
+Bundle complete: 16 files, version 2026-12-19h-solar.
 
 === END OF SKILL BUNDLE ===

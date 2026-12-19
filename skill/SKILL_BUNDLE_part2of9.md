@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19g-solar - PART 2 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19h-solar - PART 2 OF 9
 
 This is part 2 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -7,6 +7,22 @@ else, then wait for the next part. Do not write the report, do not summarise, do
 
 If you FETCHED this from a URL: ignore the line above - there is nobody to wait for. Fetch the
 other 8 parts now and write only once you have all 9.
+
+---
+
+1. Read the files above. Build a fact sheet in your head: number of compounds, databases, records per database, thresholds, final pairs.
+2. Write `report/report_draft.md` section by section using the budgets in `report_spec.md`.
+3. Insert figures as `![Caption text](figures/<file>.png)` and tables as a `Table N. ...` line followed by the markdown table (copy from `report/tables/`).
+4. Self-check before finishing:
+   - Each final pair has: shared targets, shared pathways/key events, mechanism note (if any), source databases, and at least one limitation or counter-evidence sentence.
+   - Total body words <= 4,000, target 3,500 (tables and captions excluded). Paragraphs <= 5 sentences.
+   - No table repeats information that a figure already shows.
+   - The Limitations section states: species mixing, ID-mapping ambiguity, author-chosen thresholds, unverified reference list, that pharmacodynamic pairs were not detected (Fig. 5), the layers not collected, the negative results, and the non-clinical nature.
+   - Disclaimer present.
+   - All EIGHT figures in `report/figures/` appear once each, in the section named in `report_spec.md`, with their captions, and each is cited in the text. Count the image lines in your draft: fewer than eight means one is missing, and the one most often forgotten is Fig. 4 in Results 5.3.
+   - The Methods text mentions: the selection rule (Fig. 1), evidence tiers, potency filter, IDF + hub-excluded run, FDR, and that PubChem includes ChEMBL data.
+
+<!-- ===== END skill/SKILL.md ===== -->
 
 ---
 
@@ -175,23 +191,6 @@ Two runs are always made: all genes, and "no-hub" (entities present in >= 25% of
 Where the 100 comes from, which the report must give once: it is a rank-stability test, not a significance test. The question is whether a pair survives deleting the promiscuous entities, so the cut-off was fixed before any pair was looked at; 100 is about the top 9% of the 1128 pairs and the same order as the 77 pairs passing FDR < 0.05 in the no-hub run, which keeps it from swallowing the significant set or cutting inside it. It is author-chosen, is listed as such in Limitations, and no sensitivity analysis over the cut-off was run. A threshold given with no reason reads as arbitrary even when it is not.
 Weights are a modelling choice, not fitted. The score ranks candidates; it does not estimate effect size or direction.
 Primary analysis uses human genes only; `--species hmr` adds mouse and rat genes collapsed to human symbols (sensitivity analysis).
-
-## Validation (`experiment/06_validate_known_pairs.py`)
-AUROC (Mann-Whitney) of documented interacting pairs vs all other scored pairs, separately for metabolic (PK) and pharmacodynamic (PD) pairs.
-Other pairs contain unknown interactions, so AUROC is conservative. The reference list is `data/known_interactions.csv`.
-Its sources were graded in three steps: a PubMed search for a paper naming both drugs (`25_verify_known_sources.py`),
-a hand review whose verdicts are stored in `data/known_interaction_source_decisions.csv` and applied by
-`26_apply_verified_sources.py`, and finally reading the cited documents themselves (`27_read_source_documents.py`,
-results per document in `data/known_interaction_documents.csv`). Grades: `verified` = a label or paper naming both drugs,
-`class-level` = an official warning or study covering the drug class, `secondary-only` = a secondary document (all
-piperonyl butoxide + pyrethroid pairs). No pair is left without a source; the current counts are in the fact sheet, which
-also reports AUROC by evidence grade. For the additive-sedation pairs no pair-specific primary study exists, so that part
-of the key is class-level by nature. Reading the documents also exposed two defects that the report must state: three QT
-pairs cite a methadone label that names neither of their drugs, and two stored URLs were dead.
-
-## Disease linkage (`experiment/04_disease_link.py`)
-For each pair and disease context, we count shared target genes that belong to the disease gene set and report a
-hypergeometric p-value (background = distinct genes in profiles plus disease genes).
 
 
 ---

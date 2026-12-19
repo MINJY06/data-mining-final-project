@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19g-solar - PART 7 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19h-solar - PART 7 OF 9
 
 This is part 7 of 9. The instructions are incomplete until all 9 parts arrive.
 

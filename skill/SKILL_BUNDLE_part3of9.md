@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19g-solar - PART 3 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19h-solar - PART 3 OF 9
 
 This is part 3 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -9,6 +9,23 @@ If you FETCHED this from a URL: ignore the line above - there is nobody to wait 
 other 8 parts now and write only once you have all 9.
 
 ---
+
+## Validation (`experiment/06_validate_known_pairs.py`)
+AUROC (Mann-Whitney) of documented interacting pairs vs all other scored pairs, separately for metabolic (PK) and pharmacodynamic (PD) pairs.
+Other pairs contain unknown interactions, so AUROC is conservative. The reference list is `data/known_interactions.csv`.
+Its sources were graded in three steps: a PubMed search for a paper naming both drugs (`25_verify_known_sources.py`),
+a hand review whose verdicts are stored in `data/known_interaction_source_decisions.csv` and applied by
+`26_apply_verified_sources.py`, and finally reading the cited documents themselves (`27_read_source_documents.py`,
+results per document in `data/known_interaction_documents.csv`). Grades: `verified` = a label or paper naming both drugs,
+`class-level` = an official warning or study covering the drug class, `secondary-only` = a secondary document (all
+piperonyl butoxide + pyrethroid pairs). No pair is left without a source; the current counts are in the fact sheet, which
+also reports AUROC by evidence grade. For the additive-sedation pairs no pair-specific primary study exists, so that part
+of the key is class-level by nature. Reading the documents also exposed two defects that the report must state: three QT
+pairs cite a methadone label that names neither of their drugs, and two stored URLs were dead.
+
+## Disease linkage (`experiment/04_disease_link.py`)
+For each pair and disease context, we count shared target genes that belong to the disease gene set and report a
+hypergeometric p-value (background = distinct genes in profiles plus disease genes).
 
 ## Direction of effect (`experiment/24_pair_direction.py`)
 For each shared target gene of a candidate pair we ask whether each compound ACTIVATES, BLOCKS or is RELEASED BY

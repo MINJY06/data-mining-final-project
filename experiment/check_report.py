@@ -127,6 +127,32 @@ def main(path):
             checks.append((f"{_label} is not repeated", _n <= _cap,
                            f"{_n}x" if _n <= _cap else
                            f"{_n}x in the body - report_spec.md allows {_cap}"))
+        # 3e2. the scoring formulas must sit in a fenced block. Written into a sentence they are
+        # set in body text and read as garble - the complaint a reader actually made. The builder
+        # only applies the monospaced, indented treatment to fenced lines.
+        _fenced = "\n".join(
+            re.findall(r"^```.*?^```", text, re.M | re.S))
+        for _name, _pat in (("wJaccard definition", r"wJaccard_L\(A,\s*B\)"),
+                            ("IDF weight definition", r"w_X\(e\)"),
+                            ("final score formula", r"score\s*=\s*0\.4")):
+            _any = re.search(_pat, text)
+            _in_fence = re.search(_pat, _fenced)
+            checks.append((f"{_name} is in a fenced block", bool(_any and _in_fence),
+                           "fenced" if _in_fence else
+                           ("written into prose - it will render as body text" if _any
+                            else "missing from the report")))
+        # 3e3. three tables, no more. Five tables cost one run three extra pages.
+        # Count the pipe-table BLOCKS the builder will turn into Word tables, not the captions:
+        # a run can print five tables and label three.
+        _blocks, _prev = 0, False
+        for _l in _body.splitlines():
+            _is = _l.lstrip().startswith("|")
+            if _is and not _prev:
+                _blocks += 1
+            _prev = _is
+        checks.append(("no more than three tables", _blocks <= 3,
+                       f"{_blocks} tables" if _blocks <= 3 else
+                       f"{_blocks} pipe tables - the project has three"))
         # 3f. access dates and URL maintenance belong to the reference list only.
         _dates = re.findall(r'accessed \d{4}|accessed \d{1,2} \w+|re-cited \(', _prose, re.I)
         checks.append(("no access date in the body", not _dates,
