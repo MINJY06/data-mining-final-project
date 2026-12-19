@@ -1,10 +1,10 @@
-# SKILL BUNDLE - VERSION 2026-12-19h-solar - PART 9 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19i-solar - PART 9 OF 9
 
 This is the LAST part (9 of 9). You now have the complete instruction set.
 
 State these three things before the report, so a truncated instruction set is caught
 before anyone reads a long answer written from one:
-1. `SKILL VERSION: 2026-12-19h-solar`
+1. `SKILL VERSION: 2026-12-19i-solar`
 2. the LAST line of THIS message, copied verbatim. (Do not answer from memory or from an
    earlier part: part 1 quotes the end marker in its own instructions, so saying you can
    'see' it proves nothing. Scroll to the bottom of this message and copy what is there.)
@@ -91,6 +91,6 @@ methadone_spl_camber,3,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=
 
 ---
 
-Bundle complete: 16 files, version 2026-12-19h-solar.
+Bundle complete: 16 files, version 2026-12-19i-solar.
 
 === END OF SKILL BUNDLE ===

@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19h-solar - PART 1 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19i-solar - PART 1 OF 9
 
 This is part 1 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -10,13 +10,13 @@ other 8 parts now and write only once you have all 9.
 
 ---
 
-# SKILL BUNDLE - VERSION 2026-12-19h-solar
+# SKILL BUNDLE - VERSION 2026-12-19i-solar
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-19h-solar`.
+1. State the version: `SKILL VERSION: 2026-12-19i-solar`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -75,9 +75,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-19h-solar
+## SKILL VERSION: 2026-12-19i-solar
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19h-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19i-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -196,7 +196,7 @@ freely - the exception is only a written report or draft.
 1. **Do not choose or change the conclusions.** The final pairs are exactly the rows of `final_pairs.csv`, in that order. The overall conclusion (which layers work, which do not) is the one in `fact_sheet.md`; do not soften or reverse it.
 2. **Every number must come from a file** listed above, preferably `fact_sheet.md` (counts, scores, p-values, thresholds). Never estimate or invent numbers, genes, pathways, trials or citations.
 3. Describe as *used* only the databases listed as done in the layer-status table of `fact_sheet.md`. Layers whose status in that table says they were not used (the string reads `NOT used in score`; FAERS and AOP-Wiki are the two) go into Limitations or Negative results, never into Results. No layer is marked 'NOT collected'; resources that were never collected at all are listed at the end of `db_descriptions.md` and belong in Limitations as future work.
-4. Use the generated figures and tables unchanged (`report/figures/*.png`; the tables are copied into `skill/sources/`). THERE ARE EIGHT FIGURE FILES - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution - and a finished report contains all eight. Count them before you finish. Every figure that exists must be inserted with the caption from `figure_captions.md`, **cited by number in the paragraph immediately before or after it**, and followed by its take-away in your own words. Write the citation as you place the image, in the same breath - not as a pass at the end, which is how four runs in a row shipped figures that appear in the document and are never named in the text. The sentence that introduces a figure says `Fig. N` or `(Fig. N)`; the caption alone does not count, because the checker strips captions before it looks. Same for every table: `Table N` in the prose. Do not mention a figure whose file does not exist.
+4. Use the generated figures and tables unchanged (`report/figures/*.png`; the tables are copied into `skill/sources/`). THERE ARE EIGHT FIGURE FILES - fig1_selection_funnel, fig2_top_pairs, fig3_evidence_breakdown, fig4_pair_paths, fig5_validation_ranks, fig6_pgx_matrix, figS1_data_coverage, figS2_score_distribution - and a finished report contains all eight. Count them before you finish. Every figure that exists must be inserted with the caption from `figure_captions.md`, **cited by number in the paragraph immediately before or after it**, and followed by its take-away in your own words. Write the citation as you place the image, in the same breath - not as a pass at the end, which is how five runs in a row shipped figures that appear in the document and are never named in the text. The reliable shape is to begin the take-away sentence with the number: `Fig. 3 shows ...`, `Fig. 4 traces ...`. Do that for all eight and the check cannot fail; the runs that failed it wrote take-aways that described the picture without ever naming it. The sentence that introduces a figure says `Fig. N` or `(Fig. N)`; the caption alone does not count, because the checker strips captions before it looks. Same for every table: `Table N` in the prose. Do not mention a figure whose file does not exist.
 4b. **The three scoring formulas go in a fenced block, each on its own line - never inside a sentence.**
    The builder sets a fenced block in a monospaced face, indented, so `w_A(e)` and `sum_e` line up and
    it reads as an equation. Buried in prose it is set in Times New Roman at body size and comes out as
@@ -213,10 +213,22 @@ freely - the exception is only a written report or draft.
    score = 0.4 x wJaccard_target + 0.3 x wJaccard_pathway + 0.3 x M
    ```
 
-4c. **There are exactly THREE tables**, the ones copied into `skill/sources/`: records per database,
-   the final pairs, and the PGx table. Do not invent a fourth. A run that built five tables came out
-   at 5,018 words and sixteen pages against the reference thirteen; the two extra tables restated
-   prose that was already there.
+4c. **There are exactly THREE pipe tables**, and these are they: Table 1 records per database,
+   Table 2 the final pairs, Table 3 the PGx table. Nothing else in the report is written with `|`.
+
+   Table 2's caveats and its literature list are NOT two more tables. They go under Table 2 as a
+   bold label and bullet lines, exactly like this:
+
+   ```
+   **Caveats that must be repeated in the text:**
+
+   - **LSD + mianserin** - SHARED CLASS LABEL: ...
+   - **cocaine + mazindol** - ROBUSTNESS CAVEAT: ...
+   ```
+
+   Two runs got this wrong in opposite directions: one pasted the caveats into the body as prose
+   under a `Caveats.` heading (340 words of Results), the other turned them into two extra pipe
+   tables. Five tables cost a third run three pages. Bullets under the table are the form.
 
 5. Language: English only. Neutral, concise academic style. Call results *candidates* or *hypotheses*; never "proven", "dangerous combination" or "antidote".
 6. No dosage, synthesis, acquisition or use instructions. Include the mandatory disclaimer from `safety_and_sources.md`.
@@ -326,12 +338,6 @@ The final pairs are now FROZEN (our working notes, section 15, `skill/findings/f
 - state the four selection rules (robust, cross-class, evidence, direction known) and the funnel given in section 15;
 - state that the direction of effect is UNKNOWN for most shared genes (the grey part of every Fig. 3 bar). Bar length is not evidence of potentiation;
 - copy the caveat block printed under Table 2. The `mdma + sertraline` row is flagged SUBSTRATE/RELEASER and must never be presented as a dangerous potentiation - its verdict is attenuation and it agrees with three human studies;
-- say which pairs are expected to become STRONGER and which WEAKER. Take the membership from the `direction_verdict` column of `final_pairs.csv` and from the two bullets in fact sheet section 14 - never from memory and never from an older version of this file, because the frozen set changed once when the direction layer was widened. Note that one pair is 'mixed', not weaker, and that the ketanserin evidence supports the 5-HT2A pairs at class level only.
-- Check the layer-status table in `fact_sheet.md` before writing. If `final_pairs.csv` is ever missing, write Results 5.1 and 5.4 only, say in 5.2 that the final pairs are pending, and do not invent pairs.
-- If a layer is NOT collected, describe it once in Limitations as future work.
-
-# Writing procedure
-
 
 ---
 

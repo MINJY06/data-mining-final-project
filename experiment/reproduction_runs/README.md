@@ -59,7 +59,9 @@ found, and **the model's own text was not retained**. That gap is the reason `ru
 
 | 11 | 2026-12-19 | **Solar Pro 4**, link only, empty directory, `2026-12-19d-solar` | `2026-12-19_solar-pro-4_link-only_pass/` | **the whole thing**: nine URLs fetched unaided, no `GO`, markdown written, repository cloned, `build_report.py` run - a .docx with 8 figures and 3,862 words. Six pairs with scores and verdicts, three caveats, 58/60. 11.2% similar to the submitted draft | `top 100` stated 4x (cap 2) and `computational hypothes` 4x (cap 3). Repetition only; both caps now written as numbers in the self-check |
 
-Run numbers 26 and 2 are the rows they occupy in `experiment/attempt_log.md`; 8 to 11 are the
+| 12 | 2026-12-19 | **Solar Pro 4**, link only, `2026-12-19h-solar` | `2026-12-19_solar-pro-4_link-only_h/` | formulas set as code at last, builder run by the model, files left on disk, 8 figures | 58/64: Fig. 3/4/6 uncited, `top 100` 3x, and 5 pipe tables - Table 2's caveats written as two extra tables |
+
+Run numbers 26 and 2 are the rows they occupy in `experiment/attempt_log.md`; 8 to 12 are the
 reproduction-test numbers the commits give them (run 10 is attempt_log row 32, run 11 row 33). The two numbering schemes were never reconciled
 and are left as they were written.
 

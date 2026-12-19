@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19h-solar - PART 2 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19i-solar - PART 2 OF 9
 
 This is part 2 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -9,6 +9,12 @@ If you FETCHED this from a URL: ignore the line above - there is nobody to wait 
 other 8 parts now and write only once you have all 9.
 
 ---
+
+- say which pairs are expected to become STRONGER and which WEAKER. Take the membership from the `direction_verdict` column of `final_pairs.csv` and from the two bullets in fact sheet section 14 - never from memory and never from an older version of this file, because the frozen set changed once when the direction layer was widened. Note that one pair is 'mixed', not weaker, and that the ketanserin evidence supports the 5-HT2A pairs at class level only.
+- Check the layer-status table in `fact_sheet.md` before writing. If `final_pairs.csv` is ever missing, write Results 5.1 and 5.4 only, say in 5.2 that the final pairs are pending, and do not invent pairs.
+- If a layer is NOT collected, describe it once in Limitations as future work.
+
+# Writing procedure
 
 1. Read the files above. Build a fact sheet in your head: number of compounds, databases, records per database, thresholds, final pairs.
 2. Write `report/report_draft.md` section by section using the budgets in `report_spec.md`.
@@ -92,7 +98,7 @@ of these are checked mechanically and a run that only glanced at them failed bot
 
 | search the body for | at most | where the last run put the extras |
 |---|---|---|
-| `top 100` | **2** | 4x: Linking method, Results 5.1, Results 5.2, Limitations |
+| `top 100` | **2** | the two are: the definition in Linking method, and the count of robust pairs in Results. Runs have put a third in Results 5.2's rule list (write "robust" there, it is already defined) and a fourth in Limitations |
 | `computational hypothes` | **3** | 4x: Abstract, Introduction, Limitations, Conclusion - and the row above forbids the Introduction and the Conclusion by name |
 | `robust` | - | Results re-defined it after Linking method already had |
 | `top 12` | - | - |

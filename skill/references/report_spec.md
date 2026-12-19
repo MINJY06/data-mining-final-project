@@ -62,7 +62,7 @@ of these are checked mechanically and a run that only glanced at them failed bot
 
 | search the body for | at most | where the last run put the extras |
 |---|---|---|
-| `top 100` | **2** | 4x: Linking method, Results 5.1, Results 5.2, Limitations |
+| `top 100` | **2** | the two are: the definition in Linking method, and the count of robust pairs in Results. Runs have put a third in Results 5.2's rule list (write "robust" there, it is already defined) and a fourth in Limitations |
 | `computational hypothes` | **3** | 4x: Abstract, Introduction, Limitations, Conclusion - and the row above forbids the Introduction and the Conclusion by name |
 | `robust` | - | Results re-defined it after Linking method already had |
 | `top 12` | - | - |
