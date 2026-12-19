@@ -157,7 +157,11 @@ def main() -> None:
             # reference pointing at the wrong picture. Keep the draft's label when
             # it has one; number only captions that carry none.
             _cap = m.group(1).strip()
-            _lab = re.match(r"^(?:Fig\.|Figure|Table)\s*S?\d+[.:]?\s*", _cap)
+            # The label may be written in another language: a Korean translation
+            # captioned its figures "그림 2." and slipped past an English-only
+            # pattern, so Word's own count was prepended on top - "Figure 3. 그림 2."
+            # under a picture whose title block reads "Fig. 2".
+            _lab = re.match(r"^(?:Fig\.|Figure|Table|그림|표)\s*S?\d+[.:]?\s*", _cap)
             r = cap.add_run(_cap if _lab else f"Figure {n_fig}. {_cap}")
             r.italic = True
             r.font.size = Pt(9)
@@ -183,7 +187,7 @@ def main() -> None:
         else:
             p = doc.add_paragraph()
             add_runs(p, ln.strip())
-            if not (in_refs or re.match(r"^\**(Table|Figure|Fig\.) S?\d+\.", ln.strip())):
+            if not (in_refs or re.match(r"^\**(Table|Figure|Fig\.|그림|표) ?S?\d+\.", ln.strip())):
                 words += len(ln.split())
         i += 1
 
