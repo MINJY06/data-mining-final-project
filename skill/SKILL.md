@@ -29,9 +29,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-20a
+## SKILL VERSION: 2026-12-20b
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20a`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20b`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -169,6 +169,10 @@ freely - the exception is only a written report or draft.
 
 4c. **There are exactly THREE pipe tables**, and these are they: Table 1 records per database,
    Table 2 the final pairs, Table 3 the PGx table. Nothing else in the report is written with `|`.
+   The tier/weight table in `methods_definitions.md` is a reference for YOU, not a fourth
+   table: one run copied it into Linking method. Write those three weights as a sentence.
+   Each of the three carries a caption line of its own that BEGINS `Table 1.`, `Table 2.` or
+   `Table 3.` - one run printed all three tables with no caption line anywhere.
 
    Table 2's caveats are NOT a fourth table. They go under Table 2 as a bold label and bullet
    lines, exactly like this:
@@ -197,6 +201,14 @@ freely - the exception is only a written report or draft.
    The same rule covers the literature: give the finding and the PMID, not the dose, the arm sizes
    or the trial design, which the reference list and the cited paper already carry. Say in 5.3,
    once, that the numbers stay in Table 2, then leave them there.
+
+   **This rule is about NUMBERS. It is not about NAMES, and it never loosens rule 4.** Every
+   one of the eight figures and all three tables must still be called by its number in the
+   prose - `Fig. 3 shows ...`, `Table 1 lists ...` - and 4d excuses not one of them. The first
+   run to read this rule cited ONE table and NO figure in the whole report: eight pictures
+   sitting in the document that the text never mentions, and five of the eleven checks it
+   failed were exactly that. Naming a table costs four words and is required; copying its row
+   costs twenty-five and is banned. Do both halves.
 
 5. Language: English only. Neutral, concise academic style. Call results *candidates* or *hypotheses*; never "proven", "dangerous combination" or "antidote".
 6. No dosage, synthesis, acquisition or use instructions. Include the mandatory disclaimer from `safety_and_sources.md`.

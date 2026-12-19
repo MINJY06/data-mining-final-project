@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-20a - PART 2 OF 9
+# SKILL BUNDLE - VERSION 2026-12-20b - PART 2 OF 9
 
 This is part 2 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -10,6 +10,10 @@ other 8 parts now and write only once you have all 9.
 
 ---
 
+- state the four selection rules (robust, cross-class, evidence, direction known) and the funnel given in section 15;
+- state that the direction of effect is UNKNOWN for most shared genes (the grey part of every Fig. 3 bar). Bar length is not evidence of potentiation;
+- copy the caveat block printed under Table 2. The `mdma + sertraline` row is flagged SUBSTRATE/RELEASER and must never be presented as a dangerous potentiation - its verdict is attenuation and it agrees with three human studies;
+- say which pairs are expected to become STRONGER and which WEAKER. Take the membership from the `direction_verdict` column of `final_pairs.csv` and from the two bullets in fact sheet section 14 - never from memory and never from an older version of this file, because the frozen set changed once when the direction layer was widened. Note that one pair is 'mixed', not weaker, and that the ketanserin evidence supports the 5-HT2A pairs at class level only.
 - Check the layer-status table in `fact_sheet.md` before writing. If `final_pairs.csv` is ever missing, write Results 5.1 and 5.4 only, say in 5.2 that the final pairs are pending, and do not invent pairs.
 - If a layer is NOT collected, describe it once in Limitations as future work.
 

@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-20a - PART 1 OF 9
+# SKILL BUNDLE - VERSION 2026-12-20b - PART 1 OF 9
 
 This is part 1 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -10,13 +10,13 @@ other 8 parts now and write only once you have all 9.
 
 ---
 
-# SKILL BUNDLE - VERSION 2026-12-20a
+# SKILL BUNDLE - VERSION 2026-12-20b
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-20a`.
+1. State the version: `SKILL VERSION: 2026-12-20b`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -75,9 +75,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-20a
+## SKILL VERSION: 2026-12-20b
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20a`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20b`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -215,6 +215,10 @@ freely - the exception is only a written report or draft.
 
 4c. **There are exactly THREE pipe tables**, and these are they: Table 1 records per database,
    Table 2 the final pairs, Table 3 the PGx table. Nothing else in the report is written with `|`.
+   The tier/weight table in `methods_definitions.md` is a reference for YOU, not a fourth
+   table: one run copied it into Linking method. Write those three weights as a sentence.
+   Each of the three carries a caption line of its own that BEGINS `Table 1.`, `Table 2.` or
+   `Table 3.` - one run printed all three tables with no caption line anywhere.
 
    Table 2's caveats are NOT a fourth table. They go under Table 2 as a bold label and bullet
    lines, exactly like this:
@@ -243,6 +247,14 @@ freely - the exception is only a written report or draft.
    The same rule covers the literature: give the finding and the PMID, not the dose, the arm sizes
    or the trial design, which the reference list and the cited paper already carry. Say in 5.3,
    once, that the numbers stay in Table 2, then leave them there.
+
+   **This rule is about NUMBERS. It is not about NAMES, and it never loosens rule 4.** Every
+   one of the eight figures and all three tables must still be called by its number in the
+   prose - `Fig. 3 shows ...`, `Table 1 lists ...` - and 4d excuses not one of them. The first
+   run to read this rule cited ONE table and NO figure in the whole report: eight pictures
+   sitting in the document that the text never mentions, and five of the eleven checks it
+   failed were exactly that. Naming a table costs four words and is required; copying its row
+   costs twenty-five and is banned. Do both halves.
 
 5. Language: English only. Neutral, concise academic style. Call results *candidates* or *hypotheses*; never "proven", "dangerous combination" or "antidote".
 6. No dosage, synthesis, acquisition or use instructions. Include the mandatory disclaimer from `safety_and_sources.md`.
@@ -349,10 +361,6 @@ The pharmacological class layer (our working notes, section 16) is the one repai
 Direction of effect (our working notes, section 14) annotates the top 12 cross-class pairs only: use it whenever those pairs are discussed, and ALWAYS repeat the MDMA + SSRI correction stated there (high score does not mean potentiation).
 The final pairs are now FROZEN (our working notes, section 15, `skill/findings/final_pairs.csv`, Fig. 3, Fig. 4, Table 2). Write Results 5.2 and 5.3 from them, and:
 - OPEN 5.3 WITH Fig. 4 (`figures/fig4_pair_paths.png`), before the per-pair paragraphs. It is the map of every route between the two compounds of a pair, and it prints each pair's unknown-direction count under its panel. A report that reaches the per-pair paragraphs without this figure is INCOMPLETE. Because the figure prints those counts, do NOT also write them out pair by pair in the body - there is no word budget for both;
-- state the four selection rules (robust, cross-class, evidence, direction known) and the funnel given in section 15;
-- state that the direction of effect is UNKNOWN for most shared genes (the grey part of every Fig. 3 bar). Bar length is not evidence of potentiation;
-- copy the caveat block printed under Table 2. The `mdma + sertraline` row is flagged SUBSTRATE/RELEASER and must never be presented as a dangerous potentiation - its verdict is attenuation and it agrees with three human studies;
-- say which pairs are expected to become STRONGER and which WEAKER. Take the membership from the `direction_verdict` column of `final_pairs.csv` and from the two bullets in fact sheet section 14 - never from memory and never from an older version of this file, because the frozen set changed once when the direction layer was widened. Note that one pair is 'mixed', not weaker, and that the ketanserin evidence supports the 5-HT2A pairs at class level only.
 
 ---
 
