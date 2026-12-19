@@ -29,9 +29,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-20d
+## SKILL VERSION: 2026-12-20e
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20d`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-20e`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -223,7 +223,7 @@ python skill/scripts/make_pair_path_figure.py   # writes report/figures/fig4_pai
 python skill/scripts/build_fact_sheet.py    # writes skill/findings/fact_sheet.md and figure_captions.md
 # write report/report_draft.md following report_spec.md
 python skill/scripts/build_report.py --max-words 4000   # writes report/final_report.docx and warns on length
-python experiment/check_report.py <draft>.md # 69 checks: every figure inserted AND cited, Fig. 4 opening 5.3, every
+python experiment/check_report.py <draft>.md # 70 checks: every figure inserted AND cited, Fig. 4 opening 5.3, every
                                              # frozen pair and caveat present, the exact word count and the exact count
                                              # of each capped phrase. MANDATORY, and the LAST thing you do - see
                                              # 'Before you call the report done, RUN THE CHECKER'. Hand over at 0 failed.
@@ -240,7 +240,7 @@ This bundle points you at its own sections - 'our working notes, section 16', 'f
 python experiment/check_report.py <your draft>.md
 ```
 
-It prints 69 checks with the exact body word count, the exact number of times each capped
+It prints 70 checks with the exact body word count, the exact number of times each capped
 phrase appears, the word count of 5.2, 5.3 and 5.4 against their own caps, and every figure
 that is inserted but never cited. The three subsection caps are new because a run that was
 204, 139 and 300 words over them still scored 66/66 on the old set and landed on exactly

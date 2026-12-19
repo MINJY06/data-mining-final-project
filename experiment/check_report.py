@@ -30,8 +30,21 @@ def main(path):
         return 1
     text = draft.read_text(encoding="utf-8")
     figs = sorted(p.name for p in (ROOT / "report" / "figures").glob("*.png"))
-    inserted = re.findall(r"\]\(figures/(\S+?\.png)\)", text)
+    # Match on the FILE NAME, whatever path leads to it. One run wrote every image as
+    # "](C:\\Users\\...\\report\\figures\\fig1_selection_funnel.png)" - an absolute Windows path
+    # with backslashes - and this check reported all eight figures missing from a report
+    # that had all eight, in a .docx that rendered all eight. The path is still wrong, and
+    # the next check is the one that says so.
+    inserted = [m.rsplit("/", 1)[-1].rsplit("\\", 1)[-1]
+                for m in re.findall(r"\]\(([^)]+?\.png)\)", text)]
+    _abs = [m for m in re.findall(r"\]\(([^)]+?\.png)\)", text)
+            if not m.startswith("figures/")]
     checks = []
+
+    # 1b. and it is inserted with the relative path the spec asks for. An absolute path
+    # off the writer's own machine builds here and nowhere else.
+    checks.append(("figure paths are relative to the report", not _abs,
+                   "all relative" if not _abs else f"absolute or odd: {_abs[:2]}"))
 
     # 1. every figure that exists is inserted exactly once
     for f in figs:
