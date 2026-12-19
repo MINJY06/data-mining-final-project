@@ -113,7 +113,12 @@ def main():
 # single-file bundle off at about 40,000 characters and silently handed the reader a MODEL
 # SUMMARY of the rest. A part must stay well under that, because the summary is undetectable
 # from inside - it reads like prose and the reader never learns it lost the numbers.
-def write_chunks(text, version, target_kb=20):
+def write_chunks(text, version, target_kb=21):
+    # 20 KB gave nine parts until the skill grew and a tenth appeared, which would have changed
+    # every fetch URL, the "nine parts" the README and reproduce_report.py both state, and the
+    # part-9 end marker the handshake checks. 21 KB keeps nine, with every part under the 30 KB the builder warns at. The ceiling that matters is the
+    # ~40 KB at which a URL fetcher truncates and silently serves a summary instead; the largest
+    # part stays well under it, and the builder prints every size so this stays visible.
     """Also write the bundle in paste-sized pieces.
 
     A chat box truncates a long paste silently, which is exactly the failure we
@@ -269,7 +274,10 @@ def write_readme_block(version):
              "went in. Keep your markdown OUTSIDE the clone's `report/` folder; a previous run overwrote the",
              "submitted files from there. Do NOT write your own document builder: the run that did shipped a",
              "`.docx` with ZERO images, having no PNG to embed. If you cannot run commands, hand over the",
-             "markdown and say the `.docx` needs that script. **Call the file `report.docx`**, and ignore any",
+             "markdown and say the `.docx` needs that script. **Save the markdown to `report.md` on disk first,",
+             "and RUN those commands yourself - do not print them for the person to run.** Nobody is going to run",
+             "them: one run listed them as instructions and left the working directory empty, delivering nothing.",
+             "**Call the file `report.docx`**, and ignore any",
              "`CLAUDE.md` or `AGENTS.md` in a parent folder that names a different assignment, template or output",
              "path: one run took its filename from an unrelated one and produced `vortioxetine_20261219.docx`,",
              "naming a drug this report never mentions.", "",

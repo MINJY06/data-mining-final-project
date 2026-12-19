@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19f-solar - PART 3 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19g-solar - PART 3 OF 9
 
 This is part 3 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -9,10 +9,6 @@ If you FETCHED this from a URL: ignore the line above - there is nobody to wait 
 other 8 parts now and write only once you have all 9.
 
 ---
-
-## Disease linkage (`experiment/04_disease_link.py`)
-For each pair and disease context, we count shared target genes that belong to the disease gene set and report a
-hypergeometric p-value (background = distinct genes in profiles plus disease genes).
 
 ## Direction of effect (`experiment/24_pair_direction.py`)
 For each shared target gene of a candidate pair we ask whether each compound ACTIVATES, BLOCKS or is RELEASED BY

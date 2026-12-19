@@ -1,10 +1,10 @@
-# SKILL BUNDLE - VERSION 2026-12-19f-solar
+# SKILL BUNDLE - VERSION 2026-12-19g-solar
 
 This single file is the COMPLETE instruction set. You are reading it because you have no access
 to the project's files: everything you are allowed to use is below, and nothing else exists for you.
 
 Before you write anything, do these three things in your reply:
-1. State the version: `SKILL VERSION: 2026-12-19f-solar`.
+1. State the version: `SKILL VERSION: 2026-12-19g-solar`.
 2. Confirm you can see the line `=== END OF SKILL BUNDLE ===` at the very bottom. If you cannot,
    the paste was cut off - say so and do NOT write the report, because the parts you need are missing.
 3. List the 8 figure files named below. A finished report contains all 8.
@@ -63,9 +63,9 @@ setting belongs to the person who gave you this, the README asks them to set it 
 if you can tell that you are running at low effort, say so in your reply rather than writing a worse
 report silently.
 
-## SKILL VERSION: 2026-12-19f-solar
+## SKILL VERSION: 2026-12-19g-solar
 
-Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19f-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
+Before writing anything, state this version string once in your REPLY (not in the report): `SKILL VERSION: 2026-12-19g-solar`. If you cannot see that line at the top of this file, you are reading an OLD COPY of the skill and must say so instead of writing the report. This version requires EIGHT figures; a report with seven is wrong.
 
 # Purpose
 
@@ -89,7 +89,15 @@ not in this bundle. Write each figure as an image line and nothing else:
 
 ## Making the .docx
 
-If you can run shell commands, do this - it is four lines and it is the only supported way:
+**Save the markdown to a file FIRST.** Before anything else, write it to `report.md` in the folder
+you are working in. A report that exists only in your reply is not a deliverable: one run composed
+the whole thing, printed it in chat, and left the working directory EMPTY - no markdown, no
+document, nothing the person could open or submit.
+
+**Then RUN these commands. Do not print them for the person to run.** Nobody is going to run them:
+the person who asked gave you one line and has said nothing since, and that is the whole of their
+involvement. A run that ended by listing these four lines as instructions delivered no file at all
+and failed, even though the report it had written was good.
 
 ```bash
 git clone https://github.com/MINJY06/data-mining-final-project.git
@@ -118,8 +126,10 @@ misspelt. Check that line before you hand the file over.
 Writing into the clone's `report/` folder is how a previous run destroyed the submitted draft and
 the submitted `.docx`. Keep your output beside the clone, never inside it.
 
-**If you cannot run commands**, hand over the markdown and say in one line that the `.docx` needs
-`build_report.py` in a checkout. Markdown with correct numbers beats a document with no figures.
+**Only if a command actually fails** - you ran it and it errored - say which one failed and what it
+said, and make sure `report.md` is on disk. Not being sure whether you can run commands is not a
+reason to skip them: try `git clone` and find out. "You can convert it by running..." is the one
+ending this skill treats as a failure.
 
 # Do not read the report that already exists
 
@@ -1618,6 +1628,6 @@ methadone_spl_camber,3,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=
 
 ---
 
-Bundle complete: 16 files, version 2026-12-19f-solar.
+Bundle complete: 16 files, version 2026-12-19g-solar.
 
 === END OF SKILL BUNDLE ===

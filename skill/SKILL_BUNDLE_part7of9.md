@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19f-solar - PART 7 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19g-solar - PART 7 OF 9
 
 This is part 7 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -9,14 +9,6 @@ If you FETCHED this from a URL: ignore the line above - there is nobody to wait 
 other 8 parts now and write only once you have all 9.
 
 ---
-
-## Fig. 4  `figures/fig4_pair_paths.png`  (section: Results 5.3, place it before the per-pair paragraphs)
-
-**Caption:** Every route between the two compounds of each final pair: shared target genes (boxes), shared CYP enzymes (purple) and shared pathways (grey dots), with link shape giving the direction of effect and box colour saying whether the two compounds push the gene the same way, opposite ways or unknown. One panel per pair; the footer of each panel counts how many shared genes have a direction on both sides.
-
-**How to read it:** one panel per final pair. Every node is something BOTH compounds reach - a shared target gene (box), a CYP enzyme (purple), or a shared pathway (small grey dot). Link shape gives the direction of effect: arrowhead activates, bar blocks, dashed arrow releases (substrate/releaser), dotted unknown. A green gene box means both compounds push it the same way (effects may ADD), red means opposite ways (effects may CANCEL), pale means unknown on at least one side. The layout is a spring layout with the compounds pinned left and right, so position itself carries no meaning.
-
-**Take-away:** The web looks dense, but almost all of it is pale or grey: across the six pairs only 16 of 83 shared (pair, gene) links have a direction on both sides. The verdicts therefore rest on a handful of resolved links, not on the size of the web, and the per-panel footers give that count pair by pair. Say this when citing the figure; do not let it look like more evidence than it is.
 
 ## Fig. 5  `figures/fig5_validation_ranks.png`  (section: Results 5.4 / Limitations)
 
@@ -199,6 +191,14 @@ methadone,alprazolam,PD,additive CNS/respiratory depression (opioid + benzodiaze
 methadone,oxazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
 methadone,nordazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
 pethidine,diazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+pethidine,alprazolam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+pethidine,oxazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+pethidine,nordazepam,PD,additive CNS/respiratory depression (opioid + benzodiazepine),FDA Drug Safety Communication 2016 (boxed warning),class-level,https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or,FDA 2016 boxed-warning action covers all opioid analgesics + all benzodiazepines; the named drugs are members of those classes (not individually checked; dextropropoxyphene is withdrawn in the US),2026-12-14,,,,,,
+fluoxetine,phenelzine,PD,serotonin syndrome (SSRI + MAOI),drug labels,verified,https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/011909s036lbl.pdf,"Nardil label: contraindicated with serotonergic agents incl. this drug; serious, sometimes fatal reactions",2026-12-14,,,,,,
+sertraline,phenelzine,PD,serotonin syndrome (SSRI + MAOI),drug labels,verified,https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/011909s036lbl.pdf,"Nardil label: contraindicated with serotonergic agents incl. this drug; serious, sometimes fatal reactions",2026-12-14,,,,,,
+paroxetine,phenelzine,PD,serotonin syndrome (SSRI + MAOI),drug labels,verified,https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/011909s036lbl.pdf,"Nardil label: contraindicated with serotonergic agents incl. this drug; serious, sometimes fatal reactions",2026-12-14,,,,,,
+citalopram,phenelzine,PD,serotonin syndrome (SSRI + MAOI),drug labels,verified,https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/011909s036lbl.pdf,"Nardil label: contraindicated with serotonergic agents incl. this drug; serious, sometimes fatal reactions",2026-12-14,,,,,,
+fluvoxamine,phenelzine,PD,serotonin syndrome (SSRI + MAOI),drug labels,class-level,https://www.accessdata.fda.gov/drugsatfda_docs/label/2007/011909s036lbl.pdf,"Nardil label contraindicates serotonergic agents in general; names fluoxetine, paroxetine, sertraline, citalopram but not fluvoxamine",2026-12-14,,,,,,
 
 ---
 

@@ -1,4 +1,4 @@
-# SKILL BUNDLE - VERSION 2026-12-19f-solar - PART 2 OF 9
+# SKILL BUNDLE - VERSION 2026-12-19g-solar - PART 2 OF 9
 
 This is part 2 of 9. The instructions are incomplete until all 9 parts arrive.
 
@@ -188,6 +188,10 @@ piperonyl butoxide + pyrethroid pairs). No pair is left without a source; the cu
 also reports AUROC by evidence grade. For the additive-sedation pairs no pair-specific primary study exists, so that part
 of the key is class-level by nature. Reading the documents also exposed two defects that the report must state: three QT
 pairs cite a methadone label that names neither of their drugs, and two stored URLs were dead.
+
+## Disease linkage (`experiment/04_disease_link.py`)
+For each pair and disease context, we count shared target genes that belong to the disease gene set and report a
+hypergeometric p-value (background = distinct genes in profiles plus disease genes).
 
 
 ---
