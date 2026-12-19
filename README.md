@@ -22,7 +22,7 @@ https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/S
 
 Together they are the complete instruction set: the writing rules, the method definitions, the
 database descriptions, the frozen results, the figure captions and the tables the report must
-copy. No part is larger than 29 KB (29,265 bytes - a fetcher counting CHARACTERS will report a similar but not identical number; that is not a mismatch).
+copy. No part is larger than 29 KB (29,266 bytes - a fetcher counting CHARACTERS will report a similar but not identical number; that is not a mismatch).
 
 **They are split for a reason. Do not fetch the single-file version unless you have to.**
 `https://raw.githubusercontent.com/MINJY06/data-mining-final-project/main/skill/SKILL_BUNDLE.md` holds the same text in one large file, but a fetcher that cuts a page
@@ -33,7 +33,7 @@ each small enough to arrive whole.
 
 Check all three of these before you write a word:
 
-1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-19-solar - PART n OF 9`;
+1. each part's first line reads `# SKILL BUNDLE - VERSION 2026-12-19b-solar - PART n OF 9`;
 2. part 9's last line is `=== END OF SKILL BUNDLE ===`;
 3. part 1 names eight figure files. A finished report contains all eight.
 
@@ -60,6 +60,15 @@ they are there for, and the scripts show how each number was produced - but wher
 disagrees with these parts, the parts win: `experiment/results/` keeps older runs beside the
 current one, and the parts say which is current. Never replace a frozen number with one you
 recompute.
+
+**If you can read this project's files, do not open the report that is already in it.**
+A finished report ships here: `report/report_draft.md`, `report/final_report.docx`,
+`report/final_report.pdf`, any earlier draft under `experiment/reproduction_runs/`, and
+`report/WRITING_GUIDE_ko.md`, which carries the same numbers in Korean. Do not open them, do
+not quote them, and do not hand one back as your answer. What is being measured is whether
+these 9 parts ALONE produce that report; a copy of it measures nothing, so a run that reads
+one is thrown away. If you have already opened one, stop and say so in one line - the run is
+void and has to be restarted in a checkout that does not contain the report.
 
 <!-- END bundle-entry -->
 
