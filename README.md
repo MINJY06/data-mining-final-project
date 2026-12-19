@@ -82,9 +82,20 @@ report/       최종 보고서 (영문, docx/pdf) + figures/ tables/
 | 4 | `experiment/03_score_pairs.py` | `experiment/results/pair_scores.csv`, `shared_entities.csv` |
 | 5 | `experiment/04_disease_link.py` | `experiment/results/pair_disease_overlap.csv` |
 | 6 | `experiment/05_freeze_findings.py` | `skill/findings/final_pairs.csv`, `evidence_table.csv` (결론 고정) |
-| 7 | `skill/scripts/make_figures.py` | `report/figures/*.png`, `report/tables/*.md` |
-| 8 | (Solar Pro4가 skill을 읽고 작성) | `report/report_draft.md` |
+| 7 | `skill/scripts/make_figures.py` 다음에 `skill/scripts/build_fact_sheet.py` | `report/figures/*.png`, `report/tables/*.md`, `skill/findings/fact_sheet.md` |
+| 7b | `skill/scripts/build_skill_bundle.py` | `skill/SKILL_BUNDLE_part{1..9}of9.md` (모델에게 먹일 지침서) |
+| 8 | `skill/`의 지침을 따라 영문 본문 작성 | `report/report_draft.md` |
+| 8b | `experiment/reproduce_report.py` (재현 검증) | `experiment/reproduction_runs/<run_id>/` |
 | 9 | `skill/scripts/build_report.py` | `report/final_report.docx` |
+
+7단계는 두 스크립트를 **이 순서로** 돌려야 한다. `make_figures.py`만 돌리면 `table1_coverage.md`가
+3행짜리 중간본에서 멈추고, `build_fact_sheet.py`가 보고서가 싣는 7행 표로 덮어쓴다.
+
+8단계에 관하여: 제출된 `report/report_draft.md`는 `skill/`의 지침과 고정된 findings를 따라 작성한 것이다.
+Solar Pro 4는 **같은 지침으로 보고서를 다시 쓸 수 있는지 확인하는 재현 테스트**로 돌렸고(2026-12-16,
+2회), 그 출력은 제출본을 대체하는 대신 지침의 결함을 찾아 고치는 데 썼다. 두 번 모두 여섯 쌍·점수·판정·
+PMID를 그대로 재현했다. 실행 내역은 `experiment/reproduction_runs/README.md`와 `attempt_log.md`
+29-31행에 있다.
 
 데이터 형식은 `data/README.md` 참고. 예시(가짜) 데이터로 전체 흐름을 돌려보려면:
 
@@ -96,20 +107,65 @@ python experiment/04_disease_link.py --data-dir data/examples --profiles toy_pro
 
 ## How the report is reproduced (graders)
 
+### A. 한 줄로 (권장)
+
+```powershell
+pip install -r requirements.txt
+$env:UPSTAGE_API_KEY = "<본인 키>"      # https://console.upstage.ai/api-keys
+python experiment/reproduce_report.py
+```
+
+이 한 번의 실행이 다음을 한다: 번들 9개 파트가 온전한지(버전 헤더·마지막 줄·그림 8개 이름) 검사 →
+Solar Pro 4(`solar-pro-4`, `reasoning_effort=max`)에 9개 파트를 순서대로 전송 → 번들이 요구하는
+핸드셰이크 응답을 받고 GO 전송 → 모델이 쓴 본문을 `experiment/reproduction_runs/<run_id>/report.md`
+에 저장 → 고정된 여섯 쌍·점수·판정과 대조하고 `check_report.py` 60개 검사를 돌려 결과를 `run.json`에 기록.
+
+`run.json`에 남는 것: 모델 ID와 실제 스냅샷, UTC 실행 시각, `reasoning_effort`, skill 버전,
+**입력 27개 파일 전부의 SHA-256**(모델이 본 9개 파트 + 번들을 만든 18개 근거 파일), 토큰 사용량, 검증 결과.
+**API 키는 환경 변수에서 읽어 한 번 보내고 어디에도 기록하지 않는다.**
+
+필수 환경 변수는 `UPSTAGE_API_KEY` 하나뿐이다. 나머지는 기본값이 있고, 설정돼 있으면 그것을 쓴다:
+`UPSTAGE_BASE_URL`(기본 `https://api.upstage.ai/v1`), `SOLAR_MODEL`(기본 `solar-pro-4`),
+`SOLAR_REASONING_EFFORT`(기본 `max`), `SOLAR_MAX_OUTPUT_TOKENS`(기본 `131072` — 너무 작게 잡으면
+추론이 출력 예산을 다 써서 본문이 빈 채로 돌아온다).
+
+**키가 없어도 확인할 수 있는 것** (둘 다 네트워크·키 불필요):
+
+```powershell
+python experiment/reproduce_report.py --dry-run                                  # 입력 27개 해시만 찍고 종료
+python experiment/reproduce_report.py --verify experiment/reproduction_runs/<run_id>/run.json
+```
+
+`--verify`는 저장된 실행의 입력 해시를 현재 작업본과 다시 대조해 바뀐 파일을 지목하고, 그 실행이
+만든 본문에 여섯 쌍·점수·판정이 그대로 있는지 다시 검사한다.
+
+과거 실행 내역은 `experiment/reproduction_runs/README.md`를 본다.
+
+### B. 손으로 (키 없이, 아무 모델에나)
+
 0. **먼저 모델의 추론(reasoning/thinking) 설정을 최대로 올린다.** 이 작업은 9개 파트에 걸친 긴 지침을
    끝까지 기억하면서 숫자를 그대로 옮기고 표를 재구성해야 하므로, 추론 예산이 낮으면 뒷부분 지침을
    흘리거나 숫자를 요약해버린다. 이 설정은 **붙여넣기 전에 사람이 골라야** 한다 — 지침서 안에 적어두면
-   모델이 그 줄을 읽는 시점에는 이미 늦다.
-   (2026-12-16 기준 확인된 것: Solar Pro4가 링크만 받아 최종 6쌍·점수·판정·인용을 모두 정확히 재현했다.
-   어느 추론 설정에서 돌린 것인지는 기록되지 않았으므로, 최대로 두는 것이 안전한 기본값이다.)
+   모델이 그 줄을 읽는 시점에는 이미 늦다. (`reproduce_report.py`는 `reasoning_effort=max`로 고정해
+   보내므로 A 경로에서는 신경 쓸 것이 없다. 2026-12-16의 Solar Pro 4 실행 두 번은 `high`였고, 그때도
+   여섯 쌍·점수·판정·PMID를 모두 재현했다.)
 
-1. Solar Pro4에게 번들 파트(이 README 위쪽 `READ THIS FIRST` 블록의 raw 링크 목록)를 **붙여넣거나 가져오게 해서** 보고서를 작성하게 한다.
+1. 모델에게 번들 파트(이 README 위쪽 `READ THIS FIRST` 블록의 raw 링크 목록)를 **붙여넣거나 가져오게 해서** 보고서를 작성하게 한다.
    모델에는 파일 시스템이 없으므로 "`skill/SKILL.md`를 읽어라"는 지시는 동작하지 않는다. 한 번에 다 넣기 어려우면
    위 목록의 파트를 순서대로 붙여넣는다(한 덩어리가 30 KB 이하).
 2. 모델이 먼저 버전 문자열(`SKILL VERSION: ...` — 값은 위 `READ THIS FIRST` 블록과 part 1 첫 줄에 적힌 것과 같아야 한다)과 마지막 줄 `=== END OF SKILL BUNDLE ===`,
    그림 파일 8개 이름을 말하는지 확인한다. 셋 중 하나라도 틀리면 지침서가 잘려서 들어간 것이다.
-3. `python skill/scripts/make_figures.py` 로 그림/표를 재생성하고, `python skill/scripts/build_report.py` 로 docx를 만든다.
-4. 보고서 문장을 고치고 싶으면 보고서를 직접 고치지 말고 `skill/` 안의 지침을 고친다.
+3. 받은 본문을 `report/` **바깥**에 저장하고 `python experiment/check_report.py <그 경로>` 로 검사한다.
+   (`report/` 안에 쓰면 제출본을 덮어쓴다. 2026-12-15에 실제로 그렇게 날렸다 — attempt_log 28행.)
+4. 그림/표/docx를 다시 만들려면 `python skill/scripts/make_figures.py`,
+   `python skill/scripts/build_fact_sheet.py`, `python skill/scripts/build_report.py` 를 이 순서로 돌린다.
+5. 보고서 문장을 고치고 싶으면 보고서를 직접 고치지 말고 `skill/` 안의 지침을 고친다.
+
+### 무엇이 "재현됨"인가
+
+여섯 쌍, 그 점수, 그 판정 문자열(`potentiation (hypothesis)` 등)이 다시 나오면 재현된 것이다.
+단어 수 초과나 그림 번호 누락은 **데이터가 아니라 글쓰기 지침을 안 지킨 것**이므로 재현 실패가 아니다.
+2026-12-16 Solar 실행 두 번이 정확히 그런 경우였고, 그래서 수정은 `skill/`에 들어갔다.
 
 ## Setup
 

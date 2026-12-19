@@ -29,6 +29,12 @@ def norm_symbol(s) -> str:
 def log_provenance(script: str, source: str, query: str, n_rows: int, output_file: str,
                    note: str = "", data_dir: Path | str = DATA) -> None:
     path = Path(data_dir) / "provenance_log.csv"
+    # Callers pass str(RESULTS / "x.csv"), which on another machine logs that machine's
+    # absolute path into a file that ships with the project. Store it repo-relative.
+    try:
+        output_file = Path(output_file).resolve().relative_to(ROOT).as_posix()
+    except (ValueError, OSError):
+        pass
     new = not path.exists()
     with path.open("a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
